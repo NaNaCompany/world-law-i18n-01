@@ -1,3 +1,11 @@
+## Twenty-second translation batch — licence indemnity amendments
+
+Added eight actual full translations of the Space Industry (Indemnities) Act 2025, with all twenty-two source lines from immutable published root commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. The generated total is 304 translations of 38 original snapshots. English is excluded for the English source; seven Japanese-translated enacted Acts are now present.
+
+The Act requires operator licences to specify the licensee’s indemnity limit. The literal statutory replacement tokens “may” to “must” and “any” to “the” remain in English quotation with translated meaning, preserving the actual amendment operation rather than substituting foreign words into the English statute. Distinct 2018 Act references remain. The UK territorial provision includes Scotland, while extension to Channel Islands, the Isle of Man or overseas territories remains a power that may be exercised, with or without modifications. It is not automatic extension. Commencement remains the end of the two-month period beginning with passing day, without an invented absolute date or conversion to a fixed day count.
+
+Original source hashes, complete text-line reconstruction, source structure, numbering, dates, duties/permissions, official OGL3 adoption and attribution were checked. Only source-identical enactment, heading and UK extent are reused. The preceding 296 translated law HTML pages remain unchanged. Queue: 16,785 candidate routes / 134,280 prospective translations, pending per-document review. Every HTML retains publisher integrations, GTM fallback, central banner, local-host guard, source/peer links, self-canonical URL, model provenance and localized unofficial machine-translation notice. Human legal review, browser rendering, actual ad delivery and search indexing remain unverified.
+
 ## Twenty-first translation batch — assistance spending permission
 
 Added eight actual full translations of the Financial Assistance to Ukraine Act 2025, retaining all fifteen source lines from immutable published root commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. The generated total is 296 translations of 37 original source snapshots. English is excluded; Korean, Japanese, Chinese, Spanish, German, French, Russian and Portuguese bodies are present.
