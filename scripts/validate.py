@@ -86,12 +86,13 @@ for d in manifest['documents']:
  assert d['configuredModel']=='gpt-6.1-sol' and d['resolvedProviderModelId'] is None
  assert datetime.datetime.fromisoformat(d['generatedAt'])<=datetime.datetime.fromisoformat(d['verifiedAt'])
  markers=m.get('sourceStructuralMarkers',{})
+ assert d['sourceStructuralMarkers']==markers
  if markers:
   assert source['document'].get('sourceAdapter')=='flat-source-page-v1'
   by_id={str(leaf['id']):leaf['text'] for leaf in source['leaves']}
   assert set(markers).issubset(by_id)
   for key,value in markers.items():
-   assert re.fullmatch('[a-z]',value) and by_id[key]==value
+   assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) and by_id[key]==value
    assert translated.leaves[key]==value
  assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) or markers.get(str(leaf['id']))==v for v,leaf in zip(values,source['leaves']))
  if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']

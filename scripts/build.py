@@ -58,7 +58,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  if markers:
   assert d.get('sourceAdapter')=='flat-source-page-v1'
   source_by_id={str(leaf['id']):leaf['text'] for leaf in leaves}
-  assert all(key in source_by_id and source_by_id[key]==value and re.fullmatch(r'[a-z]',value) for key,value in markers.items())
+  assert all(key in source_by_id and source_by_id[key]==value and re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) for key,value in markers.items())
  article=s['originalArticleHtml']
  links={lang:BASE+f'{lang}/{id}.html' for lang in targets}
  for lang,values in m['translations'].items():
@@ -94,6 +94,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'verificationScope':'Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.',
    'semanticReview':m['semanticReview'],'sourceOmissionCount':len(d['omissions']),
    'sourceQuantityChecks':m.get('sourceQuantityChecks',[]),'terminologyEvidence':m.get('terminologyEvidence',[]),
+   'sourceStructuralMarkers':markers,
    'sourceSnapshotPartial':bool(d['omissions']),'translationCompleteForPublishedSourceSnapshot':True,
    'omissionNoticeTranslations':m.get('omissionTranslations',{}).get(lang),
    'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}

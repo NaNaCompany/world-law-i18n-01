@@ -37,7 +37,7 @@
   "reviewStatus": "machine-unreviewed",
   "humanReviewed": false,
   "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-  "verifiedAt": "2026-12-13T12:14:20.658891+00:00",
+  "verifiedAt": "2026-12-13T12:24:42.642456+00:00",
   "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
   "semanticReview": {
     "sourceLeafCount": 11,
@@ -57,6 +57,7 @@
   "sourceOmissionCount": 4,
   "sourceQuantityChecks": [],
   "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
   "sourceSnapshotPartial": true,
   "translationCompleteForPublishedSourceSnapshot": true,
   "omissionNoticeTranslations": {
