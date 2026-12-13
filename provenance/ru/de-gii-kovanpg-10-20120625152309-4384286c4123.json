@@ -1,0 +1,119 @@
+{
+  "sourceId": "de-gii-kovanpg-10-20120625152309-4384286c4123",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-kovanpg-10-20120625152309-4384286c4123.html",
+  "sourceHtmlSha256": "d570f33627f11a68f4fc4a85426a02b0eea29b5de414a62a249ed488ce3dde7e",
+  "sourceSha256": "4384286c412320f72cb15f9931e1adafd2144de1de5340b90b9745a136b16031",
+  "sourceTextSha256": "49eb50e845b75cf6456fb4f5fb4d7240afdedea4d25c2918369066a9b5469793",
+  "sourceLanguage": "de",
+  "targetLanguage": "ru",
+  "revisionIdentifier": "BJNR012170978_20120625152309_4384286c4123",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625152309; retrieved 2026-12-13T11:53:41.082926+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1978-08-10",
+  "sourceXmlBuildDate": "20120625152309",
+  "sourceRetrievalAt": "2026-12-13T11:53:41.082926+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "4384286c412320f72cb15f9931e1adafd2144de1de5340b90b9745a136b16031",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-kovanpg-10-20120625152309-4384286c4123.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "4695f887b10ee12e3ff49fadb009451aee4671708abec6946bc8b64abf6f05d6",
+  "sourceLeafCount": 28,
+  "translatedLeafCount": 28,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T12:51:52.028006+00:00",
+  "verifiedAt": "2026-12-13T12:54:33.971997+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 28,
+    "translatableSourceLeafCount": 13,
+    "operativeMeaning": "Parents’ pensions awarded with binding effect AS AT 31 December 1978 remain unaffected; no perpetual amount freeze or payment promise is added. Comparison-income amounts for EACH of 1980 and 1981 use the applicable respective previous-year amount, increased by 4 percent and rounded UPWARD to whole Deutsche Mark. The source unusual wording nach oben abgerundet retains its explicit upward direction, not downward rounding. Cross-reference is section 30(4), sentences 2 AND 4 THROUGH 7, excluding sentence 3. Berlin application expressly EXCEPTS Articles 2 and 3 and retains section 13(1) of the 3rd Transition Act. Original 1 January 1979 commencement remains in the body, distinct from execution, XML build and current-revision metadata. The (XXXX) Articles 1–5 heading is retained without creating absent text. Two editorial-note omissions remain at exact source positions. No certification of present law or recovered full historical Act.",
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 2,
+    "sourceLanguageEvidence": "Pinned original documentLanguage/article lang=de and raw XML/tree/attributes/parents/leaf-sequence/omission/text/public HTML checks.",
+    "targetLanguageRule": "Original de excluded; ko,en,ja,zh,es,fr,ru,pt actual complete retained-body translations.",
+    "identifierWhitespacePolicy": "Only independently inferred factual identifiers and structural whitespace are unchanged; every thirteen substantive/title/section leaf is translated.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM authored and checked every translatable leaf in eight languages; verified each date, 4% condition, previous-year basis, upward rounding, scoped statutory reference and Berlin exceptions. Source-identical omission notices reused only with identical types and source template wording. No independent human legal review."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [
+    {
+      "source": "https://www.bmas.de/EN/Social-Affairs/Socialcompensation-law/compensation-and-assistance-for-war-victims.html",
+      "support": "Official ministry English usage identifies Bundesversorgungsgesetz as Federal War Victims Relief Act. This supports the statutory proper name, not present applicability or eligibility. No ministry explanatory prose, images or advice is copied into the law."
+    },
+    {
+      "source": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/bundesversorgungsgesetz.html",
+      "support": "Official ministry German page identifies the full war-victims statute title. Historical terminology only; do not modernize the frozen Act or infer present force."
+    }
+  ],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "8": "structural-whitespace",
+    "9": "source-identifier",
+    "11": "structural-whitespace",
+    "12": "source-identifier",
+    "17": "structural-whitespace",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "23": "structural-whitespace",
+    "24": "source-identifier",
+    "28": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 13,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Исключено из оригинала",
+    "types": {
+      "fussnoten": "Редакционные примечания"
+    },
+    "body": "Содержимое таблицы, рисунка, формулы, внешнего файла или редакционного примечания оригинала опущено. Это уведомление не является нормативным текстом.",
+    "officialSourceLabel": "Официальный оригинал"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ru/de-gii-kovanpg-10-20120625152309-4384286c4123.html",
+  "html": "ru/de-gii-kovanpg-10-20120625152309-4384286c4123.html",
+  "htmlSha256": "479222abdc1c048ae012132d36da5295995b1e303d33f00e17177ee62e41131f"
+}

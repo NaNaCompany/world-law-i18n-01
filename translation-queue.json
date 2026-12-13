@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T12:40:09.487687+00:00",
+  "snapshotAt": "2026-12-13T12:53:12.712086+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -199,7 +199,7 @@
   ],
   "totalSourceDocuments": 16885,
   "targetTranslations": 135080,
-  "completedTranslations": 328,
+  "completedTranslations": 336,
   "sourceInventoryComplete": false,
   "enumeratedCanonicalRoutes": 16885,
   "routeInventoryStatus": "All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.",
@@ -399980,9 +399980,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "UrhG-5-1 evidence recorded; per-document retained wording and private/editorial exclusions must be checked before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "German data-dn/data-dl/data-da structure and every source-position omission require an independently verified text-mapping adapter; no translation counted yet.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 28,
@@ -439786,5 +439795,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T12:40:58.514041+00:00"
+  "updatedAt": "2026-12-13T12:54:33.971997+00:00"
 }

@@ -183,6 +183,7 @@ assert all(p.resolve().is_relative_to(ROOT) and not p.is_symlink() for p in file
 assert max(p.stat().st_size for p in files)<95_000_000
 total=sum(p.stat().st_size for p in files);assert total<700_000_000
 report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'ok':True,
+ 'capacityAccounting':'self-inclusive-final-UTF8-bytes',
  'sourceDocuments':manifest['sourceDocuments'],'translations':len(manifest['documents']),
  'retainedTranslatedLeaves':sum(x['translatedLeafCount'] for x in manifest['documents']),
  'sourceMonetaryQuantityChecks':quantity_checks,
@@ -193,4 +194,17 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'writeRoot':str(ROOT),'ownedOutputPathsOnly':True,
  'checks':['source-leaf coverage','escaped translation text','exact source structure and attributes','numeric reference multiset','source metadata dates and revision','language normalization','no identical untranslated non-numeric leaves','self canonical','8 peer-language links and original','all local links','sitemap coverage','GA4/GTM/noscript/Cloudflare/AdSense','shared banner loader','local host CSP guard before external scripts','machine-unreviewed model provenance'],
  'notVerified':['independent human legal review','browser rendering','actual ad delivery','search indexing']}
-(ROOT/'validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(json.dumps(report,ensure_ascii=False))
+report_path=ROOT/'validation.json';assert report_path.resolve().is_relative_to(ROOT)
+other_files=[p for p in files if p!=report_path]
+other_bytes=sum(p.stat().st_size for p in other_files)
+other_max=max((p.stat().st_size for p in other_files),default=0)
+for attempt in range(10):
+ payload=(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
+ actual_total=other_bytes+len(payload);actual_max=max(other_max,len(payload))
+ if report['sourceBytes']==actual_total and report['maximumFileBytes']==actual_max:break
+ report['sourceBytes']=actual_total;report['maximumFileBytes']=actual_max
+else:raise AssertionError('Validation report byte count did not stabilize')
+assert report['sourceBytes']<700_000_000 and report['maximumFileBytes']<95_000_000
+report_path.write_bytes(payload)
+assert sum(p.stat().st_size for p in other_files)+report_path.stat().st_size==report['sourceBytes']
+print(json.dumps(report,ensure_ascii=False))
