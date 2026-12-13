@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Eleventh batch: newly published Japanese source snapshots
+
+- Added sixteen actual translations from two Japanese originals pinned to registered published commit `67c0f085353b4e9f1ec3a6a10477918afc7c0245`: the mercury-law period ordinance and the Reconstruction Agency registration-request officer ordinance. Total: 160 translations from twenty source snapshots.
+- Preserved exactly thirty days, the defined Act abbreviation and commencement tied to that Act. Preserved the two separately designated agency posts, the real-property-registration request function, Article 7(2) of Cabinet Order 379 of Heisei 16 and promulgation-day commencement. No named appointees, outsourced-employment meaning or equivalent foreign civil-service grades are invented.
+- Added only five new pending source routes from exact built source commit `28c7b714165114d285ba61c58b30ee92a130a821`, keeping all earlier source pins. The source queue now contains 16,374 canonical routes and 130,992 prospective translations. Unpublished Rule-type collection output is excluded.
+- Prior release HTTP verification retained the initial 503 observation and separately proved a Windows archive LF/CRLF export issue. The corrected verifier uses `git -c core.autocrlf=false archive`, checks every archive member against its Git blob, verifies CSS bytes without normalization and preserves server Retry-After/retry observations. Existing completed release receipts were not rewritten.
+
 ## 2026-12-13 — Tenth batch and next 500-route source increment
 
 - Added eight actual non-English translations of `Lords Spiritual (Women) Act 2015 (Extension) Act 2025`, original enacted version `ukpga/2025/1/enacted`. Total: 144 translations from eighteen source snapshots; three Japanese-target law pages.
