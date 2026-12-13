@@ -60,9 +60,14 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  german=d.get('sourceAdapter')=='de-xml-text-structure-v1'
  markers=m.get('sourceStructuralMarkers',{})
  if markers:
-  assert d.get('sourceAdapter')=='flat-source-page-v1'
   source_by_id={str(leaf['id']):leaf['text'] for leaf in leaves}
-  assert all(key in source_by_id and source_by_id[key]==value and re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) for key,value in markers.items())
+  assert all(key in source_by_id and source_by_id[key]==value for key,value in markers.items())
+  if german:
+   by_leaf_id={str(leaf['id']):leaf for leaf in leaves}
+   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and re.fullmatch(r'[a-z]\)',value) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' for key,value in markers.items())
+  else:
+   assert d.get('sourceAdapter')=='flat-source-page-v1'
+   assert all(re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) for value in markers.values())
  article=s['originalArticleHtml']
  links={lang:BASE+f'{lang}/{id}.html' for lang in targets}
  for lang,values in m['translations'].items():

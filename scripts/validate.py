@@ -102,11 +102,14 @@ for d in manifest['documents']:
  markers=m.get('sourceStructuralMarkers',{})
  assert d['sourceStructuralMarkers']==markers
  if markers:
-  assert source['document'].get('sourceAdapter')=='flat-source-page-v1'
+  assert source['document'].get('sourceAdapter') in {'flat-source-page-v1','de-xml-text-structure-v1'}
   by_id={str(leaf['id']):leaf['text'] for leaf in source['leaves']}
+  by_leaf_id={str(leaf['id']):leaf for leaf in source['leaves']}
   assert set(markers).issubset(by_id)
   for key,value in markers.items():
-   assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) and by_id[key]==value
+   assert by_id[key]==value
+   if german:assert by_leaf_id[key]['sourceParentTag']=='DT' and re.fullmatch(r'[a-z]\)',value) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)'
+   else:assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value)
    assert translated.leaves[key]==value
  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
  if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
@@ -135,6 +138,7 @@ for d in manifest['documents']:
   expected_identifiers={}
   for (id,parent,text),leaf,value in zip(original_de.leaves,source['leaves'],values):
    assert leaf['id']==id and leaf['text']==text and leaf['sourceParentNode']==parent
+   assert leaf['sourceParentTag']==parent.split(':')[0]
    role='structural-whitespace' if not text.strip() else 'source-identifier' if parent.split(':')[0] in {'jurabk','amtabk','periodikum','zitstelle','ausfertigung-datum'} else 'translatable-text'
    assert leaf['role']==role
    if role!='translatable-text':assert value==text;expected_identifiers[str(id)]=role
@@ -151,6 +155,13 @@ for d in manifest['documents']:
   leaf=next(x for x in source['leaves'] if x['id']==quantity['sourceLeafId'])
   if quantity.get('sourceLanguage')=='de':
    assert german
+   if quantity.get('sourceUnit')=='EUR':
+    match=re.fullmatch(r'(\d+) Euro',quantity['sourceToken']);assert match
+    amount=int(match[1]);assert amount==quantity['expectedBaseUnitAmount'] and leaf['text'].count(quantity['sourceToken'])==quantity['expectedOccurrences']
+    assert int(quantity['targetNumberToken'])==amount
+    unit=quantity['targetCurrencyTerms'][d['targetLanguage']]
+    assert len(re.findall(re.escape(quantity['targetNumberToken'])+r'\s*'+re.escape(unit),translated.leaves[str(quantity['sourceLeafId'])]))==quantity['expectedOccurrences']
+    continue
    match=re.fullmatch(r'(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)hundert Millionen Deutsche Mark',quantity['sourceToken']);assert match
    digit={'ein':1,'zwei':2,'drei':3,'vier':4,'fünf':5,'sechs':6,'sieben':7,'acht':8,'neun':9}[match[1]]
    amount=digit*100*1_000_000
