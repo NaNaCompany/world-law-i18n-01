@@ -58,7 +58,7 @@ class GermanProjection(HTMLParser):
   self.stack.pop()
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
-htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0
+htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -108,7 +108,7 @@ for d in manifest['documents']:
   assert set(markers).issubset(by_id)
   for key,value in markers.items():
    assert by_id[key]==value
-   if german:assert by_leaf_id[key]['sourceParentTag']=='DT' and re.fullmatch(r'[a-z]\)',value) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-'
+   if german:assert by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value=='-') or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-'
    else:assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value)
    assert translated.leaves[key]==value
  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
@@ -150,6 +150,14 @@ for d in manifest['documents']:
  for i,expected in enumerate(m.get('expectedNumericReferences',[])):
   actual=[int(n) for n in re.findall(r'\d+',values[i])]
   assert collections.Counter(actual)==collections.Counter(expected),(d['html'],i,actual,expected)
+ assert d.get('sourceLiteralReferenceChecks',[])==m.get('sourceLiteralReferenceChecks',[])
+ for reference in m.get('sourceLiteralReferenceChecks',[]):
+  literal_reference_checks+=1
+  token=reference['sourceToken'];assert re.fullmatch(r'\d+[A-Za-z]+',token)
+  position=next(i for i,x in enumerate(source['leaves']) if x['id']==reference['sourceLeafId'])
+  pattern=r'(?<![A-Za-z0-9])'+re.escape(token)+r'(?![A-Za-z0-9])'
+  assert len(re.findall(pattern,source['leaves'][position]['text']))==reference['expectedOccurrences']
+  assert len(re.findall(pattern,values[position]))==reference['expectedOccurrences'],(d['html'],reference,'statutory suffix changed')
  for quantity in m.get('sourceQuantityChecks',[]):
   quantity_checks+=1
   leaf=next(x for x in source['leaves'] if x['id']==quantity['sourceLeafId'])
@@ -222,6 +230,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'sourceDocuments':manifest['sourceDocuments'],'translations':len(manifest['documents']),
  'retainedTranslatedLeaves':sum(x['translatedLeafCount'] for x in manifest['documents']),
  'sourceMonetaryQuantityChecks':quantity_checks,
+ 'sourceLiteralReferenceChecks':literal_reference_checks,
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,

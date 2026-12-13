@@ -67,7 +67,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   assert all(key in source_by_id and source_by_id[key]==value for key,value in markers.items())
   if german:
    by_leaf_id={str(leaf['id']):leaf for leaf in leaves}
-   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and re.fullmatch(r'[a-z]\)',value) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-' for key,value in markers.items())
+   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value=='-') or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-' for key,value in markers.items())
   else:
    assert d.get('sourceAdapter')=='flat-source-page-v1'
    assert all(re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) for value in markers.values())
@@ -122,6 +122,8 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    assert s['semanticExclusionV1Clearance']==source_entries[id]['semanticExclusionV1Clearance']
    provenance['sourceSemanticExclusionV1Clearance']=s['semanticExclusionV1Clearance']
    provenance['sourceSemanticExclusionReviewSnapshot']=s['semanticExclusionReviewSnapshot']
+  if m.get('sourceLiteralReferenceChecks'):
+   provenance['sourceLiteralReferenceChecks']=m['sourceLiteralReferenceChecks']
   other=' · '.join(f'<a lang="{l}" href="{u}">{names[l]}</a>' for l,u in links.items())
   fields={'Law ID':d['lawIdentifier'],'Revision ID':d['revisionIdentifier'],
    'Revision amendment effective date':d['effectiveDate'],'Original promulgation date':d['promulgationDate'],
