@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T11:52:09.547183+00:00",
+  "snapshotAt": "2026-12-13T11:57:42.008205+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -61,6 +61,38 @@
     },
     {
       "repository": "world-law-jp-04",
+      "sourcePublishedCommit": "1ac647da7c03c6d976125a4348d688ee47670222",
+      "previousPublishedCommit": "abc4f90a0a621cac707df1eb2c54c74fdde49734",
+      "parentPublicationCommit": "9e999961ae86c835c80b78b3e81b4bfbd98d2c5a",
+      "sourceCompletionReceiptPath": ".tools/world-law-jp-20261213-ministerial-history-current-batch1/completion.json",
+      "sourceCompletionReceiptSha256": "35b85529f80d73c35a665f787c5cf7962938fb45187ce525b42740a545324437",
+      "immutableManifestSha256": "b0325862537bded13a1ec787093afc40a808851606158a27f4199dd890b48efa",
+      "exactPagesBuild": {
+        "status": "built",
+        "commit": "1ac647da7c03c6d976125a4348d688ee47670222"
+      },
+      "capturedAt": "2026-12-13T11:54:16.214387+00:00",
+      "newCanonicalRoutes": 1,
+      "oldSourcePinsPreserved": true,
+      "officialLawType": "MinisterialOrdinance",
+      "documentNatureCounts": {
+        "official-ministerial-ordinance": 1
+      },
+      "catalogShardVerification": {
+        "url": "https://nanalab.kr/world-law-jp-04/catalog-shards/jp04-ministerial-history-current-20261213-batch1.json",
+        "sourceCommit": "1ac647da7c03c6d976125a4348d688ee47670222",
+        "bytes": 58920,
+        "rawSha256": "d5c3e737d3c3065e61c27d1d5c2204f635fc132c18cba5490f1b5456fc5a8e56",
+        "recordsSha256": "c990aebf7a927763e1c69b50bf76a7b711430782c71c0aeae11e265137812c6f",
+        "recordCount": 1,
+        "httpStatus": 200,
+        "httpEntityMatchesGitBlob": true,
+        "decoding": "Full bytes received first; one strict UTF-8 decode; compact JSON logical hash computed independently in Python.",
+        "verifiedAt": "2026-12-13T11:54:16.202325+00:00"
+      }
+    },
+    {
+      "repository": "world-law-jp-04",
       "sourcePublishedCommit": "abc4f90a0a621cac707df1eb2c54c74fdde49734",
       "previousPublishedCommit": "28c7b714165114d285ba61c58b30ee92a130a821",
       "parentPublicationCommit": "4b7ea0f19e44a564e31aabaf3903125d3a4f1c41",
@@ -108,11 +140,11 @@
       "oldSourcePinsPreserved": true
     }
   ],
-  "totalSourceDocuments": 16784,
-  "targetTranslations": 134272,
-  "completedTranslations": 272,
+  "totalSourceDocuments": 16785,
+  "targetTranslations": 134280,
+  "completedTranslations": 280,
   "sourceInventoryComplete": false,
-  "enumeratedCanonicalRoutes": 16784,
+  "enumeratedCanonicalRoutes": 16785,
   "routeInventoryStatus": "All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.",
   "scope": "Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.",
   "documents": [
@@ -206734,7 +206766,7 @@
       "sourceLanguage": "en",
       "sourceLanguageEvidence": "Original article lang attribute; UI html lang ignored.",
       "title": "Property (Digital Assets etc) Act 2025",
-      "status": "pending_legacy_source_reuse_review",
+      "status": "complete-8-languages",
       "bytes": 7303,
       "targetLanguages": [
         "ko",
@@ -206748,8 +206780,17 @@
       ],
       "revisionIdentifier": null,
       "effectiveDate": null,
-      "completedLanguages": [],
-      "sourceRightsReview": "required-before-translation",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "sourceRightsReview": "official-wording-OGL-3.0-verified",
       "sourceStructureReview": "Retained article text, omissions, original legal wording and editorial additions require per-document review."
     },
     {
@@ -411987,6 +412028,43 @@
       "sourceRightsReview": "required-before-translation"
     },
     {
+      "sourceId": "jp-egov-332m50000040015_20261203_508m60000040021",
+      "title": "租税特別措置法施行規則",
+      "sourceRepository": "world-law-jp-04",
+      "sourcePublishedCommit": "1ac647da7c03c6d976125a4348d688ee47670222",
+      "sourceLanguage": "ja",
+      "sourceLanguageEvidence": "Pinned immutable document manifest documentLanguage; verify source article before translation.",
+      "officialLawType": "MinisterialOrdinance",
+      "documentNature": "official-ministerial-ordinance",
+      "sourceReuseReview": {
+        "sourceSha256": "99431d42eb3be17fd7922a539e17050b3c9dc5ffa3184164a07ace600ff51fe0",
+        "documentNature": "official-ministerial-ordinance",
+        "basis": "Official Japanese ministerial legislative wording under Copyright Act Article13(1), with directly checked e-Gov PDL1.0 source and processing attribution. Selection metadata is the actual per-law history CurrentEnforced row, independently matched by the exact body; older list observations remain unchanged. No private commentary, media, tables, figures or formulas. No independent legal-force certification.",
+        "policy": "PDL1.0",
+        "policyUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+        "scope": "Official API classification and dated snapshot only; no independent certification of current domestic or international legal force."
+      },
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-jp-04/world-laws/jp-egov-332m50000040015_20261203_508m60000040021.html",
+      "revisionIdentifier": "332M50000040015_20261203_508M60000040021",
+      "effectiveDate": "2026-12-03",
+      "sourceSha256": "99431d42eb3be17fd7922a539e17050b3c9dc5ffa3184164a07ace600ff51fe0",
+      "sourceHtmlSha256": "417eb5900f2e6f859e8fca1d9146532e4e808645163609b2c88125d836dd0bc2",
+      "sourceHtml": "world-laws/jp-egov-332m50000040015_20261203_508m60000040021.html",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-newly-published-source",
+      "sourceRightsReview": "required-before-translation"
+    },
+    {
       "sourceId": "jp-egov-322r00000001001_19470503_000000000000000",
       "title": "会計検査院規則の公布に関する規則",
       "sourceRepository": "world-law-jp-04",
@@ -433097,5 +433175,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T11:52:45.158470+00:00"
+  "updatedAt": "2026-12-13T11:59:07.753448+00:00"
 }

@@ -54,11 +54,16 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  assert m['sourcePublishedCommit']==s['sourcePublishedCommit'] and set(m['translations'])==set(targets)
  names={l:LANGUAGE_NAMES[l] for l in targets}
  leaves=s['leaves'];assert len(leaves)==m['semanticReview']['sourceLeafCount']
+ markers=m.get('sourceStructuralMarkers',{})
+ if markers:
+  assert d.get('sourceAdapter')=='flat-source-page-v1'
+  source_by_id={str(leaf['id']):leaf['text'] for leaf in leaves}
+  assert all(key in source_by_id and source_by_id[key]==value and re.fullmatch(r'[a-z]',value) for key,value in markers.items())
  article=s['originalArticleHtml']
  links={lang:BASE+f'{lang}/{id}.html' for lang in targets}
  for lang,values in m['translations'].items():
   assert len(values)==len(leaves) and all(isinstance(v,str) and v.strip() for v in values)
-  assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) or markers.get(str(leaf['id']))==v for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
   byid={str(leaf['id']):v for leaf,v in zip(leaves,values)}
   rendered=re.sub(r'<span data-jl="(\d+)">(.*?)</span>',lambda match:f'<span data-jl="{match[1]}">{esc(byid[match[1]])}</span>',article,flags=re.S)
   rendered=re.sub(r'^(<article\b[^>]*\blang=")'+re.escape(source_lang)+r'("[^>]*>)',r'\g<1>'+lang+r'\2',rendered)

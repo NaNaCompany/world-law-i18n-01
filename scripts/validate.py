@@ -85,7 +85,15 @@ for d in manifest['documents']:
  assert d['sourceLanguage'].split('-')[0]!=d['targetLanguage'] and d['reviewStatus']=='machine-unreviewed' and d['humanReviewed'] is False
  assert d['configuredModel']=='gpt-6.1-sol' and d['resolvedProviderModelId'] is None
  assert datetime.datetime.fromisoformat(d['generatedAt'])<=datetime.datetime.fromisoformat(d['verifiedAt'])
- assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) for v,leaf in zip(values,source['leaves']))
+ markers=m.get('sourceStructuralMarkers',{})
+ if markers:
+  assert source['document'].get('sourceAdapter')=='flat-source-page-v1'
+  by_id={str(leaf['id']):leaf['text'] for leaf in source['leaves']}
+  assert set(markers).issubset(by_id)
+  for key,value in markers.items():
+   assert re.fullmatch('[a-z]',value) and by_id[key]==value
+   assert translated.leaves[key]==value
+ assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) or markers.get(str(leaf['id']))==v for v,leaf in zip(values,source['leaves']))
  if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
  if source['document'].get('sourceAdapter')=='flat-source-page-v1':
   assert hashof(('\n'.join(x['text'] for x in source['leaves'])+'\n').encode())==source['document']['textSha256']
