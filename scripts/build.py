@@ -43,12 +43,15 @@ def page(lang,title,path,body,alternates=None,nav_languages=None,extra_head=''):
  nav=' · '.join(f'<a lang="{l}" href="{BASE}{l}/">{n}</a>' for l,n in (nav_languages or LANGS).items())
  return f'<!doctype html><html lang="{lang}"><head>{head}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><link rel="canonical" href="{BASE}{path}">{alts}<link rel="stylesheet" href="{BASE}style.css"><link rel="stylesheet" href="{BASE}jp-structured.css">{extra_head}<style>.translation-notice{{color:#666;font-size:.78rem;line-height:1.5;margin-top:2rem}}.source-metadata{{overflow-wrap:anywhere}}.jp-source-annotation{{display:none}}</style></head><body>{noscript}<header><a href="{BASE}{lang}/">{TITLES[lang]}</a><nav>{nav}</nav></header><main>{body}</main><footer><p class="translation-notice">{NOTICES[lang]}</p><a href="{BASE}license.html">Source and reuse</a></footer>{footer}</body></html>\n'
 generated=[];catalog=[];runat=now()
+source_queue=load('translation-queue.json');source_entries={entry['sourceId']:entry for entry in source_queue['documents']}
 for mp in sorted((ROOT/'translations').glob('*.json')):
  m=json.loads(mp.read_text(encoding='utf-8'))
  if 'generatedAt' not in m:
   m['generatedAt']=datetime.datetime.fromtimestamp(mp.stat().st_mtime,datetime.timezone.utc).isoformat()
   save('translations/'+mp.name,m)
  id=m['sourceId'];s=load('sources/'+id+'.json');d=s['document']
+ assert id in source_entries and source_entries[id]['sourcePublishedCommit']==s['sourcePublishedCommit']
+ assert not source_entries[id].get('sourceOnlyHeadingOrDeletionMarkers') and not d.get('sourceOnlyHeadingOrDeletionMarkers'),'Do not count heading-only source pages as legal-body translations'
  source_lang=d['documentLanguage'].replace('_','-').split('-')[0].lower()
  targets=[l for l in PRIORITY if l!=source_lang][:8]
  assert m['sourcePublishedCommit']==s['sourcePublishedCommit'] and set(m['translations'])==set(targets)
@@ -64,7 +67,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  links={lang:BASE+f'{lang}/{id}.html' for lang in targets}
  for lang,values in m['translations'].items():
   assert len(values)==len(leaves) and all(isinstance(v,str) and (v.strip() or german and v==leaf['text'] and not leaf['text'].strip()) for v,leaf in zip(values,leaves))
-  assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
   if german:
    assert all(v==leaf['text'] for v,leaf in zip(values,leaves) if leaf['role'] in {'source-identifier','structural-whitespace'})
   byid={str(leaf['id']):v for leaf,v in zip(leaves,values)}

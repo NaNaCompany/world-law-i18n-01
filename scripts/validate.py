@@ -108,7 +108,7 @@ for d in manifest['documents']:
   for key,value in markers.items():
    assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) and by_id[key]==value
    assert translated.leaves[key]==value
- assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
+ assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
  if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
  if source['document'].get('sourceAdapter')=='flat-source-page-v1':
   assert hashof(('\n'.join(x['text'] for x in source['leaves'])+'\n').encode())==source['document']['textSha256']
@@ -178,6 +178,11 @@ for item in queue['documents']:
  assert len(item['targetLanguages'])==len(set(item['targetLanguages']))==8
  assert item['sourceLanguage'].split('-')[0] not in item['targetLanguages']
  assert len(item['completedLanguages'])==(8 if item['status']=='complete-8-languages' else 0)
+ if item.get('sourceOnlyHeadingOrDeletionMarkers'):
+  assert item['status']=='pending-source-no-body' and item['completedLanguages']==[]
+  assert not any(d['sourceId']==item['sourceId'] for d in manifest['documents'])
+no_body=[item['sourceId'] for item in queue['documents'] if item.get('sourceOnlyHeadingOrDeletionMarkers')]
+assert queue.get('sourceNoBodyDocuments',[])==no_body and queue.get('blockedSourceNoBodyTranslations',0)==len(no_body)*8
 files=[p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.relative_to(ROOT).parts]
 assert all(p.resolve().is_relative_to(ROOT) and not p.is_symlink() for p in files)
 assert max(p.stat().st_size for p in files)<95_000_000
@@ -189,6 +194,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'sourceMonetaryQuantityChecks':quantity_checks,
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
+ 'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
  'queuedLegacyReview':sum(x['status']=='needs_legacy_source_review' for x in queue['documents']),
  'sourceBytes':total,'maximumFileBytes':max(p.stat().st_size for p in files),
  'writeRoot':str(ROOT),'ownedOutputPathsOnly':True,

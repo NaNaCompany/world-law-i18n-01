@@ -97,6 +97,10 @@ if (ROOT/'.git').exists():
   committed_total=len(previous_manifest['documents'])
 for entry in queue:
  completed=committed_completion.get(entry['sourceId'],[])
+ if entry.get('sourceOnlyHeadingOrDeletionMarkers'):
+  assert not completed,'A no-body source cannot be counted as eight complete translations'
+  entry['status']='pending-source-no-body';entry['completedLanguages']=[]
+  continue
  if len(completed)==8:
   entry['completedLanguages']=[p['targetLanguage'] for p in completed]
   entry['status']='complete-8-languages'
@@ -108,6 +112,8 @@ write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'published
  'additionalPublishedSourceSnapshots':incremental_snapshots,
  'totalSourceDocuments':len(queue),'targetTranslations':len(queue)*8,
  'completedTranslations':committed_total,'sourceInventoryComplete':False,
+ 'sourceNoBodyDocuments':[entry['sourceId'] for entry in queue if entry.get('sourceOnlyHeadingOrDeletionMarkers')],
+ 'blockedSourceNoBodyTranslations':8*sum(bool(entry.get('sourceOnlyHeadingOrDeletionMarkers')) for entry in queue),
  'enumeratedCanonicalRoutes':len(queue),
  'routeInventoryStatus':'All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.',
  'scope':'Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.',

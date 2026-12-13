@@ -1,0 +1,118 @@
+{
+  "sourceId": "de-gii-bimschv-14-20220421212520-cf8c68cdebad",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bimschv-14-20220421212520-cf8c68cdebad.html",
+  "sourceHtmlSha256": "4ad402459976e9f81d648df40e6d0a2e65a77de5608b99e1a1f803ef40bbd4dc",
+  "sourceSha256": "cf8c68cdebad5b7db05bf4b7bc0071fe33c7c88812cedd6d8734bcdfb5a41132",
+  "sourceTextSha256": "fea0958a82e349c22c55e5eda5c50809469fc27607c1ec910348e25f4e606fa4",
+  "sourceLanguage": "de",
+  "targetLanguage": "es",
+  "revisionIdentifier": "BJNR003800986_20220421212520_cf8c68cdebad",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20220421212520; retrieved 2026-12-13T11:54:46.806951+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1986-04-09",
+  "sourceXmlBuildDate": "20220421212520",
+  "sourceRetrievalAt": "2026-12-13T11:54:46.806951+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "cf8c68cdebad5b7db05bf4b7bc0071fe33c7c88812cedd6d8734bcdfb5a41132",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bimschv-14-20220421212520-cf8c68cdebad.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "c2b2590d5851e3daf9c7ad352ce3bc01ab45e8c02941e060cd68f01727fcb4dc",
+  "sourceLeafCount": 37,
+  "translatedLeafCount": 37,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T13:20:52.035497+00:00",
+  "verifiedAt": "2026-12-13T13:27:02.352179+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 37,
+    "translatableSourceLeafCount": 19,
+    "operativeMeaning": "The two enabling enactment bases remain distinct: Federal Government section 59 and Defence Minister section 10(11), the latter in agreement with the Interior Minister, BOTH with Bundesrat consent. The listed enforcement references retain each section, with subsection 2 qualifying section 53 and subsection 1/sentence 2 qualifying section 55. Designated authority scope covers the two listed installation categories; the second is limited to exercises/manoeuvres OUTSIDE military security areas. For treaty-stationed troops, subsection (2) extends the stated ADMINISTRATIVE MONITORING TASKS, not all enforcement powers. Licence applications MUST state nature/extent of the permitted or sought/demanded exceptions. Military-secret documents MUST be separately submitted and marked. With a reasoned showing of strict necessity for secrecy, the authority shall AS A RULE waive submission wholly or partly (German soll), not an unconditional automatic waiver or mere optional may. The corresponding section 10(2) sentence 2 reference remains. Commencement is the FIRST DAY OF THE FOLLOWING CALENDAR MONTH after promulgation, not one month later or a date inferred from execution. Historical ministerial titles are not modernized using current statutes.",
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 1,
+    "sourceLanguageEvidence": "Original pinned documentLanguage/article lang=de; private raw XML hash, complete tree/leaf sequences, parents, attributes, omission and public HTML independently verified.",
+    "targetLanguageRule": "Original de excluded; ko,en,ja,zh,es,fr,ru,pt actual full retained-body translations.",
+    "identifierWhitespacePolicy": "Factual identifiers and structural whitespace stay exact. The pure numeric 1./2. item markers retain punctuation; unchanged-sentence checks still reject ordinary copied body text. All nineteen legal/title/numbering leaves are mapped in every target.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM authored and checked every retained legal leaf in eight languages, reviewed agreement/consent, each numerical reference, jurisdiction qualifiers, military versus civilian personnel, monitoring-only extension, mandatory document rules, soll as a rule, and relative commencement. Identical generic omission notices reused only after type/template identity checks. No independent human legal review."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [
+    {
+      "source": "https://www.umweltbundesamt.de/en/immission-control-law",
+      "support": "Official German Environment Agency English usage identifies the short title Federal Immission Control Act. Proper-name terminology only; no agency explanatory prose or legislative body translation is copied."
+    }
+  ],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "11": "structural-whitespace",
+    "12": "source-identifier",
+    "15": "structural-whitespace",
+    "16": "source-identifier",
+    "22": "structural-whitespace",
+    "25": "structural-whitespace",
+    "26": "structural-whitespace",
+    "28": "structural-whitespace",
+    "29": "source-identifier",
+    "34": "structural-whitespace",
+    "35": "structural-whitespace",
+    "36": "source-identifier",
+    "40": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 19,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del original",
+    "types": {
+      "fussnoten": "Notas editoriales"
+    },
+    "body": "Se ha omitido contenido de una tabla, figura, fórmula, archivo externo o anotación editorial del original. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/de-gii-bimschv-14-20220421212520-cf8c68cdebad.html",
+  "html": "es/de-gii-bimschv-14-20220421212520-cf8c68cdebad.html",
+  "htmlSha256": "f3369f8cb7dc82d7f60fc12e0916e54cd4cf62c47ff4b0ac57f53016dc25113c"
+}
