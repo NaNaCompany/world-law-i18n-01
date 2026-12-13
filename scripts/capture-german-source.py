@@ -37,7 +37,18 @@ doc=next(d for d in json.loads(show('content/documents.json'))['documents'] if d
 assert doc['documentLanguage']=='de' and doc['repository']==SOURCE_REPOSITORY
 if doc.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceOnlyHeadingOrDeletionMarkers') or doc.get('retainedStatutoryBodyNonWhitespaceCharacters')==0:
  raise SystemExit('pending-source-no-body: no substantive statutory body; do not create heading-only translation completions')
-assert doc['kind'] in {'act','ordinance','official-notice','official-decree'}
+additional_kind_review=None
+if doc['kind'] not in {'act','ordinance','official-notice','official-decree'}:
+ assert doc['kind']=='ordinance-annex' and ID=='de-gii-rheinlotso-20220802213018-ba7b1a71d7f7' and PIN=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'
+ proof_path=(R/entry['ownedAdditionalKindAuthorityReviewPath']).resolve();assert proof_path.is_relative_to(R/'sources');proof_raw=proof_path.read_bytes();assert sha(proof_raw)==entry['ownedAdditionalKindAuthorityReviewSha256'];proof=json.loads(proof_raw)
+ assert proof['sourceId']==ID and proof['sourcePublishedCommit']==PIN and proof['sourceSha256']==doc['sourceSha256'] and proof['officialDocumentKind']==doc['kind']
+ assert proof['sourceReusePolicy']==doc['sourceReuseReview']['policy']=='UrhG-5-1' and proof['currentParentEditionEquivalenceCertified'] is False and proof['currentLegalForceCertified'] is False and proof['privateBylawsStandardsArtworkExternalFilesCleared'] is False
+ relation=doc['parentSourceRelationship'];assert relation==doc['sourceLawTypeReview']['parentSourceRelationship'] and relation['parentSourceSha256']==proof['parentSourceSha256'] and relation['notice']==proof['scope']
+ assert re.fullmatch(r'[a-z0-9_-]+',proof['parentSourceSlug'])
+ authority_root=(W/entry['sourceRawXmlEvidenceRoot']).resolve();assert authority_root.is_relative_to(W/'.tools');authority_raw=(authority_root/proof['parentSourceSlug']/'source.xml').read_bytes();assert sha(authority_raw)==proof['parentSourceSha256']
+ authority_tree=ET.fromstring(authority_raw);authority_nodes=[n for n in authority_tree.findall('norm') if proof['parentNormIdentifier'] in n.attrib.values()];assert len(authority_nodes)==1 and authority_nodes[0].findtext('metadaten/enbez')==proof['parentNormLabel']=='Art 1'
+ authority_text=''.join(authority_nodes[0].find('textdaten/text').itertext()).strip();assert authority_text==proof['parentNormText'] and sha(authority_text)==proof['parentNormRawTextSha256'] and proof['exactAdoptionMarker'] in authority_text
+ additional_kind_review={'proofPath':proof_path.relative_to(R).as_posix(),'proofSha256':sha(proof_raw),'sourceId':ID,'sourceSha256':doc['sourceSha256'],'parentSourceSha256':proof['parentSourceSha256'],'parentNormRawTextSha256':sha(authority_text),'officialAnnexAdoptionIndependentlyVerified':True,'currentParentEditionEquivalenceCertified':False,'currentLegalForceCertified':False,'privateMaterialsCleared':False}
 renderer=doc['structuredRendering']['renderer'];assert renderer in {'de-xml-text-structure-v1',SEMANTIC_RENDERER}
 if len(sys.argv)>2:assert renderer==SEMANTIC_RENDERER
 initial_publication=None
@@ -48,7 +59,7 @@ if renderer==SEMANTIC_RENDERER:
   assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
  else:
   assert entry['sourceSemanticRenderingMode']=='initial-published-snapshot-not-rendering-correction' and entry['semanticLayoutReview']==doc['semanticLayoutReview']
-  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json','content/semantic-layout-review-batch9.json'}
+  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json','content/semantic-layout-review-batch9.json','content/semantic-layout-review-batch10.json'}
   review_raw=show(review_path);assert sha(review_raw)==entry['semanticLayoutReviewSha256']
   local_path=entry.get('localSemanticLayoutReviewPath')
   if local_path is None:assert SOURCE_REPOSITORY=='world-law-de' and review_path=='content/semantic-layout-review-batch5.json';local_path='sources/semantic-layout-review-de-batch5.json'
@@ -130,6 +141,7 @@ doc['html']=doc['localPath'];doc['sourceAdapter']=renderer;doc['titleLeafIndex']
 doc['promulgationDate']=None;doc['amendmentPromulgationDate']=None
 review=dict(doc['sourceReuseReview']);review['policyEvidence']=policy_path;review['independentSourceProjectionReview']='Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source.'
 capture={'document':doc,'sourceRepository':SOURCE_REPOSITORY,'sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'substantiveBodyPresent':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
+if additional_kind_review:capture['adapterVerification']['additionalDocumentKindAuthorityReview']=additional_kind_review
 if semantic_review:
  capture['adapterVerification']['semanticLayoutReview']=semantic_review
  if doc.get('renderingRevision'):capture['sourceRenderingRevision']=doc['renderingRevision']
