@@ -85,12 +85,29 @@ for incremental_path in sorted((ROOT/'sources').glob('incremental-source-invento
   assert entry['originalCanonicalUrl'] not in known
   queue.append(entry);known.add(entry['originalCanonicalUrl'])
  incremental_snapshots.append({k:v for k,v in incremental.items() if k!='documents'})
+# Keep previously committed completed translations visible while new sources are ingested.
+# New draft mappings are not counted here; the build/independent validator must complete them.
+committed_completion={};committed_total=0
+if (ROOT/'.git').exists():
+ previous=subprocess.run([RTK,'bypass','git','show','HEAD:batch-manifest.json'],cwd=ROOT,capture_output=True)
+ if previous.returncode==0:
+  previous_manifest=json.loads(previous.stdout)
+  for translated in previous_manifest['documents']:
+   committed_completion.setdefault(translated['sourceId'],[]).append(translated)
+  committed_total=len(previous_manifest['documents'])
+for entry in queue:
+ completed=committed_completion.get(entry['sourceId'],[])
+ if len(completed)==8:
+  entry['completedLanguages']=[p['targetLanguage'] for p in completed]
+  entry['status']='complete-8-languages'
+  policy=completed[0]['sourceReuseReview']['policy']
+  entry['sourceRightsReview']='official-wording-Article13-and-PDL1.0-verified' if policy=='PDL1.0' else 'official-wording-OGL-3.0-verified'
 write('sources/route-inventory-root.json',root_inventory)
 write('sources/route-inventory-korean.json',korean_inventory)
 write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'publishedPins':pins,
  'additionalPublishedSourceSnapshots':incremental_snapshots,
  'totalSourceDocuments':len(queue),'targetTranslations':len(queue)*8,
- 'completedTranslations':0,'sourceInventoryComplete':False,
+ 'completedTranslations':committed_total,'sourceInventoryComplete':False,
  'enumeratedCanonicalRoutes':len(queue),
  'routeInventoryStatus':'All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.',
  'scope':'Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.',
@@ -126,10 +143,15 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  reuse_review=d.get('sourceReuseReview') or mapping.get('sourceReuseReview')
  assert reuse_review and reuse_review['policy']=='PDL1.0'
  assert reuse_review['sourceSha256']==d['sourceSha256']
- assert reuse_review['documentNature'] in {'official-ministerial-ordinance','official-cabinet-order'}
+ if mapping.get('sourceOfficialLawType'):assert mapping['sourceOfficialLawType']==d['officialLawType']
+ if mapping.get('sourceDocumentNature'):assert mapping['sourceDocumentNature']==reuse_review['documentNature']
+ assert reuse_review['documentNature'] in {'official-ministerial-ordinance','official-cabinet-order','official-rule'}
  if reuse_review['documentNature']=='official-cabinet-order':
   assert d['officialLawType']=='CabinetOrder' and '第十三条第一号' in d['rights']
   assert d['rightsUrl']=='https://laws.e-gov.go.jp/law/345AC0000000048'
+ if reuse_review['documentNature']=='official-rule':
+  assert d['officialLawType']=='Rule' and d['documentNature']=='official-rule'
+  assert '第十三条第一号' in d['rights'] and d['rightsUrl']=='https://laws.e-gov.go.jp/law/345AC0000000048'
  raw=show(repo,d['html'],selected_pin); text=raw.decode('utf-8')
  assert sha(raw)==d['htmlSha256']
  request=urllib.request.Request(d['canonicalUrl'],headers={'Accept-Encoding':'identity','User-Agent':'NaNaLawTranslationVerification/1.0'})

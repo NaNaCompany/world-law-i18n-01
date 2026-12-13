@@ -1,5 +1,14 @@
 # Update log
 
+## 2026-12-13 — Fourteenth batch: actual official Rules
+
+- Added sixteen actual translations of two instruments classified by the immutable official metadata as `Rule` and `official-rule`, sourced from exact published commit `abc4f90a0a621cac707df1eb2c54c74fdde49734`. They remain Rules throughout source review and provenance, without being relabelled as ministerial ordinances. Total: 216 translations from twenty-seven source snapshots.
+- Preserved the Board of Audit President's date/signature duty, Official Gazette promulgation and the twenty-day default commencement only where no specific date is provided. Kept this instrument's express 1947-05-03 commencement distinct from that default.
+- Preserved National Personnel Authority Rule 14-5's exact four elected-office categories, the scope within the stated Act and Rules, item order and both retained 2016/2020 amendment commencement clauses. No absent original 1949 commencement clause or fifth office is invented.
+- Appended only 410 newly published Rule routes as a separate pending source increment. Verified the catalogue shard's raw Git blob and HTTP bytes, actual Rule/official-rule classifications and PDL source reviews. A single strict full-buffer UTF-8 decode in Python independently reproduced the corrected logical records SHA-256 `0115a7adf93763e429ea02243c8e6414b44f3fccb94e127b99282a944575e7d4` from raw SHA-256 `88324f71597257c4f566299457d81c952841a4c0c8c740a8517078aa15176c26`.
+- The pending/completed queue now contains 16,784 source routes and 134,272 prospective translations. Previously committed completion records survive source ingestion; new draft mappings do not become complete until build/validation. Existing source pins and all prior 200 translated HTML pages remain unchanged.
+- Existing index URLs now expose all nine language hubs for which actual target text exists, including Japanese; each law still has exactly eight targets excluding its original language. The functional home description states that per-document rule. Every generated page retains the same shared publisher integrations and central banner loader.
+
 ## 2026-12-13 — Thirteenth batch: advisers, clearing house and reserve amount
 
 - Added twenty-four actual translations from three immutable Japanese snapshots at `67c0f085353b4e9f1ec3a6a10477918afc7c0245`: acquisition-agency advisers, the designated electronic clearing house and the fiscal-year reserve amount. Total: 200 translations from twenty-five source snapshots.
