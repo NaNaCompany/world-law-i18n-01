@@ -1,5 +1,5 @@
 """Capture immutable published source data; never read another repo's worktree files."""
-import datetime, hashlib, html, json, pathlib, re, subprocess, urllib.request
+import datetime, email.utils, hashlib, html, json, pathlib, re, subprocess, time, urllib.error, urllib.request
 from german_semantic_layout import validate_semantic_layout,xml_source_tree
 
 WORKSPACE = pathlib.Path(r'C:\Users\needl\Desktop\게임공장')
@@ -16,6 +16,29 @@ PINS = {
 LANGS = ['ko', 'en', 'ja', 'zh', 'es', 'de', 'fr', 'ru', 'pt']
 now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat()
 sha = lambda b: hashlib.sha256(b).hexdigest()
+
+def source_get(request):
+ errors=[]
+ for attempt in range(1,5):
+  try:
+   with urllib.request.urlopen(request,timeout=90) as response:return response.read(),response.status,errors
+  except urllib.error.HTTPError as error:
+   retry=error.headers.get('Retry-After');delay=min(2**(attempt-1),4)
+   if retry:
+    try:delay=max(delay,float(retry))
+    except ValueError:
+     try:
+      retry_at=email.utils.parsedate_to_datetime(retry)
+      if retry_at.tzinfo is None:retry_at=retry_at.replace(tzinfo=datetime.timezone.utc)
+      delay=max(delay,(retry_at-datetime.datetime.now(datetime.timezone.utc)).total_seconds())
+     except (ValueError,TypeError,OverflowError):pass
+   record={'url':request.full_url,'httpStatus':error.code,'attempt':attempt,'retryAfter':retry,'plannedDelaySeconds':delay,'observedAt':now()}
+   errors.append(record)
+   evidence=WORKSPACE/'.tools/world-law-i18n-source-http-errors.jsonl'
+   assert evidence.resolve().parent==WORKSPACE/'.tools' and evidence.name.startswith('world-law-i18n-')
+   with evidence.open('a',encoding='utf-8') as stream:stream.write(json.dumps(record,ensure_ascii=False)+'\n')
+   if error.code not in {429,500,502,503,504} or attempt==4 or delay>60:raise RuntimeError(json.dumps({'status':'source-readback-failed-or-deferred','errors':errors})) from error
+   while delay>0:pause=min(delay,15);time.sleep(pause);delay-=pause
 def write(rel, value):
  p = ROOT / rel
  assert p.resolve().is_relative_to(ROOT)
@@ -204,8 +227,7 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  raw=show(repo,d['html'],selected_pin); text=raw.decode('utf-8')
  assert sha(raw)==d['htmlSha256']
  request=urllib.request.Request(d['canonicalUrl'],headers={'Accept-Encoding':'identity','User-Agent':'NaNaLawTranslationVerification/1.0'})
- with urllib.request.urlopen(request,timeout=90) as response:
-  live=response.read();status=response.status
+ live,status,source_read_errors=source_get(request)
  # Cloudflare inserts its own beacon immediately before </body>; retain its entity hash
  # and compare the complete origin-equivalent page after removing only that known script.
  live_normalized=re.sub(rb'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"<>]+"[^>]*data-cf-beacon=[\'\"][^<>]*></script>\n?(?=</body>)',b'',live)
@@ -220,6 +242,7 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  'translationSourceReuseReview':reuse_review,
  'sourceHtmlSha256':sha(raw),'originalArticleHtml':article,'leaves':leaves,
  'sourceLiveVerification':{'url':d['canonicalUrl'],'httpStatus':status,'entitySha256':sha(live),'originEquivalentSha256':sha(live_normalized),'normalization':'Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.','verifiedAt':now()}}
+ if source_read_errors:capture['sourceLiveVerification']['readErrorsBeforeSuccess']=source_read_errors
  write('sources/'+d['id']+'.json',capture)
  receipts.append(capture['sourceLiveVerification'])
  if not (ROOT/'templates/publisher-head.html.txt').exists():
