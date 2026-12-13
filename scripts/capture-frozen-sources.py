@@ -20,8 +20,10 @@ def write(rel, value):
  assert p.resolve().is_relative_to(ROOT)
  p.parent.mkdir(parents=True, exist_ok=True)
  p.write_text(json.dumps(value, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
-def show(repo, path):
- return subprocess.check_output([RTK,'bypass','git','show',PINS[repo]+':'+path], cwd=WORKSPACE/repo)
+def show(repo, path, pin=None):
+ assert repo in PINS
+ commit=pin or PINS[repo];assert re.fullmatch(r'[a-f0-9]{40}',commit)
+ return subprocess.check_output([RTK,'bypass','git','show',commit+':'+path], cwd=WORKSPACE/repo)
 documents = {}
 for name in ['catalog.json', 'additions-catalog.json']:
  for d in json.loads(show('world-law-portal',name))['documents']:
@@ -94,6 +96,8 @@ write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'published
  'scope':'Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.',
  'documents':queue})
 receipts=[]
+registered_pins={(repo,pin) for repo,pin in PINS.items()}|{(item['repository'],item['sourcePublishedCommit']) for item in incremental_snapshots}
+selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  if mapping.get('sourceAdapter')=='flat-source-page-v1':
@@ -109,8 +113,15 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
   assert set(mapping['translations'])==set(x for x in LANGS if x!='en')
   receipts.append(capture['sourceLiveVerification'])
   continue
- d, repo=documents[mapping['sourceId']]
- assert repo==mapping['sourceRepository'] and PINS[repo]==mapping['sourcePublishedCommit']
+ repo=mapping['sourceRepository'];selected_pin=mapping['sourcePublishedCommit']
+ assert (repo,selected_pin) in registered_pins,'Source pin must have immutable published evidence before translation'
+ if selected_pin==PINS[repo]:
+  d, original_repo=documents[mapping['sourceId']];assert original_repo==repo
+ else:
+  key=(repo,selected_pin)
+  if key not in selected_manifest_cache:
+   selected_manifest_cache[key]={item['id']:item for item in json.loads(show(repo,'document-manifest.json',selected_pin))['documents']}
+  d=selected_manifest_cache[key][mapping['sourceId']]
  assert d['translation'] is False and d['documentLanguage'].split('-')[0]=='ja'
  reuse_review=d.get('sourceReuseReview') or mapping.get('sourceReuseReview')
  assert reuse_review and reuse_review['policy']=='PDL1.0'
@@ -119,7 +130,7 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  if reuse_review['documentNature']=='official-cabinet-order':
   assert d['officialLawType']=='CabinetOrder' and '第十三条第一号' in d['rights']
   assert d['rightsUrl']=='https://laws.e-gov.go.jp/law/345AC0000000048'
- raw=show(repo,d['html']); text=raw.decode('utf-8')
+ raw=show(repo,d['html'],selected_pin); text=raw.decode('utf-8')
  assert sha(raw)==d['htmlSha256']
  request=urllib.request.Request(d['canonicalUrl'],headers={'Accept-Encoding':'identity','User-Agent':'NaNaLawTranslationVerification/1.0'})
  with urllib.request.urlopen(request,timeout=90) as response:
@@ -134,7 +145,7 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  if d['omissions']:
   assert set(mapping.get('omissionTranslations',{}))==set(mapping['translations']), 'Each source omission requires target-language notices'
   assert article.count('class="jp-omission"')==len(d['omissions'])
- capture={'document':d,'sourceRepository':repo,'sourcePublishedCommit':PINS[repo],
+ capture={'document':d,'sourceRepository':repo,'sourcePublishedCommit':selected_pin,
  'translationSourceReuseReview':reuse_review,
  'sourceHtmlSha256':sha(raw),'originalArticleHtml':article,'leaves':leaves,
  'sourceLiveVerification':{'url':d['canonicalUrl'],'httpStatus':status,'entitySha256':sha(live),'originEquivalentSha256':sha(live_normalized),'normalization':'Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.','verifiedAt':now()}}

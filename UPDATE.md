@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Tenth batch and next 500-route source increment
+
+- Added eight actual non-English translations of `Lords Spiritual (Women) Act 2015 (Extension) Act 2025`, original enacted version `ukpga/2025/1/enacted`. Total: 144 translations from eighteen source snapshots; three Japanese-target law pages.
+- Preserved the complete quoted change in the 2015 Act, section 1(1)(a): the relative ten-year wording becomes a strict **before 2030-05-18** condition. The boundary is not made inclusive; no guessed fifteen-year replacement is introduced. Preserved women-bishop vacancy wording, the full enactment formula, territorial extent, same-day commencement and short title. Boilerplate is reused only after exact source-line identity checks.
+- Added a separate pending increment of 500 newly published Japanese routes at exact built commit `67c0f085353b4e9f1ec3a6a10477918afc7c0245`. The queue now has 16,369 original canonical routes and 130,952 prospective translations. Earlier source pins remain unchanged; completed translations retain the exact source published commit they actually used.
+- Enabled controlled ingestion from later immutable source commits only after their exact built publication evidence has been registered. The ingestion helper reads each selected revision's own Git objects, never the source worktree or an unpublished HEAD. Earlier 136 translated HTML pages remain byte-identical.
+
 ## 2026-12-13 — Ninth batch: second English original
 
 - Added eight actual non-English translations of `Church of Scotland (Lord High Commissioner) Act 2025`, original enacted version `ukpga/2025/9/enacted`, from fixed parent commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. Total: 136 translations of seventeen source snapshots; two completed Japanese-target law pages.
