@@ -1,0 +1,161 @@
+{
+  "document": {
+    "id": "jp-egov-364co0000000001_19890108_000000000000000",
+    "country": "JP",
+    "countryNameKo": "일본",
+    "title": "元号を改める政令",
+    "documentLanguage": "ja",
+    "kind": "cabinet-order",
+    "sourcePage": "https://laws.e-gov.go.jp/law/364CO0000000001",
+    "publisher": "デジタル庁・e-Gov 法令検索",
+    "versionLabel": "Partial original-language text snapshot; tables, formulas and figures omitted with source-position notices where present. 昭和六十四年政令第一号; revision 364CO0000000001_19890108_000000000000000; amendment effective 1989-01-08; API metadata observed 2026-12-13T04:07:01.148483+00:00. Not certification of legal force.",
+    "retrievedAt": "2026-12-13T04:10:29.977489+00:00",
+    "rights": "著作権法第十三条第一号：憲法その他の法令は同章の権利の目的とならない。Official legislative wording only; PDL1.0 where applicable.",
+    "rightsUrl": "https://laws.e-gov.go.jp/law/345AC0000000048",
+    "sourceSha256": "aab4fe683fa24aee656d42ebe602d74a3178b971c7fb1fd6286237bfd772ec21",
+    "textSha256": "9c71bff74ef245934c29ccaf4e3dff1935933e9804637807fe8c3b924f0534ef",
+    "extraction": "Official UTF-8 JSON, pinned revision. jp-text-structure-v3 retains exact text leaves, order, source-node parents and every source attribute. Tables, formulas and figures are omitted as entire subtrees at their source positions; adjacent titles/remarks remain. Source annotations are separated from statutory text. No legal-currentness or completeness certification.",
+    "completenessChecks": [
+      "Strict UTF-8; official law ID, revision ID, title and amendment effective date checked against separately fetched dated inventory.",
+      "Independent HTMLParser projection matches every retained leaf, parent, source attribute and outermost omission.",
+      "All original source leaves partitioned into retained text or explicitly omitted subtrees.",
+      "No rewriting, translation, source-structure correction or legal-force inference."
+    ],
+    "reuseConditions": [
+      "Scope limited to official legislative wording under Japanese Copyright Act Article13(1).",
+      "出典：e-Gov 法令検索（デジタル庁）。法令の公式JSONをもとに NaNa Law Library がテキスト表示へ加工。表・数式・図を省略した部分再現であり、政府作成の未加工原本ではありません。",
+      "Where applicable: e-Gov terms https://laws.e-gov.go.jp/terms and PDL1.0 https://www.digital.go.jp/resources/open_data/public_data_license_v1.0. Preserve source credit and disclosure of processing; no government endorsement is implied.",
+      "No government logos, site design, third-party commentary, images or linked external database content reproduced."
+    ],
+    "lawIdentifier": "364CO0000000001",
+    "revisionIdentifier": "364CO0000000001_19890108_000000000000000",
+    "effectiveDate": "1989-01-08",
+    "effectiveDateMeaning": "Effective date of amendment for this revision, not necessarily original law commencement.",
+    "promulgationDate": "1989-01-07",
+    "amendmentPromulgationDate": "1989-01-07",
+    "officialRevisionMetadataOrigin": "https://laws.e-gov.go.jp/api/2/laws?law_type=CabinetOrder&asof=2026-12-13&order=law_info.law_id&limit=1000&offset=0",
+    "bodyRevisionMetadata": {
+      "law_revision_id": "364CO0000000001_19890108_000000000000000",
+      "law_type": "CabinetOrder",
+      "law_title": "元号を改める政令",
+      "law_title_kana": "げんごうをあらためるせいれい",
+      "abbrev": "",
+      "category": "文化",
+      "updated": "2024-07-22T10:18:20+09:00",
+      "amendment_promulgate_date": "1989-01-07",
+      "amendment_enforcement_date": "1989-01-08",
+      "amendment_enforcement_comment": null,
+      "amendment_scheduled_enforcement_date": null,
+      "amendment_law_id": null,
+      "amendment_law_title": null,
+      "amendment_law_title_kana": "",
+      "amendment_law_num": null,
+      "amendment_type": "1",
+      "repeal_status": "None",
+      "repeal_date": null,
+      "remain_in_force": false,
+      "mission": "New",
+      "current_revision_status": "CurrentEnforced"
+    },
+    "bodyRevisionMetadataOrigin": "https://laws.e-gov.go.jp/api/2/law_data/364CO0000000001_19890108_000000000000000",
+    "sourceData": "https://laws.e-gov.go.jp/api/2/law_data/364CO0000000001_19890108_000000000000000",
+    "editionIntent": "new-law",
+    "editionScope": "current-at-check",
+    "scopeAsOf": "2026-12-13T04:07:01.148483+00:00",
+    "scopeDefinition": "Selected from the dated e-Gov CabinetOrder inventory as of 2026-12-13; CurrentEnforced/None are API metadata, not independent legal-force certification.",
+    "omissions": [],
+    "officialSourceExcerpt": false,
+    "structuredRendering": {
+      "renderer": "jp-text-structure-v3",
+      "htmlSha256": "20d48b55a868ffe630c42c51379790ed127d6c0b449d0b76d0f83f3ce3c6cd25",
+      "sourceLeafSequenceSha256": "976f6dcf6380c7f091605d3ec5bd2d3a448f3c96cd1645da05e56246c76cd31a",
+      "retainedLeafSequenceSha256": "976f6dcf6380c7f091605d3ec5bd2d3a448f3c96cd1645da05e56246c76cd31a",
+      "sourceTreeSha256": "4937d0aba22978243c0cabbedc1519ea12b4ad3c729201a0896a1a83ba66a54d",
+      "textSha256": "9c71bff74ef245934c29ccaf4e3dff1935933e9804637807fe8c3b924f0534ef",
+      "characters": 95,
+      "sourceLeafCount": 6,
+      "retainedLeafCount": 6,
+      "sourceNodeCount": 16,
+      "structureCounts": {
+        "Law": 1,
+        "LawNum": 1,
+        "LawBody": 1,
+        "LawTitle": 1,
+        "EnactStatement": 1,
+        "MainProvision": 1,
+        "Paragraph": 2,
+        "ParagraphNum": 2,
+        "ParagraphSentence": 2,
+        "Sentence": 2,
+        "SupplProvision": 1,
+        "SupplProvisionLabel": 1
+      }
+    },
+    "fragmentSha256": "20d48b55a868ffe630c42c51379790ed127d6c0b449d0b76d0f83f3ce3c6cd25",
+    "translation": false,
+    "fullCountryCollection": false,
+    "characters": 95,
+    "html": "world-laws/jp-egov-364co0000000001_19890108_000000000000000.html",
+    "localPath": "world-laws/jp-egov-364co0000000001_19890108_000000000000000.html",
+    "repository": "world-law-jp-03",
+    "canonicalUrl": "https://nanalab.kr/world-law-jp-03/world-laws/jp-egov-364co0000000001_19890108_000000000000000.html",
+    "titleMetadataComparison": {
+      "bodyTitle": "元号を改める政令",
+      "inventoryTitle": "元号を改める政令",
+      "comparison": "Official Ruby/Rt markup and outer ASCII whitespace ignored for metadata comparison only; original source tree and body metadata retained unchanged.",
+      "matched": true
+    },
+    "officialLawType": "CabinetOrder",
+    "htmlSha256": "5aa18be13658d9c5f8a0c3b3d5af8bf2541bdf07a5b24a6d11782ea8fe44f16e",
+    "articleSha256": "b53252a6a9c0c6d4cb85e49ba71cb8e0e9de0c4e20ed4e2e8d16b08c404aef15",
+    "sourceFragmentSha256": "20d48b55a868ffe630c42c51379790ed127d6c0b449d0b76d0f83f3ce3c6cd25"
+  },
+  "sourceRepository": "world-law-jp-03",
+  "sourcePublishedCommit": "99dd6312f94f14296c4f3399c6226b494e450446",
+  "translationSourceReuseReview": {
+    "sourceSha256": "aab4fe683fa24aee656d42ebe602d74a3178b971c7fb1fd6286237bfd772ec21",
+    "documentNature": "official-cabinet-order",
+    "basis": "Pinned e-Gov document metadata classifies the text as CabinetOrder. All six retained source leaves are official legislative wording, with no omitted media or editorial material in the translation mapping. Japanese Copyright Act Article 13(1) covers constitutions and other laws and regulations. Existing directly checked e-Gov terms/PDL1.0 receipts apply to the official source data, with attribution and processing notices retained.",
+    "policy": "PDL1.0",
+    "policyUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    "policyEvidence": "sources/reuse-policy-source-receipts.json",
+    "rightsUrl": "https://laws.e-gov.go.jp/law/345AC0000000048",
+    "scope": "Official statutory wording only. No inference of current legal force or government endorsement."
+  },
+  "sourceHtmlSha256": "5aa18be13658d9c5f8a0c3b3d5af8bf2541bdf07a5b24a6d11782ea8fe44f16e",
+  "originalArticleHtml": "<article lang=\"ja\" data-source-sha256=\"aab4fe683fa24aee656d42ebe602d74a3178b971c7fb1fd6286237bfd772ec21\" data-text-sha256=\"9c71bff74ef245934c29ccaf4e3dff1935933e9804637807fe8c3b924f0534ef\"><div class=\"jp-structured-source\" data-jp-renderer=\"jp-text-structure-v3\"><div data-jp=\"Law:0\" data-ja=\"{&quot;Era&quot;:&quot;Showa&quot;,&quot;Lang&quot;:&quot;ja&quot;,&quot;LawType&quot;:&quot;CabinetOrder&quot;,&quot;Num&quot;:&quot;001&quot;,&quot;Year&quot;:&quot;64&quot;,&quot;PromulgateMonth&quot;:&quot;01&quot;,&quot;PromulgateDay&quot;:&quot;07&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Era&quot;:&quot;Showa&quot;,&quot;Lang&quot;:&quot;ja&quot;,&quot;LawType&quot;:&quot;CabinetOrder&quot;,&quot;Num&quot;:&quot;001&quot;,&quot;Year&quot;:&quot;64&quot;,&quot;PromulgateMonth&quot;:&quot;01&quot;,&quot;PromulgateDay&quot;:&quot;07&quot;}</small><div data-jp=\"LawNum:1\" data-ja=\"{}\"><span data-jl=\"0\">昭和六十四年政令第一号</span></div><div data-jp=\"LawBody:2\" data-ja=\"{}\"><div data-jp=\"LawTitle:3\" data-ja=\"{&quot;Kana&quot;:&quot;げんごうをあらためるせいれい&quot;,&quot;Abbrev&quot;:&quot;&quot;,&quot;AbbrevKana&quot;:&quot;&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Kana&quot;:&quot;げんごうをあらためるせいれい&quot;,&quot;Abbrev&quot;:&quot;&quot;,&quot;AbbrevKana&quot;:&quot;&quot;}</small><span data-jl=\"1\">元号を改める政令</span></div><div data-jp=\"EnactStatement:4\" data-ja=\"{}\"><span data-jl=\"2\">内閣は、元号法（昭和五十四年法律第四十三号）第一項の規定に基づき、この政令を制定する。</span></div><div data-jp=\"MainProvision:5\" data-ja=\"{}\"><div data-jp=\"Paragraph:6\" data-ja=\"{&quot;Hide&quot;:&quot;false&quot;,&quot;Num&quot;:&quot;1&quot;,&quot;OldStyle&quot;:&quot;false&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Hide&quot;:&quot;false&quot;,&quot;Num&quot;:&quot;1&quot;,&quot;OldStyle&quot;:&quot;false&quot;}</small><div data-jp=\"ParagraphNum:7\" data-ja=\"{}\"></div><div data-jp=\"ParagraphSentence:8\" data-ja=\"{}\"><span data-jp=\"Sentence:9\" data-ja=\"{&quot;WritingMode&quot;:&quot;vertical&quot;}\"><span class=\"jp-source-annotation\">Source attributes: {&quot;WritingMode&quot;:&quot;vertical&quot;}</span><span data-jl=\"3\">元号を平成に改める。</span></span></div></div></div><div data-jp=\"SupplProvision:10\" data-ja=\"{&quot;Extract&quot;:&quot;false&quot;,&quot;Type&quot;:&quot;New&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Extract&quot;:&quot;false&quot;,&quot;Type&quot;:&quot;New&quot;}</small><div data-jp=\"SupplProvisionLabel:11\" data-ja=\"{}\"><span data-jl=\"4\">附　則</span></div><div data-jp=\"Paragraph:12\" data-ja=\"{&quot;Hide&quot;:&quot;false&quot;,&quot;Num&quot;:&quot;1&quot;,&quot;OldStyle&quot;:&quot;false&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Hide&quot;:&quot;false&quot;,&quot;Num&quot;:&quot;1&quot;,&quot;OldStyle&quot;:&quot;false&quot;}</small><div data-jp=\"ParagraphNum:13\" data-ja=\"{}\"></div><div data-jp=\"ParagraphSentence:14\" data-ja=\"{}\"><span data-jp=\"Sentence:15\" data-ja=\"{&quot;WritingMode&quot;:&quot;vertical&quot;}\"><span class=\"jp-source-annotation\">Source attributes: {&quot;WritingMode&quot;:&quot;vertical&quot;}</span><span data-jl=\"5\">この政令は、公布の日の翌日から施行する。</span></span></div></div></div></div></div></div></article>",
+  "leaves": [
+    {
+      "id": 0,
+      "text": "昭和六十四年政令第一号"
+    },
+    {
+      "id": 1,
+      "text": "元号を改める政令"
+    },
+    {
+      "id": 2,
+      "text": "内閣は、元号法（昭和五十四年法律第四十三号）第一項の規定に基づき、この政令を制定する。"
+    },
+    {
+      "id": 3,
+      "text": "元号を平成に改める。"
+    },
+    {
+      "id": 4,
+      "text": "附　則"
+    },
+    {
+      "id": 5,
+      "text": "この政令は、公布の日の翌日から施行する。"
+    }
+  ],
+  "sourceLiveVerification": {
+    "url": "https://nanalab.kr/world-law-jp-03/world-laws/jp-egov-364co0000000001_19890108_000000000000000.html",
+    "httpStatus": 200,
+    "entitySha256": "afbb6347645dec2a39c50bffcfd42dbcc1162b583b1d6fa1dd8ef4003b758369",
+    "originEquivalentSha256": "5aa18be13658d9c5f8a0c3b3d5af8bf2541bdf07a5b24a6d11782ea8fe44f16e",
+    "normalization": "Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.",
+    "verifiedAt": "2026-12-13T09:34:03.588558+00:00"
+  }
+}

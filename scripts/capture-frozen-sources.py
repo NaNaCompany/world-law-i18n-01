@@ -99,9 +99,13 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  d, repo=documents[mapping['sourceId']]
  assert repo==mapping['sourceRepository'] and PINS[repo]==mapping['sourcePublishedCommit']
  assert d['translation'] is False and d['documentLanguage'].split('-')[0]=='ja'
- assert d.get('sourceReuseReview',{}).get('policy')=='PDL1.0'
- assert d['sourceReuseReview']['sourceSha256']==d['sourceSha256']
- assert d['sourceReuseReview']['documentNature']=='official-ministerial-ordinance'
+ reuse_review=d.get('sourceReuseReview') or mapping.get('sourceReuseReview')
+ assert reuse_review and reuse_review['policy']=='PDL1.0'
+ assert reuse_review['sourceSha256']==d['sourceSha256']
+ assert reuse_review['documentNature'] in {'official-ministerial-ordinance','official-cabinet-order'}
+ if reuse_review['documentNature']=='official-cabinet-order':
+  assert d['officialLawType']=='CabinetOrder' and '第十三条第一号' in d['rights']
+  assert d['rightsUrl']=='https://laws.e-gov.go.jp/law/345AC0000000048'
  raw=show(repo,d['html']); text=raw.decode('utf-8')
  assert sha(raw)==d['htmlSha256']
  request=urllib.request.Request(d['canonicalUrl'],headers={'Accept-Encoding':'identity','User-Agent':'NaNaLawTranslationVerification/1.0'})
@@ -118,6 +122,7 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
   assert set(mapping.get('omissionTranslations',{}))==set(mapping['translations']), 'Each source omission requires target-language notices'
   assert article.count('class="jp-omission"')==len(d['omissions'])
  capture={'document':d,'sourceRepository':repo,'sourcePublishedCommit':PINS[repo],
+ 'translationSourceReuseReview':reuse_review,
  'sourceHtmlSha256':sha(raw),'originalArticleHtml':article,'leaves':leaves,
  'sourceLiveVerification':{'url':d['canonicalUrl'],'httpStatus':status,'entitySha256':sha(live),'originEquivalentSha256':sha(live_normalized),'normalization':'Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.','verifiedAt':now()}}
  write('sources/'+d['id']+'.json',capture)

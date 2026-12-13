@@ -121,6 +121,14 @@
   },
   "sourceRepository": "world-law-jp-04",
   "sourcePublishedCommit": "ce617d20ab4733ef7b2d9e70d88b438d1bbaf2e8",
+  "translationSourceReuseReview": {
+    "sourceSha256": "b4ae6c658056965009a4aacdd591166ed07825ddb79069169110a9404a9d2153",
+    "documentNature": "official-ministerial-ordinance",
+    "basis": "Official Japanese ministerial legislative wording under Copyright Act Article13(1), with directly checked e-Gov PDL1.0 attribution, exact source and processing notices. No private commentary, media, figures, tables or formulas. API classification and dated source observations do not independently certify current legal force.",
+    "policy": "PDL1.0",
+    "policyUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    "scope": "Official API classification and dated snapshot only; no independent certification of current domestic or international legal force."
+  },
   "sourceHtmlSha256": "afa5b0757b9e5e024d3a3bc2c62595688d51daa51e87fd0a3cb2b48a33b5d908",
   "originalArticleHtml": "<article lang=\"ja\" data-source-sha256=\"b4ae6c658056965009a4aacdd591166ed07825ddb79069169110a9404a9d2153\" data-text-sha256=\"633e0cee344a50e13e4984356d370154b77a3488c36380953ac7166d55a0ae3c\"><div class=\"jp-structured-source\" data-jp-renderer=\"jp-text-structure-v3\"><div data-jp=\"Law:0\" data-ja=\"{&quot;Era&quot;:&quot;Heisei&quot;,&quot;Lang&quot;:&quot;ja&quot;,&quot;LawType&quot;:&quot;MinisterialOrdinance&quot;,&quot;Num&quot;:&quot;097&quot;,&quot;Year&quot;:&quot;12&quot;,&quot;PromulgateMonth&quot;:&quot;08&quot;,&quot;PromulgateDay&quot;:&quot;14&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Era&quot;:&quot;Heisei&quot;,&quot;Lang&quot;:&quot;ja&quot;,&quot;LawType&quot;:&quot;MinisterialOrdinance&quot;,&quot;Num&quot;:&quot;097&quot;,&quot;Year&quot;:&quot;12&quot;,&quot;PromulgateMonth&quot;:&quot;08&quot;,&quot;PromulgateDay&quot;:&quot;14&quot;}</small><div data-jp=\"LawNum:1\" data-ja=\"{}\"><span data-jl=\"0\">平成十二年総理府令第九十七号</span></div><div data-jp=\"LawBody:2\" data-ja=\"{}\"><div data-jp=\"LawTitle:3\" data-ja=\"{&quot;Kana&quot;:&quot;かんきょうしょうのしゅかんにかかるいっぱんかいけいのさいにゅうについてしょうけんをもってのうふしうるしゅもくをさだめるしょうれい&quot;,&quot;Abbrev&quot;:&quot;&quot;,&quot;AbbrevKana&quot;:&quot;&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Kana&quot;:&quot;かんきょうしょうのしゅかんにかかるいっぱんかいけいのさいにゅうについてしょうけんをもってのうふしうるしゅもくをさだめるしょうれい&quot;,&quot;Abbrev&quot;:&quot;&quot;,&quot;AbbrevKana&quot;:&quot;&quot;}</small><span data-jl=\"1\">環境省の主管に係る一般会計の歳入について証券をもって納付しうる種目を定める省令</span></div><div data-jp=\"EnactStatement:4\" data-ja=\"{}\"><span data-jl=\"2\">歳入納付に使用する証券に関する件（大正五年勅令第二百五十六号）第五条の規定に基づき、環境省の主管に係る一般会計の歳入について証券をもって納付しうる種目を定める省令を次のように定める。</span></div><div data-jp=\"MainProvision:5\" data-ja=\"{}\"><div data-jp=\"Paragraph:6\" data-ja=\"{&quot;Num&quot;:&quot;1&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Num&quot;:&quot;1&quot;}</small><div data-jp=\"ParagraphNum:7\" data-ja=\"{}\"></div><div data-jp=\"ParagraphSentence:8\" data-ja=\"{}\"><span data-jp=\"Sentence:9\" data-ja=\"{}\"><span data-jl=\"3\">環境省の主管に係る一般会計の歳入は、別段の定めのあるものを除き、証券をもって納付することができる。</span></span></div></div></div><div data-jp=\"SupplProvision:10\" data-ja=\"{}\"><div data-jp=\"SupplProvisionLabel:11\" data-ja=\"{}\"><span data-jl=\"4\">附　則</span></div><div data-jp=\"Paragraph:12\" data-ja=\"{&quot;Num&quot;:&quot;1&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Num&quot;:&quot;1&quot;}</small><div data-jp=\"ParagraphNum:13\" data-ja=\"{}\"></div><div data-jp=\"ParagraphSentence:14\" data-ja=\"{}\"><span data-jp=\"Sentence:15\" data-ja=\"{}\"><span data-jl=\"5\">この府令は、内閣法の一部を改正する法律（平成十一年法律第八十八号）の施行の日（平成十三年一月六日）から施行する。</span></span></div></div></div></div></div></div></article>",
   "leaves": [
@@ -155,6 +163,6 @@
     "entitySha256": "480cd3e69368cb3fb7bfac945deeabe10be1a433010956bbf9370e156f0de7ce",
     "originEquivalentSha256": "afa5b0757b9e5e024d3a3bc2c62595688d51daa51e87fd0a3cb2b48a33b5d908",
     "normalization": "Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.",
-    "verifiedAt": "2026-12-13T09:27:35.433534+00:00"
+    "verifiedAt": "2026-12-13T09:34:04.241876+00:00"
   }
 }

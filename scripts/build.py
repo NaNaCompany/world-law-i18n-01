@@ -68,6 +68,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'sourceLanguage':d['documentLanguage'],'targetLanguage':lang,'revisionIdentifier':d['revisionIdentifier'],
    'effectiveDate':d['effectiveDate'],'promulgationDate':d['promulgationDate'],
    'sourceRetrievalAt':d['retrievedAt'],'configuredModel':'gpt-6.1-sol','configuredReasoningEffort':'high',
+   'sourceReuseReview':s.get('translationSourceReuseReview',d.get('sourceReuseReview')),
    'modelEvidence':'parent collaboration.spawn_agent explicit override accepted','resolvedProviderModelId':None,
    'translationMethod':'Actual generating LLM source-leaf text mapping; no external paid LLM API.',
    'translatedBodySha256':body_hash,'sourceLeafCount':len(leaves),'translatedLeafCount':len(values),

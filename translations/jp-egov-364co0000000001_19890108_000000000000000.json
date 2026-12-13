@@ -1,0 +1,110 @@
+{
+  "sourceId": "jp-egov-364co0000000001_19890108_000000000000000",
+  "sourceRepository": "world-law-jp-03",
+  "sourcePublishedCommit": "99dd6312f94f14296c4f3399c6226b494e450446",
+  "translations": {
+    "ko": [
+      "쇼와 64년 정령 제1호",
+      "연호를 변경하는 정령",
+      "내각은 연호법(쇼와 54년 법률 제43호) 제1항의 규정에 따라 이 정령을 제정한다.",
+      "연호를 헤이세이로 변경한다.",
+      "부칙",
+      "이 정령은 공포한 날의 다음 날부터 시행한다."
+    ],
+    "en": [
+      "Cabinet Order No. 1 of Showa 64",
+      "Cabinet Order Changing the Era Name",
+      "The Cabinet enacts this Cabinet Order pursuant to paragraph 1 of the Era Name Act (Act No. 43 of Showa 54).",
+      "The era name is changed to Heisei.",
+      "Supplementary Provision",
+      "This Cabinet Order comes into force on the day following the date of its promulgation."
+    ],
+    "zh": [
+      "昭和64年政令第1号",
+      "更改年号的政令",
+      "内阁根据《年号法》（昭和54年法律第43号）第1款的规定，制定本政令。",
+      "年号改为‘平成’。",
+      "附则",
+      "本政令自公布之日的次日起施行。"
+    ],
+    "es": [
+      "Decreto del Gabinete n.º 1 del año 64 de Shōwa",
+      "Decreto del Gabinete por el que se cambia el nombre de la era",
+      "El Gabinete promulga este Decreto del Gabinete en virtud del apartado 1 de la Ley del Nombre de la Era (Ley n.º 43 del año 54 de Shōwa).",
+      "El nombre de la era se cambia a Heisei.",
+      "Disposición complementaria",
+      "Este Decreto del Gabinete entrará en vigor el día siguiente al de su promulgación."
+    ],
+    "de": [
+      "Kabinettsverordnung Nr. 1 aus dem Jahr Shōwa 64",
+      "Kabinettsverordnung zur Änderung der Ärenbezeichnung",
+      "Das Kabinett erlässt diese Kabinettsverordnung aufgrund von Absatz 1 des Gesetzes über die Ärenbezeichnung (Gesetz Nr. 43 aus dem Jahr Shōwa 54).",
+      "Die Ärenbezeichnung wird in Heisei geändert.",
+      "Ergänzende Bestimmung",
+      "Diese Kabinettsverordnung tritt am Tag nach ihrer Verkündung in Kraft."
+    ],
+    "fr": [
+      "Décret du Cabinet n° 1 de l’an 64 de l’ère Shōwa",
+      "Décret du Cabinet modifiant le nom de l’ère",
+      "Le Cabinet édicte le présent décret du Cabinet en application du paragraphe 1 de la loi sur le nom de l’ère (loi n° 43 de l’an 54 de l’ère Shōwa).",
+      "Le nom de l’ère est remplacé par Heisei.",
+      "Disposition complémentaire",
+      "Le présent décret du Cabinet entre en vigueur le lendemain de sa promulgation."
+    ],
+    "ru": [
+      "Постановление Кабинета министров № 1, 64-й год Сёва",
+      "Постановление Кабинета министров об изменении названия эры",
+      "Кабинет министров принимает настоящее постановление на основании части 1 Закона о названии эры (Закон № 43, 54-й год Сёва).",
+      "Название эры изменяется на Хэйсэй.",
+      "Дополнительное положение",
+      "Настоящее постановление вступает в силу со дня, следующего за днём его обнародования."
+    ],
+    "pt": [
+      "Decreto do Gabinete n.º 1 do ano 64 de Shōwa",
+      "Decreto do Gabinete que altera o nome da era",
+      "O Gabinete aprova o presente Decreto do Gabinete ao abrigo do n.º 1 da Lei do Nome da Era (Lei n.º 43 do ano 54 de Shōwa).",
+      "O nome da era é alterado para Heisei.",
+      "Disposição complementar",
+      "O presente Decreto do Gabinete entra em vigor no dia seguinte ao da sua promulgação."
+    ]
+  },
+  "expectedNumericReferences": [
+    [
+      64,
+      1
+    ],
+    [],
+    [
+      54,
+      43,
+      1
+    ],
+    [],
+    [],
+    []
+  ],
+  "sourceReuseReview": {
+    "sourceSha256": "aab4fe683fa24aee656d42ebe602d74a3178b971c7fb1fd6286237bfd772ec21",
+    "documentNature": "official-cabinet-order",
+    "basis": "Pinned e-Gov document metadata classifies the text as CabinetOrder. All six retained source leaves are official legislative wording, with no omitted media or editorial material in the translation mapping. Japanese Copyright Act Article 13(1) covers constitutions and other laws and regulations. Existing directly checked e-Gov terms/PDL1.0 receipts apply to the official source data, with attribution and processing notices retained.",
+    "policy": "PDL1.0",
+    "policyUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    "policyEvidence": "sources/reuse-policy-source-receipts.json",
+    "rightsUrl": "https://laws.e-gov.go.jp/law/345AC0000000048",
+    "scope": "Official statutory wording only. No inference of current legal force or government endorsement."
+  },
+  "semanticReview": {
+    "sourceLeafCount": 6,
+    "preservedReferences": [
+      "Showa 64 / Cabinet Order 1",
+      "Showa 54 / Act 43",
+      "paragraph 1",
+      "Heisei",
+      "day after promulgation"
+    ],
+    "operativeMeaning": "This historical 1989 source changes the era name to Heisei and commences on the day AFTER promulgation. It is not rewritten to the name or date from the later Reiwa order. The original statute uses paragraph 1 without an article number; no article number is invented.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM checked all six source leaves, historical era, statute and paragraph references, and next-day commencement. No independent human review."
+  },
+  "generatedAt": "2026-12-13T09:30:03.796629+00:00"
+}

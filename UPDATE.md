@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Sixth translation batch: separate era-name orders
+
+- Added eight translations each of the separately identified 1989 and 2019 orders titled `元号を改める政令`, sourced from immutable published JP03 commit `99dd6312f94f14296c4f3399c6226b494e450446`. Total: 96 translations of twelve source snapshots.
+- Preserved the 1989 text changing the era name to Heisei and commencement on the day after promulgation. Preserved the 2019 text changing the era name to Reiwa and commencement on the day after the abdication-related special Act takes effect on 2019-04-30. Their distinct source IDs, original URLs, promulgation dates and effective dates are retained; neither source is modernized or represented as a description of the present era.
+- The original Era Name Act citation is paragraph 1, with no article number. All translations retain that form without inventing an article number. Cabinet-order reuse review is recorded separately against the exact source hashes, official CabinetOrder metadata, Copyright Act Article 13(1) and verified e-Gov/PDL1.0 evidence.
+- Earlier 80 translation HTML pages remain byte-identical to the fifth release. Every generated HTML continues to include all four publisher integrations, noscript fallback, central banner loader and local-host guard.
+
 ## 2026-12-13 — Fifth translation batch and newly published source queue
 
 - Added 32 actual translations from four further published snapshots: health/labour revenue, developmental-disability support rules, food-resource processing methods and the special scope of the industrial survey. The resulting catalog contains 80 translations of ten source snapshots.

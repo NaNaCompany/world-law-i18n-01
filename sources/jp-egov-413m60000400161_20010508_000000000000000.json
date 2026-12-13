@@ -121,6 +121,14 @@
   },
   "sourceRepository": "world-law-jp-04",
   "sourcePublishedCommit": "ce617d20ab4733ef7b2d9e70d88b438d1bbaf2e8",
+  "translationSourceReuseReview": {
+    "sourceSha256": "1e528c3caaead67d01419b04cbfecfcc7e90b32efc00865c7f9ba32324d274fa",
+    "documentNature": "official-ministerial-ordinance",
+    "basis": "Official Japanese ministerial legislative wording under Copyright Act Article13(1), with directly checked e-Gov PDL1.0 attribution, exact source and processing notices. No private commentary, media, figures, tables or formulas. API classification and dated source observations do not independently certify current legal force.",
+    "policy": "PDL1.0",
+    "policyUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    "scope": "Official API classification and dated snapshot only; no independent certification of current domestic or international legal force."
+  },
   "sourceHtmlSha256": "72e2f003e9e7c93556a8801ee44bc8e6daceb421964b449978351c4a5f31af43",
   "originalArticleHtml": "<article lang=\"ja\" data-source-sha256=\"1e528c3caaead67d01419b04cbfecfcc7e90b32efc00865c7f9ba32324d274fa\" data-text-sha256=\"b85fb78311414272297ea352d72457c7e3953434f0347c40499a2bbe46a42003\"><div class=\"jp-structured-source\" data-jp-renderer=\"jp-text-structure-v3\"><div data-jp=\"Law:0\" data-ja=\"{&quot;Era&quot;:&quot;Heisei&quot;,&quot;Lang&quot;:&quot;ja&quot;,&quot;LawType&quot;:&quot;MinisterialOrdinance&quot;,&quot;Num&quot;:&quot;161&quot;,&quot;Year&quot;:&quot;13&quot;,&quot;PromulgateMonth&quot;:&quot;05&quot;,&quot;PromulgateDay&quot;:&quot;08&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Era&quot;:&quot;Heisei&quot;,&quot;Lang&quot;:&quot;ja&quot;,&quot;LawType&quot;:&quot;MinisterialOrdinance&quot;,&quot;Num&quot;:&quot;161&quot;,&quot;Year&quot;:&quot;13&quot;,&quot;PromulgateMonth&quot;:&quot;05&quot;,&quot;PromulgateDay&quot;:&quot;08&quot;}</small><div data-jp=\"LawNum:1\" data-ja=\"{}\"><span data-jl=\"0\">平成十三年経済産業省令第百六十一号</span></div><div data-jp=\"LawBody:2\" data-ja=\"{}\"><div data-jp=\"LawTitle:3\" data-ja=\"{&quot;Kana&quot;:&quot;こうぎょうとうけいちょうさきそくだいよんじょうにきていするちょうさのはんいのとくれいにかんするしょうれい&quot;,&quot;Abbrev&quot;:&quot;&quot;,&quot;AbbrevKana&quot;:&quot;&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Kana&quot;:&quot;こうぎょうとうけいちょうさきそくだいよんじょうにきていするちょうさのはんいのとくれいにかんするしょうれい&quot;,&quot;Abbrev&quot;:&quot;&quot;,&quot;AbbrevKana&quot;:&quot;&quot;}</small><span data-jl=\"1\">工業統計調査規則第四条に規定する調査の範囲の特例に関する省令</span></div><div data-jp=\"EnactStatement:4\" data-ja=\"{}\"><span data-jl=\"2\">統計法（昭和二十二年法律第十八号）第三条第二項の規定に基づき、工業統計調査規則第四条に規定する調査の範囲の特例に関する省令を次のように定める。</span></div><div data-jp=\"MainProvision:5\" data-ja=\"{}\"><div data-jp=\"Paragraph:6\" data-ja=\"{&quot;Num&quot;:&quot;1&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Num&quot;:&quot;1&quot;}</small><div data-jp=\"ParagraphNum:7\" data-ja=\"{}\"></div><div data-jp=\"ParagraphSentence:8\" data-ja=\"{}\"><span data-jp=\"Sentence:9\" data-ja=\"{}\"><span data-jl=\"3\">工業統計調査規則（昭和二十六年通商産業省令第八十一号）に基づき平成十二年に行う工業調査については、同令第四条中、「事業所（国に属する事業所を除く。）」を「事業所（国に属する事業所及び東京都三宅村の区域内にある事業所を除く。）」とする。</span></span></div></div></div><div data-jp=\"SupplProvision:10\" data-ja=\"{}\"><div data-jp=\"SupplProvisionLabel:11\" data-ja=\"{}\"><span data-jl=\"4\">附　則</span></div><div data-jp=\"Paragraph:12\" data-ja=\"{&quot;Num&quot;:&quot;1&quot;}\"><small class=\"jp-source-annotation\"><span class=\"jp-annotation-label\">Source attributes (not statutory wording): </span>{&quot;Num&quot;:&quot;1&quot;}</small><div data-jp=\"ParagraphNum:13\" data-ja=\"{}\"></div><div data-jp=\"ParagraphSentence:14\" data-ja=\"{}\"><span data-jp=\"Sentence:15\" data-ja=\"{}\"><span data-jl=\"5\">この省令は、公布の日から施行し、工業統計調査規則に基づき平成十二年に行う工業調査について適用する。</span></span></div></div></div></div></div></div></article>",
   "leaves": [
@@ -155,6 +163,6 @@
     "entitySha256": "5086bc1a62393a4b2910ee81ccd7dc82ff567b73d9d5c4ca2a9e3afd92b97755",
     "originEquivalentSha256": "72e2f003e9e7c93556a8801ee44bc8e6daceb421964b449978351c4a5f31af43",
     "normalization": "Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.",
-    "verifiedAt": "2026-12-13T09:27:36.626931+00:00"
+    "verifiedAt": "2026-12-13T09:34:05.551258+00:00"
   }
 }
