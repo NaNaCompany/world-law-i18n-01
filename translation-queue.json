@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T21:18:17.954888+00:00",
+  "snapshotAt": "2026-12-13T22:26:09.463109+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -5901,7 +5901,8 @@
           "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
           "de-gii-strverksiv-20240718215528-070ca3062708"
         ],
-        "ownedAdapterVerified": false
+        "ownedAdapterVerified": true,
+        "ownedAdapterProof": "sources/initial-v2-adapter-verification-de03-batch11.json"
       },
       "sourceNoBodyDocuments": [
         "de-gii-sozsichabk1985rvbgdvbgcang-20260506175624-bc8472d07774",
@@ -6153,7 +6154,8 @@
       ],
       "readErrorsBeforeSuccess": [],
       "privateCandidateEvidenceSha256": "7088a736b6a628f88f72bf922a5eb48707dd642123867f4649182789c16a60b9",
-      "sourceAdmissionDoesNotCountTranslations": true
+      "sourceAdmissionDoesNotCountTranslations": true,
+      "retainedBodyEmptyGuardVerification": "sources/no-body-guard-verification-de03-batch11.json"
     },
     {
       "repository": "world-law-jp-04",
@@ -6270,7 +6272,7 @@
   ],
   "totalSourceDocuments": 21897,
   "targetTranslations": 175176,
-  "completedTranslations": 720,
+  "completedTranslations": 744,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -930130,7 +930132,7 @@
       "semanticLayoutReviewSha256": "3d0c6f6138fb73aefe757fbd9b0db7dbb127d1ca135694d44c98f29ac0bc0265",
       "semanticLayoutReviewPath": "content/semantic-layout-review-batch11.json",
       "sourceSemanticRenderingMode": "initial-published-snapshot-not-rendering-correction",
-      "ownedInitialV2AdapterVerified": false,
+      "ownedInitialV2AdapterVerified": true,
       "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de03-batch11.json"
     },
     {
@@ -946495,7 +946497,7 @@
       "semanticLayoutReviewSha256": "3d0c6f6138fb73aefe757fbd9b0db7dbb127d1ca135694d44c98f29ac0bc0265",
       "semanticLayoutReviewPath": "content/semantic-layout-review-batch11.json",
       "sourceSemanticRenderingMode": "initial-published-snapshot-not-rendering-correction",
-      "ownedInitialV2AdapterVerified": false,
+      "ownedInitialV2AdapterVerified": true,
       "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de03-batch11.json"
     },
     {
@@ -946994,7 +946996,7 @@
       "semanticLayoutReviewSha256": "3d0c6f6138fb73aefe757fbd9b0db7dbb127d1ca135694d44c98f29ac0bc0265",
       "semanticLayoutReviewPath": "content/semantic-layout-review-batch11.json",
       "sourceSemanticRenderingMode": "initial-published-snapshot-not-rendering-correction",
-      "ownedInitialV2AdapterVerified": false,
+      "ownedInitialV2AdapterVerified": true,
       "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de03-batch11.json"
     },
     {
@@ -948786,7 +948788,7 @@
       "semanticLayoutReviewSha256": "3d0c6f6138fb73aefe757fbd9b0db7dbb127d1ca135694d44c98f29ac0bc0265",
       "semanticLayoutReviewPath": "content/semantic-layout-review-batch11.json",
       "sourceSemanticRenderingMode": "initial-published-snapshot-not-rendering-correction",
-      "ownedInitialV2AdapterVerified": false,
+      "ownedInitialV2AdapterVerified": true,
       "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de03-batch11.json"
     },
     {
@@ -949718,9 +949720,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 39,
@@ -951606,9 +951617,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
@@ -969362,9 +969382,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 16,
@@ -970782,7 +970811,7 @@
       "semanticLayoutReviewSha256": "3d0c6f6138fb73aefe757fbd9b0db7dbb127d1ca135694d44c98f29ac0bc0265",
       "semanticLayoutReviewPath": "content/semantic-layout-review-batch11.json",
       "sourceSemanticRenderingMode": "initial-published-snapshot-not-rendering-correction",
-      "ownedInitialV2AdapterVerified": false,
+      "ownedInitialV2AdapterVerified": true,
       "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de03-batch11.json"
     },
     {
@@ -985002,7 +985031,7 @@
       "semanticLayoutReviewSha256": "3d0c6f6138fb73aefe757fbd9b0db7dbb127d1ca135694d44c98f29ac0bc0265",
       "semanticLayoutReviewPath": "content/semantic-layout-review-batch11.json",
       "sourceSemanticRenderingMode": "initial-published-snapshot-not-rendering-correction",
-      "ownedInitialV2AdapterVerified": false,
+      "ownedInitialV2AdapterVerified": true,
       "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de03-batch11.json"
     },
     {
@@ -1022350,5 +1022379,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T21:20:06.438786+00:00"
+  "updatedAt": "2026-12-13T22:27:31.494130+00:00"
 }
