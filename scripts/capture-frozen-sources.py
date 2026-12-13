@@ -1,5 +1,6 @@
 """Capture immutable published source data; never read another repo's worktree files."""
 import datetime, hashlib, html, json, pathlib, re, subprocess, urllib.request
+from german_semantic_layout import validate_semantic_layout,xml_source_tree
 
 WORKSPACE = pathlib.Path(r'C:\Users\needl\Desktop\게임공장')
 ROOT = WORKSPACE / 'world-law-i18n-01'
@@ -145,18 +146,20 @@ selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
- if mapping.get('sourceAdapter')=='de-xml-text-structure-v1':
+ if mapping.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2'}:
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
   assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-de'
   assert mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']
   assert (capture['sourceRepository'],capture['sourcePublishedCommit']) in registered_pins
-  d=capture['document'];assert d['documentLanguage']=='de' and d['sourceAdapter']=='de-xml-text-structure-v1'
+  d=capture['document'];assert d['documentLanguage']=='de' and d['sourceAdapter']==mapping['sourceAdapter']
   original_raw=subprocess.check_output([RTK,'bypass','git','show',capture['sourcePublishedCommit']+':'+d['localPath']],cwd=WORKSPACE/'world-law-de')
   assert sha(original_raw)==capture['sourceHtmlSha256']
   assert d['sourceReuseReview']['policy']=='UrhG-5-1' and capture['translationSourceReuseReview']['sourceSha256']==d['sourceSha256']
   verification=capture['adapterVerification'];assert verification['allRetainedLeavesCovered'] and verification['sourceNodesParentsAttributesAndOmissionPartitionVerified'] and verification['rawXmlPublished'] is False
   xml_path=(WORKSPACE/verification['privateXmlEvidence']).resolve();assert xml_path.is_relative_to(WORKSPACE/'.tools') and xml_path.parts[len(WORKSPACE.parts)+1].startswith('world-law-i18n-')
   assert sha(xml_path.read_bytes())==d['sourceSha256']
+  if d['sourceAdapter']=='de-xml-text-structure-v2':
+   assert validate_semantic_layout(xml_source_tree(xml_path.read_bytes()),d)==verification['semanticLayoutReview']
   policy_path=(ROOT/capture['translationSourceReuseReview']['policyEvidence']).resolve();assert policy_path.is_relative_to(ROOT/'sources')
   policy=json.loads(policy_path.read_text(encoding='utf-8'));assert policy['policy']=='UrhG-5-1' and all(r['httpStatus']==200 for r in policy['references'])
   assert set(mapping['translations'])==set(x for x in LANGS if x!='de')

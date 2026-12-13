@@ -1,6 +1,7 @@
 """Independent generated-output validation; no build and no external LLM service."""
 import collections,datetime,hashlib,html,json,pathlib,re,sys,urllib.parse,xml.etree.ElementTree as ET
 from html.parser import HTMLParser
+from german_semantic_layout import validate_semantic_layout,xml_source_tree
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 assert ROOT==pathlib.Path(r'C:\Users\needl\Desktop\게임공장\world-law-i18n-01')
 BASE='https://nanalab.kr/world-law-i18n-01/'
@@ -58,7 +59,7 @@ class GermanProjection(HTMLParser):
   self.stack.pop()
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
-htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0
+htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;semantic_sources_verified={}
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -78,9 +79,27 @@ for f in htmlfiles:
    links+=1
 for d in manifest['documents']:
  source=load('sources/'+d['sourceId']+'.json');m=load('translations/'+d['sourceId']+'.json');values=m['translations'][d['targetLanguage']]
- german=source['document'].get('sourceAdapter')=='de-xml-text-structure-v1'
+ german=source['document'].get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2'}
+ semantic_v2=source['document'].get('sourceAdapter')=='de-xml-text-structure-v2'
+ if semantic_v2:
+  document=source['document']
+  if d['sourceId'] not in semantic_sources_verified:
+   private=(ROOT.parent/source['adapterVerification']['privateXmlEvidence']).resolve()
+   assert private.is_relative_to(ROOT.parent/'.tools') and private.parts[len(ROOT.parent.parts)+1].startswith('world-law-i18n-')
+   raw=private.read_bytes();assert hashof(raw)==document['sourceSha256']
+   proof=validate_semantic_layout(xml_source_tree(raw),document)
+   assert proof==source['adapterVerification']['semanticLayoutReview']
+   semantic_sources_verified[d['sourceId']]=proof
+  assert d['sourceRenderingRevision']==document['renderingRevision'] and d['sourceOriginalOfficialRevisionIdentifier']==document['originalSourceRevisionIdentifier']
+  assert d['sourceSemanticLayoutReview']==document['semanticLayoutReview'] and d['sourceSemanticLayoutReviewVerification']==semantic_sources_verified[d['sourceId']]
+  assert d['sourceProcessingCorrectionTranslation']==m['processingCorrectionTranslations'][d['targetLanguage']]
  original=Projection();original.feed(source['originalArticleHtml']);translated=Projection();translated.feed((ROOT/d['html']).read_text(encoding='utf-8'))
  assert translated.article_count==1 and translated.html_lang==translated.article_lang==d['targetLanguage']
+ if semantic_v2:
+  output=(ROOT/d['html']).read_text(encoding='utf-8')
+  assert output.count('data-de-renderer="de-xml-text-structure-v2"')==1
+  assert html.escape(m['processingCorrectionTranslations'][d['targetLanguage']]['notice'],quote=True) in output
+  assert document['renderingRevision']['previousCanonicalUrl'] in translated.links
  assert translated.nodes==original.nodes, (d['html'],'source structure altered')
  assert translated.sourceOrder==original.sourceOrder and translated.omissions==original.omissions
  assert len(translated.omissions)==len(source['document']['omissions'])==d.get('sourceOmissionCount',0)
@@ -102,7 +121,7 @@ for d in manifest['documents']:
  markers=m.get('sourceStructuralMarkers',{})
  assert d['sourceStructuralMarkers']==markers
  if markers:
-  assert source['document'].get('sourceAdapter') in {'flat-source-page-v1','de-xml-text-structure-v1'}
+  assert source['document'].get('sourceAdapter') in {'flat-source-page-v1','de-xml-text-structure-v1','de-xml-text-structure-v2'}
   by_id={str(leaf['id']):leaf['text'] for leaf in source['leaves']}
   by_leaf_id={str(leaf['id']):leaf for leaf in source['leaves']}
   assert set(markers).issubset(by_id)
@@ -231,6 +250,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'retainedTranslatedLeaves':sum(x['translatedLeafCount'] for x in manifest['documents']),
  'sourceMonetaryQuantityChecks':quantity_checks,
  'sourceLiteralReferenceChecks':literal_reference_checks,
+ 'correctedV2SourcesWithRawSemanticVerification':len(semantic_sources_verified),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,

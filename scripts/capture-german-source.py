@@ -1,6 +1,8 @@
 """Capture only a registered, published German source projection; raw XML stays in private owned evidence."""
 import datetime,hashlib,html,io,json,pathlib,re,subprocess,sys,urllib.request,xml.etree.ElementTree as ET
 from html.parser import HTMLParser
+from german_semantic_layout import validate_semantic_layout,VERSION as SEMANTIC_RENDERER
+from http_origin_equivalence import origin_equivalent_html
 W=pathlib.Path(r'C:\Users\needl\Desktop\게임공장');R=pathlib.Path(__file__).resolve().parent.parent
 assert R==W/'world-law-i18n-01'
 T=r'C:\Users\needl\Documents\Codex\tools\rtk\v1.0.1\rtk.exe';ID=sys.argv[1]
@@ -13,6 +15,13 @@ for inventory_path in (R/'sources').glob('incremental-source-inventory-*.json'):
  candidate=json.loads(inventory_path.read_text(encoding='utf-8'))
  if candidate['repository']=='world-law-de':
   matches.extend((candidate,d) for d in candidate['documents'] if d['sourceId']==ID)
+if len(sys.argv)>2:
+ assert len(sys.argv)==4 and sys.argv[2]=='--candidate-inventory'
+ candidate_path=pathlib.Path(sys.argv[3]).resolve()
+ assert candidate_path.is_relative_to(W/'.tools') and candidate_path.parts[len(W.parts)+1].startswith('world-law-i18n-')
+ candidate=json.loads(candidate_path.read_text(encoding='utf-8'))
+ assert candidate['status']=='verified-published-v2-adapter-candidate' and candidate['sourceProjection']==SEMANTIC_RENDERER
+ matches.extend((candidate,d) for d in candidate['documents'] if d['sourceId']==ID)
 assert len(matches)==1,'Source must occur once in a registered completed publication snapshot'
 inventory,entry=matches[0];PIN=entry['sourcePublishedCommit']
 assert inventory['exactPagesBuild']['commit']==PIN and inventory['exactPagesBuild']['status']=='built'
@@ -25,6 +34,12 @@ def put(path,obj):
 def show(path):return subprocess.check_output([T,'bypass','git','show',PIN+':'+path],cwd=W/'world-law-de')
 doc=next(d for d in json.loads(show('content/documents.json'))['documents'] if d['id']==ID)
 assert doc['documentLanguage']=='de' and doc['kind'] in {'act','ordinance','official-notice','official-decree'}
+renderer=doc['structuredRendering']['renderer'];assert renderer in {'de-xml-text-structure-v1',SEMANTIC_RENDERER}
+if len(sys.argv)>2:assert renderer==SEMANTIC_RENDERER
+if renderer==SEMANTIC_RENDERER:
+ assert entry['renderingRevision']==doc['renderingRevision'] and inventory['processingCorrectionOnly'] is True
+ assert doc['renderingRevision']['previousDocumentId'] in review_holds['holdSourceIds']
+ assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
 if doc.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceOnlyHeadingOrDeletionMarkers') or doc.get('retainedStatutoryBodyNonWhitespaceCharacters')==0:
  raise SystemExit('pending-source-no-body: no substantive statutory body; do not create heading-only translation completions')
 if doc['kind']=='official-decree':assert doc.get('sourceLawTypeReview'),'Official decree authority/self-identification review must be preserved'
@@ -51,6 +66,7 @@ def xml_value(node):
   if child.tail is not None:children.append(child.tail)
  return {'tag':node.tag,'attr':dict(node.attrib),'children':children}
 tree=xml_value(ET.fromstring(source_xml));assert sha(js(tree))==doc['structuredRendering']['sourceTreeSha256']
+semantic_review=validate_semantic_layout(tree,doc) if renderer==SEMANTIC_RENDERER else None
 allowed_omissions={'table','figure','external-file','formula','editorial-note','source-annotation','note-reference','editorial-navigation','editorial-version-note'}
 omissions={x['position']:x for x in doc['omissions']};assert all(x['type'] in allowed_omissions for x in omissions.values())
 nodes=[];leaves=[];all_leaves=[];omitted=[];ni=0
@@ -91,17 +107,22 @@ p=Projection();p.feed(fragment);p.close();assert not p.stack and p.current is No
 assert p.nodes==nodes and p.leaves==[(x['id'],x['sourceParentNode'],x['text']) for x in leaves] and p.omitted==omitted
 request=urllib.request.Request(doc['canonicalUrl'],headers={'Accept-Encoding':'identity','Cache-Control':'no-cache','User-Agent':'NaNaLawTranslationSourceVerification/1.0'})
 with urllib.request.urlopen(request,timeout=90) as response:live=response.read();http_status=response.status
-normalized=re.sub(rb'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"<>]+"[^>]*data-cf-beacon=[\'\"][^<>]*></script>\n?(?=</body>)',b'',live)
+normalized,edge_counts=origin_equivalent_html(live)
 assert http_status==200 and normalized==raw
 policy_path='sources/reuse-policy-de-urhg5-'+ID+'.json';references=[]
 for url in ['https://www.gesetze-im-internet.de/urhg/__5.html','https://www.gesetze-im-internet.de/hinweise.html']:
  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'NaNaLawTranslationReuseReview/1.0'}),timeout=90) as response:body=response.read();status=response.status
  assert status==200;references.append({'url':url,'sha256':sha(body),'httpStatus':status,'verifiedAt':now()})
 put(R/policy_path,{'verifiedAt':now(),'policy':'UrhG-5-1','references':references,'reviewScope':'Official legislative wording and factual identifiers only. UrhG 5(1) excludes the listed official laws, ordinances and notices from copyright; private standards remain separately protected under 5(3). The official portal describes non-authentic consolidation and supplies XML for automated processing. No reliance on 5(2) to modify other official works.','excluded':'Omitted editorial notes, private referenced standards, media, tables/formulas/figures, external files, website design and logos are not reconstructed or republished.','noAuthenticityOrCurrentForceCertification':True})
-doc['html']=doc['localPath'];doc['sourceAdapter']='de-xml-text-structure-v1';doc['titleLeafIndex']=next(i for i,x in enumerate(leaves) if x['sourceParentTag']=='langue')
+doc['html']=doc['localPath'];doc['sourceAdapter']=renderer;doc['titleLeafIndex']=next(i for i,x in enumerate(leaves) if x['sourceParentTag']=='langue')
 doc['promulgationDate']=None;doc['amendmentPromulgationDate']=None
 review=dict(doc['sourceReuseReview']);review['policyEvidence']=policy_path;review['independentSourceProjectionReview']='Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source.'
 capture={'document':doc,'sourceRepository':'world-law-de','sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'substantiveBodyPresent':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
+if semantic_review:
+ capture['adapterVerification']['semanticLayoutReview']=semantic_review
+ capture['sourceRenderingRevision']=doc['renderingRevision']
+capture['sourceLiveVerification']['edgeTransformCounts']=edge_counts
+capture['sourceLiveVerification']['normalization']='Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.'
 clearance=next((entry for entry in review_holds.get('clearedV1Documents',[]) if entry['sourceId']==ID),None)
 if clearance:
  assert clearance['sourcePublishedCommit']==PIN and clearance['sourceSha256']==doc['sourceSha256']

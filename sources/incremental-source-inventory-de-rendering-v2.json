@@ -1,0 +1,1832 @@
+{
+  "repository": "world-law-de",
+  "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+  "parentPublicationCommit": "7d900d0cfdcba1aff29809b7f067774b3add7213",
+  "sourceCompletionReceiptPath": ".tools/world-law-de-20261213-render-v2/completion.json",
+  "sourceCompletionReceiptSha256": "9b545b032366ff0d5eb22a38e069f1e9f98c7600d233957c94ac36bebeed9c01",
+  "sourceProjection": "de-xml-text-structure-v2",
+  "processingCorrectionOnly": true,
+  "newLegalAmendments": 0,
+  "newOfficialSourceSnapshots": 0,
+  "newCanonicalRoutes": 12,
+  "oldSourcePinsPreserved": true,
+  "exactPagesBuild": {
+    "status": "built",
+    "commit": "671632d52bd2081035c756c02b615378a27acdb8",
+    "evidence": "Immutable completed parent exact-Pages/live receipt and independent current original/corrected HTTP readbacks"
+  },
+  "latestPagesObserved": {
+    "status": "built",
+    "commit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7"
+  },
+  "catalogShardVerification": {
+    "url": "https://nanalab.kr/world-law-de/catalog-shards/de-rendering-v2-20261213.json",
+    "rawSha256": "45ca312dc955eac7cfe582713c881e47ad2fa013b5cf290eea1bcfedf3d13fe0",
+    "bytes": 417238,
+    "recordsSha256": "72704d133e117656d0e4199a4751b2e541334444e9e3fe1864ec93b70c2279e3",
+    "recordCount": 12,
+    "httpStatus": 200,
+    "httpEntityMatchesGitBlob": true
+  },
+  "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+  "semanticDecisionCounts": {
+    "omit-table": 27,
+    "omit-formula": 14,
+    "retain": 8,
+    "omit-figure": 1
+  },
+  "retainedPreDecisionCount": 8,
+  "omittedPreDecisionCount": 42,
+  "allTwelveOriginalIdentitiesAndHTMLUnchanged": true,
+  "capturedAt": "2026-12-13T15:42:51.292830+00:00",
+  "independentLiveSourceReadbacks": [
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-luftpersvdv-2-20240424214517-9533f6820079.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "b2367b58e8ad170de8f74ea5e718626e7c492f43f7ad5197645a8065a2bbedf6",
+      "httpEntitySha256": "108e236fbf98d050a8bf0a0887524c613b7209225206adda290f5c3f02c55574",
+      "originEquivalentSha256": "b2367b58e8ad170de8f74ea5e718626e7c492f43f7ad5197645a8065a2bbedf6",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:29.534157+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-luftpersvdv-2-textonly-v2-20240424214517-9533f6820079.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "1af360c5cf74d9edf11cdb324d9bd2e280388dc95b29fbc5d38637f171b80db4",
+      "httpEntitySha256": "38e9e081fa624c0d53e593037dde2f46480311662cac07aef91673f7dea45ffa",
+      "originEquivalentSha256": "1af360c5cf74d9edf11cdb324d9bd2e280388dc95b29fbc5d38637f171b80db4",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:31.094307+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-wassv-2-20260506174922-9804376a34c7.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "b4d53e11c41b9a2a918bf39f8b9fd560ee62c775927464402f7b3c58a9a8524c",
+      "httpEntitySha256": "e1d6251038e91d8b76ec5e89f28e45a5b77ab0a24bf2dfc2de3a8a8927f2ed3a",
+      "originEquivalentSha256": "b4d53e11c41b9a2a918bf39f8b9fd560ee62c775927464402f7b3c58a9a8524c",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:31.916570+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-wassv-2-textonly-v2-20260506174922-9804376a34c7.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "261e80ae018482bd965df798a90da501f27d456e95c5c75cd6983ec2979d4c2d",
+      "httpEntitySha256": "7e7042483d2e906ff4643a490b3c2eb18e9bcf0af84f0fca7652a0d325a51c6a",
+      "originEquivalentSha256": "261e80ae018482bd965df798a90da501f27d456e95c5c75cd6983ec2979d4c2d",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:32.452183+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bimschv-24-20231128213524-d3be142747c6.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "9629ff13837d10291dde6b6a7be8ea653e50e197fec35f974dde1797a3a3bdcb",
+      "httpEntitySha256": "41a7b7e5652d3323ee1576871a05e028ef532aaf37526014e73f7f56edc6a58f",
+      "originEquivalentSha256": "9629ff13837d10291dde6b6a7be8ea653e50e197fec35f974dde1797a3a3bdcb",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:33.236151+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bimschv-24-textonly-v2-20231128213524-d3be142747c6.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "25683145327ba0abd609898a145bd7d885e3ae503c161475e0cada93bf7fdae5",
+      "httpEntitySha256": "880faf263be1da10810758332f49e3820cc373ff90058eda0fc2066d19092e23",
+      "originEquivalentSha256": "25683145327ba0abd609898a145bd7d885e3ae503c161475e0cada93bf7fdae5",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:33.770123+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii--appro-2002-20261204215517-a1082e027fbd.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "6af85ec60f4cc282cd34a93619b72e731b5b4fe268fed920aee09aa460342738",
+      "httpEntitySha256": "241ac9580fa9b2e7a597bc140da467226f8f83aaa3f5196d39b7e561db87716d",
+      "originEquivalentSha256": "6af85ec60f4cc282cd34a93619b72e731b5b4fe268fed920aee09aa460342738",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:35.304607+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii--appro-2002-textonly-v2-20261204215517-a1082e027fbd.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "7f34e82a905949dc41859a1704e56e536733329c6da73666df2ef743ed1802b2",
+      "httpEntitySha256": "25ff13c6a24966991a8278f223f163d5572922c49b5d2d15826a975d1e46e290",
+      "originEquivalentSha256": "7f34e82a905949dc41859a1704e56e536733329c6da73666df2ef743ed1802b2",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:36.325992+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-altholzv-20200928212514-6c49b84fe2d5.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "11efaaa0978796d35659442274dce05d746e3a362ae12c422c6432e3fc358bfb",
+      "httpEntitySha256": "e14c3da4823e4f8b2688e0e97ff5f8804ce7cd001f6e500baa6b3db5152be5bb",
+      "originEquivalentSha256": "11efaaa0978796d35659442274dce05d746e3a362ae12c422c6432e3fc358bfb",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:37.354199+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-altholzv-textonly-v2-20200928212514-6c49b84fe2d5.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "41e0e77b7c88c8db19fbc7f96441a4e0b6960c6b0faba33f31d1e63ac21d867a",
+      "httpEntitySha256": "433ebd2f631c80af5325e91683a1b943e94d0cc96becf43e7c096c06ec78893a",
+      "originEquivalentSha256": "41e0e77b7c88c8db19fbc7f96441a4e0b6960c6b0faba33f31d1e63ac21d867a",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:38.095550+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bab-kabgv-20230308213034-9a740122b9d5.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "9ed5fd530505aaa69259b410b89339fa3c20acdcb223aecdb35d40ec49af7ea0",
+      "httpEntitySha256": "6c0d5108ba8aedbb32c1f556f658c8058906a35dda910d074138d1ae0dfc851f",
+      "originEquivalentSha256": "9ed5fd530505aaa69259b410b89339fa3c20acdcb223aecdb35d40ec49af7ea0",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:38.917969+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bab-kabgv-textonly-v2-20230308213034-9a740122b9d5.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "cee949bd6c884f77aaba24c7cbc4a6f778df0950f09c0e45c8bc7d94af9e82da",
+      "httpEntitySha256": "d7da55a596791c42726901fdb271110e941d147edfd9358fa8c585b676287347",
+      "originEquivalentSha256": "cee949bd6c884f77aaba24c7cbc4a6f778df0950f09c0e45c8bc7d94af9e82da",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:39.416632+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bavbvo-20260506175449-b8bd7fa5e6bb.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "a9479f305da3b7eba74ffbbcb8fb833a95228a72afaca7642723a969f4df5a53",
+      "httpEntitySha256": "760f5b24387a00c6a4e60e44cd087bfab80c0f5eeec807cfe464436fca1e2b16",
+      "originEquivalentSha256": "a9479f305da3b7eba74ffbbcb8fb833a95228a72afaca7642723a969f4df5a53",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:40.548479+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bavbvo-textonly-v2-20260506175449-b8bd7fa5e6bb.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "05c001ded28e82680cdc91ac2e9886a187803df7bdc1541e676a26a0b7449201",
+      "httpEntitySha256": "0804ad5d76e03f419c585dc9bdb33136e30f4868c294d419b4c63004b80caf05",
+      "originEquivalentSha256": "05c001ded28e82680cdc91ac2e9886a187803df7bdc1541e676a26a0b7449201",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:41.082108+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-beschussv-20261102215508-728b647e475d.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "6c4b7b707ef318ed259c0b0b39a020946aff1760deb0d7b626045d10d4f10ed5",
+      "httpEntitySha256": "98158723062533654da014e5126aa6e110b01c7f21e18eac436224bcdead4f33",
+      "originEquivalentSha256": "6c4b7b707ef318ed259c0b0b39a020946aff1760deb0d7b626045d10d4f10ed5",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:42.510469+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-beschussv-textonly-v2-20261102215508-728b647e475d.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "df9505fe387cc6ea73bd9381b4b2bd96d7cbee3eaceb66e624acbf438e9614ad",
+      "httpEntitySha256": "bd018977d4d3c041ded1c9c5a0c8f5ddc610ec5736f4a3f00e8137aea550d9ff",
+      "originEquivalentSha256": "df9505fe387cc6ea73bd9381b4b2bd96d7cbee3eaceb66e624acbf438e9614ad",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:43.591706+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bezeichnungsv-20130405125914-66ad9291d577.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "805c9cb60bcf16058ef56db4842a6bc09c17d7ce8ac22c5f62d48548ba248ab2",
+      "httpEntitySha256": "9e9f7a00c732aa3fe3804db186ea8e4a4196d1c8950829be81c24de2ea397791",
+      "originEquivalentSha256": "805c9cb60bcf16058ef56db4842a6bc09c17d7ce8ac22c5f62d48548ba248ab2",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:44.636785+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bezeichnungsv-textonly-v2-20130405125914-66ad9291d577.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "4af22d1b149cbcb27bfa7cbeb82319a224e39298b2c4aaabaec37a8737d29236",
+      "httpEntitySha256": "a14457d48798bf0bad6d4b411a7424e9f931b1b16e58856f443bf752994b1458",
+      "originEquivalentSha256": "4af22d1b149cbcb27bfa7cbeb82319a224e39298b2c4aaabaec37a8737d29236",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:45.284608+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "56d7f9bcd94f3d34f3a59a8d427528e2161e1c82288d5ae6c9c15eb9b91e0785",
+      "httpEntitySha256": "841dcd96cef5ad53dc777b89b7473a75f377aaf30eb29bf8ee68c191416d3c7f",
+      "originEquivalentSha256": "56d7f9bcd94f3d34f3a59a8d427528e2161e1c82288d5ae6c9c15eb9b91e0785",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:46.374338+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-sportbootvermv-bin2000-textonly-v2-20260506175148-2995e2226b7f.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "ee38806ba67df210f19cbb34394a42e7804edef6d5f11707ea3028a83c0c1dfd",
+      "httpEntitySha256": "2ce145e63cea17920e1f6018e91ad8e6886bb2b40a295cbafb656717c6bd3201",
+      "originEquivalentSha256": "ee38806ba67df210f19cbb34394a42e7804edef6d5f11707ea3028a83c0c1dfd",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:47.180625+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bzblgdv-1-20260506175009-5f8204ed0295.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "a7cd461b6937a4e42c6004921aa1ce45733efe5040d1d40378be0613257f4e8a",
+      "httpEntitySha256": "cd4e730efa4f521070ab0c0e510d6b00cb8e589e4766d9964263ae420b28bad0",
+      "originEquivalentSha256": "a7cd461b6937a4e42c6004921aa1ce45733efe5040d1d40378be0613257f4e8a",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:48.379431+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-bzblgdv-1-textonly-v2-20260506175009-5f8204ed0295.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "ff3afd9e095e124d4d4903b6f2c2ba00489e58833f5c896df1ae2a5bb55cc9cb",
+      "httpEntitySha256": "af5074ebd134fd12057bada23658b09f0bb9088382f12deb0de98e4c7b75f5ed",
+      "originEquivalentSha256": "ff3afd9e095e124d4d4903b6f2c2ba00489e58833f5c896df1ae2a5bb55cc9cb",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:48.898113+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-chemgiftinfov-20260506174930-77236713bd6d.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "cd312a81685ac0ef20faffa7571b56ee99b10423a3923e89c876a98fe7dd08e2",
+      "httpEntitySha256": "ac1834a8979d95996fbc8a9c358b174e0ba4d4e06ac9a223bb63608ae9a072df",
+      "originEquivalentSha256": "cd312a81685ac0ef20faffa7571b56ee99b10423a3923e89c876a98fe7dd08e2",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 1,
+        "emailDecodersRemoved": 1,
+        "restoredEmailIdentitySha256": [
+          "8769f2b209b9206a1485fd0731a655844697d438948323cdb0364b8e9830fb57"
+        ]
+      },
+      "verifiedAt": "2026-12-13T15:42:49.700230+00:00"
+    },
+    {
+      "url": "https://nanalab.kr/world-law-de/world-laws/de-gii-chemgiftinfov-textonly-v2-20260506174930-77236713bd6d.html",
+      "httpStatus": 200,
+      "gitEntitySha256": "687196e3ce1c721d34ee95ee7c8a2dc800c5934be82f46c99fdbcf9b68834d83",
+      "httpEntitySha256": "23447697a373dd8dd7354a001936d647d390ecb44b78adf8e0f147e760d1778e",
+      "originEquivalentSha256": "687196e3ce1c721d34ee95ee7c8a2dc800c5934be82f46c99fdbcf9b68834d83",
+      "edgeTransformCounts": {
+        "publisherBeaconsRemoved": 1,
+        "emailProtectionsRestored": 0,
+        "emailDecodersRemoved": 0,
+        "restoredEmailIdentitySha256": []
+      },
+      "verifiedAt": "2026-12-13T15:42:50.255962+00:00"
+    }
+  ],
+  "readErrorsBeforeSuccess": [],
+  "documents": [
+    {
+      "sourceId": "de-gii-luftpersvdv-2-textonly-v2-20240424214517-9533f6820079",
+      "title": "Zweite Durchführungsverordnung zur Verordnung über Luftfahrtpersonal\n(Anwendungsbestimmungen für die Ausbildung und Prüfung für den Erwerb von \nLizenzen und Berechtigungen für Luftfahrer gemäß der Verordnung über \nLuftfahrtpersonal)",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-luftpersvdv-2-textonly-v2-20240424214517-9533f6820079.html",
+      "sourceHtml": "world-laws/de-gii-luftpersvdv-2-textonly-v2-20240424214517-9533f6820079.html",
+      "sourceHtmlSha256": "1af360c5cf74d9edf11cdb324d9bd2e280388dc95b29fbc5d38637f171b80db4",
+      "sourceGitBlob": "801f37aa84858b56b7deb41c3a6b7cd5059e7a3e",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "revisionIdentifier": "BJNR506000006_20240424214517_9533f6820079_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR506000006_20240424214517_9533f6820079",
+      "effectiveDate": null,
+      "originalExecutionDate": "2006-01-24",
+      "sourceBuildDate": "20240424214517",
+      "sourceRetrievedAt": "2026-12-13T11:54:56.138552+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": null,
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch1/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 13252,
+      "sourceOmissionCount": 110,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-luftpersvdv-2-20240424214517-9533f6820079.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR506000006_20240424214517_9533f6820079",
+        "sourceSha256Unchanged": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:54.219569+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20240424214517; retrieved 2026-12-13T11:54:56.138552+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+        "sourceTreeSha256": "6e49e1814195a4038597d2184860fe511b6156ced20b54513779f19c37d0cd45",
+        "reviewSha256": "ea4166e981debada0b8a2b5c12cf5d23ee31c9f38d4554514fbc439aba9610d8",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 18,
+        "semanticOmittedNodes": 18,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-table": 18
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "7ad2fc8e9eb12ccfd56ff1db330397dfd8a63502675416d636b4155041557d56"
+    },
+    {
+      "sourceId": "de-gii-wassv-2-textonly-v2-20260506174922-9804376a34c7",
+      "title": "Zweite Wassersicherstellungsverordnung",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-wassv-2-textonly-v2-20260506174922-9804376a34c7.html",
+      "sourceHtml": "world-laws/de-gii-wassv-2-textonly-v2-20260506174922-9804376a34c7.html",
+      "sourceHtmlSha256": "261e80ae018482bd965df798a90da501f27d456e95c5c75cd6983ec2979d4c2d",
+      "sourceGitBlob": "a4a78592d29260465998310889aa86c96b5bbe0c",
+      "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+      "revisionIdentifier": "BJNR013130973_20260506174922_9804376a34c7_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR013130973_20260506174922_9804376a34c7",
+      "effectiveDate": null,
+      "originalExecutionDate": "1973-09-11",
+      "sourceBuildDate": "20260506174922",
+      "sourceRetrievedAt": "2026-12-13T11:55:01.333641+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": null,
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch1/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 111,
+      "sourceOmissionCount": 5,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-wassv-2-20260506174922-9804376a34c7",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-wassv-2-20260506174922-9804376a34c7.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR013130973_20260506174922_9804376a34c7",
+        "sourceSha256Unchanged": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:54.346787+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20260506174922; retrieved 2026-12-13T11:55:01.333641+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+        "sourceTreeSha256": "93a5654545466f983e28aed43ef9bf6651171b998c471bde5e7dcd4072c77ee9",
+        "reviewSha256": "0cc4c30453166880729840a8d473d9addf77d302059985d85daa852eb0665e91",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 2,
+        "semanticOmittedNodes": 2,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-formula": 2
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "e7a286cb3d97e8a015d6060693086c2ca2de42f1122c36136e0b3401f58cfec3"
+    },
+    {
+      "sourceId": "de-gii-bimschv-24-textonly-v2-20231128213524-d3be142747c6",
+      "title": "Vierundzwanzigste Verordnung zur Durchführung\ndes Bundes-Immissionsschutzgesetzes",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bimschv-24-textonly-v2-20231128213524-d3be142747c6.html",
+      "sourceHtml": "world-laws/de-gii-bimschv-24-textonly-v2-20231128213524-d3be142747c6.html",
+      "sourceHtmlSha256": "25683145327ba0abd609898a145bd7d885e3ae503c161475e0cada93bf7fdae5",
+      "sourceGitBlob": "27d88282683c880a493c0c53d29e8cfec85a0fbd",
+      "sourceSha256": "d3be142747c6df34d9e9d73085e0474237c354a99a1bd49257f3092d0ecc1bb7",
+      "revisionIdentifier": "BJNR017200997_20231128213524_d3be142747c6_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR017200997_20231128213524_d3be142747c6",
+      "effectiveDate": null,
+      "originalExecutionDate": "1997-02-04",
+      "sourceBuildDate": "20231128213524",
+      "sourceRetrievedAt": "2026-12-13T11:55:03.858908+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": null,
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "d3be142747c6df34d9e9d73085e0474237c354a99a1bd49257f3092d0ecc1bb7",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch1/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 76,
+      "sourceOmissionCount": 9,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-bimschv-24-20231128213524-d3be142747c6",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bimschv-24-20231128213524-d3be142747c6.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR017200997_20231128213524_d3be142747c6",
+        "sourceSha256Unchanged": "d3be142747c6df34d9e9d73085e0474237c354a99a1bd49257f3092d0ecc1bb7",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:54.389038+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20231128213524; retrieved 2026-12-13T11:55:03.858908+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "d3be142747c6df34d9e9d73085e0474237c354a99a1bd49257f3092d0ecc1bb7",
+        "sourceTreeSha256": "6740752ee3ca7325e3013e2d359e7cadbaf9552d995dbc452925c5c672fcd889",
+        "reviewSha256": "fdd604be1b0392b2e2d0d28bc17242743c3c0be5f3a42ba2b45aa6223923d5db",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-formula": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "cb319fc88bd37c1e03ae6f057b3ee4ef59090d743bcd1f82606604b6fdf1653a"
+    },
+    {
+      "sourceId": "de-gii--appro-2002-textonly-v2-20261204215517-a1082e027fbd",
+      "title": "Approbationsordnung für Ärzte",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii--appro-2002-textonly-v2-20261204215517-a1082e027fbd.html",
+      "sourceHtml": "world-laws/de-gii--appro-2002-textonly-v2-20261204215517-a1082e027fbd.html",
+      "sourceHtmlSha256": "7f34e82a905949dc41859a1704e56e536733329c6da73666df2ef743ed1802b2",
+      "sourceGitBlob": "e0b65ceb4b45626e343d6cd163f8131e8836211a",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "revisionIdentifier": "BJNR240500002_20261204215517_a1082e027fbd_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR240500002_20261204215517_a1082e027fbd",
+      "effectiveDate": null,
+      "originalExecutionDate": "2002-06-27",
+      "sourceBuildDate": "20261204215517",
+      "sourceRetrievedAt": "2026-12-13T12:18:32.991220+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "method": "Individually inspected official XML opening authority clause or self-identification in statutory wording",
+        "title": "Approbationsordnung für Ärzte",
+        "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+        "evidence": [
+          {
+            "normIdentifier": "BJNR240500002BJNE000000000",
+            "normLabel": "Eingangsformel",
+            "exactMarker": "verordnet",
+            "normTextSha256": "d3eca186e036d60ccd640af54d599fdcff4af8ffb2d7fab64cbf34154f3014b6"
+          }
+        ]
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch2/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 1550,
+      "sourceOmissionCount": 108,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii--appro-2002-20261204215517-a1082e027fbd.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR240500002_20261204215517_a1082e027fbd",
+        "sourceSha256Unchanged": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:55.295829+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20261204215517; retrieved 2026-12-13T12:18:32.991220+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+        "sourceTreeSha256": "b9c88c702627ef60f2a41e281dc6a103b92deceefd5c3d0fedeee5ebaf5f14ff",
+        "reviewSha256": "8fbd93f0afebd4140ad003f8852bb14016ec0f7b0242a25af2bca30f5542207f",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 8,
+        "semanticOmittedNodes": 2,
+        "ordinaryPreNodesRetained": 6,
+        "decisionCounts": {
+          "omit-table": 2,
+          "retain": 6
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "4c6ff8e810cff107db8da21c6e8cc91eeb32b3c3e92265d39ed6b1b546396557"
+    },
+    {
+      "sourceId": "de-gii-altholzv-textonly-v2-20200928212514-6c49b84fe2d5",
+      "title": "Verordnung über Anforderungen an die Verwertung und Beseitigung von Altholz",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-altholzv-textonly-v2-20200928212514-6c49b84fe2d5.html",
+      "sourceHtml": "world-laws/de-gii-altholzv-textonly-v2-20200928212514-6c49b84fe2d5.html",
+      "sourceHtmlSha256": "41e0e77b7c88c8db19fbc7f96441a4e0b6960c6b0faba33f31d1e63ac21d867a",
+      "sourceGitBlob": "c17d3bda8ecdbc0375bbcb709033b70d83007df7",
+      "sourceSha256": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b",
+      "revisionIdentifier": "BJNR330210002_20200928212514_6c49b84fe2d5_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR330210002_20200928212514_6c49b84fe2d5",
+      "effectiveDate": null,
+      "originalExecutionDate": "2002-08-15",
+      "sourceBuildDate": "20200928212514",
+      "sourceRetrievedAt": "2026-12-13T12:19:07.880121+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+        "title": "Verordnung über Anforderungen an die Verwertung und Beseitigung von Altholz",
+        "sourceSha256": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b"
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch2/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 369,
+      "sourceOmissionCount": 23,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-altholzv-20200928212514-6c49b84fe2d5",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-altholzv-20200928212514-6c49b84fe2d5.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR330210002_20200928212514_6c49b84fe2d5",
+        "sourceSha256Unchanged": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:55.748999+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20200928212514; retrieved 2026-12-13T12:19:07.880121+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b",
+        "sourceTreeSha256": "5d74c5c7f23728153f3601180cadbd690932fb29ee05c50b977a9561e2d8fcce",
+        "reviewSha256": "dd57e607e776ab54280fa058afb0e6539ce362feba73b580e8d9deea4268c857",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-table": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "f93a9aa4f64c7f387c07fdcfa6fe3bcf01305a2c33710e27f91ec53f49a132c0"
+    },
+    {
+      "sourceId": "de-gii-bab-kabgv-textonly-v2-20230308213034-9a740122b9d5",
+      "title": "Verordnung über Höhe und Erhebung der\nKonzessionsabgabe für das Betreiben eines\nNebenbetriebs an der Bundesautobahn",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bab-kabgv-textonly-v2-20230308213034-9a740122b9d5.html",
+      "sourceHtml": "world-laws/de-gii-bab-kabgv-textonly-v2-20230308213034-9a740122b9d5.html",
+      "sourceHtmlSha256": "cee949bd6c884f77aaba24c7cbc4a6f778df0950f09c0e45c8bc7d94af9e82da",
+      "sourceGitBlob": "6e6dc6f90d21e8244166a015912ec8c31569d6f6",
+      "sourceSha256": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8",
+      "revisionIdentifier": "BJNR151300997_20230308213034_9a740122b9d5_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR151300997_20230308213034_9a740122b9d5",
+      "effectiveDate": null,
+      "originalExecutionDate": "1997-06-24",
+      "sourceBuildDate": "20230308213034",
+      "sourceRetrievedAt": "2026-12-13T12:20:41.653921+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+        "title": "Verordnung über Höhe und Erhebung der\nKonzessionsabgabe für das Betreiben eines\nNebenbetriebs an der Bundesautobahn",
+        "sourceSha256": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8"
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch2/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 53,
+      "sourceOmissionCount": 9,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-bab-kabgv-20230308213034-9a740122b9d5",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bab-kabgv-20230308213034-9a740122b9d5.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR151300997_20230308213034_9a740122b9d5",
+        "sourceSha256Unchanged": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:56.221331+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20230308213034; retrieved 2026-12-13T12:20:41.653921+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8",
+        "sourceTreeSha256": "c29dc4f43dbfb9d4643d00888f3d4bf8946d2840d0768068bf1616f9ee5f4c0b",
+        "reviewSha256": "b6f90cbaa6a7437e0f0b8effdef5dc4a6a36f0a8f4d4f70e57939c72b2851ad5",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-formula": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "8d3eb2754133cb96d26f9b3a53855153d968ca47b2b848ee19e40be9145f739a"
+    },
+    {
+      "sourceId": "de-gii-bavbvo-textonly-v2-20260506175449-b8bd7fa5e6bb",
+      "title": "Verordnung über die Bescheinigung von Grundlagen beruflicher\nHandlungsfähigkeit im Rahmen der Berufsausbildungsvorbereitung",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bavbvo-textonly-v2-20260506175449-b8bd7fa5e6bb.html",
+      "sourceHtml": "world-laws/de-gii-bavbvo-textonly-v2-20260506175449-b8bd7fa5e6bb.html",
+      "sourceHtmlSha256": "05c001ded28e82680cdc91ac2e9886a187803df7bdc1541e676a26a0b7449201",
+      "sourceGitBlob": "2f1ad87c787a6c9104736ce382539164054c7890",
+      "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+      "revisionIdentifier": "BJNR147200003_20260506175449_b8bd7fa5e6bb_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR147200003_20260506175449_b8bd7fa5e6bb",
+      "effectiveDate": null,
+      "originalExecutionDate": "2003-07-16",
+      "sourceBuildDate": "20260506175449",
+      "sourceRetrievedAt": "2026-12-13T13:03:55.803666+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+        "title": "Verordnung über die Bescheinigung von Grundlagen beruflicher\nHandlungsfähigkeit im Rahmen der Berufsausbildungsvorbereitung",
+        "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd"
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch3/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 190,
+      "sourceOmissionCount": 5,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bavbvo-20260506175449-b8bd7fa5e6bb.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR147200003_20260506175449_b8bd7fa5e6bb",
+        "sourceSha256Unchanged": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:56.314115+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20260506175449; retrieved 2026-12-13T13:03:55.803666+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+        "sourceTreeSha256": "aeae66870395284f83951d1b2701f876422b83a77380caaf722ad79320609def",
+        "reviewSha256": "342ff221a24d7eb2ec676c43b676ccee5955440df8204943ba838da50d1262c2",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 3,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 2,
+        "decisionCounts": {
+          "omit-table": 1,
+          "retain": 2
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "cffa5bc560a39e52c9c52509b76d6da4088265f30dcce4dcbb4330c39b87a06a"
+    },
+    {
+      "sourceId": "de-gii-beschussv-textonly-v2-20261102215508-728b647e475d",
+      "title": "Allgemeine Verordnung zum Beschussgesetz",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-beschussv-textonly-v2-20261102215508-728b647e475d.html",
+      "sourceHtml": "world-laws/de-gii-beschussv-textonly-v2-20261102215508-728b647e475d.html",
+      "sourceHtmlSha256": "df9505fe387cc6ea73bd9381b4b2bd96d7cbee3eaceb66e624acbf438e9614ad",
+      "sourceGitBlob": "91979e8233d753264aa4b7e33c91d2d192b5587f",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "revisionIdentifier": "BJNR147400006_20261102215508_728b647e475d_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR147400006_20261102215508_728b647e475d",
+      "effectiveDate": null,
+      "originalExecutionDate": "2006-07-13",
+      "sourceBuildDate": "20261102215508",
+      "sourceRetrievedAt": "2026-12-13T13:05:04.846980+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+        "title": "Allgemeine Verordnung zum Beschussgesetz",
+        "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4"
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch3/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 1889,
+      "sourceOmissionCount": 77,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-beschussv-20261102215508-728b647e475d",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-beschussv-20261102215508-728b647e475d.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR147400006_20261102215508_728b647e475d",
+        "sourceSha256Unchanged": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:57.613050+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20261102215508; retrieved 2026-12-13T13:05:04.846980+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+        "sourceTreeSha256": "4fd0b96bf118859bcf49b2d88d266ef15defe243e689512c7ebf4d6baca064f8",
+        "reviewSha256": "3ef4329243086de22b1824e2cc3064e8b14dfac3f2cc592d0af2c6c1cdcf50f2",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 10,
+        "semanticOmittedNodes": 10,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-formula": 10
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "fb86b034d49d362c885e9e1bfabde0a04d90ada1bcf5724aa6bc4b352c3c427d"
+    },
+    {
+      "sourceId": "de-gii-bezeichnungsv-textonly-v2-20130405125914-66ad9291d577",
+      "title": "Verordnung zur Bezeichnung der landesrechtlichen Vorschriften nach § 59\nAbs. 3 Bundesausbildungsförderungsgesetz",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bezeichnungsv-textonly-v2-20130405125914-66ad9291d577.html",
+      "sourceHtml": "world-laws/de-gii-bezeichnungsv-textonly-v2-20130405125914-66ad9291d577.html",
+      "sourceHtmlSha256": "4af22d1b149cbcb27bfa7cbeb82319a224e39298b2c4aaabaec37a8737d29236",
+      "sourceGitBlob": "c7958f031aaff7ca68944cc12a1662abbd4ab908",
+      "sourceSha256": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a",
+      "revisionIdentifier": "BJNR018220971_20130405125914_66ad9291d577_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR018220971_20130405125914_66ad9291d577",
+      "effectiveDate": null,
+      "originalExecutionDate": "1971-11-18",
+      "sourceBuildDate": "20130405125914",
+      "sourceRetrievedAt": "2026-12-13T13:05:18.778052+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+        "title": "Verordnung zur Bezeichnung der landesrechtlichen Vorschriften nach § 59\nAbs. 3 Bundesausbildungsförderungsgesetz",
+        "sourceSha256": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a"
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch3/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 219,
+      "sourceOmissionCount": 4,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-bezeichnungsv-20130405125914-66ad9291d577",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bezeichnungsv-20130405125914-66ad9291d577.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR018220971_20130405125914_66ad9291d577",
+        "sourceSha256Unchanged": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:57.697338+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20130405125914; retrieved 2026-12-13T13:05:18.778052+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a",
+        "sourceTreeSha256": "f74f3d6386d5b751ac499ea19a18c792c0ff8ddb3e30fea2766825d84fb799ec",
+        "reviewSha256": "d2ce5600fd90b0a91d72b8cec48f99372a53771749692939f810f5966b3fa592",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-figure": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "7fa3c372f1f9c0057ed06e7c9a766a252e14f68ee830609c2fa80c5024fc2602"
+    },
+    {
+      "sourceId": "de-gii-sportbootvermv-bin2000-textonly-v2-20260506175148-2995e2226b7f",
+      "title": "Verordnung über die gewerbsmäßige Vermietung von Sportbooten sowie deren Benutzung auf den Binnenschifffahrtsstraßen",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-sportbootvermv-bin2000-textonly-v2-20260506175148-2995e2226b7f.html",
+      "sourceHtml": "world-laws/de-gii-sportbootvermv-bin2000-textonly-v2-20260506175148-2995e2226b7f.html",
+      "sourceHtmlSha256": "ee38806ba67df210f19cbb34394a42e7804edef6d5f11707ea3028a83c0c1dfd",
+      "sourceGitBlob": "99e9a1c174074e8f08252a9f7d594739442e6f3d",
+      "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+      "revisionIdentifier": "BJNR057210000_20260506175148_2995e2226b7f_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR057210000_20260506175148_2995e2226b7f",
+      "effectiveDate": null,
+      "originalExecutionDate": "2000-04-18",
+      "sourceBuildDate": "20260506175148",
+      "sourceRetrievedAt": "2026-12-13T13:05:45.348868+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "method": "Reviewed statutory/ordinance/official-notice title and official XML body; not an API legal-type enumeration",
+        "title": "Verordnung über die gewerbsmäßige Vermietung von Sportbooten sowie deren Benutzung auf den Binnenschifffahrtsstraßen",
+        "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1"
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch3/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 523,
+      "sourceOmissionCount": 43,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR057210000_20260506175148_2995e2226b7f",
+        "sourceSha256Unchanged": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:57.991757+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20260506175148; retrieved 2026-12-13T13:05:45.348868+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+        "sourceTreeSha256": "0435db4166c3a0d87cf0299b26146fbbd97a267bff8dea0000c3947e73db0782",
+        "reviewSha256": "61bd12713e1806768d88633787beb6a36b67796429bf3302f1d93ff0acc5b6a0",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 3,
+        "semanticOmittedNodes": 3,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-table": 3
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "fddc849f9cd7e6707dd584d6bffa1edbce4df26287820d78cb0dd82b83af7c68"
+    },
+    {
+      "sourceId": "de-gii-bzblgdv-1-textonly-v2-20260506175009-5f8204ed0295",
+      "title": "Erste Verordnung zur Durchführung des Benzinbleigesetzes",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bzblgdv-1-textonly-v2-20260506175009-5f8204ed0295.html",
+      "sourceHtml": "world-laws/de-gii-bzblgdv-1-textonly-v2-20260506175009-5f8204ed0295.html",
+      "sourceHtmlSha256": "ff3afd9e095e124d4d4903b6f2c2ba00489e58833f5c896df1ae2a5bb55cc9cb",
+      "sourceGitBlob": "b71ebb5da5c647085254fe94c2322d090a084247",
+      "sourceSha256": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+      "revisionIdentifier": "BJNR019660971_20260506175009_5f8204ed0295_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR019660971_20260506175009_5f8204ed0295",
+      "effectiveDate": null,
+      "originalExecutionDate": "1971-12-07",
+      "sourceBuildDate": "20260506175009",
+      "sourceRetrievedAt": "2026-12-13T13:48:28.394333+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "sourceSlug": "bzblgdv_1",
+        "title": "Erste Verordnung zur Durchführung des Benzinbleigesetzes",
+        "sourceSha256": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+        "kind": "ordinance",
+        "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+        "evidence": [
+          {
+            "metadataLocation": "norm[0]/metadaten/langue",
+            "exactTitle": "Erste Verordnung zur Durchführung des Benzinbleigesetzes",
+            "officialPublications": [
+              {
+                "type": "amtlich",
+                "periodical": "BGBl I",
+                "citation": "1971, 1966"
+              }
+            ],
+            "scope": "Official instrument form from its own title; cited legal forms do not replace the leading instrument form. Original XML body is independently projected separately."
+          }
+        ],
+        "officialPromulgationReferences": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl I",
+            "citation": "1971, 1966"
+          }
+        ],
+        "parentSourceRelationship": null,
+        "reusePolicy": "UrhG-5-1",
+        "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+        "factualHeadingNotice": null,
+        "currentLegalForceCertified": false
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+            "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+            "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+            "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+            "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+            "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+            "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+            "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+            "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch4/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 25,
+      "sourceOmissionCount": 3,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bzblgdv-1-20260506175009-5f8204ed0295.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR019660971_20260506175009_5f8204ed0295",
+        "sourceSha256Unchanged": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:58.021352+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20260506175009; retrieved 2026-12-13T13:48:28.394333+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+        "sourceTreeSha256": "f242fd73622000cbd6b8be5a145eeb297607bd3552bd3f88374373d76fb484dc",
+        "reviewSha256": "cf1c71dafa78bf33b193e55a007f34ef9096b1f08b81229698cf9f49c1e4ee4f",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-table": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "0e753fad7936af7151f1c351c039ab6234bfe67a44a68a6ad9e1556d7d26d30d"
+    },
+    {
+      "sourceId": "de-gii-chemgiftinfov-textonly-v2-20260506174930-77236713bd6d",
+      "title": "Verordnung über die Mitteilungspflichten nach § 16e des\nChemikaliengesetzes zur Vorbeugung und Information bei Vergiftungen",
+      "sourceRepository": "world-law-de",
+      "sourcePublishedCommit": "671632d52bd2081035c756c02b615378a27acdb8",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable documentLanguage and actual article lang=de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-chemgiftinfov-textonly-v2-20260506174930-77236713bd6d.html",
+      "sourceHtml": "world-laws/de-gii-chemgiftinfov-textonly-v2-20260506174930-77236713bd6d.html",
+      "sourceHtmlSha256": "687196e3ce1c721d34ee95ee7c8a2dc800c5934be82f46c99fdbcf9b68834d83",
+      "sourceGitBlob": "c8863b47af260607ce02620f41288a59f8b896ab",
+      "sourceSha256": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+      "revisionIdentifier": "BJNR014240990_20260506174930_77236713bd6d_render_textonly_v2",
+      "originalSourceRevisionIdentifier": "BJNR014240990_20260506174930_77236713bd6d",
+      "effectiveDate": null,
+      "originalExecutionDate": "1990-07-17",
+      "sourceBuildDate": "20260506174930",
+      "sourceRetrievedAt": "2026-12-13T13:48:34.846705+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "ordinance",
+      "sourceLawTypeReview": {
+        "sourceSlug": "chemgiftinfov",
+        "title": "Verordnung über die Mitteilungspflichten nach § 16e des\nChemikaliengesetzes zur Vorbeugung und Information bei Vergiftungen",
+        "sourceSha256": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+        "kind": "ordinance",
+        "method": "Reviewed actual instrument title, official promulgation citation, operative/adopting wording and constitutional/statutory authority where needed; not an API legal-type enumeration. Bibliographic-only exceptions cannot be promoted to normative full text.",
+        "evidence": [
+          {
+            "metadataLocation": "norm[0]/metadaten/langue",
+            "exactTitle": "Verordnung über die Mitteilungspflichten nach § 16e des\nChemikaliengesetzes zur Vorbeugung und Information bei Vergiftungen",
+            "officialPublications": [
+              {
+                "type": "amtlich",
+                "periodical": "BGBl I",
+                "citation": "1990, 1424"
+              }
+            ],
+            "scope": "Official instrument form from its own title; cited legal forms do not replace the leading instrument form. Original XML body is independently projected separately."
+          }
+        ],
+        "officialPromulgationReferences": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl I",
+            "citation": "1990, 1424"
+          }
+        ],
+        "parentSourceRelationship": null,
+        "reusePolicy": "UrhG-5-1",
+        "reuseBasis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+        "factualHeadingNotice": null,
+        "currentLegalForceCertified": false
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+            "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+            "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+            "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+            "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+            "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+            "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+            "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+            "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same licensed official XML snapshot. Source-bound semantic layout omissions added, without new normative wording or asserted legal amendment; earlier rendering remains available."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-de-20261213-batch4/sources",
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-actual-eight-language-translation",
+      "sourceProjection": "de-xml-text-structure-v2",
+      "sourceRetainedLeafCount": 55,
+      "sourceOmissionCount": 10,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "officialSourceExcerpt": false,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v2",
+        "previousDocumentId": "de-gii-chemgiftinfov-20260506174930-77236713bd6d",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-chemgiftinfov-20260506174930-77236713bd6d.html",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR014240990_20260506174930_77236713bd6d",
+        "sourceSha256Unchanged": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+        "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-13T14:40:58.062467+00:00"
+      },
+      "semanticLayoutReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+      "processingCorrectionOnly": true,
+      "newLegalAmendment": false,
+      "newOfficialSourceSnapshot": false,
+      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
+      "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20260506174930; retrieved 2026-12-13T13:48:34.846705+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "sourceAdapterVerification": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+        "sourceTreeSha256": "0d1134eda90d2777c88328f1591e52689225038c4c705a2218628aca28528cad",
+        "reviewSha256": "be7947b1aa5b2012244ffec30f4ca124bb0a619604272d97324499242e12907f",
+        "globalReviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-table": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": true,
+        "newLegalAmendment": false,
+        "officialEditionAndRetrievalUnchanged": true
+      },
+      "sourceCaptureSha256": "0957bbf3665c809f9a45243c5e6b5347310e538fe86391ea8e65d364f2604e51"
+    }
+  ],
+  "htmlOriginEquivalencePolicy": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; full returned entity hashes retained. No CSS/EOL/content normalization.",
+  "priorCandidateFailureEvidence": {
+    "diagnostic": "http-diagnostic/readback-diagnostic.json",
+    "diagnosticSha256": "003b69ba1afe52b9729594219cb1e5ae9729243712de629e1aef2ba19d6c120d",
+    "restorationProof": "cf-email-equivalence-proof.json",
+    "restorationProofSha256": "e03e248cd29174545ecb62070e142b038ff6a7d2e43eebce67f9dab92ff70951"
+  },
+  "status": "verified-published-corrected-rendering-source-inventory",
+  "admittedAt": "2026-12-13T15:56:55.618782+00:00",
+  "adapterVerificationReceiptPath": ".tools/world-law-i18n-de-v2-input/adapter-verification.json",
+  "adapterVerificationReceiptSha256": "fd84bb61001a875534a0d2ff4af5655b1232ad75a7953d39e1908678b4a77eed",
+  "translationCompletionsAdded": 0,
+  "oldTwelveInputsRemainHeld": true
+}
