@@ -6,6 +6,19 @@ assert ROOT==pathlib.Path(r'C:\Users\needl\Desktop\게임공장\world-law-i18n-0
 BASE='https://nanalab.kr/world-law-i18n-01/'
 hashof=lambda b:hashlib.sha256(b).hexdigest()
 load=lambda p:json.loads((ROOT/p).read_text(encoding='utf-8'))
+def japanese_integer(value):
+ digits={c:i for i,c in enumerate('〇一二三四五六七八九')};digits['零']=0
+ small_units={'十':10,'百':100,'千':1000};large_units={'万':10_000,'億':100_000_000,'兆':1_000_000_000_000}
+ total=0;small=0;pending=None
+ for c in value:
+  if c in digits:pending=(pending or 0)*10+digits[c]
+  elif c in small_units:small+=(1 if pending is None else pending)*small_units[c];pending=None
+  elif c in large_units:
+   block=small+(pending if pending is not None else 0)
+   if small==0 and pending is None:block=1
+   total+=block*large_units[c];small=0;pending=None
+  else:raise AssertionError(('Unsupported Japanese numeric source character',c))
+ return total+small+(pending if pending is not None else 0)
 class Projection(HTMLParser):
  def __init__(self):super().__init__(convert_charrefs=True);self.stack=[];self.nodes=[];self.leaves={};self.current=None;self.links=[];self.canonical=[];self.html_lang=None;self.article_lang=None;self.article_count=0;self.sourceOrder=[];self.omissions=[]
  def handle_starttag(self,tag,attrs):
@@ -32,7 +45,7 @@ class ArticleShape(HTMLParser):
   self.nodes.append((tag,[(k,v) for k,v in attrs if not(tag=='article' and k=='lang')]))
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
-htmlfiles=list(ROOT.rglob('*.html'));links=0
+htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -88,6 +101,15 @@ for d in manifest['documents']:
  for i,expected in enumerate(m.get('expectedNumericReferences',[])):
   actual=[int(n) for n in re.findall(r'\d+',values[i])]
   assert collections.Counter(actual)==collections.Counter(expected),(d['html'],i,actual,expected)
+ for quantity in m.get('sourceQuantityChecks',[]):
+  quantity_checks+=1
+  leaf=next(x for x in source['leaves'] if x['id']==quantity['sourceLeafId'])
+  assert quantity['sourceToken'] in leaf['text'] and quantity['sourceToken'].endswith('円')
+  assert japanese_integer(quantity['sourceToken'][:-1])==quantity['expectedBaseUnitAmount']
+  assert int(re.sub(r'\s','',quantity['targetNumberToken']))==quantity['expectedBaseUnitAmount']
+  translated_value=translated.leaves[str(quantity['sourceLeafId'])]
+  unit=quantity['targetCurrencyTerms'][d['targetLanguage']]
+  assert re.search(re.escape(quantity['targetNumberToken'])+r'\s*'+re.escape(unit),translated_value),(d['html'],'amount or currency unit changed')
  assert d['originalCanonicalUrl'] in translated.links
  assert len({u for u in translated.links if u.startswith(BASE) and d['sourceId']+'.html' in u})==8
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
@@ -108,6 +130,7 @@ total=sum(p.stat().st_size for p in files);assert total<700_000_000
 report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'ok':True,
  'sourceDocuments':manifest['sourceDocuments'],'translations':len(manifest['documents']),
  'retainedTranslatedLeaves':sum(x['translatedLeafCount'] for x in manifest['documents']),
+ 'sourceMonetaryQuantityChecks':quantity_checks,
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'queuedLegacyReview':sum(x['status']=='needs_legacy_source_review' for x in queue['documents']),

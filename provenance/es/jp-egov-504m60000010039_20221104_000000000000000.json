@@ -1,0 +1,62 @@
+{
+  "sourceId": "jp-egov-504m60000010039_20221104_000000000000000",
+  "sourceRepository": "world-law-jp-04",
+  "sourcePublishedCommit": "67c0f085353b4e9f1ec3a6a10477918afc7c0245",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-jp-04/world-laws/jp-egov-504m60000010039_20221104_000000000000000.html",
+  "sourceHtmlSha256": "217aba8094a2e2a23bef7aa7ae31c7cebe3541d1ea4fa0eabab958611a36447b",
+  "sourceSha256": "b05cae8265a2650d631e4bae43a5f65b32cb3961a70bc27525179a088cfaa771",
+  "sourceTextSha256": "a13b08c2d3da01758a1c4eb6f2f22e56bde146526932bf2d6360e8a639d4c6e1",
+  "sourceLanguage": "ja",
+  "targetLanguage": "es",
+  "revisionIdentifier": "504M60000010039_20221104_000000000000000",
+  "sourceVersionLabel": "Partial original-language text snapshot; tables, formulas and figures omitted with source-position notices where present. 令和四年法務省令第三十九号; revision 504M60000010039_20221104_000000000000000; amendment effective 2022-11-04; API metadata observed 2026-12-13T09:37:52.208220+00:00. Not certification of legal force.",
+  "sourceAdapter": "jp-text-structure-v3",
+  "effectiveDateMeaning": "Effective date of amendment for this revision, not necessarily original law commencement.",
+  "effectiveDate": "2022-11-04",
+  "promulgationDate": "2022-10-27",
+  "sourceRetrievalAt": "2026-12-13T09:40:59.632214+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "sourceSha256": "b05cae8265a2650d631e4bae43a5f65b32cb3961a70bc27525179a088cfaa771",
+    "documentNature": "official-ministerial-ordinance",
+    "basis": "Official Japanese ministerial legislative wording under Copyright Act Article13(1), with directly checked e-Gov PDL1.0 attribution, exact source and processing notices. No private commentary, media, figures, tables or formulas. API classification and dated source observations do not independently certify current legal force.",
+    "policy": "PDL1.0",
+    "policyUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    "scope": "Official API classification and dated snapshot only; no independent certification of current domestic or international legal force."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "c0032126835e835c1a5f174f7bc0244deaa19bd08073ceb9aa7461e4ac09d728",
+  "sourceLeafCount": 6,
+  "translatedLeafCount": 6,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T10:52:44.662288+00:00",
+  "verifiedAt": "2026-12-13T10:58:28.554419+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 6,
+    "operativeMeaning": "The designated facility is the Electronic Clearing House established by the Japanese Bankers Association, not the association itself or a different electronic-claims network. The general-incorporated-association legal form, full revision of the earlier ordinance, both Act references and exact commencement date are retained.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM authored and checked every source leaf, authority/Act references, permission and duty meanings, legal entity/facility distinctions, monetary magnitude where present, original source order and all commencement clauses. No independent human review."
+  },
+  "sourceOmissionCount": 0,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [
+    {
+      "term": "全国銀行協会",
+      "english": "Japanese Bankers Association",
+      "url": "https://www.zenginkyo.or.jp/en/outline/",
+      "scope": "Organization name only. Act titles are descriptive LLM translations, not certified official English translations."
+    }
+  ],
+  "sourceSnapshotPartial": false,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": null,
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/jp-egov-504m60000010039_20221104_000000000000000.html",
+  "html": "es/jp-egov-504m60000010039_20221104_000000000000000.html",
+  "htmlSha256": "584abb556ee55997928481f04ac109674c50ac3f8aee7dac66ee6445b4eeff0b"
+}

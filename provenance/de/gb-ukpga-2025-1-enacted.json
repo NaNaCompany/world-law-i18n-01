@@ -35,7 +35,7 @@
   "reviewStatus": "machine-unreviewed",
   "humanReviewed": false,
   "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-  "verifiedAt": "2026-12-13T10:36:11.661852+00:00",
+  "verifiedAt": "2026-12-13T10:58:28.554419+00:00",
   "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
   "semanticReview": {
     "sourceLeafCount": 16,
@@ -54,6 +54,8 @@
     "reviewMethod": "Generating LLM authored and checked all sixteen translated source lines, strict date boundary, complete old/new quotation, year and section references, female-bishop condition and commencement. Common boilerplate reused only after checking source-leaf identity. No independent human legal review."
   },
   "sourceOmissionCount": 0,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
   "sourceSnapshotPartial": false,
   "translationCompleteForPublishedSourceSnapshot": true,
   "omissionNoticeTranslations": null,

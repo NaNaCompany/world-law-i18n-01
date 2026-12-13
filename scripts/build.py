@@ -86,6 +86,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'humanReviewed':False,'generatedAt':m['generatedAt'],'verifiedAt':runat,
    'verificationScope':'Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.',
    'semanticReview':m['semanticReview'],'sourceOmissionCount':len(d['omissions']),
+   'sourceQuantityChecks':m.get('sourceQuantityChecks',[]),'terminologyEvidence':m.get('terminologyEvidence',[]),
    'sourceSnapshotPartial':bool(d['omissions']),'translationCompleteForPublishedSourceSnapshot':True,
    'omissionNoticeTranslations':m.get('omissionTranslations',{}).get(lang),
    'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}

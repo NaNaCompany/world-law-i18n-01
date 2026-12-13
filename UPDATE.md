@@ -1,5 +1,13 @@
 # Update log
 
+## 2026-12-13 — Thirteenth batch: advisers, clearing house and reserve amount
+
+- Added twenty-four actual translations from three immutable Japanese snapshots at `67c0f085353b4e9f1ec3a6a10477918afc7c0245`: acquisition-agency advisers, the designated electronic clearing house and the fiscal-year reserve amount. Total: 200 translations from twenty-five source snapshots.
+- Preserved the optional establishment of advisers, their opinion-giving duties and non-full-time status without inventing an unpaid requirement. Retained the historical technical-adviser wording in the enactment statement while keeping the current general-adviser title/body and both original/amendment commencement clauses.
+- Preserved the clearing-house facility and its establishing association as distinct entities, the association's Japanese general-incorporated legal form, both Acts and the full revision of the former ordinance. Only institution names were checked on official organization websites; no site prose, logos or third-party commentary is reproduced.
+- Preserved the reserve amount `二千億円` as exactly `200 000 000 000` Japanese yen in every target language. Added independent source-Japanese-integer parsing, target base-unit integer equality and adjacent localized currency-unit checks. This prevents billion/trillion and currency-unit substitutions. Fiscal-year scope, direction of vesting in the State and commencement remain distinct; no payment deadline is invented.
+- Earlier 176 translated HTML pages remain byte-identical. All generated pages retain the shared publisher integrations, noscript fallback, central book banner loader, local-host guards, source/reuse provenance and unofficial LLM notice.
+
 ## 2026-12-13 — Twelfth batch: public inspection and aviation period rules
 
 - Added sixteen actual translations from two complete retained Japanese snapshots at registered source commit `67c0f085353b4e9f1ec3a6a10477918afc7c0245`: municipal-website public inspection and the special number-of-years rule under the Civil Aeronautics Act. Total: 176 translations from twenty-two source snapshots.

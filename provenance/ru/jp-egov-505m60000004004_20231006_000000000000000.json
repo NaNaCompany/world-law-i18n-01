@@ -35,7 +35,7 @@
   "reviewStatus": "machine-unreviewed",
   "humanReviewed": false,
   "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-  "verifiedAt": "2026-12-13T10:36:11.661852+00:00",
+  "verifiedAt": "2026-12-13T10:58:28.554419+00:00",
   "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
   "semanticReview": {
     "sourceLeafCount": 8,
@@ -51,6 +51,8 @@
     "reviewMethod": "Generating LLM checked all eight source leaves, designation scope, registration-request meaning, two post labels, statutory reference and commencement. Official titles are translated functionally without claiming equivalent foreign civil-service grades. Read from registered exact published commit 67c0f085353b4e9f1ec3a6a10477918afc7c0245. No independent human review."
   },
   "sourceOmissionCount": 0,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
   "sourceSnapshotPartial": false,
   "translationCompleteForPublishedSourceSnapshot": true,
   "omissionNoticeTranslations": null,
