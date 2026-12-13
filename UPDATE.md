@@ -1,5 +1,13 @@
 # Update log
 
+## 2026-12-13 — Second translation batch and published-route inventory
+
+- Added all retained text of `420M60000040058_20081001_000000000000000` and `502M60000100053_20200401_000000000000000` in all eight target languages: 16 new translations, 24 total. Preserved the five-year inspection period, mandatory one-officer staffing, concurrent-post appointment, directed duties, source references and commencement dates. Era dates are explicitly converted to ISO Gregorian dates and retain their era year.
+- Preserved the initial eight published translation HTML files byte-for-byte. Reverified all completed mappings, 34 generated HTML pages, 168 translated source leaves and 591 local links before publication.
+- Expanded the queue to 15,152 canonical source routes and 121,216 prospective translations at seven listed immutable repository commits. Root Git-blob enumeration found 2,517 original article pages, excluding 5,818 redirects and five navigation pages. Four Japanese children contribute 7,007 source editions. Korean publication/sitemap and exact built commits verify another 5,628 routes without cloning; 222 Korean order snapshots are reported partial by their original publication metadata. No pending route is counted as translated.
+- Root legacy and remote Korean text, original-language wrapper, omissions and reuse evidence require per-document review before translation. Source inventory completeness remains false; the verified route enumeration applies only to the listed immutable pins.
+- Publisher integrations, GTM noscript, local-host guards and central book banner remain in shared templates and are validated on all generated HTML. Exact commit build and HTTP readback receipts for each batch remain separate immutable workspace evidence.
+
 ## 2026-12-13 — Initial translation batch
 
 - Added the complete published text of `415M60000010043_20030417_000000000000000` in Korean, English, Chinese, Spanish, German, French, Russian and Portuguese. Six retained source leaves per language, 48 translated leaves in total. No source tables, figures or formulas are present in this selected snapshot.

@@ -55,10 +55,32 @@ for legacy in legacy_inventory['documents']:
  'targetLanguages':[x for x in LANGS if x!='ja'],'status':'needs_legacy_source_review',
  'completedLanguages':[],'sourceRightsReview':'required-before-translation',
  'sourceStructureReview':'Flat source text/table-tabs may lack leaf structure; not translated until verified.'})
-write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'publishedPins':PINS,
+root_inventory=json.loads((WORKSPACE/'.tools/world-law-i18n-bootstrap/root-source-inventory.json').read_text(encoding='utf-8'))
+korean_inventory=json.loads((WORKSPACE/'.tools/world-law-i18n-bootstrap/korean-source-inventory.json').read_text(encoding='utf-8'))
+assert root_inventory['sourcePublishedCommit']==PINS['world-law-portal'] and root_inventory['articlePages']==2517
+known={x['originalCanonicalUrl'] for x in queue}
+for entry in root_inventory['documents']:
+ if entry['originalCanonicalUrl'] in known:continue
+ assert entry['sourceLanguage']
+ queue.append(entry|{'targetLanguages':[x for x in LANGS if x!=entry['sourceLanguage']][:8],
+ 'revisionIdentifier':None,'effectiveDate':None,'completedLanguages':[],
+ 'sourceRightsReview':'required-before-translation',
+ 'sourceStructureReview':'Retained article text, omissions, original legal wording and editorial additions require per-document review.'})
+ known.add(entry['originalCanonicalUrl'])
+for entry in korean_inventory['documents']:
+ assert entry['originalCanonicalUrl'] not in known
+ queue.append(entry|{'revisionIdentifier':None,'effectiveDate':None})
+ known.add(entry['originalCanonicalUrl'])
+pins=PINS|{r['repository']:r['sourcePublishedCommit'] for r in korean_inventory['repositories']}
+assert len(queue)==15152 and len(known)==len(queue)
+write('sources/route-inventory-root.json',root_inventory)
+write('sources/route-inventory-korean.json',korean_inventory)
+write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'publishedPins':pins,
  'totalSourceDocuments':len(queue),'targetTranslations':len(queue)*8,
  'completedTranslations':0,'sourceInventoryComplete':False,
- 'scope':'Initial identified subset of the frozen already-published corpus; remaining root legacy pages and Korean repositories require read-only inventory verification. New publications require a separate verified snapshot.',
+ 'enumeratedCanonicalRoutes':len(queue),
+ 'routeInventoryStatus':'All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.',
+ 'scope':'Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.',
  'documents':queue})
 receipts=[]
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
