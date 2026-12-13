@@ -159,7 +159,7 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
   xml_path=(WORKSPACE/verification['privateXmlEvidence']).resolve();assert xml_path.is_relative_to(WORKSPACE/'.tools') and xml_path.parts[len(WORKSPACE.parts)+1].startswith('world-law-i18n-')
   assert sha(xml_path.read_bytes())==d['sourceSha256']
   if d['sourceAdapter']=='de-xml-text-structure-v2':
-   assert validate_semantic_layout(xml_source_tree(xml_path.read_bytes()),d)==verification['semanticLayoutReview']
+   assert validate_semantic_layout(xml_source_tree(xml_path.read_bytes()),d,capture.get('sourceSemanticLayoutReviewPublication'))==verification['semanticLayoutReview']
   policy_path=(ROOT/capture['translationSourceReuseReview']['policyEvidence']).resolve();assert policy_path.is_relative_to(ROOT/'sources')
   policy=json.loads(policy_path.read_text(encoding='utf-8'));assert policy['policy']=='UrhG-5-1' and all(r['httpStatus']==200 for r in policy['references'])
   assert set(mapping['translations'])==set(x for x in LANGS if x!='de')

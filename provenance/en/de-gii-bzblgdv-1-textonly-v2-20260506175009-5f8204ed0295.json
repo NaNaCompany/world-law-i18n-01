@@ -89,7 +89,7 @@
   "reviewStatus": "machine-unreviewed",
   "humanReviewed": false,
   "generatedAt": "2026-12-13T15:59:01.608651+00:00",
-  "verifiedAt": "2026-12-13T16:23:00.480271+00:00",
+  "verifiedAt": "2026-12-13T16:35:22.601912+00:00",
   "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
   "semanticReview": {
     "sourceLeafCount": 25,
@@ -138,18 +138,6 @@
   },
   "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/en/de-gii-bzblgdv-1-textonly-v2-20260506175009-5f8204ed0295.html",
   "html": "en/de-gii-bzblgdv-1-textonly-v2-20260506175009-5f8204ed0295.html",
-  "sourceRenderingRevision": {
-    "renderer": "de-xml-text-structure-v2",
-    "previousDocumentId": "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
-    "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bzblgdv-1-20260506175009-5f8204ed0295.html",
-    "officialSourceRevisionIdentifierUnchanged": "BJNR019660971_20260506175009_5f8204ed0295",
-    "sourceSha256Unchanged": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
-    "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
-    "newLegalAmendment": false,
-    "officialEditionOrRetrievalChanged": false,
-    "processingCorrectedAt": "2026-12-13T14:40:58.021352+00:00"
-  },
-  "sourceOriginalOfficialRevisionIdentifier": "BJNR019660971_20260506175009_5f8204ed0295",
   "sourceSemanticLayoutReview": {
     "id": "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
     "sourceSlug": "bzblgdv_1",
@@ -191,6 +179,18 @@
     "newLegalAmendment": false,
     "officialEditionAndRetrievalUnchanged": true
   },
+  "sourceRenderingRevision": {
+    "renderer": "de-xml-text-structure-v2",
+    "previousDocumentId": "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
+    "previousCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bzblgdv-1-20260506175009-5f8204ed0295.html",
+    "officialSourceRevisionIdentifierUnchanged": "BJNR019660971_20260506175009_5f8204ed0295",
+    "sourceSha256Unchanged": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+    "reviewSha256": "e135d1f72a5d5e3dc82a8a04919e23cd310c3763aa03155cd664cdb23d813ba8",
+    "newLegalAmendment": false,
+    "officialEditionOrRetrievalChanged": false,
+    "processingCorrectedAt": "2026-12-13T14:40:58.021352+00:00"
+  },
+  "sourceOriginalOfficialRevisionIdentifier": "BJNR019660971_20260506175009_5f8204ed0295",
   "sourceProcessingCorrectionTranslation": {
     "notice": "The official source, edition and retrieval time are unchanged. This text corrects the processing of omitted visual layouts; it is not a legal amendment or a fresh official retrieval. The earlier rendering remains archived.",
     "previousLinkLabel": "Archived previous rendering"

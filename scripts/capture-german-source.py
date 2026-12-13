@@ -33,15 +33,24 @@ def put(path,obj):
  path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 def show(path):return subprocess.check_output([T,'bypass','git','show',PIN+':'+path],cwd=W/'world-law-de')
 doc=next(d for d in json.loads(show('content/documents.json'))['documents'] if d['id']==ID)
-assert doc['documentLanguage']=='de' and doc['kind'] in {'act','ordinance','official-notice','official-decree'}
-renderer=doc['structuredRendering']['renderer'];assert renderer in {'de-xml-text-structure-v1',SEMANTIC_RENDERER}
-if len(sys.argv)>2:assert renderer==SEMANTIC_RENDERER
-if renderer==SEMANTIC_RENDERER:
- assert entry['renderingRevision']==doc['renderingRevision'] and inventory['processingCorrectionOnly'] is True
- assert doc['renderingRevision']['previousDocumentId'] in review_holds['holdSourceIds']
- assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
+assert doc['documentLanguage']=='de'
 if doc.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceOnlyHeadingOrDeletionMarkers') or doc.get('retainedStatutoryBodyNonWhitespaceCharacters')==0:
  raise SystemExit('pending-source-no-body: no substantive statutory body; do not create heading-only translation completions')
+assert doc['kind'] in {'act','ordinance','official-notice','official-decree'}
+renderer=doc['structuredRendering']['renderer'];assert renderer in {'de-xml-text-structure-v1',SEMANTIC_RENDERER}
+if len(sys.argv)>2:assert renderer==SEMANTIC_RENDERER
+initial_publication=None
+if renderer==SEMANTIC_RENDERER:
+ if doc.get('renderingRevision'):
+  assert entry['renderingRevision']==doc['renderingRevision'] and inventory['processingCorrectionOnly'] is True
+  assert doc['renderingRevision']['previousDocumentId'] in review_holds['holdSourceIds']
+  assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
+ else:
+  assert entry['sourceSemanticRenderingMode']=='initial-published-snapshot-not-rendering-correction' and entry['semanticLayoutReview']==doc['semanticLayoutReview']
+  review_path=entry['semanticLayoutReviewPath'];assert review_path=='content/semantic-layout-review-batch5.json'
+  review_raw=show(review_path);assert sha(review_raw)==entry['semanticLayoutReviewSha256']
+  local_review=R/'sources/semantic-layout-review-de-batch5.json';assert local_review.read_bytes()==review_raw
+  initial_publication={'mode':'initial-published-snapshot','sourcePublishedCommit':PIN,'sourceDocumentId':ID,'sourceReviewPath':review_path,'localEvidencePath':local_review.relative_to(R).as_posix(),'rawSha256':sha(review_raw)}
 if doc['kind']=='official-decree':assert doc.get('sourceLawTypeReview'),'Official decree authority/self-identification review must be preserved'
 assert doc['sourceReuseReview']['policy']=='UrhG-5-1' and doc['sourceReuseReview']['sourceSha256']==doc['sourceSha256']
 raw=show(doc['localPath']);assert sha(raw)==entry['sourceHtmlSha256']
@@ -66,7 +75,7 @@ def xml_value(node):
   if child.tail is not None:children.append(child.tail)
  return {'tag':node.tag,'attr':dict(node.attrib),'children':children}
 tree=xml_value(ET.fromstring(source_xml));assert sha(js(tree))==doc['structuredRendering']['sourceTreeSha256']
-semantic_review=validate_semantic_layout(tree,doc) if renderer==SEMANTIC_RENDERER else None
+semantic_review=validate_semantic_layout(tree,doc,initial_publication) if renderer==SEMANTIC_RENDERER else None
 allowed_omissions={'table','figure','external-file','formula','editorial-note','source-annotation','note-reference','editorial-navigation','editorial-version-note'}
 omissions={x['position']:x for x in doc['omissions']};assert all(x['type'] in allowed_omissions for x in omissions.values())
 nodes=[];leaves=[];all_leaves=[];omitted=[];ni=0
@@ -120,7 +129,8 @@ review=dict(doc['sourceReuseReview']);review['policyEvidence']=policy_path;revie
 capture={'document':doc,'sourceRepository':'world-law-de','sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'substantiveBodyPresent':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
 if semantic_review:
  capture['adapterVerification']['semanticLayoutReview']=semantic_review
- capture['sourceRenderingRevision']=doc['renderingRevision']
+ if doc.get('renderingRevision'):capture['sourceRenderingRevision']=doc['renderingRevision']
+ else:capture['sourceSemanticLayoutReviewPublication']=initial_publication
 capture['sourceLiveVerification']['edgeTransformCounts']=edge_counts
 capture['sourceLiveVerification']['normalization']='Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.'
 clearance=next((entry for entry in review_holds.get('clearedV1Documents',[]) if entry['sourceId']==ID),None)

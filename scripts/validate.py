@@ -87,19 +87,26 @@ for d in manifest['documents']:
    private=(ROOT.parent/source['adapterVerification']['privateXmlEvidence']).resolve()
    assert private.is_relative_to(ROOT.parent/'.tools') and private.parts[len(ROOT.parent.parts)+1].startswith('world-law-i18n-')
    raw=private.read_bytes();assert hashof(raw)==document['sourceSha256']
-   proof=validate_semantic_layout(xml_source_tree(raw),document)
+   proof=validate_semantic_layout(xml_source_tree(raw),document,source.get('sourceSemanticLayoutReviewPublication'))
    assert proof==source['adapterVerification']['semanticLayoutReview']
    semantic_sources_verified[d['sourceId']]=proof
-  assert d['sourceRenderingRevision']==document['renderingRevision'] and d['sourceOriginalOfficialRevisionIdentifier']==document['originalSourceRevisionIdentifier']
   assert d['sourceSemanticLayoutReview']==document['semanticLayoutReview'] and d['sourceSemanticLayoutReviewVerification']==semantic_sources_verified[d['sourceId']]
-  assert d['sourceProcessingCorrectionTranslation']==m['processingCorrectionTranslations'][d['targetLanguage']]
+  if document.get('renderingRevision'):
+   assert d['sourceRenderingRevision']==document['renderingRevision'] and d['sourceOriginalOfficialRevisionIdentifier']==document['originalSourceRevisionIdentifier']
+   assert d['sourceProcessingCorrectionTranslation']==m['processingCorrectionTranslations'][d['targetLanguage']]
+  else:
+   assert d['sourceSemanticRenderingMode']=='initial-published-snapshot' and d['sourceSemanticLayoutReviewPublication']==source['sourceSemanticLayoutReviewPublication']
+   assert not m.get('processingCorrectionTranslations') and 'sourceRenderingRevision' not in d and 'sourceProcessingCorrectionTranslation' not in d
  original=Projection();original.feed(source['originalArticleHtml']);translated=Projection();translated.feed((ROOT/d['html']).read_text(encoding='utf-8'))
  assert translated.article_count==1 and translated.html_lang==translated.article_lang==d['targetLanguage']
  if semantic_v2:
   output=(ROOT/d['html']).read_text(encoding='utf-8')
   assert output.count('data-de-renderer="de-xml-text-structure-v2"')==1
-  assert html.escape(m['processingCorrectionTranslations'][d['targetLanguage']]['notice'],quote=True) in output
-  assert document['renderingRevision']['previousCanonicalUrl'] in translated.links
+  if document.get('renderingRevision'):
+   assert html.escape(m['processingCorrectionTranslations'][d['targetLanguage']]['notice'],quote=True) in output
+   assert document['renderingRevision']['previousCanonicalUrl'] in translated.links
+  else:
+   assert 'class="processing-correction"' not in output
  assert translated.nodes==original.nodes, (d['html'],'source structure altered')
  assert translated.sourceOrder==original.sourceOrder and translated.omissions==original.omissions
  assert len(translated.omissions)==len(source['document']['omissions'])==d.get('sourceOmissionCount',0)
@@ -260,7 +267,8 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'sourceMonetaryQuantityChecks':quantity_checks,
  'sourceUnitBasisChecks':unit_basis_checks,
  'sourceLiteralReferenceChecks':literal_reference_checks,
- 'correctedV2SourcesWithRawSemanticVerification':len(semantic_sources_verified),
+ 'correctedV2SourcesWithRawSemanticVerification':sum(proof.get('processingCorrectionOnly') is True for proof in semantic_sources_verified.values()),
+ 'initialV2SourcesWithRawSemanticVerification':sum(proof.get('initialPublishedSnapshot') is True for proof in semantic_sources_verified.values()),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
