@@ -1,0 +1,125 @@
+{
+  "sourceId": "de-gii-erpb-rgschg-2-20120807043547-f90899d291b1",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-erpb-rgschg-2-20120807043547-f90899d291b1.html",
+  "sourceHtmlSha256": "f5996999ffdbe01350ae611c7f582b6c45c5d07e50f136c42b567579003630d4",
+  "sourceSha256": "f90899d291b16de261a00c941bc534a79986aa1caef4fea6cba6123684ed16d6",
+  "sourceTextSha256": "5f7f229cd3624a2b1605f7e0f12ad78e9201870834406cf9908c78b2fbb7b323",
+  "sourceLanguage": "de",
+  "targetLanguage": "en",
+  "revisionIdentifier": "BJNR005170957_20120807043547_f90899d291b1",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120807043547; retrieved 2026-12-13T11:54:55.838970+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1957-05-17",
+  "sourceXmlBuildDate": "20120807043547",
+  "sourceRetrievalAt": "2026-12-13T11:54:55.838970+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "f90899d291b16de261a00c941bc534a79986aa1caef4fea6cba6123684ed16d6",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-erpb-rgschg-2-20120807043547-f90899d291b1.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "ef6e628129d05c46c34bdd692dcc80028fd7d4f523309c608bda1f24b55441ba",
+  "sourceLeafCount": 23,
+  "translatedLeafCount": 23,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T12:39:59.661753+00:00",
+  "verifiedAt": "2026-12-13T12:40:58.514041+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 23,
+    "translatableSourceLeafCount": 10,
+    "operativeMeaning": "The fixed amount is increased BY 200 million Deutsche Mark FROM 200 million TO 400 million, charged to the ERP Special Fund. No euro conversion or present disbursement is asserted. Administration follows the applicable general federal-debt legislation. The stated powers are exercised JOINTLY by the Federal Finance Minister and Federal Minister for Economic Cooperation, retaining the original inline-leaf order and historical office names without modernization. Berlin extension retains the stated section 13/3rd Transition Act reference. Commencement is the DAY AFTER PROMULGATION, not after execution or XML build. Execution date, XML build and actual retrieval are distinct. Exactly two source-position editorial-note omissions remain; no excluded note content is recovered.",
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 2,
+    "sourceLanguageEvidence": "Pinned documentLanguage and original article lang=de; raw XML hash, complete tree/leaf sequences, attributes/parents/omissions, retained text and immutable public HTML independently verified.",
+    "targetLanguageRule": "Normalize original de, exclude de; actual ko,en,ja,zh,es,fr,ru,pt translations.",
+    "identifierWhitespacePolicy": "Only independently inferred source metadata identifier fields and exact structural whitespace remain unchanged. All ten translatable statutory/title/section leaves are actually translated in every target language. Raw XML containing excluded editorial material stays in private evidence.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM authored and checked every translatable source leaf in eight languages, preserved source leaf structure and split-clause syntax, independently counted German-spelled monetary units and all date/reference values, and translated both omission notices. No independent human legal review."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [
+    {
+      "sourceLanguage": "de",
+      "sourceLeafId": 10,
+      "sourceToken": "zweihundert Millionen Deutsche Mark",
+      "expectedBaseUnitAmount": 200000000,
+      "targetNumberToken": "200 000 000",
+      "expectedOccurrences": 2
+    },
+    {
+      "sourceLanguage": "de",
+      "sourceLeafId": 10,
+      "sourceToken": "vierhundert Millionen Deutsche Mark",
+      "expectedBaseUnitAmount": 400000000,
+      "targetNumberToken": "400 000 000",
+      "expectedOccurrences": 1
+    }
+  ],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "14": "structural-whitespace",
+    "16": "structural-whitespace",
+    "17": "source-identifier",
+    "20": "structural-whitespace",
+    "21": "source-identifier",
+    "24": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 10,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Source omission",
+    "types": {
+      "fussnoten": "Editorial notes"
+    },
+    "body": "Content of a table, figure, formula, external file or source editorial annotation was omitted here. This notice is not statutory text.",
+    "officialSourceLabel": "Official original"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/en/de-gii-erpb-rgschg-2-20120807043547-f90899d291b1.html",
+  "html": "en/de-gii-erpb-rgschg-2-20120807043547-f90899d291b1.html",
+  "htmlSha256": "3d633e43d228ae192b1e9de12dd599febdd08d64f01fc76f3f04db75446a95ee"
+}

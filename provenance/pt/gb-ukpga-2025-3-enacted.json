@@ -16,6 +16,8 @@
   "effectiveDateMeaning": "The captured source contains no express commencement clause. No absolute commencement date independently resolved.",
   "effectiveDate": null,
   "promulgationDate": "2025-01-16",
+  "originalExecutionDate": null,
+  "sourceXmlBuildDate": null,
   "sourceRetrievalAt": "2026-10-25T06:55:28.018701+00:00",
   "configuredModel": "gpt-6.1-sol",
   "configuredReasoningEffort": "high",
@@ -37,7 +39,7 @@
   "reviewStatus": "machine-unreviewed",
   "humanReviewed": false,
   "generatedAt": "2026-12-13T12:08:19.056119+00:00",
-  "verifiedAt": "2026-12-13T12:24:42.642456+00:00",
+  "verifiedAt": "2026-12-13T12:40:58.514041+00:00",
   "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
   "semanticReview": {
     "sourceLeafCount": 15,
@@ -55,6 +57,8 @@
     "8": "a",
     "10": "b"
   },
+  "sourceIdentifierAndWhitespaceLeaves": {},
+  "translatableSourceLeafCount": 15,
   "sourceSnapshotPartial": false,
   "translationCompleteForPublishedSourceSnapshot": true,
   "omissionNoticeTranslations": null,

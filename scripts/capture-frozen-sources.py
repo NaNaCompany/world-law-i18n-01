@@ -101,7 +101,7 @@ for entry in queue:
   entry['completedLanguages']=[p['targetLanguage'] for p in completed]
   entry['status']='complete-8-languages'
   policy=completed[0]['sourceReuseReview']['policy']
-  entry['sourceRightsReview']='official-wording-Article13-and-PDL1.0-verified' if policy=='PDL1.0' else 'official-wording-OGL-3.0-verified'
+  entry['sourceRightsReview']={'PDL1.0':'official-wording-Article13-and-PDL1.0-verified','OGL-3.0':'official-wording-OGL-3.0-verified','UrhG-5-1':'official-wording-UrhG-5-1-verified'}[policy]
 write('sources/route-inventory-root.json',root_inventory)
 write('sources/route-inventory-korean.json',korean_inventory)
 write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'publishedPins':pins,
@@ -117,6 +117,24 @@ registered_pins={(repo,pin) for repo,pin in PINS.items()}|{(item['repository'],i
 selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
+ if mapping.get('sourceAdapter')=='de-xml-text-structure-v1':
+  capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
+  assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-de'
+  assert mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']
+  assert (capture['sourceRepository'],capture['sourcePublishedCommit']) in registered_pins
+  d=capture['document'];assert d['documentLanguage']=='de' and d['sourceAdapter']=='de-xml-text-structure-v1'
+  original_raw=subprocess.check_output([RTK,'bypass','git','show',capture['sourcePublishedCommit']+':'+d['localPath']],cwd=WORKSPACE/'world-law-de')
+  assert sha(original_raw)==capture['sourceHtmlSha256']
+  assert d['sourceReuseReview']['policy']=='UrhG-5-1' and capture['translationSourceReuseReview']['sourceSha256']==d['sourceSha256']
+  verification=capture['adapterVerification'];assert verification['allRetainedLeavesCovered'] and verification['sourceNodesParentsAttributesAndOmissionPartitionVerified'] and verification['rawXmlPublished'] is False
+  xml_path=(WORKSPACE/verification['privateXmlEvidence']).resolve();assert xml_path.is_relative_to(WORKSPACE/'.tools') and xml_path.parts[len(WORKSPACE.parts)+1].startswith('world-law-i18n-')
+  assert sha(xml_path.read_bytes())==d['sourceSha256']
+  policy_path=(ROOT/capture['translationSourceReuseReview']['policyEvidence']).resolve();assert policy_path.is_relative_to(ROOT/'sources')
+  policy=json.loads(policy_path.read_text(encoding='utf-8'));assert policy['policy']=='UrhG-5-1' and all(r['httpStatus']==200 for r in policy['references'])
+  assert set(mapping['translations'])==set(x for x in LANGS if x!='de')
+  assert set(mapping.get('omissionTranslations',{}))==set(mapping['translations']) if d['omissions'] else True
+  receipts.append(capture['sourceLiveVerification'])
+  continue
  if mapping.get('sourceAdapter')=='flat-source-page-v1':
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
   assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-portal'

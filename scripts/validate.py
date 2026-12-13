@@ -27,13 +27,13 @@ class Projection(HTMLParser):
   if tag=='a' and 'href' in a:self.links.append(a['href'])
   if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a['href'])
   if tag=='article':self.article_lang=a.get('lang');self.article_count+=1
-  if 'data-jp' in a:self.nodes.append((tag,attrs))
-  for marker in ['data-jp','data-jl','data-omitted-node']:
+  if 'data-jp' in a or 'data-dn' in a:self.nodes.append((tag,attrs))
+  for marker in ['data-jp','data-jl','data-dn','data-dl','data-omitted-node']:
    if marker in a:self.sourceOrder.append((marker,a[marker]))
   if 'data-omitted-node' in a:self.omissions.append((tag,attrs))
-  if 'data-jl' in a:
+  if 'data-jl' in a or 'data-dl' in a:
    assert self.current is None
-   self.current=a['data-jl'];assert self.current not in self.leaves;self.leaves[self.current]=''
+   self.current=a.get('data-jl',a.get('data-dl'));assert self.current not in self.leaves;self.leaves[self.current]=''
  def handle_data(self,data):
   if self.current is not None:self.leaves[self.current]+=data
  def handle_endtag(self,tag):
@@ -43,6 +43,19 @@ class ArticleShape(HTMLParser):
  def handle_starttag(self,tag,attrs):
   if tag=='span' and 'data-jl' in dict(attrs):return
   self.nodes.append((tag,[(k,v) for k,v in attrs if not(tag=='article' and k=='lang')]))
+class GermanProjection(HTMLParser):
+ def __init__(self):super().__init__(convert_charrefs=True);self.stack=[];self.nodes=[];self.leaves=[];self.current=None
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs);parent=next((node for _,node in reversed(self.stack) if node is not None),None);node=a.get('data-dn')
+  if node:self.nodes.append((node,parent,json.loads(a['data-da'])))
+  if 'data-dl' in a:assert self.current is None;self.current=[int(a['data-dl']),parent,'']
+  if tag not in {'br','meta','link','img','hr','input'}:self.stack.append((tag,node))
+ def handle_data(self,data):
+  if self.current is not None:self.current[2]+=data
+ def handle_endtag(self,tag):
+  assert self.stack and self.stack[-1][0]==tag
+  if self.current is not None and tag=='span' and self.stack[-1][1] is None:self.leaves.append(tuple(self.current));self.current=None
+  self.stack.pop()
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
 htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0
@@ -65,6 +78,7 @@ for f in htmlfiles:
    links+=1
 for d in manifest['documents']:
  source=load('sources/'+d['sourceId']+'.json');m=load('translations/'+d['sourceId']+'.json');values=m['translations'][d['targetLanguage']]
+ german=source['document'].get('sourceAdapter')=='de-xml-text-structure-v1'
  original=Projection();original.feed(source['originalArticleHtml']);translated=Projection();translated.feed((ROOT/d['html']).read_text(encoding='utf-8'))
  assert translated.article_count==1 and translated.html_lang==translated.article_lang==d['targetLanguage']
  assert translated.nodes==original.nodes, (d['html'],'source structure altered')
@@ -94,7 +108,7 @@ for d in manifest['documents']:
   for key,value in markers.items():
    assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) and by_id[key]==value
    assert translated.leaves[key]==value
- assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) or markers.get(str(leaf['id']))==v for v,leaf in zip(values,source['leaves']))
+ assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
  if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
  if source['document'].get('sourceAdapter')=='flat-source-page-v1':
   assert hashof(('\n'.join(x['text'] for x in source['leaves'])+'\n').encode())==source['document']['textSha256']
@@ -107,12 +121,44 @@ for d in manifest['documents']:
   assert shape_original.nodes==shape_translated.nodes,(d['html'],'flat source element structure changed')
   assert d['sourceReuseReview']['policy']=='OGL-3.0' and d['sourceLanguage']=='en' and d['targetLanguage']!='en'
   assert d['effectiveDate']==source['document']['effectiveDate'] and d['promulgationDate']==source['document']['promulgationDate']
+ if german:
+  assert d['sourceLanguage']=='de' and d['targetLanguage']!='de' and d['sourceReuseReview']['policy']=='UrhG-5-1'
+  assert d['effectiveDate'] is None and d['promulgationDate'] is None
+  assert d['originalExecutionDate']==source['document']['originalExecutionDate'] and d['sourceXmlBuildDate']==source['document']['sourceBuildDate']
+  assert source['adapterVerification']['rawXmlPublished'] is False
+  assert hashof(source['originalSourceProjectionHtml'].encode())==source['document']['structuredRendering']['htmlSha256']
+  original_de=GermanProjection();original_de.feed(source['originalArticleHtml']);original_de.close()
+  target_de=GermanProjection();target_de.feed(re.search(r'<article\b.*?</article>',(ROOT/d['html']).read_text(encoding='utf-8'),re.S).group());target_de.close()
+  assert not original_de.stack and not target_de.stack and original_de.current is None and target_de.current is None
+  assert original_de.nodes==target_de.nodes
+  assert [(i,parent) for i,parent,_ in original_de.leaves]==[(i,parent) for i,parent,_ in target_de.leaves]
+  expected_identifiers={}
+  for (id,parent,text),leaf,value in zip(original_de.leaves,source['leaves'],values):
+   assert leaf['id']==id and leaf['text']==text and leaf['sourceParentNode']==parent
+   role='structural-whitespace' if not text.strip() else 'source-identifier' if parent.split(':')[0] in {'jurabk','amtabk','periodikum','zitstelle','ausfertigung-datum'} else 'translatable-text'
+   assert leaf['role']==role
+   if role!='translatable-text':assert value==text;expected_identifiers[str(id)]=role
+  assert d['sourceIdentifierAndWhitespaceLeaves']==expected_identifiers
+  assert d['translatableSourceLeafCount']==sum(leaf['role']=='translatable-text' for leaf in source['leaves'])
+  assert hashof(json.dumps([x['text'] for x in source['leaves']],ensure_ascii=False,separators=(',',':')).encode())==source['document']['structuredRendering']['retainedLeafSequenceSha256']
+  assert hashof(''.join(x['text'] for x in source['leaves']).encode())==source['document']['textSha256']
+  assert (ROOT/'de-structured.css').is_file()
  for i,expected in enumerate(m.get('expectedNumericReferences',[])):
   actual=[int(n) for n in re.findall(r'\d+',values[i])]
   assert collections.Counter(actual)==collections.Counter(expected),(d['html'],i,actual,expected)
  for quantity in m.get('sourceQuantityChecks',[]):
   quantity_checks+=1
   leaf=next(x for x in source['leaves'] if x['id']==quantity['sourceLeafId'])
+  if quantity.get('sourceLanguage')=='de':
+   assert german
+   match=re.fullmatch(r'(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)hundert Millionen Deutsche Mark',quantity['sourceToken']);assert match
+   digit={'ein':1,'zwei':2,'drei':3,'vier':4,'fünf':5,'sechs':6,'sieben':7,'acht':8,'neun':9}[match[1]]
+   amount=digit*100*1_000_000
+   assert amount==quantity['expectedBaseUnitAmount'] and leaf['text'].count(quantity['sourceToken'])==quantity['expectedOccurrences']
+   assert int(re.sub(r'\s','',quantity['targetNumberToken']))==amount
+   translated_value=translated.leaves[str(quantity['sourceLeafId'])]
+   assert len(re.findall(re.escape(quantity['targetNumberToken'])+r'\s*DM\b',translated_value))==quantity['expectedOccurrences']
+   continue
   assert quantity['sourceToken'] in leaf['text'] and quantity['sourceToken'].endswith('円')
   assert japanese_integer(quantity['sourceToken'][:-1])==quantity['expectedBaseUnitAmount']
   assert int(re.sub(r'\s','',quantity['targetNumberToken']))==quantity['expectedBaseUnitAmount']

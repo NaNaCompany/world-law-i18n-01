@@ -1,0 +1,94 @@
+"""Capture only a registered, published German source projection; raw XML stays in private owned evidence."""
+import datetime,hashlib,html,io,json,pathlib,re,subprocess,sys,urllib.request,xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+W=pathlib.Path(r'C:\Users\needl\Desktop\게임공장');R=pathlib.Path(__file__).resolve().parent.parent
+assert R==W/'world-law-i18n-01'
+T=r'C:\Users\needl\Documents\Codex\tools\rtk\v1.0.1\rtk.exe';ID=sys.argv[1]
+assert re.fullmatch(r'de-gii-[a-z0-9-]+',ID)
+inventory=json.loads((R/'sources/incremental-source-inventory-de-batch1.json').read_text(encoding='utf-8'))
+entry=next(d for d in inventory['documents'] if d['sourceId']==ID);PIN=entry['sourcePublishedCommit']
+assert inventory['exactPagesBuild']['commit']==PIN and inventory['exactPagesBuild']['status']=='built'
+sha=lambda v:hashlib.sha256(v if isinstance(v,bytes) else v.encode('utf-8')).hexdigest()
+js=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':'))
+now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
+def put(path,obj):
+ assert path.resolve().is_relative_to(R) or (path.resolve().is_relative_to(W/'.tools') and path.parts[len(W.parts)+1].startswith('world-law-i18n-'))
+ path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+def show(path):return subprocess.check_output([T,'bypass','git','show',PIN+':'+path],cwd=W/'world-law-de')
+doc=next(d for d in json.loads(show('content/documents.json'))['documents'] if d['id']==ID)
+assert doc['documentLanguage']=='de' and doc['kind'] in {'act','ordinance','official-notice'}
+assert doc['sourceReuseReview']['policy']=='UrhG-5-1' and doc['sourceReuseReview']['sourceSha256']==doc['sourceSha256']
+raw=show(doc['localPath']);assert sha(raw)==entry['sourceHtmlSha256']
+full_article=re.search(r'<article\b.*?</article>',raw.decode('utf-8'),re.S).group()
+assert re.search(r'<article\b[^>]*\blang="de"',full_article)
+fragment=re.search(r'(<div class="de-structured-source"[^>]*>.*)</article>',full_article,re.S).group(1)
+assert sha(fragment)==doc['structuredRendering']['htmlSha256']
+private=W/'.tools'/('world-law-i18n-de-source-'+ID);assert private.resolve().parent==W/'.tools' and private.name.startswith('world-law-i18n-')
+source_xml=(W/'.tools/world-law-de-20261213-batch1/sources'/doc['sourceSlug']/'source.xml').read_bytes()
+assert sha(source_xml)==doc['sourceSha256']
+private.mkdir(exist_ok=True);xml_out=private/'source.xml';assert xml_out.resolve().is_relative_to(private)
+if xml_out.exists():assert xml_out.read_bytes()==source_xml
+else:xml_out.write_bytes(source_xml)
+def xml_value(node):
+ children=[]
+ if node.text is not None:children.append(node.text)
+ for child in node:
+  children.append(xml_value(child))
+  if child.tail is not None:children.append(child.tail)
+ return {'tag':node.tag,'attr':dict(node.attrib),'children':children}
+tree=xml_value(ET.fromstring(source_xml));assert sha(js(tree))==doc['structuredRendering']['sourceTreeSha256']
+allowed_omissions={'table','figure','external-file','formula','editorial-note','source-annotation','note-reference','editorial-navigation','editorial-version-note'}
+omissions={x['position']:x for x in doc['omissions']};assert all(x['type'] in allowed_omissions for x in omissions.values())
+nodes=[];leaves=[];all_leaves=[];omitted=[];ni=0
+identifier_tags={'jurabk','amtabk','periodikum','zitstelle','ausfertigung-datum'}
+def walk(value,position,parent=None,excluded=False,parent_tag=None):
+ global ni
+ if isinstance(value,str):
+  index=len(all_leaves);all_leaves.append(value)
+  if not excluded:leaves.append({'id':index,'text':value,'sourceParentNode':parent,'sourceParentTag':parent_tag,'role':'structural-whitespace' if not value.strip() else 'source-identifier' if parent_tag in identifier_tags else 'translatable-text'})
+  return
+ index=ni;ni+=1;node=value['tag']+':'+str(index);omit=position in omissions
+ if omit and not excluded:
+  evidence=omissions[position];assert evidence['sourceNode']==index and evidence['subtreeSha256']==sha(js(value));omitted.append(index)
+ if not excluded and not omit:nodes.append((node,parent,value['attr']))
+ for i,child in enumerate(value['children']):walk(child,position+'/children/'+str(i),node,excluded or omit,value['tag'])
+walk(tree,'/dokumente')
+assert sha(js(all_leaves))==doc['structuredRendering']['sourceLeafSequenceSha256']
+assert sha(js([x['text'] for x in leaves]))==doc['structuredRendering']['retainedLeafSequenceSha256']
+assert sha(''.join(x['text'] for x in leaves))==doc['textSha256']
+assert len(leaves)==doc['structuredRendering']['retainedLeafCount'] and len(omitted)==len(doc['omissions'])
+class Projection(HTMLParser):
+ def __init__(self):super().__init__(convert_charrefs=True);self.stack=[];self.nodes=[];self.leaves=[];self.omitted=[];self.current=None
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs);parent=next((n for _,n in reversed(self.stack) if n is not None),None);node=a.get('data-dn')
+  if node:self.nodes.append((node,parent,json.loads(a['data-da'])))
+  if 'data-omitted-node' in a:self.omitted.append(int(a['data-omitted-node']))
+  if 'data-dl' in a:assert self.current is None;self.current=[int(a['data-dl']),parent,'']
+  if tag not in {'br','meta','link','img','hr','input'}:self.stack.append((tag,node))
+ def handle_data(self,data):
+  if self.current is not None:self.current[2]+=data
+ def handle_endtag(self,tag):
+  assert self.stack and self.stack[-1][0]==tag
+  if self.current is not None and tag=='span' and self.stack[-1][1] is None:self.leaves.append(tuple(self.current));self.current=None
+  self.stack.pop()
+p=Projection();p.feed(fragment);p.close();assert not p.stack and p.current is None
+assert p.nodes==nodes and p.leaves==[(x['id'],x['sourceParentNode'],x['text']) for x in leaves] and p.omitted==omitted
+request=urllib.request.Request(doc['canonicalUrl'],headers={'Accept-Encoding':'identity','Cache-Control':'no-cache','User-Agent':'NaNaLawTranslationSourceVerification/1.0'})
+with urllib.request.urlopen(request,timeout=90) as response:live=response.read();http_status=response.status
+normalized=re.sub(rb'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"<>]+"[^>]*data-cf-beacon=[\'\"][^<>]*></script>\n?(?=</body>)',b'',live)
+assert http_status==200 and normalized==raw
+policy_path='sources/reuse-policy-de-urhg5-'+ID+'.json';references=[]
+for url in ['https://www.gesetze-im-internet.de/urhg/__5.html','https://www.gesetze-im-internet.de/hinweise.html']:
+ with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'NaNaLawTranslationReuseReview/1.0'}),timeout=90) as response:body=response.read();status=response.status
+ assert status==200;references.append({'url':url,'sha256':sha(body),'httpStatus':status,'verifiedAt':now()})
+put(R/policy_path,{'verifiedAt':now(),'policy':'UrhG-5-1','references':references,'reviewScope':'Official legislative wording and factual identifiers only. UrhG 5(1) excludes the listed official laws, ordinances and notices from copyright; private standards remain separately protected under 5(3). The official portal describes non-authentic consolidation and supplies XML for automated processing. No reliance on 5(2) to modify other official works.','excluded':'Omitted editorial notes, private referenced standards, media, tables/formulas/figures, external files, website design and logos are not reconstructed or republished.','noAuthenticityOrCurrentForceCertification':True})
+doc['html']=doc['localPath'];doc['sourceAdapter']='de-xml-text-structure-v1';doc['titleLeafIndex']=next(i for i,x in enumerate(leaves) if x['sourceParentTag']=='langue')
+doc['promulgationDate']=None;doc['amendmentPromulgationDate']=None
+review=dict(doc['sourceReuseReview']);review['policyEvidence']=policy_path;review['independentSourceProjectionReview']='Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source.'
+capture={'document':doc,'sourceRepository':'world-law-de','sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
+put(R/'sources'/f'{ID}.json',capture)
+css=R/'de-structured.css'
+if css.exists():assert css.read_bytes()==show('de-structured.css')
+else:assert css.resolve().is_relative_to(R);css.write_bytes(show('de-structured.css'))
+put(private/'projection-review.json',capture['adapterVerification'])
+print(json.dumps({'sourceId':ID,'sourceLanguage':'de','retainedLeaves':len(leaves),'translatableSourceLeaves':capture['adapterVerification']['translatableSourceLeaves'],'omissions':len(omitted),'rawXMLAndProjectionVerified':True,'httpStatus':http_status,'writeRoots':[str(R),str(private)]},ensure_ascii=False))

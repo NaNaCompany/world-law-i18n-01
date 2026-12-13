@@ -16,6 +16,8 @@
   "effectiveDateMeaning": "Effective date of amendment for this revision, not necessarily original law commencement.",
   "effectiveDate": "2003-11-03",
   "promulgationDate": "2003-05-01",
+  "originalExecutionDate": null,
+  "sourceXmlBuildDate": null,
   "sourceRetrievalAt": "2026-12-13T08:06:05.854751+00:00",
   "configuredModel": "gpt-6.1-sol",
   "configuredReasoningEffort": "high",
@@ -37,7 +39,7 @@
   "reviewStatus": "machine-unreviewed",
   "humanReviewed": false,
   "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-  "verifiedAt": "2026-12-13T12:24:42.642456+00:00",
+  "verifiedAt": "2026-12-13T12:40:58.514041+00:00",
   "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
   "semanticReview": {
     "sourceLeafCount": 11,
@@ -58,6 +60,8 @@
   "sourceQuantityChecks": [],
   "terminologyEvidence": [],
   "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {},
+  "translatableSourceLeafCount": 11,
   "sourceSnapshotPartial": true,
   "translationCompleteForPublishedSourceSnapshot": true,
   "omissionNoticeTranslations": {
