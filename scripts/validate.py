@@ -206,6 +206,16 @@ for d in manifest['documents']:
     unit=quantity['targetCurrencyTerms'][d['targetLanguage']]
     assert len(re.findall(re.escape(quantity['targetNumberToken'])+r'\s*'+re.escape(unit),translated.leaves[str(quantity['sourceLeafId'])]))==quantity['expectedOccurrences']
     continue
+   if quantity.get('sourceUnit')=='as-published-numeric-DM':
+    assert d['sourceId']=='de-gii-orheinlotsoev-20160819215647-d9919f7ad2a3' and quantity['sourceLeafId']==53
+    assert d['sourcePublishedCommit']=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'
+    match=re.fullmatch(r'(20|5) DM',quantity['sourceToken']);assert match
+    amount=int(match[1]);assert amount==quantity['expectedBaseUnitAmount'] and quantity['expectedOccurrences']==1
+    assert len(re.findall(r'(?<![\d.,])'+re.escape(quantity['sourceToken'])+r'(?![A-Za-z])',leaf['text']))==1
+    assert quantity['targetNumberToken']==str(amount) and quantity['targetCurrencyTerms'][d['targetLanguage']]=='DM'
+    assert quantity['currencyCorrectionOrConversion'] is False
+    assert len(re.findall(r'(?<![\d.,])'+re.escape(quantity['targetNumberToken'])+r'\s*DM(?![A-Za-z])',translated.leaves[str(quantity['sourceLeafId'])]))==1
+    continue
    if quantity.get('sourceUnit')=='as-published-literal-currency':
     assert d['sourceId']=='de-gii-lwgenv-20120625145927-a3bf9f74f3e2' and quantity['sourceLeafId']==14
     match=re.fullmatch(r'([1-9]\d{0,2}(?:\.\d{3})+) (Deutsche Markt)',quantity['sourceToken']);assert match
@@ -232,7 +242,15 @@ for d in manifest['documents']:
  assert d.get('sourceUnitBasisChecks',[])==m.get('sourceUnitBasisChecks',[])
  for basis in m.get('sourceUnitBasisChecks',[]):
   unit_basis_checks+=1
-  assert german and (basis['sourceToken'],basis['sourceUnit'],basis['expectedBaseUnits']) in {('einhundert Liter','L',100),('einhundert Kilogramm','kg',100)}
+  assert german
+  if basis.get('sourceUnit')=='h':
+   assert d['sourceId']=='de-gii-orheinlotsoev-20160819215647-d9919f7ad2a3' and basis['sourceLeafId']==53
+   assert d['sourcePublishedCommit']=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'
+   assert (basis['sourceToken'],basis['sourceUnit'],basis['expectedBaseUnits'])==('länger als vier Stunden','h',4)
+   assert basis['strictlyGreaterThan'] is True and basis['expectedOccurrences']==1
+   assert basis['targetTokens']==dict(zip(['ko','en','ja','zh','es','fr','ru','pt'],['4시간을 초과','longer than 4 hours','4時間を超える','超过4小时','más de 4 horas','plus de 4 heures','более 4 часов','mais de 4 horas']))
+  else:
+   assert (basis['sourceToken'],basis['sourceUnit'],basis['expectedBaseUnits']) in {('einhundert Liter','L',100),('einhundert Kilogramm','kg',100)}
   leaf=next(x for x in source['leaves'] if x['id']==basis['sourceLeafId'])
   assert leaf['text'].count(basis['sourceToken'])==basis['expectedOccurrences']
   assert translated.leaves[str(basis['sourceLeafId'])].count(basis['targetTokens'][d['targetLanguage']])==basis['expectedOccurrences'],(d['html'],'quantity denominator changed')
