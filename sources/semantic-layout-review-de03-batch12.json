@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T21:17:07.468056+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "661464c6f1619d2c93a17a873aceec556cd578ef671844d55f87bb98e9604918",
+  "casesReviewed": 24,
+  "decisionCounts": {
+    "retain": 16,
+    "omit-formula": 4,
+    "omit-table": 4
+  },
+  "sourceRecordsReviewed": 8,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+      "sourceSlug": "tappv",
+      "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+      "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[88]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "c957542eadc1b4c45ba7562a51d38bfb541e2d6fdb253433b66a06bc5f44474e",
+          "characters": 1664,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/174/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "c91bbc0750f4d12522ff438b92cab871baac2ee9f417ac4c5434769b5c0c2291",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 2,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[88]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "a568778287dfd6f4c02b12930e3dd3ca10d874dddf8360ce8da77106b8f8861a",
+          "characters": 1649,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/174/children/1/children/0/children/0/children/1/children/0",
+          "subtreeSha256": "5fac4a9463cb45a7530aabf46d69eaeb97c478b0e253d1a3b8b87dbd11b73c27",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 3,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[89]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "b3a0647bf15b79a5e8f37ac625222b465590250d46889d80336e29edd13bf3fe",
+          "characters": 747,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/176/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "5824748ae00af631ea85abecad088b96578db1a2a572746b52d6b2d2077430d4",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 4,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[89]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+          "preTextSha256": "1649f140e0801455a243f42e70d81f1e5264e91039c9107da230c57341e16b28",
+          "characters": 591,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/176/children/1/children/0/children/0/children/0/children/10",
+          "subtreeSha256": "9a0cf4e54c9f673e9772a38c085de22ba9305fa218c9c543194430c1417db0ac",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 5,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[90]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "0becc5b5cbb35b5ac3a01b0de326f08597ad88e2a59ba409805f3f6a7406ba7c",
+          "characters": 753,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/178/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "e0f246eb491a58fc2313244fa6a1bee578888293a452e316d145f922a2100755",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 6,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[90]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+          "preTextSha256": "0383420eb4889692d3f0c049ec4147fac65e39b75ac7865e52126f5ebf455987",
+          "characters": 907,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/178/children/1/children/0/children/0/children/0/children/10",
+          "subtreeSha256": "7c597fe2828f2d60eae27520228fb6c40cd9e086abc85146ad10ba48df58814d",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[91]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "57a883ca5e66ede287129faff0dced729c55e419ab97a7fd589d0871715c9304",
+          "characters": 623,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/180/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "a500dc7d2cef05dbffa639187dc75000a0bdbb9c2108778cfed4a6d2c0a52e8a",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 8,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[91]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+          "preTextSha256": "9d74915c68356afa821220e5a9078ed1bbb5b7b1c35614bea98e49dc15c5c394",
+          "characters": 655,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/180/children/1/children/0/children/0/children/0/children/25",
+          "subtreeSha256": "b4debda13d4fe4bcb9bfb2368522e3756428d928238f31c447e88f2bc8053022",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 9,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[92]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "c23676a3aaeaf80acdabc5a8b4c3a92a50e9d5f1fcc119ad512e3f9f09d1fc49",
+          "characters": 1439,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/182/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "df7978a22811a78128c238a6da1f78ed4d730b9c46f0681d0afd37d77edb55ae",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 10,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[94]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "822bb39f6cf66a8fb59af05e812a71c2a178b2a763fad030d477cc0f2af2bcae",
+          "characters": 1219,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/186/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "9d7522ba0895974977b6a94c0d4242a1a8872a2011eb29a28bd92d6b255e89b8",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 11,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[95]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "f09721d0fc286da14854ff50507b583feb60a747a69d4a04320643475dc174c0",
+          "characters": 1036,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/188/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "41f1d556df9eeead1549f07052825b1761103fd149550bc124ab7694b9162caa",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 12,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[96]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "0f1292a94741ff3d2085ea98767521622f19a774f12f8308b2bde4c01db6920d",
+          "characters": 994,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/190/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "085e88c671e99a113c6851693498bcb4b65f56f2294f84f4bd5b81e44a096543",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 13,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[97]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "da417b8a912b15d8d64cecb00759f79b1b41935e1dbc66b405baf6fd8c496284",
+          "characters": 1358,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/192/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "beaa18574c98f596d69ccb5b5d96ab1f6ff96868b8d97c616bdf3ecb4acfcd3b",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 14,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[98]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "5c2af6c83542e1ebcde629ff6041c9aaa85c25753b63db1777d68d8b992dd18f",
+          "characters": 1121,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/194/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "0ca1f84c7c94c9537de3acfb6811ae08e73f37eddbe799eaf70301625dfa0dcd",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 15,
+          "sourceSlug": "tappv",
+          "sourceSha256": "37099abcfe1c2b78bd90787e1f9c46f30f107e91059425fc12a478e3d757a6ed",
+          "sourceXPath": "/dokumente/norm[99]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "f05abad62e93f0a203ed4b495e03b92d862a15a8022ed9eda18a943fae8d7533",
+          "characters": 814,
+          "id": "de-gii-tappv-20200301213040-37099abcfe1c",
+          "sourcePosition": "/dokumente/children/196/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "1c30d41c9844ceda936b70e0a26b261b523650b8dc026db10f9112f6c8b012ea",
+          "sourceTreeSha256": "36c1f3c0b8810484d6d9f46b7630e6fff21a1684a0f54f33bfa2ef2b81c0afa2",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-t-prkosto1992gebvanpv-20260506175648-b429e282f6e7",
+      "sourceSlug": "t_prkosto1992gebvanpv",
+      "sourceSha256": "b429e282f6e7ca8f2a3b53d362f32d2402b5c172fa1fbfa3be88105a6649919f",
+      "sourceTreeSha256": "5081fde39bc4ded556a98f6153db84860c329fa9859f85b1e0538f657047878f",
+      "decisions": [
+        {
+          "case": 16,
+          "sourceSlug": "t_prkosto1992gebvanpv",
+          "sourceSha256": "b429e282f6e7ca8f2a3b53d362f32d2402b5c172fa1fbfa3be88105a6649919f",
+          "sourceXPath": "/dokumente/norm[6]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "720a84859f6f5bd8c5f0e3565eaf58553cba6e11973ffbed13d0dbbe05cc3c10",
+          "characters": 508,
+          "id": "de-gii-t-prkosto1992gebvanpv-20260506175648-b429e282f6e7",
+          "sourcePosition": "/dokumente/children/10/children/1/children/0/children/0/children/1/children/9",
+          "subtreeSha256": "7fae28f3a7cc7da01787e9e3d559c7ebb21cd72f89cb0f01eb499e7bd6a8a9cc",
+          "sourceTreeSha256": "5081fde39bc4ded556a98f6153db84860c329fa9859f85b1e0538f657047878f",
+          "decision": "omit-formula",
+          "reason": "Displayed thermal-surface equations with explanatory variable and section text inside the same identified pre subtree. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-t-prkosto1992gebvanpv-2-20260506175721-d48532d56712",
+      "sourceSlug": "t_prkosto1992gebvanpv_2",
+      "sourceSha256": "d48532d567120dca3adcf53f0e9bb4ede63465a4d2a43066df9deeb7a1b52e8a",
+      "sourceTreeSha256": "3f0e3bda84d8fab833922ba433be5b09c19003ad43b86f2edb727487a471f750",
+      "decisions": [
+        {
+          "case": 17,
+          "sourceSlug": "t_prkosto1992gebvanpv_2",
+          "sourceSha256": "d48532d567120dca3adcf53f0e9bb4ede63465a4d2a43066df9deeb7a1b52e8a",
+          "sourceXPath": "/dokumente/norm[6]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "81e56b77dce16765c1bbdca334268d1230bc93a1762a00bc099fe55aa6d205ef",
+          "characters": 1339,
+          "id": "de-gii-t-prkosto1992gebvanpv-2-20260506175721-d48532d56712",
+          "sourcePosition": "/dokumente/children/10/children/1/children/0/children/0/children/1/children/6",
+          "subtreeSha256": "0f7bbfd61bb69dcb5a2c161174e49521285644a5c945302055770b57385acf27",
+          "sourceTreeSha256": "3f0e3bda84d8fab833922ba433be5b09c19003ad43b86f2edb727487a471f750",
+          "decision": "omit-formula",
+          "reason": "Several displayed thermal-surface equations and a maximum-pipe-count fraction, including internal definitions, limitations and section instructions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 18,
+          "sourceSlug": "t_prkosto1992gebvanpv_2",
+          "sourceSha256": "d48532d567120dca3adcf53f0e9bb4ede63465a4d2a43066df9deeb7a1b52e8a",
+          "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "1401bf8bfaab934818f9bac059bcfef722b39779fdb2067a4134bbed3593268b",
+          "characters": 2041,
+          "id": "de-gii-t-prkosto1992gebvanpv-2-20260506175721-d48532d56712",
+          "sourcePosition": "/dokumente/children/16/children/1/children/0/children/0/children/1/children/6",
+          "subtreeSha256": "326e8381549f8de915d54eb2f703d806519d5a69a82cc63487b8a6fea4526aee",
+          "sourceTreeSha256": "3f0e3bda84d8fab833922ba433be5b09c19003ad43b86f2edb727487a471f750",
+          "decision": "omit-table",
+          "reason": "Aligned fee/volume brackets and inspection-factor schedule, including internal headings and conditions within the same compound schedule. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-t-prkosto1992gebvumstv-20260506175928-b4e8a86ee91f",
+      "sourceSlug": "t_prkosto1992gebvumstv",
+      "sourceSha256": "b4e8a86ee91f98a8f3c281ed243812e6af2497ce4739069063b7a896176446ba",
+      "sourceTreeSha256": "6e04134255b0d99fb3e1ecee2b90d24c6dcf617adc0050f8e402f6393c13d3c7",
+      "decisions": [
+        {
+          "case": 19,
+          "sourceSlug": "t_prkosto1992gebvumstv",
+          "sourceSha256": "b4e8a86ee91f98a8f3c281ed243812e6af2497ce4739069063b7a896176446ba",
+          "sourceXPath": "/dokumente/norm[6]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "a5e20ef16016d9ebda9a6c3abb04014b4edbddc61453ba5556692576227b3950",
+          "characters": 1325,
+          "id": "de-gii-t-prkosto1992gebvumstv-20260506175928-b4e8a86ee91f",
+          "sourcePosition": "/dokumente/children/10/children/1/children/0/children/0/children/1/children/8",
+          "subtreeSha256": "3720de4c08008b7b4a2e887caee4030086fe6689141915a8175a95a3a132f030",
+          "sourceTreeSha256": "6e04134255b0d99fb3e1ecee2b90d24c6dcf617adc0050f8e402f6393c13d3c7",
+          "decision": "omit-formula",
+          "reason": "Several displayed thermal-surface equations, a pipe-count fraction and their internal variable definitions/conditions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-uerggdv-2-20260506180010-e09cb247e2bd",
+      "sourceSlug": "uerggdv_2",
+      "sourceSha256": "e09cb247e2bd761f1f8823e0193c4d42c6a8df73dbe83acdfea63bc98c364b33",
+      "sourceTreeSha256": "94ee3f638e4c866df2d7d73e6baff89f166429881605ff093b885a39ff01036d",
+      "decisions": [
+        {
+          "case": 20,
+          "sourceSlug": "uerggdv_2",
+          "sourceSha256": "e09cb247e2bd761f1f8823e0193c4d42c6a8df73dbe83acdfea63bc98c364b33",
+          "sourceXPath": "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "7d595fba39727bf28228fac664ae6743b1e16ce7ff76b3becf27754b01c53909",
+          "characters": 8448,
+          "id": "de-gii-uerggdv-2-20260506180010-e09cb247e2bd",
+          "sourcePosition": "/dokumente/children/26/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "0ea81f91ebaaf3054329b1f4620099f4587626f58b8a1752549ddc6fdc7a548e",
+          "sourceTreeSha256": "94ee3f638e4c866df2d7d73e6baff89f166429881605ff093b885a39ff01036d",
+          "decision": "omit-table",
+          "reason": "Boxed multi-section front/back individual old-bank claim form, including address/date/case cells, verification fields, footnotes and internal filling instructions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 21,
+          "sourceSlug": "uerggdv_2",
+          "sourceSha256": "e09cb247e2bd761f1f8823e0193c4d42c6a8df73dbe83acdfea63bc98c364b33",
+          "sourceXPath": "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "7c28ac33363d7e94c1eed9696d76008b4e3607b76702bb1036d0fa2dc1331af0",
+          "characters": 4951,
+          "id": "de-gii-uerggdv-2-20260506180010-e09cb247e2bd",
+          "sourcePosition": "/dokumente/children/28/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "03d9ad7e265f31ada39a797d76662fc500f6e8341fd69d8465b6a8cac2f006a5",
+          "sourceTreeSha256": "94ee3f638e4c866df2d7d73e6baff89f166429881605ff093b885a39ff01036d",
+          "decision": "omit-table",
+          "reason": "Boxed front/back collective old-bank claim form with numbered amount/case/name/verification columns, totals and internal explanatory instructions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-urkbefrbelg-20260827215507-d30dac6582b1",
+      "sourceSlug": "urkbefrbelg",
+      "sourceSha256": "d30dac6582b179d9d61c54723522aa3e916b6b8cf9035016530e68814e3ef587",
+      "sourceTreeSha256": "ebdfc53aa8c551ae3bf7f252841f65e2658092155a0ffd0d7a372d94e5bd135f",
+      "decisions": [
+        {
+          "case": 22,
+          "sourceSlug": "urkbefrbelg",
+          "sourceSha256": "d30dac6582b179d9d61c54723522aa3e916b6b8cf9035016530e68814e3ef587",
+          "sourceXPath": "/dokumente/norm[5]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "7323eead7e25ed0f0a1eb0a736e28cd41d7bf5f5d4919bc73fbb81f4ea73c9c7",
+          "characters": 526,
+          "id": "de-gii-urkbefrbelg-20260827215507-d30dac6582b1",
+          "sourcePosition": "/dokumente/children/8/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "b5358094ce885947a0577c97d7cadfbb4d88217a45337eb075bda4af13e927dd",
+          "sourceTreeSha256": "ebdfc53aa8c551ae3bf7f252841f65e2658092155a0ffd0d7a372d94e5bd135f",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-versatzv-20130405132634-3aa6d5fd5c32",
+      "sourceSlug": "versatzv",
+      "sourceSha256": "3aa6d5fd5c32b1f8249a8d0e0a51ba83c0538e76eedc72cebbfa7bf067ab3513",
+      "sourceTreeSha256": "f66c2d1fc7989cd76049ed1e04231f43d3b80ae1f31eec25e25e124ee9a91f9b",
+      "decisions": [
+        {
+          "case": 23,
+          "sourceSlug": "versatzv",
+          "sourceSha256": "3aa6d5fd5c32b1f8249a8d0e0a51ba83c0538e76eedc72cebbfa7bf067ab3513",
+          "sourceXPath": "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "89d2dba15180a614aac413c006d31c673c14967841d08b12e1cdceec7ed3cf5c",
+          "characters": 3962,
+          "id": "de-gii-versatzv-20130405132634-3aa6d5fd5c32",
+          "sourcePosition": "/dokumente/children/22/children/1/children/0/children/0/children/0/children/4",
+          "subtreeSha256": "2be9a30a4afe48137d6884a0fd4e1849b987365ca0bd90ba22f18e7120d413ef",
+          "sourceTreeSha256": "f66c2d1fc7989cd76049ed1e04231f43d3b80ae1f31eec25e25e124ee9a91f9b",
+          "decision": "omit-table",
+          "reason": "Boxed sampling protocol with coordinate cells, sample/depth/colour/quantity/storage matrix and internal accompanying instructions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-verstromg-3-20250410222527-4b9ddf5f676e",
+      "sourceSlug": "verstromg_3",
+      "sourceSha256": "4b9ddf5f676e185e073339c88cd9381b1fe936b329a85df9ee6fb911f58984c7",
+      "sourceTreeSha256": "7d7f12b0eb008f3c74e03da133aba2e307e08b25c020a49d1a4f996b782dd293",
+      "decisions": [
+        {
+          "case": 24,
+          "sourceSlug": "verstromg_3",
+          "sourceSha256": "4b9ddf5f676e185e073339c88cd9381b1fe936b329a85df9ee6fb911f58984c7",
+          "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[6]/pre[1]",
+          "preTextSha256": "ef450408e48500e7b295cf304ae5cae689ebad13ab41acd218c0898c2735bc27",
+          "characters": 24,
+          "id": "de-gii-verstromg-3-20250410222527-4b9ddf5f676e",
+          "sourcePosition": "/dokumente/children/16/children/1/children/0/children/0/children/5/children/2",
+          "subtreeSha256": "c15bdaadaa1164faf1a7b87ecebb0042a22766bb13671a7ee81a2ed90e8c70ad",
+          "sourceTreeSha256": "7d7f12b0eb008f3c74e03da133aba2e307e08b25c020a49d1a4f996b782dd293",
+          "decision": "omit-formula",
+          "reason": "Displayed PL/P/DB/DL fraction equation; adjacent source prose outside this exact pre remains retained. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    }
+  ],
+  "policy": "Every eligible pre explicitly bound to source/tree/XPath/subtree/text hashes.4 actual table/compound-form layouts and4 displayed formula subtrees omitted in full at exact source positions;16 plain certificates/register/signature fragments retained.395 pre already inside structured exclusions remain excluded. Old published originals and all historical rendering bytes unchanged."
+}

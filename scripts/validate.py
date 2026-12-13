@@ -250,6 +250,13 @@ for d in manifest['documents']:
    assert (basis['sourceToken'],basis['sourceUnit'],basis['expectedBaseUnits'])==('länger als vier Stunden','h',4)
    assert basis['strictlyGreaterThan'] is True and basis['expectedOccurrences']==1
    assert basis['targetTokens']==dict(zip(['ko','en','ja','zh','es','fr','ru','pt'],['4시간을 초과','longer than 4 hours','4時間を超える','超过4小时','más de 4 horas','plus de 4 heures','более 4 часов','mais de 4 horas']))
+  elif basis.get('sourceUnit')=='m3/year':
+   assert d['sourceId']=='de-gii-ustatg2005berpflentlv-20130916220008-416686224d8f' and basis['sourceLeafId']==12
+   assert d['sourcePublishedCommit']=='bc3f064ad3476eba29597fd7449e49112af6f532'
+   match=re.fullmatch(r'mindestens (\d{1,3})\u00a0(\d{3}) Kubikmeter pro Jahr',basis['sourceToken']);assert match
+   assert int(match[1]+match[2])==basis['expectedBaseUnits']==2000 and basis['minimumInclusive'] is True and basis['expectedOccurrences']==1
+   assert basis['aggregation']=='respective-abstracted-or-discharged-flow-not-combined'
+   assert basis['targetTokens']==dict(zip(['ko','en','ja','zh','es','fr','ru','pt'],['연간 2000세제곱미터 이상','at least 2000 cubic metres per year','年間2000立方メートル以上','每年至少2000立方米','al menos 2000 metros cúbicos al año','au moins 2000 mètres cubes par an','не менее 2000 кубических метров в год','pelo menos 2000 metros cúbicos por ano']))
   else:
    assert (basis['sourceToken'],basis['sourceUnit'],basis['expectedBaseUnits']) in {('einhundert Liter','L',100),('einhundert Kilogramm','kg',100)}
   leaf=next(x for x in source['leaves'] if x['id']==basis['sourceLeafId'])

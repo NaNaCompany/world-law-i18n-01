@@ -39,6 +39,8 @@ if doc.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceOnlyHeading
  raise SystemExit('pending-source-no-body: no substantive statutory body; do not create heading-only translation completions')
 additional_kind_review=None
 if doc['kind'] not in {'act','ordinance','official-notice','official-decree'}:
+ if not (doc['kind']=='ordinance-annex' and ID=='de-gii-rheinlotso-20220802213018-ba7b1a71d7f7' and PIN=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'):
+  raise SystemExit('pending-source-kind-authority-review: exact official adoption and reproduced-scope proof required before capture')
  assert doc['kind']=='ordinance-annex' and ID=='de-gii-rheinlotso-20220802213018-ba7b1a71d7f7' and PIN=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'
  proof_path=(R/entry['ownedAdditionalKindAuthorityReviewPath']).resolve();assert proof_path.is_relative_to(R/'sources');proof_raw=proof_path.read_bytes();assert sha(proof_raw)==entry['ownedAdditionalKindAuthorityReviewSha256'];proof=json.loads(proof_raw)
  assert proof['sourceId']==ID and proof['sourcePublishedCommit']==PIN and proof['sourceSha256']==doc['sourceSha256'] and proof['officialDocumentKind']==doc['kind']
@@ -59,7 +61,7 @@ if renderer==SEMANTIC_RENDERER:
   assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
  else:
   assert entry['sourceSemanticRenderingMode']=='initial-published-snapshot-not-rendering-correction' and entry['semanticLayoutReview']==doc['semanticLayoutReview']
-  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json','content/semantic-layout-review-batch9.json','content/semantic-layout-review-batch10.json','content/semantic-layout-review-batch11.json'}
+  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json','content/semantic-layout-review-batch9.json','content/semantic-layout-review-batch10.json','content/semantic-layout-review-batch11.json','content/semantic-layout-review-batch12.json'}
   review_raw=show(review_path);assert sha(review_raw)==entry['semanticLayoutReviewSha256']
   local_path=entry.get('localSemanticLayoutReviewPath')
   if local_path is None:assert SOURCE_REPOSITORY=='world-law-de' and review_path=='content/semantic-layout-review-batch5.json';local_path='sources/semantic-layout-review-de-batch5.json'
