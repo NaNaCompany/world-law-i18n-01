@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Third translation batch
+
+- Added complete retained source text of `429M60001800001_20170908_000000000000000` and `412M50000002097_20010106_000000000000000` in eight languages: 16 new translations, 40 total from five original source snapshots.
+- Preserved the ship rule's two conditions: navigation only in waters other than the listed waters. Preserved the revenue rule's permission and its exception where otherwise provided. Retained cross-references, exact commencement triggers and dates, source-office names and statutory structure.
+- Generated and independently validated 50 HTML pages, 264 translated source leaves, 911 local links and 50 sitemap URLs. All earlier 24 translation HTML pages remain byte-identical to the second published release. The continuing queue has 15,152 pinned canonical routes; 121,176 translation tasks remain pending after this batch.
+- Retained the same four publisher integrations, GTM noscript fallback, pre-script local-host guard and central book banner loader on all generated HTML. Release evidence records the exact commit build and all public HTML/metadata HTTP readbacks separately.
+
 ## 2026-12-13 — Second translation batch and published-route inventory
 
 - Added all retained text of `420M60000040058_20081001_000000000000000` and `502M60000100053_20200401_000000000000000` in all eight target languages: 16 new translations, 24 total. Preserved the five-year inspection period, mandatory one-officer staffing, concurrent-post appointment, directed duties, source references and commencement dates. Era dates are explicitly converted to ISO Gregorian dates and retain their era year.
