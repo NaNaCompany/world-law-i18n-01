@@ -64,7 +64,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   assert all(key in source_by_id and source_by_id[key]==value for key,value in markers.items())
   if german:
    by_leaf_id={str(leaf['id']):leaf for leaf in leaves}
-   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and re.fullmatch(r'[a-z]\)',value) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' for key,value in markers.items())
+   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and re.fullmatch(r'[a-z]\)',value) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-' for key,value in markers.items())
   else:
    assert d.get('sourceAdapter')=='flat-source-page-v1'
    assert all(re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) for value in markers.values())

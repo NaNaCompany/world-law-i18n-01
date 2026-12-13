@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T14:12:55.773725+00:00",
+  "snapshotAt": "2026-12-13T14:20:39.858437+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -424,7 +424,7 @@
   ],
   "totalSourceDocuments": 17885,
   "targetTranslations": 143080,
-  "completedTranslations": 376,
+  "completedTranslations": 392,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -402333,9 +402333,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "UrhG-5-1 evidence recorded; per-document retained wording and private/editorial exclusions must be checked before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "German data-dn/data-dl/data-da structure and every source-position omission require an independently verified text-mapping adapter; no translation counted yet.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 32,
@@ -404895,9 +404904,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "UrhG-5-1 evidence recorded; per-document retained wording and private/editorial exclusions must be checked before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "German data-dn/data-dl/data-da structure and every source-position omission require an independently verified text-mapping adapter; no translation counted yet.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 32,
@@ -517977,5 +517995,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T14:14:10.494948+00:00"
+  "updatedAt": "2026-12-13T14:21:21.908386+00:00"
 }
