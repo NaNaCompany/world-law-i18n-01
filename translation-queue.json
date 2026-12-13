@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T11:30:05.756600+00:00",
+  "snapshotAt": "2026-12-13T11:38:15.386335+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -110,7 +110,7 @@
   ],
   "totalSourceDocuments": 16784,
   "targetTranslations": 134272,
-  "completedTranslations": 216,
+  "completedTranslations": 232,
   "sourceInventoryComplete": false,
   "enumeratedCanonicalRoutes": 16784,
   "routeInventoryStatus": "All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.",
@@ -417291,9 +417291,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-newly-published-source",
-      "sourceRightsReview": "required-before-translation"
+      "completedLanguages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-Article13-and-PDL1.0-verified"
     },
     {
       "sourceId": "jp-egov-360m50400000001_20260812_508m60400000017",
@@ -425912,9 +425921,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-newly-published-source",
-      "sourceRightsReview": "required-before-translation"
+      "completedLanguages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-Article13-and-PDL1.0-verified"
     },
     {
       "sourceId": "jp-egov-504m60200000002_20260521_508m60200000002",
@@ -433034,5 +433052,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T11:33:13.157943+00:00"
+  "updatedAt": "2026-12-13T11:38:50.100718+00:00"
 }

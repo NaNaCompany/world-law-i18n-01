@@ -1,3 +1,11 @@
+## Fifteenth translation batch — two further official Rules
+
+Added sixteen actual full translations of two immutable, previously deployed official Rules, bringing the generated total to 232 translations of 29 original source snapshots. Source commit remains `abc4f90a0a621cac707df1eb2c54c74fdde49734`; actual source type is `Rule`, reuse nature `official-rule`, with the verified Article 13/PDL1.0 source conditions retained.
+
+The Board of Audit rule designates the Director of the Accounts Division in the Secretary General’s Secretariat as the registration-request official; it does not name an individual or appoint a private contractor. Both enabling Article 7(2) references and the promulgation-day commencement are preserved. The National Personnel Authority rule provides exactly one legal adviser, distinguishes the duty to answer consultations from permission to express opinions, retains both qualification requirements, a two-year term and non-full-time status without an unpaid-work assertion. No absent commencement provision is added.
+
+All retained source leaves, numbering and dates are translated in eight languages. Prior 216 translated law HTML pages remain unchanged. The pending source inventory remains 16,784 routes / 134,272 prospective translations, subject to per-document structural and reuse review; these are not completed-corpus counts. Four publisher integrations, GTM noscript, the shared banner, local-host guard, separate self-canonical URLs, source/peer links and localized machine-translation notices remain generated and checked. Browser rendering, ad delivery, search indexing and independent human legal review are not claimed.
+
 # Update log
 
 ## 2026-12-13 — Fourteenth batch: actual official Rules
