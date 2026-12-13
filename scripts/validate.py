@@ -192,8 +192,17 @@ for item in queue['documents']:
  if item.get('sourceOnlyHeadingOrDeletionMarkers'):
   assert item['status']=='pending-source-no-body' and item['completedLanguages']==[]
   assert not any(d['sourceId']==item['sourceId'] for d in manifest['documents'])
+ if item.get('semanticExclusionReviewHold'):
+  assert item['status']=='pending-semantic-exclusion-review' and item['completedLanguages']==[]
+  assert not any(d['sourceId']==item['sourceId'] for d in manifest['documents'])
 no_body=[item['sourceId'] for item in queue['documents'] if item.get('sourceOnlyHeadingOrDeletionMarkers')]
 assert queue.get('sourceNoBodyDocuments',[])==no_body and queue.get('blockedSourceNoBodyTranslations',0)==len(no_body)*8
+review_holds=load('source-review-holds.json')
+assert hashof((ROOT/review_holds['snapshot']).read_bytes())==review_holds['snapshotSha256']
+held_ids=set(review_holds['holdSourceIds']);held_entries={item['sourceId'] for item in queue['documents'] if item.get('semanticExclusionReviewHold')}
+assert held_entries==held_ids==set(queue['semanticExclusionReviewHoldDocuments'])
+assert not held_ids&set(no_body) and queue['blockedSemanticExclusionReviewTranslations']==len(held_ids)*8
+assert not held_ids&{d['sourceId'] for d in manifest['documents']}
 files=[p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.relative_to(ROOT).parts]
 assert all(p.resolve().is_relative_to(ROOT) and not p.is_symlink() for p in files)
 assert max(p.stat().st_size for p in files)<95_000_000
@@ -206,6 +215,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
+ 'semanticExclusionReviewHoldDocuments':len(held_ids),'blockedSemanticExclusionReviewTranslations':len(held_ids)*8,
  'queuedLegacyReview':sum(x['status']=='needs_legacy_source_review' for x in queue['documents']),
  'sourceBytes':total,'maximumFileBytes':max(p.stat().st_size for p in files),
  'writeRoot':str(ROOT),'ownedOutputPathsOnly':True,

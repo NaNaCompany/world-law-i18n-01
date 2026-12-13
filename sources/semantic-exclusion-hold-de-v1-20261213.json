@@ -1,0 +1,665 @@
+{
+  "status": "pending-semantic-exclusion-review",
+  "capturedAt": "2026-12-13T14:33:36.313921+00:00",
+  "sourceReviewReceiptPath": ".tools/world-law-de-20261213-batch4/semantic-exclusion-review-queue.json",
+  "sourceReviewReceiptSha256": "c60b05ef66f63255e446ca2a6b415f5bc6831a5fc67ebb869434226a68bf1ffa",
+  "sourceReviewCreatedAt": "2026-12-13T14:32:15.310311+00:00",
+  "holdSourceIds": [
+    "de-gii--appro-2002-20261204215517-a1082e027fbd",
+    "de-gii-aappo-20261204215513-fbf3e76b367d",
+    "de-gii-altholzv-20200928212514-6c49b84fe2d5",
+    "de-gii-ampreisv-20261109215514-e965faccb47a",
+    "de-gii-amsachkv-20130405125156-200a6437a28f",
+    "de-gii-amverkrv-20260506175018-021874c951b3",
+    "de-gii-bab-kabgv-20230308213034-9a740122b9d5",
+    "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+    "de-gii-beschussv-20261102215508-728b647e475d",
+    "de-gii-bezeichnungsv-20130405125914-66ad9291d577",
+    "de-gii-bimschv-24-20231128213524-d3be142747c6",
+    "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
+    "de-gii-chemgiftinfov-20260506174930-77236713bd6d",
+    "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+    "de-gii-spiritv-20260506175100-725172e491f5",
+    "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+    "de-gii-wassv-2-20260506174922-9804376a34c7",
+    "de-gii-zo--rzte-20250224223002-20b077d4107f"
+  ],
+  "holdSourceDocuments": 18,
+  "blockedProspectiveTranslations": 144,
+  "existingTranslatedSourceIntersection": [],
+  "rawUnclassifiedSourceSamplesPublished": false,
+  "releaseCondition": "Only an explicitly cleared, independently verified later processing snapshot may replace a held input; original v1 HTML/catalog/pins remain immutable.",
+  "reason": "Nonempty preformatted nodes may contain ASCII tables, formulas, forms or ordinary prose/lists; semantic classification and appropriate explicit exclusions remain pending. Do not delete all pre nodes or hide them with CSS.",
+  "rows": [
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[32]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "94479479e66187557f49b5e5bdf8877e43ea042f400d889fe8c0a445fa937016",
+      "nonWhitespaceCharacters": 5953,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[34]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "f532fb3f783f78c1fff30b4b49e3ed093d4500e38cb51f0dee9374ebd0b36e45",
+      "nonWhitespaceCharacters": 5970,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[36]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "cb81e57b2f091c4ac4739588710852de8f9d81293e6abf1abce6d35dc32cae9d",
+      "nonWhitespaceCharacters": 5203,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[42]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "7d656ff82792bda24a41b427a68fa65391c321748acdcb907000a8e0a9fa0165",
+      "nonWhitespaceCharacters": 2012,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[49]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "f75e152c024f9e2f15e121ec76962047d9331ae50407f84e1d9c0e058f27c989",
+      "nonWhitespaceCharacters": 2510,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[53]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "cdf305a23920eb6dcb441a25371a586cfccd8e20888d027aad9ff0abcacdf645",
+      "nonWhitespaceCharacters": 6033,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[57]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "994eb22bbffafa1071b5dc7816b6948b376b1774606cfa5c3bd11e35ae463510",
+      "nonWhitespaceCharacters": 10238,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[59]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "24b283e609764be2dd60a29d75672743f580464ce7e6b73296c23282839a8ce4",
+      "nonWhitespaceCharacters": 2940,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "9c04cc96059bb9ceb04d4533464a8f7ceb1984bc975bdde660c13da3dd280751",
+      "nonWhitespaceCharacters": 2857,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[66]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "99a6a711554d220579d5c944f5fda2df8c4e0d6ea3d343abb5106d2e47df8883",
+      "nonWhitespaceCharacters": 3587,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[68]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "2ff623ac452781bc99a47aa672d1b9d88e64c51417199d512e35f62a9a782d3c",
+      "nonWhitespaceCharacters": 6548,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[72]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "e6d33cb7f2d1002df46862af60e420c4245d9508a27bdd2f9caa8d9c409504af",
+      "nonWhitespaceCharacters": 1343,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[74]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "ce8b58acb395f63c04c324d3a8988d017c84ceb4927bfdd189812ac011c61b8f",
+      "nonWhitespaceCharacters": 1716,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[78]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "d96ba2741a54852dcb1aaf30ae7006a02297cf49364473338d5fafd0dcab9909",
+      "nonWhitespaceCharacters": 1426,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[80]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "3849c4fb983956e0299f1755990117d5fd5aafc162265eefcb0bc1fc4d4e8072",
+      "nonWhitespaceCharacters": 2573,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[84]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "e3d2d91471de0a4f2614c18f0b9ee83c809d5f994f33937f452b9c87208af810",
+      "nonWhitespaceCharacters": 1943,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[86]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "ba24780b061333fc2d7c4558d0e8ba8d01cbb56afeb10afef06c5851d653f29d",
+      "nonWhitespaceCharacters": 5849,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9533f6820079a8cc2d79d56e9fba497b01c6fd018d4cbb56377e7982def1198d",
+      "sourceXPath": "/dokumente/norm[90]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "bdbfdb1eedf9260536d5bc26ab013c6cab1e668b6f57879c67447579d18aeeb1",
+      "nonWhitespaceCharacters": 2077,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-wassv-2-20260506174922-9804376a34c7",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+      "sourceXPath": "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "9e037c04e8e4d373712b2e948c61bb74c3baa37070a347964d2e825d036618ec",
+      "nonWhitespaceCharacters": 47,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-wassv-2-20260506174922-9804376a34c7",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9804376a34c7d125ba4fa4f954cff66b1bc9021fb5ed05843113057a0c41d07c",
+      "sourceXPath": "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+      "preTextSha256": "baa253eb62aff1fa0adecf43e791a3aa2d92f32a1449f0a433ae7f67272435c8",
+      "nonWhitespaceCharacters": 70,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-bimschv-24-20231128213524-d3be142747c6",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "d3be142747c6df34d9e9d73085e0474237c354a99a1bd49257f3092d0ecc1bb7",
+      "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "dc4c27b101073c0d81d77d05af101efafb12a5dd65ae6e9bc1ef7b0cdfc3c2f7",
+      "nonWhitespaceCharacters": 135,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[49]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "edf81e17d88bb73490ea18e4e8bba5482eed94e373aec092e716b1f06db1c74d",
+      "nonWhitespaceCharacters": 514,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[50]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "0aee8a4eae5c02cf407e2eeee6c7d60591ff8e383283215b63bfda18c66d1049",
+      "nonWhitespaceCharacters": 514,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[53]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "05d5eb25574fc51bb15443aad1ca95e5a69462e7c834f9749a18f22f3d428247",
+      "nonWhitespaceCharacters": 317,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[54]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "b070c4889c1f17cf270959446feb51c3aae1837a029c7b2e300c3b6f1bdaff68",
+      "nonWhitespaceCharacters": 674,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[56]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "5b9041968f11990227699b0fbec92529f6090814152c9405efba3f5f51fee55d",
+      "nonWhitespaceCharacters": 913,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[57]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "c44ea5b5c9e2422cc1e046782c5f6441751da60a7647ff622fd566ed4ac15c7d",
+      "nonWhitespaceCharacters": 576,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[58]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "17c0cb57f988c7281a737b3a7d04fafd5da7f77263ed64cc39385c4a3f2c23ec",
+      "nonWhitespaceCharacters": 391,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-aappo-20261204215513-fbf3e76b367d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "fbf3e76b367d9f150fb98db9cd1ff29a0a0c28885ba0c4432ce2cde746b8317b",
+      "sourceXPath": "/dokumente/norm[63]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "40436ab3da05c82290bac2d3ec2a8028e407ad4e75684c8e588944d71bf6a236",
+      "nonWhitespaceCharacters": 318,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[79]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "419d55da7930eef3febe48babb9089aadbc30a0d4b9f7febfb92305bb77c76e7",
+      "nonWhitespaceCharacters": 644,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[79]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+      "preTextSha256": "1bc2f49fc2cc468ac2c461fecf3717273fc5bcc052b9e14b89f2a168a0a97622",
+      "nonWhitespaceCharacters": 357,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[84]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "94959487744fdea4ced7cb3bae2a8ae080aa5b69314ddedc400dbc9b1e69f40c",
+      "nonWhitespaceCharacters": 838,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[85]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "60d8676ae00838f199729381d25ae5b0ac68a0d3a31200021356dd83538d4ec4",
+      "nonWhitespaceCharacters": 910,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[86]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "50d3a8a409b6d3f5ae120a1a8615e401e785ddd0d0ea30419aa14b4ad915f195",
+      "nonWhitespaceCharacters": 1893,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[87]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "c0368ea60fba887329fb4de37f2571e9710c10f5c3c6b9b7b1a2549d03b705f9",
+      "nonWhitespaceCharacters": 1998,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[90]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "1bca262034e13f6014bc2cb0ed20f3d3e7336c161ff1eed18df728f2ce01616a",
+      "nonWhitespaceCharacters": 1077,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii--appro-2002-20261204215517-a1082e027fbd",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "a1082e027fbded69cf987df30acd95144f9c1624b44a6ac155a1056a0eb891a7",
+      "sourceXPath": "/dokumente/norm[94]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "fe339098b350fae52d49dfff52782ba31df44949c685466369f16e5818eec076",
+      "nonWhitespaceCharacters": 489,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-zo--rzte-20250224223002-20b077d4107f",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "20b077d4107fbd82c2b663aa136bdbdb2d0f691bce5cfe5f101e6a18ba8739c3",
+      "sourceXPath": "/dokumente/norm[75]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "08fa25340a095087d5b49465e80b290901fbe2ea8de254c26095af0badd0801b",
+      "nonWhitespaceCharacters": 1624,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-spiritv-20260506175100-725172e491f5",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "725172e491f5d45e3ab2dc888a814226b0b7d5f7f21ea4b8f9cf3606a2aca7fa",
+      "sourceXPath": "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "9f3991b6e675ab33f58d31dffd3a11ac5e0a3b7091702026db6506eabf526c66",
+      "nonWhitespaceCharacters": 2058,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-altholzv-20200928212514-6c49b84fe2d5",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "6c49b84fe2d57ef39b6c82aeeb3568ef4c1599545e580ee66873d2175bfa1b4b",
+      "sourceXPath": "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "f8a684cb423fe27f913f66a71670677a9aa1f94464506ffca1b2f465374a4343",
+      "nonWhitespaceCharacters": 6351,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-ampreisv-20261109215514-e965faccb47a",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "e965faccb47a94a06df47b01de048fb88dab28b6392fc00b49746590d105169a",
+      "sourceXPath": "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[3]/pre[1]",
+      "preTextSha256": "1a328a8df1dd276f8dd15cdef009220b0219bcc103cf9b9392e99486ac25bf9f",
+      "nonWhitespaceCharacters": 837,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-amsachkv-20130405125156-200a6437a28f",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "200a6437a28ff5ded7095e50cb5540110102bc4e72e817ec8af603ac44ec3e52",
+      "sourceXPath": "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "5ce361f45da4b6f0c14c8989de12517474a8fd18338ca4460048ef0f99bcfafe",
+      "nonWhitespaceCharacters": 551,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-amverkrv-20260506175018-021874c951b3",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "021874c951b3f990fc401332fb303d2472241c813d82334ea61ff0dc24fa9bdd",
+      "sourceXPath": "/dokumente/norm[16]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "5f279ff66b34df16f2f76f0f1b2cf53310074fd0b62ea0301a048c7887648116",
+      "nonWhitespaceCharacters": 11508,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-bab-kabgv-20230308213034-9a740122b9d5",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "9a740122b9d59b57c78a8d42c07b975232744e5e01133297e890e4d01ba0c0e8",
+      "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "5d88c38262e508a5f83a07c5f6016e988e6587021660384da0d6c00180ce6c73",
+      "nonWhitespaceCharacters": 927,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b"
+    },
+    {
+      "id": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+      "sourceXPath": "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "0fff4316c8126a02674e68dc59bc2e872b90f15172206e3c85fbfb2785a507d5",
+      "nonWhitespaceCharacters": 2041,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+      "sourceXPath": "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "034009624f8fcf4dc724c1b206b263e1428e86fbcec25843c00ff7b3611cf850",
+      "nonWhitespaceCharacters": 1576,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "b8bd7fa5e6bba4e6e0071f3b78e85d5bf17f4c90b52fd7e00f2cfe0d8462b3dd",
+      "sourceXPath": "/dokumente/norm[13]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "c997a798cc2e3386ca16ba1492068fef3348a273faca739a0412c6b818c3bbef",
+      "nonWhitespaceCharacters": 1481,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[4]/DD[1]/LA[2]/pre[1]",
+      "preTextSha256": "485ad050ca07c30c730f18769d0831c8764339d07a06cb4de121904b14e6a81a",
+      "nonWhitespaceCharacters": 218,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[6]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+      "preTextSha256": "5493c44c4e813f00daa20dce51b300011ca7b0db8c5cd7964aa975acb2568fc3",
+      "nonWhitespaceCharacters": 158,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[7]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+      "preTextSha256": "befcf97dc5a7b37bbe0d179bd82d7c8cb7bf71b40ac28da29e8bc28c0ee5ad59",
+      "nonWhitespaceCharacters": 80,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[8]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+      "preTextSha256": "9bd4ad0c3ec81729dd65e182228e0dea2f5e32495692c83b4ad9521861e32ee4",
+      "nonWhitespaceCharacters": 230,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/DL[10]/DD[1]/LA[1]/DL[1]/DD[2]/LA[2]/pre[1]",
+      "preTextSha256": "27d7f0cb3825edbf4171a05828dbf0f2a3228b25a8ecd00a4dc0f4cd2cbfe3a3",
+      "nonWhitespaceCharacters": 83,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/pre[1]",
+      "preTextSha256": "ad5c7babd33e02bbec4bfe97e3da24f3d4544d824d99d463b686c7d0a897867c",
+      "nonWhitespaceCharacters": 140,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/pre[2]",
+      "preTextSha256": "faa2e52f586ca22ba61e11f142406706aa3caa6457997e0a408b8e712ea48690",
+      "nonWhitespaceCharacters": 83,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[7]/pre[3]",
+      "preTextSha256": "88d924d97d5b4dd00aa46a5af2e66362fd7eaddccda3befb16f7247bfc9fab14",
+      "nonWhitespaceCharacters": 124,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[64]/textdaten[1]/text[1]/Content[1]/P[9]/pre[1]",
+      "preTextSha256": "6eff2a4e0f90fecf8ac283b9ea858a073d0759eb09be4eee3c20c8a07c0fa36b",
+      "nonWhitespaceCharacters": 184,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-beschussv-20261102215508-728b647e475d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "728b647e475de05d9053da64c3aca8db369a5ff6ed33333bee284ee8b3f738c4",
+      "sourceXPath": "/dokumente/norm[66]/textdaten[1]/text[1]/Content[1]/P[5]/DL[1]/DD[1]/LA[2]/pre[1]",
+      "preTextSha256": "01767438f0f7b3c202ea0ea3f7a8e3e1b2bed6fc039ac251e82d961b18576c56",
+      "nonWhitespaceCharacters": 19,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-bezeichnungsv-20130405125914-66ad9291d577",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "66ad9291d577df8f7f2cc95d0cf5f860bceea2373791440e42b35d7975c1855a",
+      "sourceXPath": "/dokumente/norm[10]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "76267b9d18611b90fcb68e89f0c463ccac35f5fbc020063eb4eb6807120603ef",
+      "nonWhitespaceCharacters": 24,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+      "sourceXPath": "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "5288b20a8960497512bdf2973ed84cb12467fc5940288c6471aab4afe528d7ce",
+      "nonWhitespaceCharacters": 6898,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+      "sourceXPath": "/dokumente/norm[18]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "cd9bdfb1a97a18baa771781c358213831427147874421ee103c0382b2f430879",
+      "nonWhitespaceCharacters": 3323,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "2995e2226b7f126b42a2bd271248254a68ab04f4447e798bda0072db1644adb1",
+      "sourceXPath": "/dokumente/norm[19]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+      "preTextSha256": "be1da00fce38c27bd48a8ed942d90c735cf03a7f54cea741cfea31fc9100293f",
+      "nonWhitespaceCharacters": 1356,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d"
+    },
+    {
+      "id": "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "5f8204ed02953f7afa6bfc6d17eeb4bacbcde923cb943857403574cb29f87f62",
+      "sourceXPath": "/dokumente/norm[6]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "2c714635b5ddb7d95262e0937dd7903c4a5e47685584b3381036b7a2020d3b4c",
+      "nonWhitespaceCharacters": 1219,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e"
+    },
+    {
+      "id": "de-gii-chemgiftinfov-20260506174930-77236713bd6d",
+      "sourceRepository": "world-law-de",
+      "sourceSha256": "77236713bd6db4d55ced832d520e775c3d77a60864e8acdf32449326e861c75a",
+      "sourceXPath": "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+      "preTextSha256": "30b495d6e0ac3146434b0992ed826fedeb039fa6ca2d59872030e51531c49b3e",
+      "nonWhitespaceCharacters": 2537,
+      "classificationComplete": false,
+      "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e"
+    }
+  ]
+}

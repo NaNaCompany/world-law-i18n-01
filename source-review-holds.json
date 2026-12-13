@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "status": "active-source-review-holds",
+  "snapshot": "sources/semantic-exclusion-hold-de-v1-20261213.json",
+  "snapshotSha256": "6d144ee293e518e9a610650d616420b9bdc27ce3d1ce58a1d737a03ae0ec9602",
+  "holdSourceIds": [
+    "de-gii--appro-2002-20261204215517-a1082e027fbd",
+    "de-gii-aappo-20261204215513-fbf3e76b367d",
+    "de-gii-altholzv-20200928212514-6c49b84fe2d5",
+    "de-gii-ampreisv-20261109215514-e965faccb47a",
+    "de-gii-amsachkv-20130405125156-200a6437a28f",
+    "de-gii-amverkrv-20260506175018-021874c951b3",
+    "de-gii-bab-kabgv-20230308213034-9a740122b9d5",
+    "de-gii-bavbvo-20260506175449-b8bd7fa5e6bb",
+    "de-gii-beschussv-20261102215508-728b647e475d",
+    "de-gii-bezeichnungsv-20130405125914-66ad9291d577",
+    "de-gii-bimschv-24-20231128213524-d3be142747c6",
+    "de-gii-bzblgdv-1-20260506175009-5f8204ed0295",
+    "de-gii-chemgiftinfov-20260506174930-77236713bd6d",
+    "de-gii-luftpersvdv-2-20240424214517-9533f6820079",
+    "de-gii-spiritv-20260506175100-725172e491f5",
+    "de-gii-sportbootvermv-bin2000-20260506175148-2995e2226b7f",
+    "de-gii-wassv-2-20260506174922-9804376a34c7",
+    "de-gii-zo--rzte-20250224223002-20b077d4107f"
+  ],
+  "holdSourceDocuments": 18,
+  "blockedProspectiveTranslations": 144,
+  "reason": "Nonempty preformatted nodes may contain ASCII tables, formulas, forms or ordinary prose/lists; semantic classification and appropriate explicit exclusions remain pending. Do not delete all pre nodes or hide them with CSS.",
+  "releaseCondition": "Only an explicitly cleared, independently verified later processing snapshot may replace a held input; original v1 HTML/catalog/pins remain immutable."
+}

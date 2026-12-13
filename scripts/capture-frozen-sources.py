@@ -87,6 +87,11 @@ for incremental_path in sorted((ROOT/'sources').glob('incremental-source-invento
  incremental_snapshots.append({k:v for k,v in incremental.items() if k!='documents'})
 # Keep previously committed completed translations visible while new sources are ingested.
 # New draft mappings are not counted here; the build/independent validator must complete them.
+review_holds=json.loads((ROOT/'source-review-holds.json').read_text(encoding='utf-8'))
+held_ids=set(review_holds['holdSourceIds'])
+assert len(held_ids)==review_holds['holdSourceDocuments']
+assert sha((ROOT/review_holds['snapshot']).read_bytes())==review_holds['snapshotSha256']
+assert held_ids.issubset({entry['sourceId'] for entry in queue})
 committed_completion={};committed_total=0
 if (ROOT/'.git').exists():
  previous=subprocess.run([RTK,'bypass','git','show','HEAD:batch-manifest.json'],cwd=ROOT,capture_output=True)
@@ -97,6 +102,11 @@ if (ROOT/'.git').exists():
   committed_total=len(previous_manifest['documents'])
 for entry in queue:
  completed=committed_completion.get(entry['sourceId'],[])
+ if entry['sourceId'] in held_ids:
+  assert not completed and not entry.get('sourceOnlyHeadingOrDeletionMarkers')
+  entry.update(status='pending-semantic-exclusion-review',completedLanguages=[],semanticExclusionReviewHold=True,semanticExclusionReviewSnapshot=review_holds['snapshot'])
+  entry['sourceStructureReview']=review_holds['reason']
+  continue
  if entry.get('sourceOnlyHeadingOrDeletionMarkers'):
   assert not completed,'A no-body source cannot be counted as eight complete translations'
   entry['status']='pending-source-no-body';entry['completedLanguages']=[]
@@ -114,6 +124,9 @@ write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'published
  'completedTranslations':committed_total,'sourceInventoryComplete':False,
  'sourceNoBodyDocuments':[entry['sourceId'] for entry in queue if entry.get('sourceOnlyHeadingOrDeletionMarkers')],
  'blockedSourceNoBodyTranslations':8*sum(bool(entry.get('sourceOnlyHeadingOrDeletionMarkers')) for entry in queue),
+ 'semanticExclusionReviewHoldDocuments':review_holds['holdSourceIds'],
+ 'blockedSemanticExclusionReviewTranslations':8*len(held_ids),
+ 'semanticExclusionReviewSnapshot':review_holds['snapshot'],
  'enumeratedCanonicalRoutes':len(queue),
  'routeInventoryStatus':'All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.',
  'scope':'Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.',
@@ -123,6 +136,7 @@ registered_pins={(repo,pin) for repo,pin in PINS.items()}|{(item['repository'],i
 selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
+ assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
  if mapping.get('sourceAdapter')=='de-xml-text-structure-v1':
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
   assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-de'

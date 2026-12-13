@@ -44,12 +44,15 @@ def page(lang,title,path,body,alternates=None,nav_languages=None,extra_head=''):
  return f'<!doctype html><html lang="{lang}"><head>{head}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><link rel="canonical" href="{BASE}{path}">{alts}<link rel="stylesheet" href="{BASE}style.css"><link rel="stylesheet" href="{BASE}jp-structured.css">{extra_head}<style>.translation-notice{{color:#666;font-size:.78rem;line-height:1.5;margin-top:2rem}}.source-metadata{{overflow-wrap:anywhere}}.jp-source-annotation{{display:none}}</style></head><body>{noscript}<header><a href="{BASE}{lang}/">{TITLES[lang]}</a><nav>{nav}</nav></header><main>{body}</main><footer><p class="translation-notice">{NOTICES[lang]}</p><a href="{BASE}license.html">Source and reuse</a></footer>{footer}</body></html>\n'
 generated=[];catalog=[];runat=now()
 source_queue=load('translation-queue.json');source_entries={entry['sourceId']:entry for entry in source_queue['documents']}
+review_holds=load('source-review-holds.json');held_ids=set(review_holds['holdSourceIds'])
+assert set(source_queue['semanticExclusionReviewHoldDocuments'])==held_ids
 for mp in sorted((ROOT/'translations').glob('*.json')):
  m=json.loads(mp.read_text(encoding='utf-8'))
  if 'generatedAt' not in m:
   m['generatedAt']=datetime.datetime.fromtimestamp(mp.stat().st_mtime,datetime.timezone.utc).isoformat()
   save('translations/'+mp.name,m)
  id=m['sourceId'];s=load('sources/'+id+'.json');d=s['document']
+ assert id not in held_ids and not source_entries[id].get('semanticExclusionReviewHold'),'Source held pending semantic exclusion review'
  assert id in source_entries and source_entries[id]['sourcePublishedCommit']==s['sourcePublishedCommit']
  assert not source_entries[id].get('sourceOnlyHeadingOrDeletionMarkers') and not d.get('sourceOnlyHeadingOrDeletionMarkers'),'Do not count heading-only source pages as legal-body translations'
  source_lang=d['documentLanguage'].replace('_','-').split('-')[0].lower()

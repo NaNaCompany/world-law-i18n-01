@@ -5,6 +5,9 @@ W=pathlib.Path(r'C:\Users\needl\Desktop\게임공장');R=pathlib.Path(__file__).
 assert R==W/'world-law-i18n-01'
 T=r'C:\Users\needl\Documents\Codex\tools\rtk\v1.0.1\rtk.exe';ID=sys.argv[1]
 assert re.fullmatch(r'de-gii-[a-z0-9-]+',ID)
+review_holds=json.loads((R/'source-review-holds.json').read_text(encoding='utf-8'))
+if ID in review_holds['holdSourceIds']:
+ raise SystemExit('pending-semantic-exclusion-review: wait for an explicitly cleared immutable processing snapshot')
 matches=[]
 for inventory_path in (R/'sources').glob('incremental-source-inventory-*.json'):
  candidate=json.loads(inventory_path.read_text(encoding='utf-8'))
