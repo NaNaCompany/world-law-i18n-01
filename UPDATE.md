@@ -1,3 +1,11 @@
+## Seventeenth translation batch — historical effect and delegation
+
+Added sixteen actual full translations of two further official Rules from immutable published commit `abc4f90a0a621cac707df1eb2c54c74fdde49734`, bringing the generated total to 264 translations of 33 original source snapshots. Original source metadata, Rule classification and official-rule reuse review remain preserved.
+
+The transitional-effect rule applies to the specified rules in force when the historical amending Cabinet Order commenced, and deems those made under old Article 13 to have been made under amended Article 13. It does not assert that all historical rules remain in force today. The disclosure-delegation rule permits delegation to the three stated categories of official posts within their respective Chapter 2 responsibilities. Intending to delegate triggers mandatory Official Gazette announcement of the recipient post, delegated powers or affairs and effective date. Relative commencement in the first rule and the explicit 1 April 2001 date in the second are retained.
+
+The preceding 248 translated law HTML pages remain byte-identical. All source leaves, statutory references, agency scope, duty/permission distinctions and source order are checked. The queue still contains 16,784 source routes / 134,272 prospective translations, subject to per-document review. Every generated HTML retains the four publisher integrations, GTM noscript, central banner, local-host request guard, source and peer-language links, separate canonical URL and localized unofficial machine-translation notice. Human legal review, browser rendering, actual ad delivery and search indexing are not claimed.
+
 ## Sixteenth translation batch — report duties and recommendation limits
 
 Added sixteen actual full translations of two immutable official Rules from published source commit `abc4f90a0a621cac707df1eb2c54c74fdde49734`, bringing the generated total to 248 translations of 31 original snapshots. Actual Rule classification and official-rule Article 13/PDL1.0 reuse evidence remain separate from the source identifier’s lettering.
