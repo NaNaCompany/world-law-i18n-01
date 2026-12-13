@@ -1,5 +1,5 @@
 """Render actual LLM text mappings as escaped text in the immutable source structure."""
-import datetime,hashlib,html,json,pathlib,re,xml.etree.ElementTree as ET
+import datetime,hashlib,html,json,os,pathlib,re,tempfile,xml.etree.ElementTree as ET
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 assert ROOT==pathlib.Path(r'C:\Users\needl\Desktop\게임공장\world-law-i18n-01')
 BASE='https://nanalab.kr/world-law-i18n-01/'
@@ -33,7 +33,17 @@ now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
 esc=lambda x:html.escape(str(x),quote=True)
 def load(p):return json.loads((ROOT/p).read_text(encoding='utf-8'))
 def put(p,s):
- path=ROOT/p;assert path.resolve().is_relative_to(ROOT);path.parent.mkdir(parents=True,exist_ok=True);path.write_text(s,encoding='utf-8')
+ path=ROOT/p;assert path.resolve().is_relative_to(ROOT);assert '\0' not in s;path.parent.mkdir(parents=True,exist_ok=True)
+ # Preserve the existing write_text newline bytes exactly; readback never normalizes EOLs.
+ data=s.replace('\n',os.linesep).encode('utf-8')
+ if path.exists() and path.read_bytes()==data:return
+ fd,name=tempfile.mkstemp(prefix='.i18n-write-',suffix='.tmp',dir=path.parent);temporary=pathlib.Path(name)
+ assert temporary.resolve().is_relative_to(ROOT)
+ try:
+  with os.fdopen(fd,'wb') as stream:stream.write(data);stream.flush();os.fsync(stream.fileno())
+  assert temporary.read_bytes()==data;os.replace(temporary,path);assert path.read_bytes()==data
+ finally:
+  if temporary.exists():temporary.unlink()
 def save(p,obj):put(p,json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
 head=(ROOT/'templates/publisher-head.html.txt').read_text(encoding='utf-8')
 noscript=(ROOT/'templates/publisher-noscript.html.txt').read_text(encoding='utf-8')

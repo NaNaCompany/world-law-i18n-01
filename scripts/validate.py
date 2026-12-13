@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from german_semantic_layout import validate_semantic_layout,xml_source_tree
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 assert ROOT==pathlib.Path(r'C:\Users\needl\Desktop\게임공장\world-law-i18n-01')
+assert not list(ROOT.rglob('.i18n-*.tmp')),'Interrupted atomic output temporary file requires explicit recovery before validation'
 BASE='https://nanalab.kr/world-law-i18n-01/'
 hashof=lambda b:hashlib.sha256(b).hexdigest()
 load=lambda p:json.loads((ROOT/p).read_text(encoding='utf-8'))
