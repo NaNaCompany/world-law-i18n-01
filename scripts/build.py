@@ -139,6 +139,8 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    provenance['sourceSemanticExclusionReviewSnapshot']=s['semanticExclusionReviewSnapshot']
   if m.get('sourceLiteralReferenceChecks'):
    provenance['sourceLiteralReferenceChecks']=m['sourceLiteralReferenceChecks']
+  if m.get('sourceUnitBasisChecks'):
+   provenance['sourceUnitBasisChecks']=m['sourceUnitBasisChecks']
   if semantic_v2:
    assert set(m['processingCorrectionTranslations'])==set(targets)
    provenance['sourceRenderingRevision']=d['renderingRevision']

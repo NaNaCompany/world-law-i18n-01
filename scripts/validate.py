@@ -1,5 +1,5 @@
 """Independent generated-output validation; no build and no external LLM service."""
-import collections,datetime,hashlib,html,json,pathlib,re,sys,urllib.parse,xml.etree.ElementTree as ET
+import collections,datetime,decimal,hashlib,html,json,pathlib,re,sys,urllib.parse,xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from german_semantic_layout import validate_semantic_layout,xml_source_tree
 ROOT=pathlib.Path(__file__).resolve().parent.parent
@@ -59,7 +59,7 @@ class GermanProjection(HTMLParser):
   self.stack.pop()
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
-htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;semantic_sources_verified={}
+htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={}
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -183,9 +183,11 @@ for d in manifest['documents']:
   if quantity.get('sourceLanguage')=='de':
    assert german
    if quantity.get('sourceUnit')=='EUR':
-    match=re.fullmatch(r'(\d+) Euro',quantity['sourceToken']);assert match
-    amount=int(match[1]);assert amount==quantity['expectedBaseUnitAmount'] and leaf['text'].count(quantity['sourceToken'])==quantity['expectedOccurrences']
-    assert int(quantity['targetNumberToken'])==amount
+    match=re.fullmatch(r'(\d+(?:,\d+)?) Euro',quantity['sourceToken']);assert match
+    amount=decimal.Decimal(match[1].replace(',','.'))
+    assert amount==decimal.Decimal(str(quantity['expectedBaseUnitAmount'])) and leaf['text'].count(quantity['sourceToken'])==quantity['expectedOccurrences']
+    assert re.fullmatch(r'\d+(?:,\d+)?',quantity['targetNumberToken'])
+    assert decimal.Decimal(quantity['targetNumberToken'].replace(',','.'))==amount
     unit=quantity['targetCurrencyTerms'][d['targetLanguage']]
     assert len(re.findall(re.escape(quantity['targetNumberToken'])+r'\s*'+re.escape(unit),translated.leaves[str(quantity['sourceLeafId'])]))==quantity['expectedOccurrences']
     continue
@@ -203,6 +205,13 @@ for d in manifest['documents']:
   translated_value=translated.leaves[str(quantity['sourceLeafId'])]
   unit=quantity['targetCurrencyTerms'][d['targetLanguage']]
   assert re.search(re.escape(quantity['targetNumberToken'])+r'\s*'+re.escape(unit),translated_value),(d['html'],'amount or currency unit changed')
+ assert d.get('sourceUnitBasisChecks',[])==m.get('sourceUnitBasisChecks',[])
+ for basis in m.get('sourceUnitBasisChecks',[]):
+  unit_basis_checks+=1
+  assert german and (basis['sourceToken'],basis['sourceUnit'],basis['expectedBaseUnits']) in {('einhundert Liter','L',100),('einhundert Kilogramm','kg',100)}
+  leaf=next(x for x in source['leaves'] if x['id']==basis['sourceLeafId'])
+  assert leaf['text'].count(basis['sourceToken'])==basis['expectedOccurrences']
+  assert translated.leaves[str(basis['sourceLeafId'])].count(basis['targetTokens'][d['targetLanguage']])==basis['expectedOccurrences'],(d['html'],'quantity denominator changed')
  assert d['originalCanonicalUrl'] in translated.links
  assert len({u for u in translated.links if u.startswith(BASE) and d['sourceId']+'.html' in u})==8
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
@@ -249,6 +258,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'sourceDocuments':manifest['sourceDocuments'],'translations':len(manifest['documents']),
  'retainedTranslatedLeaves':sum(x['translatedLeafCount'] for x in manifest['documents']),
  'sourceMonetaryQuantityChecks':quantity_checks,
+ 'sourceUnitBasisChecks':unit_basis_checks,
  'sourceLiteralReferenceChecks':literal_reference_checks,
  'correctedV2SourcesWithRawSemanticVerification':len(semantic_sources_verified),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
