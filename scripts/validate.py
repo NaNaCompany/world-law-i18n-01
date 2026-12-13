@@ -189,6 +189,14 @@ for d in manifest['documents']:
   leaf=next(x for x in source['leaves'] if x['id']==quantity['sourceLeafId'])
   if quantity.get('sourceLanguage')=='de':
    assert german
+   if quantity.get('sourceUnit')=='USD':
+    assert quantity['sourceToken']=='sechzehn Millionen neunhunderttausend US-Dollar'
+    amount=16*1_000_000+9*100_000
+    assert amount==quantity['expectedBaseUnitAmount'] and leaf['text'].count(quantity['sourceToken'])==quantity['expectedOccurrences']
+    assert re.fullmatch(r'\d+',quantity['targetNumberToken']) and int(quantity['targetNumberToken'])==amount
+    assert quantity['targetCurrencyTerms'][d['targetLanguage']]=='USD'
+    assert len(re.findall(r'(?<!\d)'+re.escape(quantity['targetNumberToken'])+r'\s*USD(?![A-Za-z])',translated.leaves[str(quantity['sourceLeafId'])]))==quantity['expectedOccurrences']
+    continue
    if quantity.get('sourceUnit')=='EUR':
     match=re.fullmatch(r'(\d+(?:,\d+)?) Euro',quantity['sourceToken']);assert match
     amount=decimal.Decimal(match[1].replace(',','.'))
