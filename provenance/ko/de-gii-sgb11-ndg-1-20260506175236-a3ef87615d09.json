@@ -1,0 +1,111 @@
+{
+  "sourceId": "de-gii-sgb11-ndg-1-20260506175236-a3ef87615d09",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-sgb11-ndg-1-20260506175236-a3ef87615d09.html",
+  "sourceHtmlSha256": "15edfa8dbf69af1dcef5131274cb38b09e7f72d25c894a31726eb8b15780a5b9",
+  "sourceSha256": "a3ef87615d09e75ad569a5ff48aa96a3f1e1a2b166908ce62291928e88efe4bb",
+  "sourceTextSha256": "2103391ee714f7be3c4fff4a3a0b03a024442ac3c88e394bc4ca471d60bcd67a",
+  "sourceLanguage": "de",
+  "targetLanguage": "ko",
+  "revisionIdentifier": "BJNR083000996_20260506175236_a3ef87615d09",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175236; retrieved 2026-12-13T11:53:38.495308+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1996-06-14",
+  "sourceXmlBuildDate": "20260506175236",
+  "sourceRetrievalAt": "2026-12-13T11:53:38.495308+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "a3ef87615d09e75ad569a5ff48aa96a3f1e1a2b166908ce62291928e88efe4bb",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-sgb11-ndg-1-20260506175236-a3ef87615d09.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "ed196581813f0f0caa5dd6844ff63fb6ffe9540e09b9bd17750d6ac58712b02c",
+  "sourceLeafCount": 32,
+  "translatedLeafCount": 32,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T14:12:31.987093+00:00",
+  "verifiedAt": "2026-12-13T14:14:10.494948+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 32,
+    "translatableSourceLeafCount": 15,
+    "operativeMeaning": "Retain Bundestag enactment WITH Bundesrat consent. Article6: long-term-care insurance FUNDS that already initiated administrative-fine proceedings under former112(3)in conjunctionwith112(1)items1AND6 Book11 retain competence ONLYuntil administrative-fine NOTICE issued, not an invented criminal fine or all appeals. Article7: the two chambers EXAMINE during1999 WHETHERandTOWHATEXTENT medical treatment NURSINGcosts in residentialcare are to be borne FROM1January2000 by sociallongtermcare ORstatutoryhealthinsurance; do not turn review into settled allocation, cashpayment or present law. Article8(1): dayAFTERpromulgation EXCEPTwhereparagraph2otherwise; paragraph2has only its source label and is not reconstructed. Article1to5placeholder retainsXXXX, endpoints and no missing amendments. Allthree editorial omissions localized. Originalexecution14June1996,XMLbuild20260506175236,retrievaldistinct,unknownabsolutecommencement not invented.",
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 3,
+    "sourceLanguageEvidence": "Pinned documentLanguage/article lang=de; actual private rawXML/fulltree/retainedleaf/parent/attribute/omission and publicHTML verification.",
+    "targetLanguageRule": "Original de excluded; eight actual retained-body translations ko,en,ja,zh,es,fr,ru,pt.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM authored and checked all fifteen retained legal/title/numbering leaves in eight languages; independent numeric/date/reference and structural verification. No independent human legal review."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "9": "structural-whitespace",
+    "10": "source-identifier",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "16": "structural-whitespace",
+    "17": "source-identifier",
+    "21": "structural-whitespace",
+    "22": "source-identifier",
+    "26": "structural-whitespace",
+    "27": "source-identifier",
+    "32": "structural-whitespace",
+    "33": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 15,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "원문 생략",
+    "types": {
+      "fussnoten": "편집 주석"
+    },
+    "body": "표·그림·수식·외부파일 또는 원문의 편집 주석 내용을 생략했습니다. 이 안내는 법령 본문이 아닙니다.",
+    "officialSourceLabel": "공식 원문"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ko/de-gii-sgb11-ndg-1-20260506175236-a3ef87615d09.html",
+  "html": "ko/de-gii-sgb11-ndg-1-20260506175236-a3ef87615d09.html",
+  "htmlSha256": "6145974ab6a9ef989d31027c4687189e829a52a32fe3acd0de4e0d3d38d0c8c9"
+}
