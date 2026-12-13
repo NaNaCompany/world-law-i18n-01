@@ -1,0 +1,70 @@
+{
+  "sourceId": "jp-egov-138m10000040051_19200624_209m10000040021",
+  "sourceRepository": "world-law-jp-03",
+  "sourcePublishedCommit": "99dd6312f94f14296c4f3399c6226b494e450446",
+  "translations": {
+    "ko": [
+      "메이지 38년 대장성령 제51호",
+      "메이지 38년 대장성령 제51호(인지 부착 방법에 관한 건)",
+      "수입인지로 수수료를 납부할 때에는 그 금액에 상당하는 인지를 신청서나 그 밖의 서류에 붙여야 한다."
+    ],
+    "en": [
+      "Ministry of Finance Ordinance No. 51 of Meiji 38",
+      "Ministry of Finance Ordinance No. 51 of Meiji 38 (Affixing Revenue Stamps)",
+      "When fees are paid using revenue stamps, stamps corresponding to the amount must be affixed to the application or other documents."
+    ],
+    "zh": [
+      "明治38年大藏省令第51号",
+      "明治38年大藏省令第51号（关于印纸贴用方法的事项）",
+      "以收入印纸缴纳手续费时，必须将相当于该金额的印纸贴于申请书或其他文件上。"
+    ],
+    "es": [
+      "Ordenanza del Ministerio de Finanzas n.º 51 del año 38 de Meiji",
+      "Ordenanza del Ministerio de Finanzas n.º 51 del año 38 de Meiji (Colocación de timbres fiscales)",
+      "Cuando las tasas se paguen mediante timbres fiscales, deberán adherirse a la solicitud u otros documentos timbres por un importe equivalente al de las tasas."
+    ],
+    "de": [
+      "Verordnung des Finanzministeriums Nr. 51 aus dem Jahr Meiji 38",
+      "Verordnung des Finanzministeriums Nr. 51 aus dem Jahr Meiji 38 (Aufkleben von Stempelmarken)",
+      "Werden Gebühren mit Stempelmarken entrichtet, sind Marken in Höhe des entsprechenden Betrags auf den Antrag oder sonstige Unterlagen aufzukleben."
+    ],
+    "fr": [
+      "Arrêté du ministère des Finances n° 51 de l’an 38 de l’ère Meiji",
+      "Arrêté du ministère des Finances n° 51 de l’an 38 de l’ère Meiji (Apposition des timbres fiscaux)",
+      "Lorsque les frais sont acquittés au moyen de timbres fiscaux, des timbres d’une valeur correspondant à leur montant doivent être apposés sur la demande ou les autres documents."
+    ],
+    "ru": [
+      "Приказ Министерства финансов № 51, 38-й год Мэйдзи",
+      "Приказ Министерства финансов № 51, 38-й год Мэйдзи (О наклеивании гербовых марок)",
+      "При уплате сборов гербовыми марками на заявление или иные документы должны быть наклеены марки на соответствующую сумму."
+    ],
+    "pt": [
+      "Portaria do Ministério das Finanças n.º 51 do ano 38 de Meiji",
+      "Portaria do Ministério das Finanças n.º 51 do ano 38 de Meiji (Aposição de selos fiscais)",
+      "Quando as taxas sejam pagas mediante selos fiscais, devem ser apostos no requerimento ou noutros documentos selos de valor correspondente ao montante devido."
+    ]
+  },
+  "expectedNumericReferences": [
+    [
+      38,
+      51
+    ],
+    [
+      38,
+      51
+    ],
+    []
+  ],
+  "semanticReview": {
+    "sourceLeafCount": 3,
+    "preservedReferences": [
+      "Meiji 38 / Finance Ordinance 51",
+      "fee-equivalent amount",
+      "application or other documents"
+    ],
+    "operativeMeaning": "If fees are paid by revenue stamps, stamps equal to the fee amount must be attached to the application or other documents. The duty remains mandatory and conditional on payment by stamps. This snapshot contains no supplementary commencement text; none is added.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM checked every retained source leaf, the fee-payment condition, amount equivalence and mandatory attachment. No independent human review."
+  },
+  "generatedAt": "2026-12-13T09:38:22.657692+00:00"
+}

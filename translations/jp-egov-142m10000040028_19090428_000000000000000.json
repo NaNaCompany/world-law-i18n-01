@@ -1,0 +1,77 @@
+{
+  "sourceId": "jp-egov-142m10000040028_19090428_000000000000000",
+  "sourceRepository": "world-law-jp-03",
+  "sourcePublishedCommit": "99dd6312f94f14296c4f3399c6226b494e450446",
+  "translations": {
+    "ko": [
+      "메이지 42년 대장성령 제28호",
+      "메이지 42년 대장성령 제28호(인지범죄처벌법 제5조의 국가 몰수 절차)",
+      "메이지 42년 법률 제39호 제5조에 따른 국가 몰수는 세무서장이 명령서를 교부하여 행하여야 한다."
+    ],
+    "en": [
+      "Ministry of Finance Ordinance No. 28 of Meiji 42",
+      "Ministry of Finance Ordinance No. 28 of Meiji 42 (Procedure for Forfeiture to the State under Article 5 of the Stamp Offences Punishment Act)",
+      "Forfeiture to the State under Article 5 of Act No. 39 of Meiji 42 must be carried out by the head of the tax office by delivering a written order."
+    ],
+    "zh": [
+      "明治42年大藏省令第28号",
+      "明治42年大藏省令第28号（《印纸犯罪处罚法》第5条规定的没收归国家所有的程序）",
+      "明治42年法律第39号第5条规定的没收归国家所有，应由税务署长交付命令书实施。"
+    ],
+    "es": [
+      "Ordenanza del Ministerio de Finanzas n.º 28 del año 42 de Meiji",
+      "Ordenanza del Ministerio de Finanzas n.º 28 del año 42 de Meiji (Procedimiento de decomiso a favor del Estado previsto en el artículo 5 de la Ley de Castigo de los Delitos relativos a los Timbres Fiscales)",
+      "El decomiso a favor del Estado previsto en el artículo 5 de la Ley n.º 39 del año 42 de Meiji deberá ser efectuado por el jefe de la oficina tributaria mediante la entrega de una orden escrita."
+    ],
+    "de": [
+      "Verordnung des Finanzministeriums Nr. 28 aus dem Jahr Meiji 42",
+      "Verordnung des Finanzministeriums Nr. 28 aus dem Jahr Meiji 42 (Verfahren der Einziehung zugunsten des Staates nach Artikel 5 des Gesetzes zur Bestrafung von Stempelmarkendelikten)",
+      "Die Einziehung zugunsten des Staates nach Artikel 5 des Gesetzes Nr. 39 aus dem Jahr Meiji 42 ist durch den Leiter des Finanzamtes mittels Aushändigung einer schriftlichen Anordnung vorzunehmen."
+    ],
+    "fr": [
+      "Arrêté du ministère des Finances n° 28 de l’an 42 de l’ère Meiji",
+      "Arrêté du ministère des Finances n° 28 de l’an 42 de l’ère Meiji (Procédure de confiscation au profit de l’État prévue à l’article 5 de la loi réprimant les infractions relatives aux timbres fiscaux)",
+      "La confiscation au profit de l’État prévue à l’article 5 de la loi n° 39 de l’an 42 de l’ère Meiji doit être effectuée par le chef du bureau des impôts au moyen de la remise d’un ordre écrit."
+    ],
+    "ru": [
+      "Приказ Министерства финансов № 28, 42-й год Мэйдзи",
+      "Приказ Министерства финансов № 28, 42-й год Мэйдзи (Порядок изъятия в пользу государства по статье 5 Закона о наказании за правонарушения, связанные с гербовыми марками)",
+      "Изъятие в пользу государства, предусмотренное статьёй 5 Закона № 39, 42-й год Мэйдзи, должно осуществляться начальником налоговой инспекции посредством вручения письменного распоряжения."
+    ],
+    "pt": [
+      "Portaria do Ministério das Finanças n.º 28 do ano 42 de Meiji",
+      "Portaria do Ministério das Finanças n.º 28 do ano 42 de Meiji (Procedimento de perda a favor do Estado previsto no artigo 5.º da Lei de Punição das Infrações relativas aos Selos Fiscais)",
+      "A perda a favor do Estado prevista no artigo 5.º da Lei n.º 39 do ano 42 de Meiji deve ser efetuada pelo chefe da repartição de finanças mediante a entrega de uma ordem escrita."
+    ]
+  },
+  "expectedNumericReferences": [
+    [
+      42,
+      28
+    ],
+    [
+      42,
+      28,
+      5
+    ],
+    [
+      42,
+      39,
+      5
+    ]
+  ],
+  "semanticReview": {
+    "sourceLeafCount": 3,
+    "preservedReferences": [
+      "Meiji 42 / Finance Ordinance 28",
+      "Meiji 42 / Act 39",
+      "Article 5",
+      "tax office head",
+      "delivery of a written order"
+    ],
+    "operativeMeaning": "The tax office head must implement the specified forfeiture to the State by delivering a written order. The named actor, written-order requirement and duty are retained; no court, warrant or additional procedure is invented. No commencement clause absent from the source is added.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM checked all three source leaves, references, administrative actor, delivery and written-order requirement. No independent human review."
+  },
+  "generatedAt": "2026-12-13T09:38:22.865689+00:00"
+}

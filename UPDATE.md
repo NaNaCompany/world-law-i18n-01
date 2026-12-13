@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Seventh translation batch and 217-route source increment
+
+- Added 24 translations from three immutable JP03 source snapshots concerning revenue-stamp attachment, forfeiture-to-State procedure and revenue-stamp paper. Total: 120 translations from fifteen source snapshots.
+- Preserved the duty to affix fee-equivalent stamps, the tax-office head's duty to deliver a written forfeiture order, the continuous wavy watermark specification and temporary permission to use the previous stamp design. The latter is not permission to reuse spent stamps. No commencement text absent from the first two sources is invented; their dated source metadata remains separate.
+- Appended 217 newly published original routes from exact built source commit `631dc040557d595296243a8755711340da957e5c`, retaining earlier pins and the separate prior 500-route increment. The queue now has 15,869 original canonical routes and 126,952 prospective translations. These new pending source records are not counted as translated.
+- Every translated page retains its original source snapshot and dates, official source and reuse links, all eight peer translations, unofficial LLM notice and publisher integrations. Earlier 96 translated HTML pages remain byte-identical to the sixth published release.
+
 ## 2026-12-13 — Sixth translation batch: separate era-name orders
 
 - Added eight translations each of the separately identified 1989 and 2019 orders titled `元号を改める政令`, sourced from immutable published JP03 commit `99dd6312f94f14296c4f3399c6226b494e450446`. Total: 96 translations of twelve source snapshots.
