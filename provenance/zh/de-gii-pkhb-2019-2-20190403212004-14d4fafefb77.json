@@ -1,0 +1,230 @@
+{
+  "sourceId": "de-gii-pkhb-2019-2-20190403212004-14d4fafefb77",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-pkhb-2019-2-20190403212004-14d4fafefb77.html",
+  "sourceHtmlSha256": "d13632437e638e8d629ee7f2a850be356ce2f276b335f334aecd548de8a9c162",
+  "sourceSha256": "14d4fafefb778bf93ffcae83783eb1bb77ee37c8b01f8b1408d0cf9dc9b7be6b",
+  "sourceTextSha256": "f86c3c813b091218418194a7f944182ea7799a1415ebdfb99ac4e8b145411a9a",
+  "sourceLanguage": "de",
+  "targetLanguage": "zh",
+  "revisionIdentifier": "BJNR016100019_20190403212004_14d4fafefb77",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20190403212004; retrieved 2026-12-13T11:54:59.662315+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2019-02-21",
+  "sourceXmlBuildDate": "20190403212004",
+  "sourceRetrievalAt": "2026-12-13T11:54:59.662315+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "14d4fafefb778bf93ffcae83783eb1bb77ee37c8b01f8b1408d0cf9dc9b7be6b",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-pkhb-2019-2-20190403212004-14d4fafefb77.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "57ddf5a97be7611740d3298b026b7b386ccb612f73682f0f25777f6d8f8a4809",
+  "sourceLeafCount": 31,
+  "translatedLeafCount": 31,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T14:04:45.047308+00:00",
+  "verifiedAt": "2026-12-13T14:05:42.203090+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 31,
+    "translatableSourceLeafCount": 21,
+    "operativeMeaning": "Translate the actual 2019 notice, not an updated 2012 notice. The preamble cites amendments by Act 24 March 2011 article6 item2 and Ordinance 31 August2015 article145 item2; Bavarian Justice Ministry communication8February2019, not the old consumer-protection ministry communication. Amounts apply from1January2019 and remain income DEDUCTIONS:224,492,393,373,350,284EUR, not benefit payments or present entitlements. Preserve gainful activity, spouse/statutory civil partner and each additional person maintained under a statutory obligation. Literal ordinal-years-of-life boundaries15th→18th,7th→14th,until completion6th remain; no completed-age flattening or invented adult age. Closing signature is Justice AND Consumer Protection. Marker(XXXX), a)/b)/c)/d), one localized omission, fixed source dates and relative source status remain. Common retained statutory wording was independently matched to the earlier source, with explicit date/amount changes; every changed preamble and signature was authored in all eight targets.",
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 1,
+    "sourceLanguageEvidence": "Pinned documentLanguage/article lang=de; raw XML, tree, retained leaves, attributes, parents, omission and published source HTML independently verified.",
+    "targetLanguageRule": "Original de excluded; eight actual retained-body translations ko,en,ja,zh,es,fr,ru,pt.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM authored and compared all retained legal leaves and changed historical citations/signature in eight languages; independent numeric/currency/source-structure validation. No independent human legal review."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [
+    {
+      "sourceLanguage": "de",
+      "sourceUnit": "EUR",
+      "sourceLeafId": 15,
+      "sourceToken": "224 Euro",
+      "expectedBaseUnitAmount": 224,
+      "targetNumberToken": "224",
+      "targetCurrencyTerms": {
+        "ko": "유로",
+        "en": "euros",
+        "ja": "ユーロ",
+        "zh": "欧元",
+        "es": "euros",
+        "fr": "euros",
+        "ru": "евро",
+        "pt": "euros"
+      },
+      "expectedOccurrences": 1
+    },
+    {
+      "sourceLanguage": "de",
+      "sourceUnit": "EUR",
+      "sourceLeafId": 17,
+      "sourceToken": "492 Euro",
+      "expectedBaseUnitAmount": 492,
+      "targetNumberToken": "492",
+      "targetCurrencyTerms": {
+        "ko": "유로",
+        "en": "euros",
+        "ja": "ユーロ",
+        "zh": "欧元",
+        "es": "euros",
+        "fr": "euros",
+        "ru": "евро",
+        "pt": "euros"
+      },
+      "expectedOccurrences": 1
+    },
+    {
+      "sourceLanguage": "de",
+      "sourceUnit": "EUR",
+      "sourceLeafId": 21,
+      "sourceToken": "393 Euro",
+      "expectedBaseUnitAmount": 393,
+      "targetNumberToken": "393",
+      "targetCurrencyTerms": {
+        "ko": "유로",
+        "en": "euros",
+        "ja": "ユーロ",
+        "zh": "欧元",
+        "es": "euros",
+        "fr": "euros",
+        "ru": "евро",
+        "pt": "euros"
+      },
+      "expectedOccurrences": 1
+    },
+    {
+      "sourceLanguage": "de",
+      "sourceUnit": "EUR",
+      "sourceLeafId": 23,
+      "sourceToken": "373 Euro",
+      "expectedBaseUnitAmount": 373,
+      "targetNumberToken": "373",
+      "targetCurrencyTerms": {
+        "ko": "유로",
+        "en": "euros",
+        "ja": "ユーロ",
+        "zh": "欧元",
+        "es": "euros",
+        "fr": "euros",
+        "ru": "евро",
+        "pt": "euros"
+      },
+      "expectedOccurrences": 1
+    },
+    {
+      "sourceLanguage": "de",
+      "sourceUnit": "EUR",
+      "sourceLeafId": 25,
+      "sourceToken": "350 Euro",
+      "expectedBaseUnitAmount": 350,
+      "targetNumberToken": "350",
+      "targetCurrencyTerms": {
+        "ko": "유로",
+        "en": "euros",
+        "ja": "ユーロ",
+        "zh": "欧元",
+        "es": "euros",
+        "fr": "euros",
+        "ru": "евро",
+        "pt": "euros"
+      },
+      "expectedOccurrences": 1
+    },
+    {
+      "sourceLanguage": "de",
+      "sourceUnit": "EUR",
+      "sourceLeafId": 27,
+      "sourceToken": "284 Euro",
+      "expectedBaseUnitAmount": 284,
+      "targetNumberToken": "284",
+      "targetCurrencyTerms": {
+        "ko": "유로",
+        "en": "euros",
+        "ja": "ユーロ",
+        "zh": "欧元",
+        "es": "euros",
+        "fr": "euros",
+        "ru": "евро",
+        "pt": "euros"
+      },
+      "expectedOccurrences": 1
+    }
+  ],
+  "terminologyEvidence": [
+    {
+      "source": "https://www.gesetze-im-internet.de/lpartg/__1.html",
+      "support": "The official statute title identifies the registered life-partnership institution. Lebenspartner is translated as the statutory civil partner, not a general unregistered cohabitant. No later formation or marriage rules are inserted into the frozen 2012 notice."
+    }
+  ],
+  "sourceStructuralMarkers": {
+    "11": "(XXXX)",
+    "20": "a)",
+    "22": "b)",
+    "24": "c)",
+    "26": "d)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "9": "structural-whitespace",
+    "10": "source-identifier",
+    "28": "structural-whitespace",
+    "29": "source-identifier",
+    "32": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 21,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文省略",
+    "types": {
+      "fussnoten": "编辑注释"
+    },
+    "body": "表格、图示、公式、外部文件或原文编辑注释的内容已省略。本说明并非法令正文。",
+    "officialSourceLabel": "官方原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/zh/de-gii-pkhb-2019-2-20190403212004-14d4fafefb77.html",
+  "html": "zh/de-gii-pkhb-2019-2-20190403212004-14d4fafefb77.html",
+  "htmlSha256": "403da42ff8e82a9ab5e31766c400fb0ece66f9ad8c26fe9deb4f559db422ab4f"
+}
