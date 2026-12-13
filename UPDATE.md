@@ -1,5 +1,11 @@
 # Update log
 
+## 2026-12-13 — Ninth batch: second English original
+
+- Added eight actual non-English translations of `Church of Scotland (Lord High Commissioner) Act 2025`, original enacted version `ukpga/2025/9/enacted`, from fixed parent commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. Total: 136 translations of seventeen source snapshots; two completed Japanese-target law pages.
+- Preserved all nineteen source lines, Catholic eligibility permission, the complete quoted deletion from section 12 of the Roman Catholic Relief Act 1829, the specific royal office and Church General Assembly, territorial extent and short title. The Act commences on passing day; the separate leases Act's two-month delay is not copied into this text.
+- Directly checked the selected official Act's OGL3 adoption and recorded a document-specific licence receipt. Commercial adaptation permissions, acknowledgement, exclusions and no-endorsement conditions remain satisfied. Existing source pins, original statutory HTML and earlier 128 translated HTML pages remain unchanged.
+
 ## 2026-12-13 — Eighth batch: English original translated into eight other languages
 
 - Added actual Korean, Japanese, Chinese, Spanish, German, French, Russian and Portuguese translations of the complete retained English text of `Zoological Society of London (Leases) Act 2024`, original enacted version `ukpga/2024/20/enacted`, from fixed parent commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. English is excluded as the source language. Total: 128 translations of sixteen source snapshots.
