@@ -13,7 +13,7 @@ if ID in review_holds['holdSourceIds']:
 matches=[]
 for inventory_path in (R/'sources').glob('incremental-source-inventory-*.json'):
  candidate=json.loads(inventory_path.read_text(encoding='utf-8'))
- if candidate['repository'] in {'world-law-de','world-law-de-02'}:
+ if candidate['repository'] in {'world-law-de','world-law-de-02','world-law-de-03'}:
   matches.extend((candidate,d) for d in candidate['documents'] if d['sourceId']==ID)
 if len(sys.argv)>2:
  assert len(sys.argv)==4 and sys.argv[2]=='--candidate-inventory'
@@ -24,7 +24,7 @@ if len(sys.argv)>2:
  matches.extend((candidate,d) for d in candidate['documents'] if d['sourceId']==ID)
 assert len(matches)==1,'Source must occur once in a registered completed publication snapshot'
 inventory,entry=matches[0];PIN=entry['sourcePublishedCommit'];SOURCE_REPOSITORY=entry['sourceRepository']
-assert SOURCE_REPOSITORY==inventory['repository'] and SOURCE_REPOSITORY in {'world-law-de','world-law-de-02'}
+assert SOURCE_REPOSITORY==inventory['repository'] and SOURCE_REPOSITORY in {'world-law-de','world-law-de-02','world-law-de-03'}
 assert inventory['exactPagesBuild']['commit']==PIN and inventory['exactPagesBuild']['status']=='built'
 sha=lambda v:hashlib.sha256(v if isinstance(v,bytes) else v.encode('utf-8')).hexdigest()
 js=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':'))
@@ -59,7 +59,7 @@ if renderer==SEMANTIC_RENDERER:
   assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
  else:
   assert entry['sourceSemanticRenderingMode']=='initial-published-snapshot-not-rendering-correction' and entry['semanticLayoutReview']==doc['semanticLayoutReview']
-  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json','content/semantic-layout-review-batch9.json','content/semantic-layout-review-batch10.json'}
+  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json','content/semantic-layout-review-batch9.json','content/semantic-layout-review-batch10.json','content/semantic-layout-review-batch11.json'}
   review_raw=show(review_path);assert sha(review_raw)==entry['semanticLayoutReviewSha256']
   local_path=entry.get('localSemanticLayoutReviewPath')
   if local_path is None:assert SOURCE_REPOSITORY=='world-law-de' and review_path=='content/semantic-layout-review-batch5.json';local_path='sources/semantic-layout-review-de-batch5.json'

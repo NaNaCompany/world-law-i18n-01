@@ -134,11 +134,11 @@ for entry in queue:
   entry['semanticExclusionV1Clearance']=clearance
   entry['sourceStructureReview']='Preformatted nodes independently cleared as retained prose/list/plain-text forms; raw XML/tree/leaf/omission checks and actual translation remain required.'
  if entry['sourceId'] in held_ids:
-  assert not completed and not entry.get('sourceOnlyHeadingOrDeletionMarkers')
+  assert not completed and not (entry.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceHasNoRetainedStatutoryBody') or entry.get('retainedStatutoryBodyNonWhitespaceCharacters')==0)
   entry.update(status='pending-semantic-exclusion-review',completedLanguages=[],semanticExclusionReviewHold=True,semanticExclusionReviewSnapshot=review_holds['snapshot'])
   entry['sourceStructureReview']=review_holds['reason']
   continue
- if entry.get('sourceOnlyHeadingOrDeletionMarkers'):
+ if (entry.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceHasNoRetainedStatutoryBody') or entry.get('retainedStatutoryBodyNonWhitespaceCharacters')==0):
   assert not completed,'A no-body source cannot be counted as eight complete translations'
   entry['status']='pending-source-no-body';entry['completedLanguages']=[]
   continue
@@ -153,8 +153,8 @@ write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'published
  'additionalPublishedSourceSnapshots':incremental_snapshots,
  'totalSourceDocuments':len(queue),'targetTranslations':len(queue)*8,
  'completedTranslations':committed_total,'sourceInventoryComplete':False,
- 'sourceNoBodyDocuments':[entry['sourceId'] for entry in queue if entry.get('sourceOnlyHeadingOrDeletionMarkers')],
- 'blockedSourceNoBodyTranslations':8*sum(bool(entry.get('sourceOnlyHeadingOrDeletionMarkers')) for entry in queue),
+ 'sourceNoBodyDocuments':[entry['sourceId'] for entry in queue if (entry.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceHasNoRetainedStatutoryBody') or entry.get('retainedStatutoryBodyNonWhitespaceCharacters')==0)],
+ 'blockedSourceNoBodyTranslations':8*sum(bool((entry.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceHasNoRetainedStatutoryBody') or entry.get('retainedStatutoryBodyNonWhitespaceCharacters')==0)) for entry in queue),
  'semanticExclusionReviewHoldDocuments':review_holds['holdSourceIds'],
  'blockedSemanticExclusionReviewTranslations':8*len(held_ids),
  'semanticExclusionReviewSnapshot':review_holds['snapshot'],
@@ -171,7 +171,7 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
  if mapping.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2'}:
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
-  assert mapping['sourceRepository']==capture['sourceRepository'] and capture['sourceRepository'] in {'world-law-de','world-law-de-02'}
+  assert mapping['sourceRepository']==capture['sourceRepository'] and capture['sourceRepository'] in {'world-law-de','world-law-de-02','world-law-de-03'}
   assert mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']
   assert (capture['sourceRepository'],capture['sourcePublishedCommit']) in registered_pins
   d=capture['document'];assert d['documentLanguage']=='de' and d['sourceAdapter']==mapping['sourceAdapter']

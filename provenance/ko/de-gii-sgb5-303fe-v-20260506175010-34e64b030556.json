@@ -1,0 +1,126 @@
+{
+  "sourceId": "de-gii-sgb5-303fe-v-20260506175010-34e64b030556",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-sgb5-303fe-v-20260506175010-34e64b030556.html",
+  "sourceHtmlSha256": "7b82167377f89c6762021f65dd7c8a3d75787fcff87f34851126ab6730ebe38d",
+  "sourceSha256": "34e64b030556b2a2597939939809e8f3dcdbc0b9a6f605cb662dd68c237cd705",
+  "sourceTextSha256": "6bec33c3c1a2b309000814412eca1ba9d99402d6eed204162f70b96213da2ac4",
+  "sourceLanguage": "de",
+  "targetLanguage": "ko",
+  "revisionIdentifier": "BJNR01B0C0025_20260506175010_34e64b030556",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175010; retrieved 2026-12-13T19:49:51.534886+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2025-01-29",
+  "sourceXmlBuildDate": "20260506175010",
+  "sourceRetrievalAt": "2026-12-13T19:49:51.534886+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "34e64b030556b2a2597939939809e8f3dcdbc0b9a6f605cb662dd68c237cd705",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-sgb5-303fe-v-20260506175010-34e64b030556.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "c403af229aeb48d5ebca62cf09cf1669fe35771dbd10894f868097d4e81178f1",
+  "sourceLeafCount": 11,
+  "translatedLeafCount": 11,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T21:17:31.354184+00:00",
+  "verifiedAt": "2026-12-13T21:20:06.438786+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 11,
+    "translatableSourceLeafCount": 4,
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 1,
+    "operativeMeaning": "SGBBook5section303f(2)sentence1 statutory-ordinanceauthorization transferredtoFederalInstituteforDrugsANDMedicalDevices. NotSocialSecurityOffice/notdifferentparagraph/nottransferofallmedicaldatafunctions. SourceBook5spelled-outconvertedtonumeral5,303fsuffixretained. OnlyretainedSection1andheadingtranslated;noabsentcommencementinvented.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM explicitly authored all substantive clauses and titles in8targets. Exact statutory labels are localized using source-bound number patterns; the standard ordinance commencement is reused only after exact original-leaf identity comparison with an earlier actual LLM translation. Historicaldates, actors, ceilings, conditions, omissions and retained markers checked. FullrawXML/projection/sourceHTTP independently verified. No independent human legal review.",
+    "sourceLanguageEvidence": "Frozenmetadata/articlede;registeredworld-law-de-03sourcepin.",
+    "targetLanguageRule": "Originaldeexcluded;ko,en,ja,zh,es,fr,ru,pt."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "8": "structural-whitespace",
+    "9": "source-identifier",
+    "13": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 4,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "원문 생략",
+    "types": {
+      "fussnoten": "편집 주석",
+      "kommentar": "편집 주석",
+      "preformatted table": "ASCII 표·상자형 다중 셀 서식",
+      "standangabe": "편집 판본 주석"
+    },
+    "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+    "officialSourceLabel": "공식 원문"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ko/de-gii-sgb5-303fe-v-20260506175010-34e64b030556.html",
+  "html": "ko/de-gii-sgb5-303fe-v-20260506175010-34e64b030556.html",
+  "sourceLiteralReferenceChecks": [
+    {
+      "sourceLeafId": 4,
+      "sourceToken": "303f",
+      "expectedOccurrences": 1
+    },
+    {
+      "sourceLeafId": 12,
+      "sourceToken": "303f",
+      "expectedOccurrences": 1
+    }
+  ],
+  "htmlSha256": "88cf6476500e3645e31671fd67b8f6ee55f39dec41a60fdf00c1130dbbcdde7d"
+}

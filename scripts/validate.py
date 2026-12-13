@@ -267,13 +267,13 @@ for item in queue['documents']:
  assert len(item['targetLanguages'])==len(set(item['targetLanguages']))==8
  assert item['sourceLanguage'].split('-')[0] not in item['targetLanguages']
  assert len(item['completedLanguages'])==(8 if item['status']=='complete-8-languages' else 0)
- if item.get('sourceOnlyHeadingOrDeletionMarkers'):
+ if (item.get('sourceOnlyHeadingOrDeletionMarkers') or item.get('sourceHasNoRetainedStatutoryBody') or item.get('retainedStatutoryBodyNonWhitespaceCharacters')==0):
   assert item['status']=='pending-source-no-body' and item['completedLanguages']==[]
   assert not any(d['sourceId']==item['sourceId'] for d in manifest['documents'])
  if item.get('semanticExclusionReviewHold'):
   assert item['status']=='pending-semantic-exclusion-review' and item['completedLanguages']==[]
   assert not any(d['sourceId']==item['sourceId'] for d in manifest['documents'])
-no_body=[item['sourceId'] for item in queue['documents'] if item.get('sourceOnlyHeadingOrDeletionMarkers')]
+no_body=[item['sourceId'] for item in queue['documents'] if (item.get('sourceOnlyHeadingOrDeletionMarkers') or item.get('sourceHasNoRetainedStatutoryBody') or item.get('retainedStatutoryBodyNonWhitespaceCharacters')==0)]
 assert queue.get('sourceNoBodyDocuments',[])==no_body and queue.get('blockedSourceNoBodyTranslations',0)==len(no_body)*8
 review_holds=load('source-review-holds.json')
 assert hashof((ROOT/review_holds['snapshot']).read_bytes())==review_holds['snapshotSha256']

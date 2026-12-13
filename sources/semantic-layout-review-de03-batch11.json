@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T20:06:44.059974+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "c23529c973e17e9667ad7bdfa09d8de6e69cdce48188efc6ba9211b19a0b6b72",
+  "casesReviewed": 12,
+  "decisionCounts": {
+    "retain": 8,
+    "omit-table": 4
+  },
+  "sourceRecordsReviewed": 6,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-saatv-20260506174716-43cf6c06d72d",
+      "sourceSlug": "saatv",
+      "sourceSha256": "43cf6c06d72d264ed9799cd651e6bdc3f74a08bba6b7b349c92619817cf5a5fb",
+      "sourceTreeSha256": "f50861ae37186f65bc5066f1025189dce73de2b293872601a289fd42c798befd",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "saatv",
+          "sourceSha256": "43cf6c06d72d264ed9799cd651e6bdc3f74a08bba6b7b349c92619817cf5a5fb",
+          "sourceXPath": "/dokumente/norm[75]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "d7e09f6758179ca0bc28e5562cfd0861964e0ac1e1c1f76338d73f37a4d8a9e3",
+          "characters": 5271,
+          "id": "de-gii-saatv-20260506174716-43cf6c06d72d",
+          "sourcePosition": "/dokumente/children/148/children/1/children/0/children/0/children/0/children/1",
+          "subtreeSha256": "fb6860e0f641b81769f84b339169b9c3217b80035c5aef619b3c76c59ba72a81",
+          "sourceTreeSha256": "f50861ae37186f65bc5066f1025189dce73de2b293872601a289fd42c798befd",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-seefiv-20260506174939-b5fa35ae75b0",
+      "sourceSlug": "seefiv",
+      "sourceSha256": "b5fa35ae75b0ce37c513a61db8bc1fcea21eb08c5ae963a05eb474fa2526381e",
+      "sourceTreeSha256": "e66a2dca0afbb3318992433508cb04ea07ed5fb2c3679594acac4ec47fe81de3",
+      "decisions": [
+        {
+          "case": 2,
+          "sourceSlug": "seefiv",
+          "sourceSha256": "b5fa35ae75b0ce37c513a61db8bc1fcea21eb08c5ae963a05eb474fa2526381e",
+          "sourceXPath": "/dokumente/norm[28]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "3a6c8808af0c188c236843e779f8312e7b5d4a8868f25432e68a5c72cbea7971",
+          "characters": 1024,
+          "id": "de-gii-seefiv-20260506174939-b5fa35ae75b0",
+          "sourcePosition": "/dokumente/children/54/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "f4bedafcceb9798f862734ddac0f3b23778d235c0819d70a77054cf45dcdb730",
+          "sourceTreeSha256": "e66a2dca0afbb3318992433508cb04ea07ed5fb2c3679594acac4ec47fe81de3",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-seegvg-20120625150649-976136dce4f3",
+      "sourceSlug": "seegvg",
+      "sourceSha256": "976136dce4f3728461586171140159fe1c9f39cf21016439e20da5b9b11c44ed",
+      "sourceTreeSha256": "a2a77ec45968614c6cda6f60436519f51e9d0ca69dbdd2e07b52dd5f9aa7fa3b",
+      "decisions": [
+        {
+          "case": 3,
+          "sourceSlug": "seegvg",
+          "sourceSha256": "976136dce4f3728461586171140159fe1c9f39cf21016439e20da5b9b11c44ed",
+          "sourceXPath": "/dokumente/norm[3]/textdaten[1]/text[1]/Content[1]/P[4]/pre[1]",
+          "preTextSha256": "59b38d50c195615a1d9df1504c2d8d58122b287b0d349079f999577c99cad196",
+          "characters": 772,
+          "id": "de-gii-seegvg-20120625150649-976136dce4f3",
+          "sourcePosition": "/dokumente/children/4/children/1/children/0/children/0/children/3/children/2",
+          "subtreeSha256": "66bad6bab6730300734882f2512702d08e2c638863c2ba7b9415c31d343d7933",
+          "sourceTreeSha256": "a2a77ec45968614c6cda6f60436519f51e9d0ca69dbdd2e07b52dd5f9aa7fa3b",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-seespbootv-20260506175927-88c93a62cfd4",
+      "sourceSlug": "seespbootv",
+      "sourceSha256": "88c93a62cfd409f0097b5afad9a9caa59ccaaa8aef5ebeda2ed8c4e9fa23eb1c",
+      "sourceTreeSha256": "6c339f0863341b9a089ba0e4bc9cd0cb6727b6ecd3d0b731052d91c7d442ef7c",
+      "decisions": [
+        {
+          "case": 4,
+          "sourceSlug": "seespbootv",
+          "sourceSha256": "88c93a62cfd409f0097b5afad9a9caa59ccaaa8aef5ebeda2ed8c4e9fa23eb1c",
+          "sourceXPath": "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "86c1166bf0ea2a00bd8dcac162f60e1819768515d760949faba2a557926e4bcf",
+          "characters": 22365,
+          "id": "de-gii-seespbootv-20260506175927-88c93a62cfd4",
+          "sourcePosition": "/dokumente/children/58/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "71df6402241dc26b06ffb905f37462a60d2a1887967136a507ae61127c7ab3f1",
+          "sourceTreeSha256": "6c339f0863341b9a089ba0e4bc9cd0cb6727b6ecd3d0b731052d91c7d442ef7c",
+          "decision": "omit-table",
+          "reason": "Boxed multi-section vessel acceptance form, multiple aligned hull/equipment inspection columns and keyed findings; internal footnotes and filling instructions belong to this compound layout. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
+      "sourceSlug": "sportseeschv",
+      "sourceSha256": "049f1ed7fed514c9d9a55603814e0fef025975e18f2a510a7ae42fca0d02b06c",
+      "sourceTreeSha256": "f296c737ec15a16458d07714e8efc770aca05f102e45c64bb811ab310677d7bb",
+      "decisions": [
+        {
+          "case": 5,
+          "sourceSlug": "sportseeschv",
+          "sourceSha256": "049f1ed7fed514c9d9a55603814e0fef025975e18f2a510a7ae42fca0d02b06c",
+          "sourceXPath": "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "7e5a43b1b4c843b71a3380035fa440f06e0bb6aed0eb1b3d24f110c8d90d26b7",
+          "characters": 1417,
+          "id": "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
+          "sourcePosition": "/dokumente/children/40/children/1/children/0/children/0/children/1/children/43",
+          "subtreeSha256": "0bde45623aacae2cf7106e0e2be5b4991cab7978b42a1961c3bc1e257f1045c2",
+          "sourceTreeSha256": "f296c737ec15a16458d07714e8efc770aca05f102e45c64bb811ab310677d7bb",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 6,
+          "sourceSlug": "sportseeschv",
+          "sourceSha256": "049f1ed7fed514c9d9a55603814e0fef025975e18f2a510a7ae42fca0d02b06c",
+          "sourceXPath": "/dokumente/norm[22]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "696631e618f31d9044fd00051925f7fc74b01fe52b3230f91dfb8cfe2c415160",
+          "characters": 1485,
+          "id": "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
+          "sourcePosition": "/dokumente/children/42/children/1/children/0/children/0/children/1/children/37",
+          "subtreeSha256": "62a30d3b1e3d8efcf6230e1137e667670b539177564d4fba9cd7942a2ad1ac5f",
+          "sourceTreeSha256": "f296c737ec15a16458d07714e8efc770aca05f102e45c64bb811ab310677d7bb",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "sportseeschv",
+          "sourceSha256": "049f1ed7fed514c9d9a55603814e0fef025975e18f2a510a7ae42fca0d02b06c",
+          "sourceXPath": "/dokumente/norm[23]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "8460aebfafd3a37a4c63b86f4281f06bfa11fa0015df08b505933b229c152848",
+          "characters": 1379,
+          "id": "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
+          "sourcePosition": "/dokumente/children/44/children/1/children/0/children/0/children/1/children/31",
+          "subtreeSha256": "ae20b7b3d29cdc6016af502bb5d82fa5701dd677ccc33e0b8101e1ae3c74b5f2",
+          "sourceTreeSha256": "f296c737ec15a16458d07714e8efc770aca05f102e45c64bb811ab310677d7bb",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 8,
+          "sourceSlug": "sportseeschv",
+          "sourceSha256": "049f1ed7fed514c9d9a55603814e0fef025975e18f2a510a7ae42fca0d02b06c",
+          "sourceXPath": "/dokumente/norm[24]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "15562464c308fd12c872e7fc0c23b568bc201f7d510d2732b73662ac82240dca",
+          "characters": 1696,
+          "id": "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
+          "sourcePosition": "/dokumente/children/46/children/1/children/0/children/0/children/1/children/21",
+          "subtreeSha256": "52feea1d768e3b64e550cd5d9233eb5978df44f67aa4acdfb3ad3c5cea8c8ff7",
+          "sourceTreeSha256": "f296c737ec15a16458d07714e8efc770aca05f102e45c64bb811ab310677d7bb",
+          "decision": "omit-table",
+          "reason": "Boxed LRC certificate with aligned photograph cell and side-by-side issuer/signature fields. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 9,
+          "sourceSlug": "sportseeschv",
+          "sourceSha256": "049f1ed7fed514c9d9a55603814e0fef025975e18f2a510a7ae42fca0d02b06c",
+          "sourceXPath": "/dokumente/norm[25]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "d0a449d2888bfa8f02c1f662cb9b7f9953df76c358a210c9a03dd53e709fa516",
+          "characters": 1697,
+          "id": "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
+          "sourcePosition": "/dokumente/children/48/children/1/children/0/children/0/children/1/children/21",
+          "subtreeSha256": "7f7a8412de020fae217070ca30c4950e483dd97382cc012e86708a18e853553b",
+          "sourceTreeSha256": "f296c737ec15a16458d07714e8efc770aca05f102e45c64bb811ab310677d7bb",
+          "decision": "omit-table",
+          "reason": "Boxed SRC certificate with aligned photograph cell and side-by-side issuer/signature fields. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 10,
+          "sourceSlug": "sportseeschv",
+          "sourceSha256": "049f1ed7fed514c9d9a55603814e0fef025975e18f2a510a7ae42fca0d02b06c",
+          "sourceXPath": "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "8b75994e7ad976cd0340117a61c4fc05cf69915ebb967d0100d80daf778641ac",
+          "characters": 6269,
+          "id": "de-gii-sportseeschv-20220224212501-049f1ed7fed5",
+          "sourcePosition": "/dokumente/children/50/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "030f4c0493f155df90c6d15aa68827d29ddf5e3066c2dbde90c5e3ab3208f7bd",
+          "sourceTreeSha256": "f296c737ec15a16458d07714e8efc770aca05f102e45c64bb811ab310677d7bb",
+          "decision": "omit-table",
+          "reason": "Boxed multi-page multilingual traditional-vessel engineer certificate, side-by-side front/back and inner-page fields. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-strverksiv-20240718215528-070ca3062708",
+      "sourceSlug": "strverksiv",
+      "sourceSha256": "070ca306270894421b91607e2052f321f02afcd368b89231bbf8af8e0ffa504b",
+      "sourceTreeSha256": "b2787911155a61893ab7fba6f8f7d7d10155d0823995a76ce44b2403c76886e3",
+      "decisions": [
+        {
+          "case": 11,
+          "sourceSlug": "strverksiv",
+          "sourceSha256": "070ca306270894421b91607e2052f321f02afcd368b89231bbf8af8e0ffa504b",
+          "sourceXPath": "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "61a6689071a14bd3aed97d4e0e4322996cde4bc79d1863314231a44b5bd438f9",
+          "characters": 989,
+          "id": "de-gii-strverksiv-20240718215528-070ca3062708",
+          "sourcePosition": "/dokumente/children/26/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "1534c8ecb37dfea31fbf7ac37a307f28e209d570b8bfac55004da59f4ff37aaa",
+          "sourceTreeSha256": "b2787911155a61893ab7fba6f8f7d7d10155d0823995a76ce44b2403c76886e3",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 12,
+          "sourceSlug": "strverksiv",
+          "sourceSha256": "070ca306270894421b91607e2052f321f02afcd368b89231bbf8af8e0ffa504b",
+          "sourceXPath": "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "03a093cb1d95a5c728bdfb92efcfc6085baef06ec9bef3ce9c02bc655d400af5",
+          "characters": 1445,
+          "id": "de-gii-strverksiv-20240718215528-070ca3062708",
+          "sourcePosition": "/dokumente/children/28/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "acdd413801a462c64bb1fa2bc12795a0cb9b42c505d88a5a8b63656a2dcd3c57",
+          "sourceTreeSha256": "b2787911155a61893ab7fba6f8f7d7d10155d0823995a76ce44b2403c76886e3",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    }
+  ],
+  "policy": "Every eligible pre explicitly bound to source/tree/XPath/subtree/text hashes.4 actual boxed/compound table-form layouts omitted in full at exact source positions;8 plain certificates/register/signature blocks retained.394 pre already inside structured exclusions remain excluded. Old published originals and all historical rendering bytes unchanged."
+}
