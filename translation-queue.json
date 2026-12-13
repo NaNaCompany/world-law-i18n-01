@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T14:38:56.655769+00:00",
+  "snapshotAt": "2026-12-13T14:46:48.840927+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -540,7 +540,7 @@
   ],
   "totalSourceDocuments": 18385,
   "targetTranslations": 147080,
-  "completedTranslations": 408,
+  "completedTranslations": 416,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -401045,9 +401045,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "UrhG-5-1 evidence recorded; per-document retained wording and private/editorial exclusions must be checked before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "German data-dn/data-dl/data-da structure and every source-position omission require an independently verified text-mapping adapter; no translation counted yet.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 37,
@@ -585737,5 +585746,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T14:39:33.678534+00:00"
+  "updatedAt": "2026-12-13T14:47:35.495453+00:00"
 }
