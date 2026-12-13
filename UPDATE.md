@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Twelfth batch: public inspection and aviation period rules
+
+- Added sixteen actual translations from two complete retained Japanese snapshots at registered source commit `67c0f085353b4e9f1ec3a6a10477918afc7c0245`: municipal-website public inspection and the special number-of-years rule under the Civil Aeronautics Act. Total: 176 translations from twenty-two source snapshots.
+- Preserved the obligation to provide public inspection through the city/town/village website and commencement on 2024-04-01 (Reiwa 6). No alternative optional publication method is introduced.
+- Preserved the aviation rule's four-year figure, the period **including** 2025-02-01 (Reiwa 7), Article 107-3(5) and the derogation from enforcement regulation Article 219-2(1). The applicability date is distinct from promulgation-day commencement; no single-day limitation or guessed ordinary period is introduced.
+- Every source leaf, statutory number, authority citation and commencement condition is retained. Earlier 160 translated HTML pages remain byte-identical; shared publisher templates, central banner loader, local-host guards and the explicit unofficial LLM notice continue on all generated HTML.
+
 ## 2026-12-13 — Eleventh batch: newly published Japanese source snapshots
 
 - Added sixteen actual translations from two Japanese originals pinned to registered published commit `67c0f085353b4e9f1ec3a6a10477918afc7c0245`: the mercury-law period ordinance and the Reconstruction Agency registration-request officer ordinance. Total: 160 translations from twenty source snapshots.
