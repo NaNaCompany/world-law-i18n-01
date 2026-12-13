@@ -1,3 +1,11 @@
+## Sixteenth translation batch — report duties and recommendation limits
+
+Added sixteen actual full translations of two immutable official Rules from published source commit `abc4f90a0a621cac707df1eb2c54c74fdde49734`, bringing the generated total to 248 translations of 31 original snapshots. Actual Rule classification and official-rule Article 13/PDL1.0 reuse evidence remain separate from the source identifier’s lettering.
+
+The Nuclear Regulation Authority rule requires reporting the fact and reasons for temporary representation, plus the content, date and time of the represented matters. Its establishment-Act references and 19 September 2012 commencement are retained. The National Public Safety Commission rule limits recommended persons to at most 50 for handguns and 500 for air pistols; these are inclusive person counts. Current operative Article 4(1)(4), enabling Article 4(3), the repealed rule’s Article 4(1)(3), and the separate 1971 and 1973 commencement clauses remain distinct. No individual licence, operational firearms instruction or present-force certification is supplied.
+
+The preceding 232 translated law pages remain byte-identical. Text is escaped into the retained source structure, with eight target languages excluding Japanese, peer/original links, provenance and localized unofficial machine-translation notices. The queue remains 16,784 source routes / 134,272 prospective translations, with unresolved sources pending individual review. Publisher integrations, GTM fallback, shared banner and local-host guard remain checked on every HTML page. Independent human review, browser rendering, actual ad delivery and search indexing remain unverified.
+
 ## Fifteenth translation batch — two further official Rules
 
 Added sixteen actual full translations of two immutable, previously deployed official Rules, bringing the generated total to 232 translations of 29 original source snapshots. Source commit remains `abc4f90a0a621cac707df1eb2c54c74fdde49734`; actual source type is `Rule`, reuse nature `official-rule`, with the verified Article 13/PDL1.0 source conditions retained.
