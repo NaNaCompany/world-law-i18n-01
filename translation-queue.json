@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T12:03:21.153014+00:00",
+  "snapshotAt": "2026-12-13T12:08:45.210389+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -142,7 +142,7 @@
   ],
   "totalSourceDocuments": 16785,
   "targetTranslations": 134280,
-  "completedTranslations": 288,
+  "completedTranslations": 296,
   "sourceInventoryComplete": false,
   "enumeratedCanonicalRoutes": 16785,
   "routeInventoryStatus": "All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.",
@@ -206813,7 +206813,7 @@
       "sourceLanguage": "en",
       "sourceLanguageEvidence": "Original article lang attribute; UI html lang ignored.",
       "title": "Financial Assistance to Ukraine Act 2025",
-      "status": "pending_legacy_source_reuse_review",
+      "status": "complete-8-languages",
       "bytes": 7460,
       "targetLanguages": [
         "ko",
@@ -206827,8 +206827,17 @@
       ],
       "revisionIdentifier": null,
       "effectiveDate": null,
-      "completedLanguages": [],
-      "sourceRightsReview": "required-before-translation",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "sourceRightsReview": "official-wording-OGL-3.0-verified",
       "sourceStructureReview": "Retained article text, omissions, original legal wording and editorial additions require per-document review."
     },
     {
@@ -433184,5 +433193,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T12:03:58.287323+00:00"
+  "updatedAt": "2026-12-13T12:09:24.073712+00:00"
 }
