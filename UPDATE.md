@@ -1,3 +1,11 @@
+## Eighteenth translation batch — all retained Secretary General provisions
+
+Added eight actual full translations of the National Personnel Authority Rule on the Secretary General’s powers, with all twenty retained source leaves from published commit `abc4f90a0a621cac707df1eb2c54c74fdde49734`. The generated total is 272 translations of 34 original snapshots. Source type remains Rule, with the original official-rule Article 13/PDL1.0 review and immutable metadata preserved.
+
+Issuing detailed rules and circulars is permitted in performing prescribed administrative and technical responsibilities, subject to the source laws and rules and the express exception for powers reserved by Authority resolution. The three recipient categories are preserved. “Administrative execution corporations” and equivalents describe the source institutional category; no certified official English title is asserted. All retained 2003, 2007 and 2015 commencement provisions remain in source order. Supplementary Article 15 retains its Article 2-through-preceding-Article scope without inventing the absent intervening provisions.
+
+The previous 264 translated law HTML files remain unchanged. The queue continues to represent 16,784 candidate routes / 134,272 prospective translations, not a fully translated corpus. Source text is translated as escaped leaf mappings, retaining structure, references, dates, permission and exception meanings. All HTML pages retain publisher integrations, GTM fallback, shared banner and local-host guard; original/peer links, self-canonical routes and localized unofficial machine-translation notices remain checked. Human legal review, browser rendering, ad delivery and indexing remain unverified.
+
 ## Seventeenth translation batch — historical effect and delegation
 
 Added sixteen actual full translations of two further official Rules from immutable published commit `abc4f90a0a621cac707df1eb2c54c74fdde49734`, bringing the generated total to 264 translations of 33 original source snapshots. Original source metadata, Rule classification and official-rule reuse review remain preserved.
