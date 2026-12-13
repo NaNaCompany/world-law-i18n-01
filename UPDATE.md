@@ -1,3 +1,11 @@
+## Twentieth translation batch — historical Northern Ireland deadline
+
+Added eight actual full translations of the Northern Ireland (Executive Formation) Act 2024, preserving all sixteen source lines from immutable published root commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. The generated total is 288 translations of 36 original source snapshots, with English excluded for this Act and Japanese included.
+
+The enacted 2024 Act replaces the quoted 18 January 2024 date with 8 February 2024 in section 1(1) of the 2022 Executive Formation etc Act. The separate 5 May 2022 election date remains. It is a historical enacted deadline amendment, not an assertion of a present-day appointment window. The two distinct short titles preserve “etc” only in the amended 2022 Act. Full UK territorial extent, including Scotland, and passing-day commencement are retained. Enactment formula, common heading, territorial clause and commencement clause are reused only after exact source-line identity checks. Original text reconstruction, public source bytes and this Act’s official OGL3 adoption were independently verified; editorial matter and media are excluded.
+
+The previous 280 translated law HTML files remain unchanged. Each generated HTML retains source/peer links, self-canonical routes, machine-unreviewed model provenance, localized unofficial-translation notice, four publisher integrations, GTM fallback, shared banner and local-host guard. The pending queue remains 16,785 source routes / 134,280 prospective translations; no complete-corpus claim is made. Independent human review, browser rendering, ad delivery and search indexing remain unverified.
+
 ## Nineteenth translation batch — enacted digital-property Act
 
 Added eight actual full translations of the English-original Property (Digital Assets etc) Act 2025, preserving all twenty source lines from immutable root commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. The generated total is 280 translations of 35 original snapshots. English is excluded; Korean, Japanese, Chinese, Spanish, German, French, Russian and Portuguese bodies are present. The original enacted date is 2 December 2025; later amendments and current force are not assessed.

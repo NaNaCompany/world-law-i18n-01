@@ -1,11 +1,483 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T11:59:07.753448+00:00",
-  "sourceDocuments": 35,
-  "translationCount": 280,
+  "generatedAt": "2026-12-13T12:03:58.287323+00:00",
+  "sourceDocuments": 36,
+  "translationCount": 288,
   "configuredModel": "gpt-6.1-sol",
   "reviewStatus": "machine-unreviewed",
   "documents": [
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "ko",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "93f566e77bc5142009e326876ffca4ec2be56843f9579634275e07209af3788e",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ko/gb-ukpga-2024-2-enacted.html",
+      "html": "ko/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "df76f29dd1601a55416af69203364d69927823fcfb9161d7983efb628b0e0b6f"
+    },
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "ja",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "821c256f740401b57ff217ebcd3e24930acb2663f53e1c06632c0db095aada14",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ja/gb-ukpga-2024-2-enacted.html",
+      "html": "ja/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "7b6b033dab8f9f3d22fa2230ab10e09fd73a86f6b244d773f904bba115b153c4"
+    },
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "zh",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "968b211010cca02b3517113a2bbf35798fc359b9761b0c169be63599d2e72e4d",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/zh/gb-ukpga-2024-2-enacted.html",
+      "html": "zh/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "15764340de68d3a89bca2e54dd7d87d70ab56227930dc6ef5dc1c192c5d97a4a"
+    },
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "es",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "3d711f079580d861e1a0cea1e938404973a1e2a6b7643f79759829f06182d5b7",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/gb-ukpga-2024-2-enacted.html",
+      "html": "es/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "e5a62dea03d97465bdd4ddd67a05dabdd31aba9d62e13548e12f149a643030c7"
+    },
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "de",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "0a4389c5eb61501bfa2ef1e202aa2b0dc9f7e621e05632f7c619844a7046bef1",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/de/gb-ukpga-2024-2-enacted.html",
+      "html": "de/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "926b441f71f94ce479d324d47f747b1f73892b7ba298c5edfb833303c7081e70"
+    },
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "fr",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "9fae3a015f419cb50856275dfde05694972c4a4e77e327cc9fcd98f40ad56bf4",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/fr/gb-ukpga-2024-2-enacted.html",
+      "html": "fr/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "52fd23fcddc3c6ca20e9af4dd370d296e80fa60f1f8a5700b54bb308129ca0fd"
+    },
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "ru",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "bc8a7240ae4418268204769dc653acc63169b1cc20b69296d015e88b49d28027",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ru/gb-ukpga-2024-2-enacted.html",
+      "html": "ru/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "c3f021b3e14943a8aeb7c02ee4294b54668b31698950e1a40a61f06f5151cbc9"
+    },
+    {
+      "sourceId": "gb-ukpga-2024-2-enacted",
+      "sourceRepository": "world-law-portal",
+      "sourcePublishedCommit": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-portal/world-laws/gb-ukpga-2024-2-enacted.html",
+      "sourceHtmlSha256": "2e415135b21fc2c9b79732441255d23d5e198678cf7c878e7042c981fac1099e",
+      "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+      "sourceTextSha256": "e6d51e2c2627f2e321059e1c15ef10ee2af65f855779756844c6681892b8b0b7",
+      "sourceLanguage": "en",
+      "targetLanguage": "pt",
+      "revisionIdentifier": "ukpga/2024/2/enacted",
+      "sourceOfficialLawType": null,
+      "sourceDocumentNature": "official-enacted-UK-act",
+      "sourceVersionLabel": "Original as enacted on 2024-01-25; complete Act including all available text schedules and footnotes. Historical enacted version, not a current consolidated text; subsequent amendments and present force not assessed.",
+      "sourceAdapter": "flat-source-page-v1",
+      "effectiveDateMeaning": "No absolute commencement date independently resolved. The source relative commencement clause is translated verbatim in meaning.",
+      "effectiveDate": null,
+      "promulgationDate": "2024-01-25",
+      "sourceRetrievalAt": "2026-10-25T06:59:17.820285+00:00",
+      "configuredModel": "gpt-6.1-sol",
+      "configuredReasoningEffort": "high",
+      "sourceReuseReview": {
+        "sourceSha256": "04d986a02ec0fa4dff51372d7241d63ea7c37bf7882d585940bf0970d12a7c20",
+        "documentNature": "official-enacted-UK-act",
+        "policy": "OGL-3.0",
+        "policyUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "policyEvidence": "sources/reuse-policy-uk-ogl3-gb-ukpga-2024-2-enacted.json",
+        "basis": "Directly fetched OGL3 permits adaptation and commercial reuse subject to attribution and exclusions. Official selected Act page adopts OGL3. Only original enacted statutory text retained; editorial navigation and additions excluded."
+      },
+      "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+      "resolvedProviderModelId": null,
+      "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+      "translatedBodySha256": "f612a6af94e7fad2d04de345eaeaec67970d9dabe1edc84159fadc31ec359d9f",
+      "sourceLeafCount": 16,
+      "translatedLeafCount": 16,
+      "status": "complete-translation-of-published-source-snapshot",
+      "reviewStatus": "machine-unreviewed",
+      "humanReviewed": false,
+      "generatedAt": "2026-12-13T12:02:55.504284+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
+      "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+      "semanticReview": {
+        "sourceLeafCount": 16,
+        "operativeMeaning": "The 2024 enacted Act replaces only the stated date in section 1(1) of the 2022 Executive Formation etc Act: 18 January 2024 becomes 8 February 2024. The 5 May 2022 election reference is separate. Do not present a historical deadline as an open present-day appointment period. Full UK extent includes Scotland; passing-day commencement is preserved without an invented operative date. Short titles of the 2024 Act and the amended 2022 Act remain distinct, including etc only where present.",
+        "sourceLanguageEvidence": "Original article lang=en and independently reconstructed source text hash; official OGL adoption separately fetched.",
+        "targetLanguageRule": "Original en excluded; ko,ja,zh,es,de,fr,ru,pt actual body translations.",
+        "reviewStatus": "machine-unreviewed",
+        "reviewMethod": "Generating LLM authored and checked all sixteen source lines, both quoted replacement dates, election date, section reference, territory and historical version. Boilerplate reused only for asserted source-identical lines. No independent human legal review."
+      },
+      "sourceOmissionCount": 0,
+      "sourceQuantityChecks": [],
+      "terminologyEvidence": [],
+      "sourceSnapshotPartial": false,
+      "translationCompleteForPublishedSourceSnapshot": true,
+      "omissionNoticeTranslations": null,
+      "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/pt/gb-ukpga-2024-2-enacted.html",
+      "html": "pt/gb-ukpga-2024-2-enacted.html",
+      "htmlSha256": "fcd449cb5f9c34c7cf49e5a6e947f21d0fa6f2cdff350b63fa8cc9247b544d21"
+    },
     {
       "sourceId": "gb-ukpga-2024-20-enacted",
       "sourceRepository": "world-law-portal",
@@ -45,7 +517,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -113,7 +585,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -181,7 +653,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -249,7 +721,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -317,7 +789,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -385,7 +857,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -453,7 +925,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -521,7 +993,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:51:53.508410+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -589,7 +1061,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -656,7 +1128,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -723,7 +1195,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -790,7 +1262,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -857,7 +1329,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -924,7 +1396,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -991,7 +1463,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -1058,7 +1530,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:07:39.282633+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -1125,7 +1597,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1185,7 +1657,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1245,7 +1717,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1305,7 +1777,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1365,7 +1837,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1425,7 +1897,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1485,7 +1957,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1545,7 +2017,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:57:26.354464+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -1605,7 +2077,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -1672,7 +2144,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -1739,7 +2211,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -1806,7 +2278,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -1873,7 +2345,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -1940,7 +2412,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -2007,7 +2479,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -2074,7 +2546,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:01:33.243174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 19,
@@ -2141,7 +2613,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2203,7 +2675,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2265,7 +2737,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2327,7 +2799,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2389,7 +2861,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2451,7 +2923,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2513,7 +2985,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2575,7 +3047,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.657692+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2637,7 +3109,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2701,7 +3173,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2765,7 +3237,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2829,7 +3301,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2893,7 +3365,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -2957,7 +3429,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -3021,7 +3493,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -3085,7 +3557,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:38:22.865689+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 3,
@@ -3149,7 +3621,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3212,7 +3684,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3275,7 +3747,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3338,7 +3810,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3401,7 +3873,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3464,7 +3936,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3527,7 +3999,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3590,7 +4062,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:39:51.198847+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -3653,7 +4125,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -3710,7 +4182,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -3767,7 +4239,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -3824,7 +4296,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -3881,7 +4353,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -3938,7 +4410,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -3995,7 +4467,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -4052,7 +4524,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:25:16.016217+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -4109,7 +4581,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4166,7 +4638,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4223,7 +4695,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4280,7 +4752,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4337,7 +4809,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4394,7 +4866,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4451,7 +4923,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4508,7 +4980,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:51:54.629650+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 20,
@@ -4565,7 +5037,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -4622,7 +5094,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -4679,7 +5151,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -4736,7 +5208,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -4793,7 +5265,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -4850,7 +5322,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -4907,7 +5379,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -4964,7 +5436,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:30:02.314875+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 16,
@@ -5021,7 +5493,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5078,7 +5550,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5135,7 +5607,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5192,7 +5664,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5249,7 +5721,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5306,7 +5778,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5363,7 +5835,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5420,7 +5892,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.994854+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -5477,7 +5949,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5534,7 +6006,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5591,7 +6063,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5648,7 +6120,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5705,7 +6177,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5762,7 +6234,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5819,7 +6291,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5876,7 +6348,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.514196+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -5933,7 +6405,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -5990,7 +6462,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -6047,7 +6519,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -6104,7 +6576,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -6161,7 +6633,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -6218,7 +6690,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -6275,7 +6747,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -6332,7 +6804,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.804291+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 15,
@@ -6391,7 +6863,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6457,7 +6929,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6523,7 +6995,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6589,7 +7061,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6655,7 +7127,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6721,7 +7193,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6787,7 +7259,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6853,7 +7325,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:30:03.796629+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6917,7 +7389,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -6981,7 +7453,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7045,7 +7517,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7109,7 +7581,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7173,7 +7645,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7237,7 +7709,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7301,7 +7773,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7365,7 +7837,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.828358+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7429,7 +7901,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7493,7 +7965,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7557,7 +8029,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7621,7 +8093,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7685,7 +8157,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7749,7 +8221,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7813,7 +8285,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7877,7 +8349,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.654368+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -7941,7 +8413,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8006,7 +8478,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8071,7 +8543,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8136,7 +8608,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8201,7 +8673,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8266,7 +8738,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8331,7 +8803,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8396,7 +8868,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:26:50.494904+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -8461,7 +8933,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8526,7 +8998,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8591,7 +9063,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8656,7 +9128,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8721,7 +9193,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8786,7 +9258,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8851,7 +9323,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8916,7 +9388,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:23:15.971174+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -8981,7 +9453,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9038,7 +9510,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9095,7 +9567,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9152,7 +9624,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9209,7 +9681,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9266,7 +9738,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9323,7 +9795,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9380,7 +9852,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:47:21.996376+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -9437,7 +9909,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -9511,7 +9983,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -9585,7 +10057,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -9659,7 +10131,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -9733,7 +10205,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -9807,7 +10279,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -9881,7 +10353,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -9955,7 +10427,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:15:36.257745+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 11,
@@ -10029,7 +10501,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10094,7 +10566,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10159,7 +10631,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10224,7 +10696,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10289,7 +10761,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10354,7 +10826,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10419,7 +10891,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10484,7 +10956,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T08:52:28.621649+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -10549,7 +11021,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -10613,7 +11085,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -10677,7 +11149,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -10741,7 +11213,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -10805,7 +11277,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -10869,7 +11341,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -10933,7 +11405,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -10997,7 +11469,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:20:38.883296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11061,7 +11533,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11125,7 +11597,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11189,7 +11661,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11253,7 +11725,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11317,7 +11789,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11381,7 +11853,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11445,7 +11917,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11509,7 +11981,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -11573,7 +12045,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11630,7 +12102,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11687,7 +12159,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11744,7 +12216,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11801,7 +12273,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11858,7 +12330,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11915,7 +12387,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -11972,7 +12444,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:42:40.512628+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 10,
@@ -12029,7 +12501,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12093,7 +12565,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12157,7 +12629,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12221,7 +12693,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12285,7 +12757,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12349,7 +12821,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12413,7 +12885,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12477,7 +12949,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.031343+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -12541,7 +13013,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -12605,7 +13077,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -12669,7 +13141,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -12733,7 +13205,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -12797,7 +13269,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -12861,7 +13333,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -12925,7 +13397,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -12989,7 +13461,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.660660+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 13,
@@ -13053,7 +13525,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13117,7 +13589,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13181,7 +13653,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13245,7 +13717,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13309,7 +13781,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13373,7 +13845,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13437,7 +13909,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13501,7 +13973,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:11:22.556261+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13567,7 +14039,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13634,7 +14106,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13701,7 +14173,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13768,7 +14240,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13835,7 +14307,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13902,7 +14374,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -13969,7 +14441,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -14036,7 +14508,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:32:54.475194+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -14101,7 +14573,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14166,7 +14638,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14231,7 +14703,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14296,7 +14768,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14361,7 +14833,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14426,7 +14898,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14491,7 +14963,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14556,7 +15028,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T09:03:45.663706+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 9,
@@ -14621,7 +15093,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -14678,7 +15150,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -14735,7 +15207,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -14792,7 +15264,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -14849,7 +15321,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -14906,7 +15378,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -14963,7 +15435,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -15020,7 +15492,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T11:38:07.802205+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 7,
@@ -15077,7 +15549,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15141,7 +15613,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15205,7 +15677,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15269,7 +15741,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15333,7 +15805,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15397,7 +15869,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15461,7 +15933,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15525,7 +15997,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:52:44.662288+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -15589,7 +16061,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -15653,7 +16125,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -15717,7 +16189,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -15781,7 +16253,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -15845,7 +16317,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -15909,7 +16381,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -15973,7 +16445,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -16037,7 +16509,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:15:42.259275+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 8,
@@ -16101,7 +16573,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16159,7 +16631,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16217,7 +16689,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16275,7 +16747,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16333,7 +16805,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16391,7 +16863,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16449,7 +16921,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16507,7 +16979,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.948740+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16565,7 +17037,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16623,7 +17095,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16681,7 +17153,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16739,7 +17211,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16797,7 +17269,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16855,7 +17327,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16913,7 +17385,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -16971,7 +17443,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:33:55.950311+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17029,7 +17501,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17104,7 +17576,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17179,7 +17651,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17254,7 +17726,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17329,7 +17801,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17404,7 +17876,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17479,7 +17951,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
@@ -17554,7 +18026,7 @@
       "reviewStatus": "machine-unreviewed",
       "humanReviewed": false,
       "generatedAt": "2026-12-13T10:55:26.821296+00:00",
-      "verifiedAt": "2026-12-13T11:59:07.753448+00:00",
+      "verifiedAt": "2026-12-13T12:03:58.287323+00:00",
       "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
       "semanticReview": {
         "sourceLeafCount": 6,
