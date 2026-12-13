@@ -118,6 +118,10 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'sourceSnapshotPartial':bool(d['omissions']),'translationCompleteForPublishedSourceSnapshot':True,
    'omissionNoticeTranslations':m.get('omissionTranslations',{}).get(lang),
    'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}
+  if source_entries[id].get('semanticExclusionV1Clearance'):
+   assert s['semanticExclusionV1Clearance']==source_entries[id]['semanticExclusionV1Clearance']
+   provenance['sourceSemanticExclusionV1Clearance']=s['semanticExclusionV1Clearance']
+   provenance['sourceSemanticExclusionReviewSnapshot']=s['semanticExclusionReviewSnapshot']
   other=' · '.join(f'<a lang="{l}" href="{u}">{names[l]}</a>' for l,u in links.items())
   fields={'Law ID':d['lawIdentifier'],'Revision ID':d['revisionIdentifier'],
    'Revision amendment effective date':d['effectiveDate'],'Original promulgation date':d['promulgationDate'],

@@ -203,6 +203,16 @@ held_ids=set(review_holds['holdSourceIds']);held_entries={item['sourceId'] for i
 assert held_entries==held_ids==set(queue['semanticExclusionReviewHoldDocuments'])
 assert not held_ids&set(no_body) and queue['blockedSemanticExclusionReviewTranslations']==len(held_ids)*8
 assert not held_ids&{d['sourceId'] for d in manifest['documents']}
+cleared_v1={entry['sourceId']:entry for entry in review_holds.get('clearedV1Documents',[])}
+assert set(queue['clearedV1SemanticReviewDocuments'])==set(cleared_v1) and not set(cleared_v1)&held_ids
+for item in queue['documents']:
+ if item['sourceId'] in cleared_v1:
+  assert item['semanticExclusionV1Clearance']==cleared_v1[item['sourceId']]
+  assert item['sourcePublishedCommit']==cleared_v1[item['sourceId']]['sourcePublishedCommit']
+for d in manifest['documents']:
+ if d['sourceId'] in cleared_v1:
+  assert d['sourceSemanticExclusionV1Clearance']==cleared_v1[d['sourceId']]
+  assert d['sourceSha256']==cleared_v1[d['sourceId']]['sourceSha256'] and d['sourceHtmlSha256']==cleared_v1[d['sourceId']]['sourceHtmlSha256']
 files=[p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.relative_to(ROOT).parts]
 assert all(p.resolve().is_relative_to(ROOT) and not p.is_symlink() for p in files)
 assert max(p.stat().st_size for p in files)<95_000_000
@@ -216,6 +226,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
  'semanticExclusionReviewHoldDocuments':len(held_ids),'blockedSemanticExclusionReviewTranslations':len(held_ids)*8,
+ 'unchangedV1SemanticSourcesCleared':len(cleared_v1),
  'queuedLegacyReview':sum(x['status']=='needs_legacy_source_review' for x in queue['documents']),
  'sourceBytes':total,'maximumFileBytes':max(p.stat().st_size for p in files),
  'writeRoot':str(ROOT),'ownedOutputPathsOnly':True,

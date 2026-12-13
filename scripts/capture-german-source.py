@@ -102,6 +102,12 @@ doc['html']=doc['localPath'];doc['sourceAdapter']='de-xml-text-structure-v1';doc
 doc['promulgationDate']=None;doc['amendmentPromulgationDate']=None
 review=dict(doc['sourceReuseReview']);review['policyEvidence']=policy_path;review['independentSourceProjectionReview']='Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source.'
 capture={'document':doc,'sourceRepository':'world-law-de','sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'substantiveBodyPresent':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
+clearance=next((entry for entry in review_holds.get('clearedV1Documents',[]) if entry['sourceId']==ID),None)
+if clearance:
+ assert clearance['sourcePublishedCommit']==PIN and clearance['sourceSha256']==doc['sourceSha256']
+ assert clearance['sourceHtmlSha256']==sha(raw) and clearance['sourceTreeSha256']==capture['adapterVerification']['sourceTreeSha256']
+ capture['semanticExclusionV1Clearance']=clearance
+ capture['semanticExclusionReviewSnapshot']={'path':review_holds['snapshot'],'sha256':review_holds['snapshotSha256']}
 put(R/'sources'/f'{ID}.json',capture)
 css=R/'de-structured.css'
 if css.exists():assert css.read_bytes()==show('de-structured.css')

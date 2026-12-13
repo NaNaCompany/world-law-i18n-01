@@ -1,0 +1,126 @@
+{
+  "sourceId": "de-gii-btm-ndv-21-20230705213502-0b12528417d7",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-btm-ndv-21-20230705213502-0b12528417d7.html",
+  "sourceHtmlSha256": "7d2ebdc2797158fad90a5f6f0c0442d61868361b7ae975169d08e328709b7826",
+  "sourceSha256": "0b12528417d718f7f84e8bddaf1f90cff27bc917f4fa3830d92165fc38187c70",
+  "sourceTextSha256": "e44a190b7962d18742bf4d809e19d2cad82bf89dd2b09b25fb29efa8acbb088b",
+  "sourceLanguage": "de",
+  "targetLanguage": "zh",
+  "revisionIdentifier": "BJNR024600008_20230705213502_0b12528417d7",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20230705213502; retrieved 2026-12-13T11:55:03.602326+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2008-02-18",
+  "sourceXmlBuildDate": "20230705213502",
+  "sourceRetrievalAt": "2026-12-13T11:55:03.602326+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "0b12528417d718f7f84e8bddaf1f90cff27bc917f4fa3830d92165fc38187c70",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-btm-ndv-21-20230705213502-0b12528417d7.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "3f9ae505daed9fb9ab7665286198acc6da0909b4b6a47602d34807df41197892",
+  "sourceLeafCount": 36,
+  "translatedLeafCount": 36,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T14:59:31.235186+00:00",
+  "verifiedAt": "2026-12-13T15:03:52.240650+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 36,
+    "translatableSourceLeafCount": 20,
+    "operativeMeaning": "Historical transition only: person participating ASAT1March2008 with the two listed substances/preparations in3(1)item1 traffic ORmanufacturingexemptpreparations under3(1)item2 retains entitlement UNTIL1September2008. If permit application under3(1)is made BEFOREexpiry, entitlement continues UNTILUNCHALLENGEABLEREJECTION, not merely initial refusal or an invented current blanket licence. Those entitled under sentences1AND2 are FROM1March2008 bound LIKEPERMITHOLDERS by ALLOTHERAct/ordinance provisions; no general exemption. Introductory phrase/list/continuing paragraph stay at original positions and form one operative sentence. BenzylpiperazineBZP and Oripavine identities retained, without adding chemistry, doses or later scheduling. Enabling1(2),1March1994version and expert hearing retained, with Bundesrat consent in closing formula. Article1onlydeletiondash retained; missing annex amendments not reconstructed. Commencement dayAFTERpromulgation remains relative, not execution18February2008. Both editorial omission notices localized.",
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 2,
+    "sourceLanguageEvidence": "Pinned documentLanguage/article lang=de; independent private rawXML/fulltree/retainedleaves/parents/attributes/omissions/publicHTML verification. Not among semantic-review-held inputs.",
+    "targetLanguageRule": "Original de excluded; eight actual retained-body translations ko,en,ja,zh,es,fr,ru,pt.",
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM authored and checked all twenty retained legal/title/numbering/marker/substance leaves in eight languages, split-sentence syntax, entitlement/conditions, exact dates and repeated references. Primary terminology sources consulted only for chemical identities. Independent structure/numeric/date checks. No independent human legal review.",
+    "terminologyReview": "Verkehr is rendered as dealings/circulation under the exact statutory reference, without narrowing it to commercial trade or distribution only."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [
+    {
+      "url": "https://dep.mohw.gov.tw/pro/cp-2731-22038-120.html",
+      "support": "Official terminology identifies Oripavine as 東罌粟鹼; simplified rendering 东罂粟碱. Only the chemical name supports this translation; no Taiwan scheduling, medical-use, synthesis or permission content is imported."
+    },
+    {
+      "url": "https://www.incb.org/incb/uploads/documents/Psychotropics/forms/greenlist/2026/2510307C.pdf",
+      "support": "INCB Chinese terminology identifies benzylpiperazine as 苄基哌嗪. Names only; later international scheduling is not inserted into the frozen German2008 provisions."
+    },
+    {
+      "url": "https://ecddrepository.org/en/oripavine",
+      "support": "WHO ECDD English identifier Oripavine; only substance identity, without pharmacological or scheduling prose."
+    }
+  ],
+  "sourceStructuralMarkers": {
+    "17": "-"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "9": "structural-whitespace",
+    "10": "source-identifier",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "28": "structural-whitespace",
+    "29": "source-identifier",
+    "33": "structural-whitespace",
+    "34": "source-identifier",
+    "37": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 20,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文省略",
+    "types": {
+      "fussnoten": "编辑注释"
+    },
+    "body": "表格、图示、公式、外部文件或原文编辑注释的内容已省略。本说明并非法令正文。",
+    "officialSourceLabel": "官方原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/zh/de-gii-btm-ndv-21-20230705213502-0b12528417d7.html",
+  "html": "zh/de-gii-btm-ndv-21-20230705213502-0b12528417d7.html",
+  "htmlSha256": "6b2735812c5d88f37987f3ad867f82bf053e63f2bf9fac4b4e1b9f5b5a225664"
+}

@@ -89,6 +89,8 @@ for incremental_path in sorted((ROOT/'sources').glob('incremental-source-invento
 # New draft mappings are not counted here; the build/independent validator must complete them.
 review_holds=json.loads((ROOT/'source-review-holds.json').read_text(encoding='utf-8'))
 held_ids=set(review_holds['holdSourceIds'])
+cleared_v1={entry['sourceId']:entry for entry in review_holds.get('clearedV1Documents',[])}
+assert not held_ids&set(cleared_v1)
 assert len(held_ids)==review_holds['holdSourceDocuments']
 assert sha((ROOT/review_holds['snapshot']).read_bytes())==review_holds['snapshotSha256']
 assert held_ids.issubset({entry['sourceId'] for entry in queue})
@@ -102,6 +104,11 @@ if (ROOT/'.git').exists():
   committed_total=len(previous_manifest['documents'])
 for entry in queue:
  completed=committed_completion.get(entry['sourceId'],[])
+ if entry['sourceId'] in cleared_v1:
+  clearance=cleared_v1[entry['sourceId']]
+  assert entry['sourcePublishedCommit']==clearance['sourcePublishedCommit']
+  entry['semanticExclusionV1Clearance']=clearance
+  entry['sourceStructureReview']='Preformatted nodes independently cleared as retained prose/list/plain-text forms; raw XML/tree/leaf/omission checks and actual translation remain required.'
  if entry['sourceId'] in held_ids:
   assert not completed and not entry.get('sourceOnlyHeadingOrDeletionMarkers')
   entry.update(status='pending-semantic-exclusion-review',completedLanguages=[],semanticExclusionReviewHold=True,semanticExclusionReviewSnapshot=review_holds['snapshot'])
@@ -127,6 +134,7 @@ write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'published
  'semanticExclusionReviewHoldDocuments':review_holds['holdSourceIds'],
  'blockedSemanticExclusionReviewTranslations':8*len(held_ids),
  'semanticExclusionReviewSnapshot':review_holds['snapshot'],
+ 'clearedV1SemanticReviewDocuments':list(cleared_v1),
  'enumeratedCanonicalRoutes':len(queue),
  'routeInventoryStatus':'All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.',
  'scope':'Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.',
