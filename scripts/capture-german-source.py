@@ -48,7 +48,7 @@ if renderer==SEMANTIC_RENDERER:
   assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
  else:
   assert entry['sourceSemanticRenderingMode']=='initial-published-snapshot-not-rendering-correction' and entry['semanticLayoutReview']==doc['semanticLayoutReview']
-  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json'}
+  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json','content/semantic-layout-review-batch7.json','content/semantic-layout-review-batch8.json','content/semantic-layout-review-batch9.json'}
   review_raw=show(review_path);assert sha(review_raw)==entry['semanticLayoutReviewSha256']
   local_path=entry.get('localSemanticLayoutReviewPath')
   if local_path is None:assert SOURCE_REPOSITORY=='world-law-de' and review_path=='content/semantic-layout-review-batch5.json';local_path='sources/semantic-layout-review-de-batch5.json'

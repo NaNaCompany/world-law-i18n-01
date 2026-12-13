@@ -1,0 +1,54 @@
+{
+  "status": "verified",
+  "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+  "verifiedAt": "2026-12-13T18:34:44.000721+00:00",
+  "sourceDocuments": 1,
+  "sourceMode": "initial-published-snapshot-not-rendering-correction",
+  "newCompleteTranslations": 0,
+  "rawXMLPublished": false,
+  "reviewedPreNodes": 3,
+  "semanticOmittedNodes": 1,
+  "ordinaryPreNodesRetained": 2,
+  "documents": [
+    {
+      "sourceId": "de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb",
+      "capturePath": "world-law-i18n-01/sources/de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb.json",
+      "captureSha256": "181033da49ab6f590cc51e50d952e75e35722fc9a93f58c3244fc33c34d9db4e",
+      "proof": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "998e6d995cbb03d7624c0ee4021f0cb59b24d0b0f08da1e3ecce7f43d8184064",
+        "sourceTreeSha256": "7ee3849ae0bb6d4a0b4285bf304e3ca67add441972c7d775fc1463b5b4f2130e",
+        "reviewSha256": "8696171f2899af203e35d5412abdce967647a6cc249001d2f7a46bcfcf930f88",
+        "globalReviewSha256": "93199657a477f0b9e00afcfda4b43726deedf6e393fef85bb180edf0b1f5b419",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 3,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 2,
+        "decisionCounts": {
+          "retain": 2,
+          "omit-table": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": false,
+        "initialPublishedSnapshot": true,
+        "officialRevisionIdentifier": "BJNR070710996_20250923215503_998e6d995cbb",
+        "sourceRetrievalAt": "2026-12-13T17:47:06.923615+00:00"
+      },
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb.html",
+        "httpStatus": 200,
+        "entitySha256": "2f1b4e2937636dbd5bcf34cd7e30fb361d4094fc5b17075ab900a4bff2757aef",
+        "originEquivalentSha256": "0d9a1f364e70e4cc1ae93843a841cfb38e8f645a85d1485893b5bac2ee4825ce",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T18:34:43.874372+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      }
+    }
+  ]
+}
