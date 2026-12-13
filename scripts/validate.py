@@ -1,0 +1,91 @@
+"""Independent generated-output validation; no build and no external LLM service."""
+import collections,datetime,hashlib,html,json,pathlib,re,sys,urllib.parse,xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+ROOT=pathlib.Path(__file__).resolve().parent.parent
+assert ROOT==pathlib.Path(r'C:\Users\needl\Desktop\게임공장\world-law-i18n-01')
+BASE='https://nanalab.kr/world-law-i18n-01/'
+hashof=lambda b:hashlib.sha256(b).hexdigest()
+load=lambda p:json.loads((ROOT/p).read_text(encoding='utf-8'))
+class Projection(HTMLParser):
+ def __init__(self):super().__init__(convert_charrefs=True);self.stack=[];self.nodes=[];self.leaves={};self.current=None;self.links=[];self.canonical=[];self.html_lang=None;self.article_lang=None;self.article_count=0
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=='html':self.html_lang=a.get('lang')
+  if tag=='a' and 'href' in a:self.links.append(a['href'])
+  if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a['href'])
+  if tag=='article':self.article_lang=a.get('lang');self.article_count+=1
+  if 'data-jp' in a:self.nodes.append((tag,attrs))
+  if 'data-jl' in a:
+   assert self.current is None
+   self.current=a['data-jl'];assert self.current not in self.leaves;self.leaves[self.current]=''
+ def handle_data(self,data):
+  if self.current is not None:self.leaves[self.current]+=data
+ def handle_endtag(self,tag):
+  if tag=='span' and self.current is not None:self.current=None
+manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
+assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
+htmlfiles=list(ROOT.rglob('*.html'));links=0
+for f in htmlfiles:
+ assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
+ s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
+ path=f.relative_to(ROOT).as_posix();expected=BASE+('' if path=='index.html' else path[:-10] if path.endswith('index.html') else path)
+ assert p.canonical==[expected],(path,p.canonical,expected)
+ for needle in ['G-2ZYSF0173P','GTM-NV2WWQXB','ca-pub-9767176956440077','9f3423bb0d034d91bbe1a12afeff2429','https://nanalab.kr/src_cdn/banner/astra.js','data-nana-publisher="gtm-noscript"','<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV2WWQXB"']:
+  assert needle in s,(path,needle)
+ assert s.index('data-nana-local-guard')<s.index('astra.js')<s.index('data-nana-publisher="adsense"')
+ for needle in ["location.hostname==='localhost'","location.hostname==='::1'","location.hostname==='[::1]'","/^127\\./","location.protocol==='file:'","Content-Security-Policy","frame-src &apos;none&apos;"]:assert needle in s,(path,needle)
+ assert 'class="translation-notice"' in s
+ assert 'GTM-' not in re.search(r'<article\b.*?</article>',s,re.S).group() if '<article ' in s else True
+ for u in p.links:
+  if u.startswith(BASE):
+   rel=urllib.parse.urlsplit(u).path[len('/world-law-i18n-01/'):]
+   dest=ROOT/(rel+'index.html' if not rel or rel.endswith('/') else rel)
+   assert dest.is_file(),(path,u,dest)
+   links+=1
+for d in manifest['documents']:
+ source=load('sources/'+d['sourceId']+'.json');m=load('translations/'+d['sourceId']+'.json');values=m['translations'][d['targetLanguage']]
+ original=Projection();original.feed(source['originalArticleHtml']);translated=Projection();translated.feed((ROOT/d['html']).read_text(encoding='utf-8'))
+ assert translated.article_count==1 and translated.html_lang==translated.article_lang==d['targetLanguage']
+ assert translated.nodes==original.nodes, (d['html'],'source structure altered')
+ assert list(translated.leaves)==[str(x['id']) for x in source['leaves']]
+ assert list(translated.leaves.values())==values
+ assert len(values)==len(source['leaves'])==d['sourceLeafCount']==d['translatedLeafCount']
+ assert hashof('\n'.join(values).encode())==d['translatedBodySha256']
+ assert hashof((ROOT/d['html']).read_bytes())==d['htmlSha256']
+ assert source['sourcePublishedCommit']==d['sourcePublishedCommit'] and source['document']['canonicalUrl']==d['originalCanonicalUrl']
+ for key in ['effectiveDate','revisionIdentifier','promulgationDate']:assert source['document'][key]==d[key]
+ assert d['sourceLanguage'].split('-')[0]!=d['targetLanguage'] and d['reviewStatus']=='machine-unreviewed' and d['humanReviewed'] is False
+ assert d['configuredModel']=='gpt-6.1-sol' and d['resolvedProviderModelId'] is None
+ assert datetime.datetime.fromisoformat(d['generatedAt'])<=datetime.datetime.fromisoformat(d['verifiedAt'])
+ assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) for v,leaf in zip(values,source['leaves']))
+ if d['targetLanguage']!='zh':assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
+ for i,expected in enumerate(m.get('expectedNumericReferences',[])):
+  actual=[int(n) for n in re.findall(r'\d+',values[i])]
+  assert collections.Counter(actual)==collections.Counter(expected),(d['html'],i,actual,expected)
+ assert d['originalCanonicalUrl'] in translated.links
+ assert len({u for u in translated.links if u.startswith(BASE) and d['sourceId']+'.html' in u})==8
+ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+sitemap=[n.text for n in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)]
+assert len(sitemap)==len(set(sitemap))==len(htmlfiles)
+for d in manifest['documents']:assert d['canonicalUrl'] in sitemap
+assert len(queue['documents'])==queue['totalSourceDocuments']
+assert len({x['sourceId'] for x in queue['documents']})==len(queue['documents'])
+for item in queue['documents']:
+ assert len(item['targetLanguages'])==len(set(item['targetLanguages']))==8
+ assert item['sourceLanguage'].split('-')[0] not in item['targetLanguages']
+ assert len(item['completedLanguages'])==(8 if item['status']=='complete-8-languages' else 0)
+files=[p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.relative_to(ROOT).parts]
+assert all(p.resolve().is_relative_to(ROOT) and not p.is_symlink() for p in files)
+assert max(p.stat().st_size for p in files)<95_000_000
+total=sum(p.stat().st_size for p in files);assert total<700_000_000
+report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'ok':True,
+ 'sourceDocuments':manifest['sourceDocuments'],'translations':len(manifest['documents']),
+ 'retainedTranslatedLeaves':sum(x['translatedLeafCount'] for x in manifest['documents']),
+ 'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
+ 'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
+ 'queuedLegacyReview':sum(x['status']=='needs_legacy_source_review' for x in queue['documents']),
+ 'sourceBytes':total,'maximumFileBytes':max(p.stat().st_size for p in files),
+ 'writeRoot':str(ROOT),'ownedOutputPathsOnly':True,
+ 'checks':['source-leaf coverage','escaped translation text','exact source structure and attributes','numeric reference multiset','source metadata dates and revision','language normalization','no identical untranslated non-numeric leaves','self canonical','8 peer-language links and original','all local links','sitemap coverage','GA4/GTM/noscript/Cloudflare/AdSense','shared banner loader','local host CSP guard before external scripts','machine-unreviewed model provenance'],
+ 'notVerified':['independent human legal review','browser rendering','actual ad delivery','search indexing']}
+(ROOT/'validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(json.dumps(report,ensure_ascii=False))

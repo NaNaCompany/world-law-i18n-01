@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "url": "https://laws.e-gov.go.jp/terms",
+      "file": "egov-terms.html",
+      "sha256": "d984761fd993755a45405911992cb80826830d21b38ade13fe8216a12910dad7",
+      "retrievedAt": "2026-12-13T05:21:45.233377+00:00"
+    },
+    {
+      "url": "https://laws.e-gov.go.jp/assets/index-902b96a9.js",
+      "file": "egov-ui-bundle.js",
+      "sha256": "413764b83a14878ee767a8667fa59029c6caee50ca1254ba9b972b11eb582bde",
+      "retrievedAt": "2026-12-13T05:21:45.389312+00:00"
+    },
+    {
+      "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "file": "pdl-license.html",
+      "sha256": "c59107ebb5698dd2a795603e81be68f573e728fed0a8f9f0c2626054c23741da",
+      "retrievedAt": "2026-12-13T05:21:45.510260+00:00"
+    },
+    {
+      "url": "https://laws.e-gov.go.jp/assets/terms-a5a45db6.js",
+      "file": "egov-terms-content.js",
+      "sha256": "72d3f23a32cce2f7dff62afd7d3669bad856ff23ff926b159907c2003f9b3277",
+      "retrievedAt": "2026-12-13T05:22:04.447897+00:00"
+    }
+  ],
+  "licenseConditionsObserved": {
+    "commercial": true,
+    "sourceAttribution": true,
+    "processingNotices": true,
+    "thirdPartyRightsExcluded": true
+  },
+  "notBlanketPermissionForThirdPartyContent": true,
+  "officialTermsDirectSourceChecked": true,
+  "officialTermsAdoptionTextChecked": true,
+  "separateLogoExclusionChecked": true
+}

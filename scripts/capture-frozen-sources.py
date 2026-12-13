@@ -1,0 +1,97 @@
+"""Capture immutable published source data; never read another repo's worktree files."""
+import datetime, hashlib, html, json, pathlib, re, subprocess, urllib.request
+
+WORKSPACE = pathlib.Path(r'C:\Users\needl\Desktop\게임공장')
+ROOT = WORKSPACE / 'world-law-i18n-01'
+assert pathlib.Path(__file__).resolve().parent.parent == ROOT
+RTK = r'C:\Users\needl\Documents\Codex\tools\rtk\v1.0.1\rtk.exe'
+PINS = {
+ 'world-law-portal': '257c695dc2b9d6eb775225fd38ac2e22c619c2e0',
+ 'world-law-jp-01': '36f9a13ea6851e0257927a488a532bf178dd2d29',
+ 'world-law-jp-02': '48e69913b81647417b84eb4a66688770871eab7c',
+ 'world-law-jp-03': '99dd6312f94f14296c4f3399c6226b494e450446',
+ 'world-law-jp-04': 'ce617d20ab4733ef7b2d9e70d88b438d1bbaf2e8',
+}
+LANGS = ['ko', 'en', 'ja', 'zh', 'es', 'de', 'fr', 'ru', 'pt']
+now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat()
+sha = lambda b: hashlib.sha256(b).hexdigest()
+def write(rel, value):
+ p = ROOT / rel
+ assert p.resolve().is_relative_to(ROOT)
+ p.parent.mkdir(parents=True, exist_ok=True)
+ p.write_text(json.dumps(value, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+def show(repo, path):
+ return subprocess.check_output([RTK,'bypass','git','show',PINS[repo]+':'+path], cwd=WORKSPACE/repo)
+documents = {}
+for name in ['catalog.json', 'additions-catalog.json']:
+ for d in json.loads(show('world-law-portal',name))['documents']:
+  if d.get('repository') and d['repository'] != 'world-law-portal': continue
+  documents[d['id']] = (d, 'world-law-portal')
+for repo in list(PINS)[1:]:
+ for d in json.loads(show(repo,'document-manifest.json'))['documents']:
+  documents[d['id']] = (d, repo)
+queue = []
+for id, (d, repo) in documents.items():
+ lang = d.get('documentLanguage','').replace('_','-').split('-')[0].lower()
+ assert lang
+ targets = [x for x in LANGS if x != lang][:8]
+ assert len(targets)==8 and lang not in targets
+ queue.append({'sourceId':id,'title':d['title'],'sourceRepository':repo,
+ 'sourcePublishedCommit':PINS[repo], 'sourceLanguage':lang,
+ 'originalCanonicalUrl':d.get('canonicalUrl',f"https://nanalab.kr/{repo}/{d['html']}"),
+ 'revisionIdentifier':d.get('revisionIdentifier'), 'effectiveDate':d.get('effectiveDate'),
+ 'targetLanguages':targets, 'status':'pending', 'completedLanguages':[],
+ 'sourceRightsReview':'required-before-translation'})
+legacy_inventory=json.loads((WORKSPACE/'.tools/world-law-jp-20261213-base400-translation-inventory.json').read_text(encoding='utf-8'))
+assert legacy_inventory['sourcePublishedCommit']==PINS['world-law-portal']
+for legacy in legacy_inventory['documents']:
+ id=pathlib.PurePosixPath(legacy['path']).stem
+ assert id not in documents
+ queue.append({'sourceId':id,'title':None,'titlePendingSourceReview':True,
+ 'sourceRepository':'world-law-portal','sourcePublishedCommit':PINS['world-law-portal'],
+ 'sourceGitBlob':legacy['gitBlob'],'sourceHtml':legacy['path'],'sourceLanguage':'ja',
+ 'sourceLanguageEvidence':'Parent fixed-SHA inventory of Japanese original article pages; recheck article lang before translating.',
+ 'originalCanonicalUrl':legacy['canonicalUrl'],'revisionIdentifier':None,'effectiveDate':None,
+ 'targetLanguages':[x for x in LANGS if x!='ja'],'status':'needs_legacy_source_review',
+ 'completedLanguages':[],'sourceRightsReview':'required-before-translation',
+ 'sourceStructureReview':'Flat source text/table-tabs may lack leaf structure; not translated until verified.'})
+write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'publishedPins':PINS,
+ 'totalSourceDocuments':len(queue),'targetTranslations':len(queue)*8,
+ 'completedTranslations':0,'sourceInventoryComplete':False,
+ 'scope':'Initial identified subset of the frozen already-published corpus; remaining root legacy pages and Korean repositories require read-only inventory verification. New publications require a separate verified snapshot.',
+ 'documents':queue})
+receipts=[]
+for mapping_path in sorted((ROOT/'translations').glob('*.json')):
+ mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
+ d, repo=documents[mapping['sourceId']]
+ assert repo==mapping['sourceRepository'] and PINS[repo]==mapping['sourcePublishedCommit']
+ raw=show(repo,d['html']); text=raw.decode('utf-8')
+ assert sha(raw)==d['htmlSha256']
+ request=urllib.request.Request(d['canonicalUrl'],headers={'Accept-Encoding':'identity','User-Agent':'NaNaLawTranslationVerification/1.0'})
+ with urllib.request.urlopen(request,timeout=90) as response:
+  live=response.read();status=response.status
+ # Cloudflare inserts its own beacon immediately before </body>; retain its entity hash
+ # and compare the complete origin-equivalent page after removing only that known script.
+ live_normalized=re.sub(rb'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"<>]+"[^>]*data-cf-beacon=[\'\"][^<>]*></script>\n?(?=</body>)',b'',live)
+ assert status==200 and sha(live_normalized)==sha(raw), (d['id'],sha(live),sha(raw))
+ article=re.search(r'<article\b[^>]*>.*?</article>',text,re.S).group()
+ leaves=[{'id':int(i),'text':html.unescape(t)} for i,t in re.findall(r'<span data-jl="(\d+)">(.*?)</span>',article,re.S)]
+ assert len(leaves)==d['structuredRendering']['retainedLeafCount']
+ assert not d['omissions'], 'Omitted source subtrees require localized omission handling before selection'
+ capture={'document':d,'sourceRepository':repo,'sourcePublishedCommit':PINS[repo],
+ 'sourceHtmlSha256':sha(raw),'originalArticleHtml':article,'leaves':leaves,
+ 'sourceLiveVerification':{'url':d['canonicalUrl'],'httpStatus':status,'entitySha256':sha(live),'originEquivalentSha256':sha(live_normalized),'normalization':'Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.','verifiedAt':now()}}
+ write('sources/'+d['id']+'.json',capture)
+ receipts.append(capture['sourceLiveVerification'])
+ if not (ROOT/'templates/publisher-head.html.txt').exists():
+  head=re.search(r'<head>(.*?)</head>',text,re.S).group(1)
+  scripts='\n'.join(re.findall(r'<script\b.*?</script>',head,re.S))
+  assert scripts.index('data-nana-local-guard') < scripts.index('astra.js')
+  for rel,body in [('templates/publisher-head.html.txt',scripts),
+   ('templates/publisher-noscript.html.txt',re.search(r'<noscript\b.*?</noscript>',text,re.S).group()),
+   ('templates/publisher-footer.html.txt',re.search(r'<script data-nana-publisher="cloudflare-fallback".*?</script>',text,re.S).group())]:
+   (ROOT/rel).write_text(body,encoding='utf-8')
+  for name in ['style.css','jp-structured.css']:(ROOT/name).write_bytes(show(repo,name))
+write('sources/published-source-receipts.json',{'verifiedAt':now(),'sources':receipts})
+write('sources/reuse-policy-source-receipts.json',json.loads((WORKSPACE/'.tools/world-law-jp-20261213-next-types-review/reuse-policy-source-receipts.json').read_text(encoding='utf-8')))
+print(json.dumps({'queuedDocuments':len(queue),'queuedTranslations':len(queue)*8,'capturedSources':len(receipts),'writeRoot':str(ROOT)},ensure_ascii=False))

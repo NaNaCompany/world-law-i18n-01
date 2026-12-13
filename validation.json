@@ -1,0 +1,40 @@
+{
+  "verifiedAt": "2026-12-13T08:59:50.822242+00:00",
+  "ok": true,
+  "sourceDocuments": 1,
+  "translations": 8,
+  "retainedTranslatedLeaves": 48,
+  "htmlPages": 18,
+  "localLinksChecked": 271,
+  "sitemapUrls": 18,
+  "queueDocuments": 7607,
+  "queueTranslations": 60856,
+  "queuedLegacyReview": 400,
+  "sourceBytes": 6947591,
+  "maximumFileBytes": 6672457,
+  "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
+  "ownedOutputPathsOnly": true,
+  "checks": [
+    "source-leaf coverage",
+    "escaped translation text",
+    "exact source structure and attributes",
+    "numeric reference multiset",
+    "source metadata dates and revision",
+    "language normalization",
+    "no identical untranslated non-numeric leaves",
+    "self canonical",
+    "8 peer-language links and original",
+    "all local links",
+    "sitemap coverage",
+    "GA4/GTM/noscript/Cloudflare/AdSense",
+    "shared banner loader",
+    "local host CSP guard before external scripts",
+    "machine-unreviewed model provenance"
+  ],
+  "notVerified": [
+    "independent human legal review",
+    "browser rendering",
+    "actual ad delivery",
+    "search indexing"
+  ]
+}
