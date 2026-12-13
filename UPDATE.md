@@ -1,5 +1,13 @@
 # Update log
 
+## 2026-12-13 — Eighth batch: English original translated into eight other languages
+
+- Added actual Korean, Japanese, Chinese, Spanish, German, French, Russian and Portuguese translations of the complete retained English text of `Zoological Society of London (Leases) Act 2024`, original enacted version `ukpga/2024/20/enacted`, from fixed parent commit `257c695dc2b9d6eb775225fd38ac2e22c619c2e0`. English is excluded as the source language. Total: 128 translations of sixteen source snapshots.
+- Directly retrieved OGL v3.0 and the official enacted Act page. Verified adaptation and commercial reuse permissions, acknowledgement, no endorsement and excluded material; retained source attribution to the King’s Printer of Acts of Parliament and The National Archives / legislation.gov.uk. Only original Crown statutory wording is translated, without editorial annotations, explanatory notes, logos, Royal Arms or third-party material.
+- Added the `flat-source-page-v1` source adapter. Reconstructed the original published text SHA-256 exactly, retained all sixteen source lines and their page/line-break/section/subsection order, and escaped every target-language text mapping. Preserved the entire enactment formula, 1961 Act section 7(2), quoted 60-to-150-year substitution, territorial scope, short title and the two-month relative commencement condition. The exact commencement date remains unresolved rather than invented; the 2024-05-24 enactment date is recorded separately.
+- Added the Japanese translation landing page at `ja/`. Generated 139 HTML/sitemap URLs, 912 translated retained leaves and 2,682 validated local links. Existing 120 translated HTML pages remain byte-identical to the seventh published release. Original source HTML, source canonical URLs and earlier source pins remain unchanged.
+- All new target pages, the Japanese index and the expanded licence page inherit GA4, GTM and noscript, Cloudflare Web Analytics, AdSense, the central book banner loader and local-host guards from shared templates. The sitemap leaf remains below 50,000 URLs; repository/file size gates remain 700,000,000/95,000,000 bytes. Exact archive sizes and public readbacks are recorded in the release receipt.
+
 ## 2026-12-13 — Seventh translation batch and 217-route source increment
 
 - Added 24 translations from three immutable JP03 source snapshots concerning revenue-stamp attachment, forfeiture-to-State procedure and revenue-stamp paper. Total: 120 translations from fifteen source snapshots.

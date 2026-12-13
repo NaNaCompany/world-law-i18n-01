@@ -4,6 +4,8 @@ ROOT=pathlib.Path(__file__).resolve().parent.parent
 assert ROOT==pathlib.Path(r'C:\Users\needl\Desktop\게임공장\world-law-i18n-01')
 BASE='https://nanalab.kr/world-law-i18n-01/'
 LANGS={'ko':'한국어','en':'English','zh':'中文','es':'Español','de':'Deutsch','fr':'Français','ru':'Русский','pt':'Português'}
+LANGUAGE_NAMES={**LANGS,'ja':'日本語'}
+PRIORITY=['ko','en','ja','zh','es','de','fr','ru','pt']
 NOTICES={
  'ko':'LLM을 활용한 기계번역입니다. 공식 번역이 아닙니다.',
  'en':'Machine translation using an LLM. This is not an official translation.',
@@ -23,6 +25,9 @@ SCOPE={
  'fr':'Tout le texte de l’instantané original publié est traduit. Consultez les avis signalant les tableaux, figures ou formules omis de cet original. La validité juridique, l’exhaustivité et l’actualité ne sont pas certifiées. Aucune révision par un spécialiste.',
  'ru':'Переведён весь текст опубликованного снимка оригинала. Учитывайте уведомления об исключённых из оригинала таблицах, рисунках или формулах. Юридическая сила, полнота и актуальность не удостоверяются. Проверка специалистом не проводилась.',
  'pt':'Todo o texto da versão original publicada foi traduzido. Consulte os avisos de tabelas, figuras ou fórmulas omitidas nessa versão. Não se certificam a validade jurídica, a integralidade ou a atualidade. Sem revisão por especialistas.'}
+NOTICES['ja']='LLMを用いた機械翻訳です。公式翻訳ではありません。'
+TITLES['ja']='法令翻訳'
+SCOPE['ja']='公開された原文スナップショットに含まれるすべての文章を翻訳しました。原文の表・図・数式の省略告知を確認してください。法的効力、完全性、最新性を保証するものではなく、専門家の確認も受けていません。'
 sha=lambda b:hashlib.sha256(b).hexdigest()
 now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
 esc=lambda x:html.escape(str(x),quote=True)
@@ -33,9 +38,9 @@ def save(p,obj):put(p,json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
 head=(ROOT/'templates/publisher-head.html.txt').read_text(encoding='utf-8')
 noscript=(ROOT/'templates/publisher-noscript.html.txt').read_text(encoding='utf-8')
 footer=(ROOT/'templates/publisher-footer.html.txt').read_text(encoding='utf-8')
-def page(lang,title,path,body,alternates=None):
+def page(lang,title,path,body,alternates=None,nav_languages=None):
  alts=''.join(f'<link rel="alternate" hreflang="{esc(l)}" href="{esc(u)}">' for l,u in (alternates or {}).items())
- nav=' · '.join(f'<a lang="{l}" href="{BASE}{l}/">{n}</a>' for l,n in LANGS.items())
+ nav=' · '.join(f'<a lang="{l}" href="{BASE}{l}/">{n}</a>' for l,n in (nav_languages or LANGS).items())
  return f'<!doctype html><html lang="{lang}"><head>{head}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><link rel="canonical" href="{BASE}{path}">{alts}<link rel="stylesheet" href="{BASE}style.css"><link rel="stylesheet" href="{BASE}jp-structured.css"><style>.translation-notice{{color:#666;font-size:.78rem;line-height:1.5;margin-top:2rem}}.source-metadata{{overflow-wrap:anywhere}}.jp-source-annotation{{display:none}}</style></head><body>{noscript}<header><a href="{BASE}{lang}/">{TITLES[lang]}</a><nav>{nav}</nav></header><main>{body}</main><footer><p class="translation-notice">{NOTICES[lang]}</p><a href="{BASE}license.html">Source and reuse</a></footer>{footer}</body></html>\n'
 generated=[];catalog=[];runat=now()
 for mp in sorted((ROOT/'translations').glob('*.json')):
@@ -44,16 +49,19 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   m['generatedAt']=datetime.datetime.fromtimestamp(mp.stat().st_mtime,datetime.timezone.utc).isoformat()
   save('translations/'+mp.name,m)
  id=m['sourceId'];s=load('sources/'+id+'.json');d=s['document']
- assert m['sourcePublishedCommit']==s['sourcePublishedCommit'] and set(m['translations'])==set(LANGS)
+ source_lang=d['documentLanguage'].replace('_','-').split('-')[0].lower()
+ targets=[l for l in PRIORITY if l!=source_lang][:8]
+ assert m['sourcePublishedCommit']==s['sourcePublishedCommit'] and set(m['translations'])==set(targets)
+ names={l:LANGUAGE_NAMES[l] for l in targets}
  leaves=s['leaves'];assert len(leaves)==m['semanticReview']['sourceLeafCount']
  article=s['originalArticleHtml']
- links={lang:BASE+f'{lang}/{id}.html' for lang in LANGS}
+ links={lang:BASE+f'{lang}/{id}.html' for lang in targets}
  for lang,values in m['translations'].items():
   assert len(values)==len(leaves) and all(isinstance(v,str) and v.strip() for v in values)
   assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
   byid={str(leaf['id']):v for leaf,v in zip(leaves,values)}
   rendered=re.sub(r'<span data-jl="(\d+)">(.*?)</span>',lambda match:f'<span data-jl="{match[1]}">{esc(byid[match[1]])}</span>',article,flags=re.S)
-  rendered=re.sub(r'^(<article\b[^>]*\blang=")ja("[^>]*>)',r'\g<1>'+lang+r'\2',rendered)
+  rendered=re.sub(r'^(<article\b[^>]*\blang=")'+re.escape(source_lang)+r'("[^>]*>)',r'\g<1>'+lang+r'\2',rendered)
   if d['omissions']:
    omission=m['omissionTranslations'][lang]
    rendered=re.sub(r'<strong>Portal omission — ([^<]+)</strong>',lambda match:'<strong>'+esc(omission['titlePrefix']+' — '+omission['types'][match[1]])+'</strong>',rendered)
@@ -66,6 +74,8 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'originalCanonicalUrl':d['canonicalUrl'],'sourceHtmlSha256':s['sourceHtmlSha256'],
    'sourceSha256':d['sourceSha256'],'sourceTextSha256':d['textSha256'],
    'sourceLanguage':d['documentLanguage'],'targetLanguage':lang,'revisionIdentifier':d['revisionIdentifier'],
+   'sourceVersionLabel':d['versionLabel'],'sourceAdapter':d.get('sourceAdapter','jp-text-structure-v3'),
+   'effectiveDateMeaning':d.get('effectiveDateMeaning'),
    'effectiveDate':d['effectiveDate'],'promulgationDate':d['promulgationDate'],
    'sourceRetrievalAt':d['retrievedAt'],'configuredModel':'gpt-6.1-sol','configuredReasoningEffort':'high',
    'sourceReuseReview':s.get('translationSourceReuseReview',d.get('sourceReuseReview')),
@@ -79,33 +89,51 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'sourceSnapshotPartial':bool(d['omissions']),'translationCompleteForPublishedSourceSnapshot':True,
    'omissionNoticeTranslations':m.get('omissionTranslations',{}).get(lang),
    'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}
-  other=' · '.join(f'<a lang="{l}" href="{u}">{LANGS[l]}</a>' for l,u in links.items())
+  other=' · '.join(f'<a lang="{l}" href="{u}">{names[l]}</a>' for l,u in links.items())
   fields={'Law ID':d['lawIdentifier'],'Revision ID':d['revisionIdentifier'],
    'Revision amendment effective date':d['effectiveDate'],'Original promulgation date':d['promulgationDate'],
    'Amendment promulgation date':d['amendmentPromulgationDate'],'Source retrieved at':d['retrievedAt'],
    'Published source commit':s['sourcePublishedCommit']}
+  if d.get('sourceAdapter')=='flat-source-page-v1':
+   fields={'Law ID':d['lawIdentifier'],'Original enacted version':d['revisionIdentifier'],
+   'Original enactment / assent date':d['promulgationDate'],
+   'Commencement date':d['effectiveDateMeaning'],'Source retrieved at':d['retrievedAt'],
+   'Published source commit':s['sourcePublishedCommit']}
   metadata='<dl class="source-metadata">'+''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in fields.items())+'</dl>'
   credit='<section class="provenance"><h2>Source and reuse</h2><p>Source: e-Gov Law Search, Digital Agency, Japan. Original official legislative wording; translated and formatted by NaNa Law Library. This is processed material, not an unmodified government original. No government endorsement is implied.</p><p><a href="https://laws.e-gov.go.jp/law/345AC0000000048">Japanese Copyright Act Article 13(1)</a> · <a href="https://laws.e-gov.go.jp/terms">e-Gov terms</a> · <a href="https://www.digital.go.jp/resources/open_data/public_data_license_v1.0">PDL1.0</a></p><p>No third-party commentary, government logos or source media are reproduced. Source attributes are retained as metadata, separate from translated statutory wording.</p><ul>'+''.join('<li>'+esc(x)+'</li>' for x in d['reuseConditions'])+'</ul></section>'
-  body=f'<h1>{esc(values[1])}</h1><p class="scope">{SCOPE[lang]}</p>{metadata}<p><a lang="ja" href="{d["canonicalUrl"]}">日本語 · Original published source</a> · <a href="{d["sourcePage"]}">Official e-Gov source</a> · <a href="{esc(d["sourceDataUrl"] if "sourceDataUrl" in d else "https://laws.e-gov.go.jp/api/2/law_data/"+d["revisionIdentifier"])}">Exact official revision</a></p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
-  path=f'{lang}/{id}.html';put(path,page(lang,values[1],path,body,{**links,'ja':d['canonicalUrl']}))
+  title_index=d.get('titleLeafIndex',1)
+  if d.get('sourceAdapter')=='flat-source-page-v1':
+   credit='<section class="provenance"><h2>Source and reuse</h2><p>'+esc(d['attributionText'])+'</p><p><a href="'+esc(d['rightsUrl'])+'">Open Government Licence v3.0</a> · <a href="'+esc(d['sourcePage'])+'">Official enacted source</a></p><p>Original source processing: official enacted CLML XML converted to English text. Further change: LLM translation of that published English snapshot into '+esc(LANGUAGE_NAMES[lang])+'. Only original statutory text is translated. No explanatory notes, editorial amendments, logos, crests, Royal Arms or third-party media are reproduced. No official status or endorsement is implied.</p><ul>'+''.join('<li>'+esc(x)+'</li>' for x in d['reuseConditions'])+'</ul></section>'
+   body=f'<h1>{esc(values[title_index])}</h1><p class="scope">{SCOPE[lang]}</p><p class="edition">{esc(m["editionNoticeTranslations"][lang])}</p>{metadata}<p><a lang="en" href="{d["canonicalUrl"]}">English · Original published source</a> · <a href="{d["sourcePage"]}">Official original enacted version</a></p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
+  else:
+   body=f'<h1>{esc(values[1])}</h1><p class="scope">{SCOPE[lang]}</p>{metadata}<p><a lang="ja" href="{d["canonicalUrl"]}">日本語 · Original published source</a> · <a href="{d["sourcePage"]}">Official e-Gov source</a> · <a href="{esc(d["sourceDataUrl"] if "sourceDataUrl" in d else "https://laws.e-gov.go.jp/api/2/law_data/"+d["revisionIdentifier"])}">Exact official revision</a></p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
+  path=f'{lang}/{id}.html';put(path,page(lang,values[title_index],path,body,{**links,source_lang:d['canonicalUrl']},names if source_lang!='ja' else None))
   provenance['htmlSha256']=sha((ROOT/path).read_bytes());save(f'provenance/{lang}/{id}.json',provenance)
-  generated.append(provenance);catalog.append({k:provenance[k] for k in ['sourceId','targetLanguage','sourceLanguage','sourcePublishedCommit','originalCanonicalUrl','revisionIdentifier','effectiveDate','canonicalUrl','html','translatedBodySha256','reviewStatus','sourceOmissionCount','sourceSnapshotPartial','translationCompleteForPublishedSourceSnapshot'] }|{'title':values[1]})
+  generated.append(provenance);catalog.append({k:provenance[k] for k in ['sourceId','targetLanguage','sourceLanguage','sourcePublishedCommit','originalCanonicalUrl','revisionIdentifier','effectiveDate','canonicalUrl','html','translatedBodySha256','reviewStatus','sourceOmissionCount','sourceSnapshotPartial','translationCompleteForPublishedSourceSnapshot'] }|{'title':values[title_index],'displayDate':d['effectiveDate'] or 'enacted '+d['promulgationDate']})
 q=load('translation-queue.json')
 completed={}
 for p in generated:completed.setdefault(p['sourceId'],[]).append(p['targetLanguage'])
 for item in q['documents']:
  item['completedLanguages']=completed.get(item['sourceId'],[])
- if len(item['completedLanguages'])==8:item['status']='complete-8-languages';item['sourceRightsReview']='official-wording-Article13-and-PDL1.0-verified'
+ if len(item['completedLanguages'])==8:
+  item['status']='complete-8-languages'
+  policy=next(p['sourceReuseReview']['policy'] for p in generated if p['sourceId']==item['sourceId'])
+  item['sourceRightsReview']='official-wording-Article13-and-PDL1.0-verified' if policy=='PDL1.0' else 'official-wording-OGL-3.0-verified'
 q['completedTranslations']=len(generated);q['updatedAt']=runat;save('translation-queue.json',q)
-for lang in LANGS:
+index_languages=dict(LANGS)
+if any(p['targetLanguage']=='ja' for p in generated):index_languages['ja']=LANGUAGE_NAMES['ja']
+for lang in index_languages:
  rows=[x for x in catalog if x['targetLanguage']==lang]
- body=f'<h1>{TITLES[lang]}</h1><p>{SCOPE[lang]}</p><p>{len(rows)} translations · {q["totalSourceDocuments"]} source documents in the frozen queue · <a href="{BASE}translation-queue.json">Queue</a></p><ul>'+''.join(f'<li><a href="{x["canonicalUrl"]}">{esc(x["title"])}</a> · {esc(x["effectiveDate"])}</li>' for x in rows)+'</ul>'
+ body=f'<h1>{TITLES[lang]}</h1><p>{SCOPE[lang]}</p><p>{len(rows)} translations · {q["totalSourceDocuments"]} source documents in the frozen queue · <a href="{BASE}translation-queue.json">Queue</a></p><ul>'+''.join(f'<li><a href="{x["canonicalUrl"]}">{esc(x["title"])}</a> · {esc(x["displayDate"])}</li>' for x in rows)+'</ul>'
  put(f'{lang}/index.html',page(lang,TITLES[lang],f'{lang}/',body))
 put('index.html',page('ko',TITLES['ko'],'','<h1>법령 번역</h1><p>게시된 법령 원문 스냅샷의 8개 언어 번역.</p><p>'+str(len(generated))+'개 번역 · <a href="'+BASE+'ko/">한국어 목록</a> · <a href="'+BASE+'translation-catalog.json">번역 카탈로그</a> · <a href="'+BASE+'translation-queue.json">번역 진행 큐</a></p>'))
 put('license.html',page('en','Source and reuse','license.html','<h1>Source and reuse</h1><p>Official Japanese legislative wording is outside copyright protection under <a href="https://laws.e-gov.go.jp/law/345AC0000000048">Japanese Copyright Act Article 13(1)</a>. Source: <a href="https://laws.e-gov.go.jp/">e-Gov Law Search, Digital Agency, Japan</a>.</p><p>Applicable reuse terms: <a href="https://laws.e-gov.go.jp/terms">e-Gov terms</a> and <a href="https://www.digital.go.jp/resources/open_data/public_data_license_v1.0">Public Data License 1.0</a>. Source credit, original links, exact revision, processing disclosure and retained source notices appear on every translation. No government endorsement is implied.</p><p>Translations are new machine-generated processed text. They are unofficial, machine-unreviewed and do not certify legal force, completeness or currentness. Source table, formula and figure omissions must remain disclosed at their original positions. No third-party commentary, images, logos, tables, formulas or figures are copied. Source styles and publisher integrations follow the existing NaNa app templates. Site code and new translation material may be commercially used, modified and redistributed under CC0 1.0, subject to the separate source attribution obligations stated here. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</p>'))
+if any(p['sourceReuseReview']['policy']=='OGL-3.0' for p in generated):
+ uk_licence='<section><h2>United Kingdom enacted legislation</h2><p>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Sources: King’s Printer of Acts of Parliament; The National Archives / <a href="https://www.legislation.gov.uk/">legislation.gov.uk</a>. Exact Act, enacted-version URL and date, original attribution and transformation details appear on each translation.</p><p>OGL3 permits commercial reuse and adaptation with acknowledgement, subject to its conditions and exclusions. Only original enacted legislative wording is translated. Editorial annotations, explanatory notes, site design, personal data, logos, crests, Royal Arms and unauthorised third-party material are excluded. No official status or endorsement is implied. The published original was converted from CLML XML to English text; these pages further translate that frozen text using an LLM. Relative commencement conditions are retained; unresolved absolute commencement dates are not invented.</p><p>New translation contributions are offered under the stated CC0 dedication, subject to the separate OGL source acknowledgement and other conditions. The source material does not become CC0.</p></section>'
+ put('license.html',(ROOT/'license.html').read_text(encoding='utf-8').replace('</main>',uk_licence+'</main>',1))
 save('translation-catalog.json',{'schemaVersion':1,'generatedAt':runat,'completeCorpus':False,'totalTranslations':len(catalog),'completeSourceDocuments':len(completed),'documents':catalog})
 save('batch-manifest.json',{'schemaVersion':1,'generatedAt':runat,'sourceDocuments':len(completed),'translationCount':len(generated),'configuredModel':'gpt-6.1-sol','reviewStatus':'machine-unreviewed','documents':generated})
-urls=[BASE,BASE+'license.html']+[BASE+l+'/' for l in LANGS]+[p['canonicalUrl'] for p in generated]
+urls=[BASE,BASE+'license.html']+[BASE+l+'/' for l in index_languages]+[p['canonicalUrl'] for p in generated]
 put('sitemap.xml','<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(u)+'</loc></url>' for u in urls)+'</urlset>\n')
 put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n')
 put('.nojekyll','')

@@ -25,6 +25,11 @@ class Projection(HTMLParser):
   if self.current is not None:self.leaves[self.current]+=data
  def handle_endtag(self,tag):
   if tag=='span' and self.current is not None:self.current=None
+class ArticleShape(HTMLParser):
+ def __init__(self):super().__init__();self.nodes=[]
+ def handle_starttag(self,tag,attrs):
+  if tag=='span' and 'data-jl' in dict(attrs):return
+  self.nodes.append((tag,[(k,v) for k,v in attrs if not(tag=='article' and k=='lang')]))
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
 htmlfiles=list(ROOT.rglob('*.html'));links=0
@@ -68,7 +73,18 @@ for d in manifest['documents']:
  assert d['configuredModel']=='gpt-6.1-sol' and d['resolvedProviderModelId'] is None
  assert datetime.datetime.fromisoformat(d['generatedAt'])<=datetime.datetime.fromisoformat(d['verifiedAt'])
  assert all(v!=leaf['text'] or re.fullmatch(r'[\d\s０-９]+',v) for v,leaf in zip(values,source['leaves']))
- if d['targetLanguage']!='zh':assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
+ if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
+ if source['document'].get('sourceAdapter')=='flat-source-page-v1':
+  assert hashof(('\n'.join(x['text'] for x in source['leaves'])+'\n').encode())==source['document']['textSha256']
+  assert len(source['leaves'])==source['adapterVerification']['retainedLineCount']
+  original_raw=source['originalPublishedArticleHtml']
+  translated_article=re.search(r'<article\b.*?</article>',(ROOT/d['html']).read_text(encoding='utf-8'),re.S).group()
+  assert original_raw.count('<br>')==translated_article.count('<br>')==len(values)
+  shape_original=ArticleShape();shape_original.feed(original_raw)
+  shape_translated=ArticleShape();shape_translated.feed(translated_article)
+  assert shape_original.nodes==shape_translated.nodes,(d['html'],'flat source element structure changed')
+  assert d['sourceReuseReview']['policy']=='OGL-3.0' and d['sourceLanguage']=='en' and d['targetLanguage']!='en'
+  assert d['effectiveDate']==source['document']['effectiveDate'] and d['promulgationDate']==source['document']['promulgationDate']
  for i,expected in enumerate(m.get('expectedNumericReferences',[])):
   actual=[int(n) for n in re.findall(r'\d+',values[i])]
   assert collections.Counter(actual)==collections.Counter(expected),(d['html'],i,actual,expected)
@@ -77,6 +93,7 @@ for d in manifest['documents']:
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 sitemap=[n.text for n in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)]
 assert len(sitemap)==len(set(sitemap))==len(htmlfiles)
+assert len(sitemap)<=50_000,'Split sitemap leaves before publication'
 for d in manifest['documents']:assert d['canonicalUrl'] in sitemap
 assert len(queue['documents'])==queue['totalSourceDocuments']
 assert len({x['sourceId'] for x in queue['documents']})==len(queue['documents'])

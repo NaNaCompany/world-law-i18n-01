@@ -2,7 +2,11 @@
 
 Eight-language LLM translations of immutable published law snapshots. The source language is excluded from each document's eight target languages. This repository contains actual translated statutory text, separate canonical pages, source provenance and the continuing translation queue.
 
+Japanese originals use `ko/en/zh/es/de/fr/ru/pt`. The published English enacted Act uses `ko/ja/zh/es/de/fr/ru/pt`; it has no duplicate English translation. A Japanese translation index is generated when actual Japanese target text exists. The original article or source-text wrapper determines the source language; interface language is not used for that decision.
+
 Every completed translation preserves all retained source leaves, structural node attributes, revision metadata, source links and reuse notices. Translation coverage refers to the published source snapshot; it does not restore tables, figures, formulas or other material omitted from that snapshot. Untranslated, partial or failed documents remain pending and do not contribute to completion counts.
+
+The English `flat-source-page-v1` adapter independently reconstructs the original English text SHA-256 from every line and preserves its source page, line breaks and statutory numbering. The selected UK source is the original enacted version, with subsequent amendments and present force unassessed. Its relative two-month commencement is translated without inventing an absolute commencement date. Original Crown statutory text is reused under directly checked OGL v3.0 adaptation/commercial-use conditions; attribution, original Act/version links, processing notices and exclusions appear on every translation and the shared licence page. Editorial notes, explanatory material and third-party additions are excluded.
 
 Configured generating model: `gpt-6.1-sol`, reasoning effort `high`, as confirmed by the parent `collaboration.spawn_agent` invocation. A resolved provider model version is not exposed and is recorded as `null`. Translations have `machine-unreviewed` status. No human legal review, legal-force certification or official endorsement is claimed.
 

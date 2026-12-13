@@ -96,6 +96,18 @@ write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'published
 receipts=[]
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
+ if mapping.get('sourceAdapter')=='flat-source-page-v1':
+  capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
+  assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-portal'
+  assert mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']==PINS['world-law-portal']
+  d=capture['document'];assert d['documentLanguage']=='en' and d['sourceAdapter']=='flat-source-page-v1'
+  assert sha(show('world-law-portal',d['html']))==capture['sourceHtmlSha256']==d['htmlSha256']
+  assert d['sourceReuseReview']['policy']=='OGL-3.0' and capture['adapterVerification']['allTextLinesCovered']
+  policy=json.loads((ROOT/'sources/reuse-policy-uk-ogl3.json').read_text(encoding='utf-8'))
+  assert policy['commercialUsePermitted'] and policy['adaptationPermitted'] and policy['officialHttpStatus']==200
+  assert set(mapping['translations'])==set(x for x in LANGS if x!='en')
+  receipts.append(capture['sourceLiveVerification'])
+  continue
  d, repo=documents[mapping['sourceId']]
  assert repo==mapping['sourceRepository'] and PINS[repo]==mapping['sourcePublishedCommit']
  assert d['translation'] is False and d['documentLanguage'].split('-')[0]=='ja'
