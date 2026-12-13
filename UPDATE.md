@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Fourth translation batch with preserved omissions
+
+- Translated all eleven retained source text leaves of `415M60000002055_20031103_000000000000000` into eight languages, bringing the total to 48 translations from six published snapshots. The source snapshot is partial: its four omitted Table/Fig subtrees remain omitted. All 32 corresponding target-language notices keep the original source positions, source paths and official links. No omitted table, formula, figure or other content is invented.
+- Added explicit per-translation and catalog provenance for `sourceOmissionCount`, `sourceSnapshotPartial` and `translationCompleteForPublishedSourceSnapshot`. Complete means the entire retained text of the published snapshot, not the underlying omitted media.
+- Extended independent parser validation to require identical source-node/leaf/omission order and omission attributes. Verified localized omission bodies and the absence of untranslated original omission notices. All 58 generated HTML pages, 352 translated leaves, 1,071 local links and 58 sitemap URLs passed validation. Earlier 40 translated HTML pages remain byte-identical.
+- Publisher integrations, noscript fallback, central book banner and local preview guards remain present on every generated HTML page. All translations remain unofficial and machine-unreviewed.
+
 ## 2026-12-13 — Third translation batch
 
 - Added complete retained source text of `429M60001800001_20170908_000000000000000` and `412M50000002097_20010106_000000000000000` in eight languages: 16 new translations, 40 total from five original source snapshots.

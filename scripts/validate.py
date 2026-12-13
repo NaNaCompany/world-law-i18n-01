@@ -7,7 +7,7 @@ BASE='https://nanalab.kr/world-law-i18n-01/'
 hashof=lambda b:hashlib.sha256(b).hexdigest()
 load=lambda p:json.loads((ROOT/p).read_text(encoding='utf-8'))
 class Projection(HTMLParser):
- def __init__(self):super().__init__(convert_charrefs=True);self.stack=[];self.nodes=[];self.leaves={};self.current=None;self.links=[];self.canonical=[];self.html_lang=None;self.article_lang=None;self.article_count=0
+ def __init__(self):super().__init__(convert_charrefs=True);self.stack=[];self.nodes=[];self.leaves={};self.current=None;self.links=[];self.canonical=[];self.html_lang=None;self.article_lang=None;self.article_count=0;self.sourceOrder=[];self.omissions=[]
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if tag=='html':self.html_lang=a.get('lang')
@@ -15,6 +15,9 @@ class Projection(HTMLParser):
   if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a['href'])
   if tag=='article':self.article_lang=a.get('lang');self.article_count+=1
   if 'data-jp' in a:self.nodes.append((tag,attrs))
+  for marker in ['data-jp','data-jl','data-omitted-node']:
+   if marker in a:self.sourceOrder.append((marker,a[marker]))
+  if 'data-omitted-node' in a:self.omissions.append((tag,attrs))
   if 'data-jl' in a:
    assert self.current is None
    self.current=a['data-jl'];assert self.current not in self.leaves;self.leaves[self.current]=''
@@ -47,6 +50,13 @@ for d in manifest['documents']:
  original=Projection();original.feed(source['originalArticleHtml']);translated=Projection();translated.feed((ROOT/d['html']).read_text(encoding='utf-8'))
  assert translated.article_count==1 and translated.html_lang==translated.article_lang==d['targetLanguage']
  assert translated.nodes==original.nodes, (d['html'],'source structure altered')
+ assert translated.sourceOrder==original.sourceOrder and translated.omissions==original.omissions
+ assert len(translated.omissions)==len(source['document']['omissions'])==d.get('sourceOmissionCount',0)
+ if translated.omissions:
+  output=(ROOT/d['html']).read_text(encoding='utf-8')
+  notice=m['omissionTranslations'][d['targetLanguage']]
+  assert output.count(html.escape(notice['body'],quote=True))==len(translated.omissions)
+  assert 'Portal omission' not in output and 'Table, formula or figure content omitted.' not in output
  assert list(translated.leaves)==[str(x['id']) for x in source['leaves']]
  assert list(translated.leaves.values())==values
  assert len(values)==len(source['leaves'])==d['sourceLeafCount']==d['translatedLeafCount']

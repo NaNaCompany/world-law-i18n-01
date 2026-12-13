@@ -54,6 +54,11 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   byid={str(leaf['id']):v for leaf,v in zip(leaves,values)}
   rendered=re.sub(r'<span data-jl="(\d+)">(.*?)</span>',lambda match:f'<span data-jl="{match[1]}">{esc(byid[match[1]])}</span>',article,flags=re.S)
   rendered=re.sub(r'^(<article\b[^>]*\blang=")ja("[^>]*>)',r'\g<1>'+lang+r'\2',rendered)
+  if d['omissions']:
+   omission=m['omissionTranslations'][lang]
+   rendered=re.sub(r'<strong>Portal omission — ([^<]+)</strong>',lambda match:'<strong>'+esc(omission['titlePrefix']+' — '+omission['types'][match[1]])+'</strong>',rendered)
+   rendered=rendered.replace('Table, formula or figure content omitted. This notice is not statutory text. ',esc(omission['body'])+' ')
+   rendered=rendered.replace('>Official source</a>','>'+esc(omission['officialSourceLabel'])+'</a>')
   # Source metadata remains immutable; translation text is always escaped.
   body_hash=sha(('\n'.join(values)).encode())
   provenance={
@@ -69,7 +74,10 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'status':'complete-translation-of-published-source-snapshot','reviewStatus':'machine-unreviewed',
    'humanReviewed':False,'generatedAt':m['generatedAt'],'verifiedAt':runat,
    'verificationScope':'Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.',
-   'semanticReview':m['semanticReview'], 'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}
+   'semanticReview':m['semanticReview'],'sourceOmissionCount':len(d['omissions']),
+   'sourceSnapshotPartial':bool(d['omissions']),'translationCompleteForPublishedSourceSnapshot':True,
+   'omissionNoticeTranslations':m.get('omissionTranslations',{}).get(lang),
+   'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}
   other=' · '.join(f'<a lang="{l}" href="{u}">{LANGS[l]}</a>' for l,u in links.items())
   fields={'Law ID':d['lawIdentifier'],'Revision ID':d['revisionIdentifier'],
    'Revision amendment effective date':d['effectiveDate'],'Original promulgation date':d['promulgationDate'],
@@ -80,7 +88,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   body=f'<h1>{esc(values[1])}</h1><p class="scope">{SCOPE[lang]}</p>{metadata}<p><a lang="ja" href="{d["canonicalUrl"]}">日本語 · Original published source</a> · <a href="{d["sourcePage"]}">Official e-Gov source</a> · <a href="{esc(d["sourceDataUrl"] if "sourceDataUrl" in d else "https://laws.e-gov.go.jp/api/2/law_data/"+d["revisionIdentifier"])}">Exact official revision</a></p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
   path=f'{lang}/{id}.html';put(path,page(lang,values[1],path,body,{**links,'ja':d['canonicalUrl']}))
   provenance['htmlSha256']=sha((ROOT/path).read_bytes());save(f'provenance/{lang}/{id}.json',provenance)
-  generated.append(provenance);catalog.append({k:provenance[k] for k in ['sourceId','targetLanguage','sourceLanguage','sourcePublishedCommit','originalCanonicalUrl','revisionIdentifier','effectiveDate','canonicalUrl','html','translatedBodySha256','reviewStatus'] }|{'title':values[1]})
+  generated.append(provenance);catalog.append({k:provenance[k] for k in ['sourceId','targetLanguage','sourceLanguage','sourcePublishedCommit','originalCanonicalUrl','revisionIdentifier','effectiveDate','canonicalUrl','html','translatedBodySha256','reviewStatus','sourceOmissionCount','sourceSnapshotPartial','translationCompleteForPublishedSourceSnapshot'] }|{'title':values[1]})
 q=load('translation-queue.json')
 completed={}
 for p in generated:completed.setdefault(p['sourceId'],[]).append(p['targetLanguage'])

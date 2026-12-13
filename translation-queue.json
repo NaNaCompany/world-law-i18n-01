@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T09:11:37.887757+00:00",
+  "snapshotAt": "2026-12-13T09:16:40.721571+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -12,7 +12,7 @@
   },
   "totalSourceDocuments": 15152,
   "targetTranslations": 121216,
-  "completedTranslations": 40,
+  "completedTranslations": 48,
   "sourceInventoryComplete": false,
   "enumeratedCanonicalRoutes": 15152,
   "routeInventoryStatus": "All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.",
@@ -155089,9 +155089,18 @@
         "ru",
         "pt"
       ],
-      "status": "pending",
-      "completedLanguages": [],
-      "sourceRightsReview": "required-before-translation"
+      "status": "complete-8-languages",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "sourceRightsReview": "official-wording-Article13-and-PDL1.0-verified"
     },
     {
       "sourceId": "jp-egov-415m60000002066_20250509_507m60000002045",
@@ -384574,5 +384583,5 @@
       "effectiveDate": null
     }
   ],
-  "updatedAt": "2026-12-13T09:11:42.658134+00:00"
+  "updatedAt": "2026-12-13T09:16:45.790988+00:00"
 }

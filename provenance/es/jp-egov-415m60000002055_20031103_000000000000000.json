@@ -1,0 +1,59 @@
+{
+  "sourceId": "jp-egov-415m60000002055_20031103_000000000000000",
+  "sourceRepository": "world-law-jp-04",
+  "sourcePublishedCommit": "ce617d20ab4733ef7b2d9e70d88b438d1bbaf2e8",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-jp-04/world-laws/jp-egov-415m60000002055_20031103_000000000000000.html",
+  "sourceHtmlSha256": "bcb4dfffacfb2fb2e34e98de7f48e885f6cdebc1c3dfaec304b7a3c980bc416c",
+  "sourceSha256": "b4bc08094732926cc949cc3c540b566e1c094684cc1f5cc8e0ddd7cf0888453d",
+  "sourceTextSha256": "0493664e3b536ba00dc2a05b5adb19d91f71cba5fadc03542e85f3763135635e",
+  "sourceLanguage": "ja",
+  "targetLanguage": "es",
+  "revisionIdentifier": "415M60000002055_20031103_000000000000000",
+  "effectiveDate": "2003-11-03",
+  "promulgationDate": "2003-05-01",
+  "sourceRetrievalAt": "2026-12-13T08:06:05.854751+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "6e6d120ade92df167e4e09dad1116dd8fe5efbf1237af645c8d878b7552d98ae",
+  "sourceLeafCount": 11,
+  "translatedLeafCount": 11,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-13T09:15:36.257745+00:00",
+  "verifiedAt": "2026-12-13T09:16:45.790988+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "sourceLeafCount": 11,
+    "preservedReferences": [
+      "Heisei 15 / 55",
+      "Meiji 14 / Dajokan Proclamation 63",
+      "Article 9",
+      "Heisei 15-11-03 = 2003-11-03",
+      "award date on or after commencement"
+    ],
+    "operativeMeaning": "The form and shape of medals and their ribbon bars follow the referenced table and figures. Four source Table/Fig subtrees were already omitted by the published original; notices remain at exactly those positions and are translated. No omitted visual content is invented. Commencement and application to award dates on or after 3 November 2003 are retained.",
+    "sourceSnapshotPartial": true,
+    "sourceOmissionCount": 4,
+    "reviewStatus": "machine-unreviewed",
+    "reviewMethod": "Generating LLM checked all eleven retained source leaves, technical referents, commencement, award-date application and every localized source-position omission notice. Completion means all text retained in the published snapshot, not recovery of its omitted media. No independent human review."
+  },
+  "sourceOmissionCount": 4,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del portal",
+    "types": {
+      "Table": "Tabla",
+      "Fig": "Figura"
+    },
+    "body": "Se ha omitido el contenido de una tabla, fórmula o figura. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Fuente oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/jp-egov-415m60000002055_20031103_000000000000000.html",
+  "html": "es/jp-egov-415m60000002055_20031103_000000000000000.html",
+  "htmlSha256": "ed966dca67cea685fa612dd7d816b0df257962475d3d50edf30228e526b352ff"
+}

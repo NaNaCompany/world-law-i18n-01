@@ -87,6 +87,10 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  d, repo=documents[mapping['sourceId']]
  assert repo==mapping['sourceRepository'] and PINS[repo]==mapping['sourcePublishedCommit']
+ assert d['translation'] is False and d['documentLanguage'].split('-')[0]=='ja'
+ assert d.get('sourceReuseReview',{}).get('policy')=='PDL1.0'
+ assert d['sourceReuseReview']['sourceSha256']==d['sourceSha256']
+ assert d['sourceReuseReview']['documentNature']=='official-ministerial-ordinance'
  raw=show(repo,d['html']); text=raw.decode('utf-8')
  assert sha(raw)==d['htmlSha256']
  request=urllib.request.Request(d['canonicalUrl'],headers={'Accept-Encoding':'identity','User-Agent':'NaNaLawTranslationVerification/1.0'})
@@ -99,7 +103,9 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  article=re.search(r'<article\b[^>]*>.*?</article>',text,re.S).group()
  leaves=[{'id':int(i),'text':html.unescape(t)} for i,t in re.findall(r'<span data-jl="(\d+)">(.*?)</span>',article,re.S)]
  assert len(leaves)==d['structuredRendering']['retainedLeafCount']
- assert not d['omissions'], 'Omitted source subtrees require localized omission handling before selection'
+ if d['omissions']:
+  assert set(mapping.get('omissionTranslations',{}))==set(mapping['translations']), 'Each source omission requires target-language notices'
+  assert article.count('class="jp-omission"')==len(d['omissions'])
  capture={'document':d,'sourceRepository':repo,'sourcePublishedCommit':PINS[repo],
  'sourceHtmlSha256':sha(raw),'originalArticleHtml':article,'leaves':leaves,
  'sourceLiveVerification':{'url':d['canonicalUrl'],'httpStatus':status,'entitySha256':sha(live),'originEquivalentSha256':sha(live_normalized),'normalization':'Remove only Cloudflare edge-injected type=module beacon immediately before body end; no source content changes.','verifiedAt':now()}}

@@ -24,7 +24,7 @@
   "reviewStatus": "machine-unreviewed",
   "humanReviewed": false,
   "generatedAt": "2026-12-13T09:03:45.413641+00:00",
-  "verifiedAt": "2026-12-13T09:11:42.658134+00:00",
+  "verifiedAt": "2026-12-13T09:16:45.790988+00:00",
   "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
   "semanticReview": {
     "sourceLeafCount": 6,
@@ -39,6 +39,10 @@
     "reviewStatus": "machine-unreviewed",
     "reviewMethod": "Generating LLM checked all six source leaves, cross-references, five-year period and commencement date. No independent human review."
   },
+  "sourceOmissionCount": 0,
+  "sourceSnapshotPartial": false,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": null,
   "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/fr/jp-egov-420m60000040058_20081001_000000000000000.html",
   "html": "fr/jp-egov-420m60000040058_20081001_000000000000000.html",
   "htmlSha256": "2410073dac4e9790076b8a9a58e211fbe340e726a294c5afa181c4b99901040e"
