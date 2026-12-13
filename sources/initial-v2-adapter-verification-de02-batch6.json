@@ -1,0 +1,209 @@
+{
+  "status": "verified",
+  "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+  "verifiedAt": "2026-12-13T16:47:57.039974+00:00",
+  "sourceDocuments": 5,
+  "sourceMode": "initial-published-snapshot-not-rendering-correction",
+  "newCompleteTranslations": 0,
+  "rawXMLPublished": false,
+  "reviewedPreNodes": 8,
+  "semanticOmittedNodes": 7,
+  "ordinaryPreNodesRetained": 1,
+  "documents": [
+    {
+      "sourceId": "de-gii-fleiausbv-2005-20260506175244-5201bde04fb6",
+      "capturePath": "world-law-i18n-01/sources/de-gii-fleiausbv-2005-20260506175244-5201bde04fb6.json",
+      "captureSha256": "3016d9c54b0c9809de5cb8b97842c1fff232f975562bb860ef9db307fe321ffd",
+      "proof": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "5201bde04fb6aac64f43f2b6cf8ab516399e860fd677ff0e0d8cb305b2ab6f23",
+        "sourceTreeSha256": "586ee22711f571fe2a3dc729f0864e0f5224d03448449acb33b2ed1beea31403",
+        "reviewSha256": "8e77558d8376cd631834cd0f3253313b0ab0aa377f9d2e42bf96f728b7c63863",
+        "globalReviewSha256": "0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-table": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": false,
+        "initialPublishedSnapshot": true,
+        "officialRevisionIdentifier": "BJNR089800005_20260506175244_5201bde04fb6",
+        "sourceRetrievalAt": "2026-12-13T15:47:17.758389+00:00"
+      },
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-fleiausbv-2005-20260506175244-5201bde04fb6.html",
+        "httpStatus": 200,
+        "entitySha256": "1bf67c5e039bc644c5149249098184b827f890150a20a621c851e432928645a0",
+        "originEquivalentSha256": "cd2de27433c65ebfe48e9d65a4c9f78fcc8b84fed46897461eb47fdc8ed9f886",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T16:47:38.583340+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      }
+    },
+    {
+      "sourceId": "de-gii-gassv-20260506174800-c66d98a09ce5",
+      "capturePath": "world-law-i18n-01/sources/de-gii-gassv-20260506174800-c66d98a09ce5.json",
+      "captureSha256": "5b06872575684ac1f7455e0107a8e06d96a92ea194d1c52d9002ea0eab67f583",
+      "proof": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "c66d98a09ce5c22d3e176220dbfafec3c8058a06c288e00c161a515dc73b0877",
+        "sourceTreeSha256": "5ce4f62dd840c4449950974a6ce36cfd06367d353a2ecabf51f4539f3f0c43d9",
+        "reviewSha256": "8ae657f13ec9f7114fb0a2cd7492cb27f9f820b6310bed7c483653004b2c8e7e",
+        "globalReviewSha256": "0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 1,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-table": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": false,
+        "initialPublishedSnapshot": true,
+        "officialRevisionIdentifier": "BJNR005170982_20260506174800_c66d98a09ce5",
+        "sourceRetrievalAt": "2026-12-13T15:48:25.387648+00:00"
+      },
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-gassv-20260506174800-c66d98a09ce5.html",
+        "httpStatus": 200,
+        "entitySha256": "8923b36d5bf713f5e9e7a2e9eaed320905ac4bc639cf78b08171959c51a58ace",
+        "originEquivalentSha256": "d6dd38d8743490625a2db6ce2a661cc0cbc964ba05a5e6d6274cbfb80d5d3fb5",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T16:47:44.052216+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      }
+    },
+    {
+      "sourceId": "de-gii-gefbeitrv-1998-20260506175123-bb6f782eea31",
+      "capturePath": "world-law-i18n-01/sources/de-gii-gefbeitrv-1998-20260506175123-bb6f782eea31.json",
+      "captureSha256": "1f6e805e093f4286e7acdfdec5c178b571d09b2a07ac059dcaa9c30f5f5e54d1",
+      "proof": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "bb6f782eea313aa4fc4434172a1694fc35393360d847983822a5cf76b3f399b6",
+        "sourceTreeSha256": "a286c6b1b297db5319b51baa55755e62357426f20f0dd8bb156163592e5d0db7",
+        "reviewSha256": "b45b85eed967f2b6e2b02836c57d512211d97dceae4585f8a7d6beb2a933074a",
+        "globalReviewSha256": "0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 3,
+        "semanticOmittedNodes": 3,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-formula": 3
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": false,
+        "initialPublishedSnapshot": true,
+        "officialRevisionIdentifier": "BJNR043000998_20260506175123_bb6f782eea31",
+        "sourceRetrievalAt": "2026-12-13T15:48:36.055512+00:00"
+      },
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-gefbeitrv-1998-20260506175123-bb6f782eea31.html",
+        "httpStatus": 200,
+        "entitySha256": "d1d8e50eaa62565a3729f33f603454078467c82f47212fe6b3b4d1ce1a3b8f0d",
+        "originEquivalentSha256": "f7b14574b5e04489c5d3defd3479fd94450bc40bd24396a1349fc24d240227d8",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T16:47:48.356431+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      }
+    },
+    {
+      "sourceId": "de-gii-gesamtbeitrv-1998-20130405125030-5c44fe3f8732",
+      "capturePath": "world-law-i18n-01/sources/de-gii-gesamtbeitrv-1998-20130405125030-5c44fe3f8732.json",
+      "captureSha256": "5b1ff05fbeb4a5525e4cfa52b038d70e6c9aa97b7f920a38404ae13a1cb936d2",
+      "proof": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "5c44fe3f873282c991ecb2419f87edd71906124751b1003439434fd0fad53b58",
+        "sourceTreeSha256": "f8828cd0414c324acb1bf65d4398dbeedcc474b07f17aec25aa2b6b76792d399",
+        "reviewSha256": "ea90867bc1d3b64d77c3ddd29b0cb8970e9e72ab944802648eeead26d31accf7",
+        "globalReviewSha256": "0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 2,
+        "semanticOmittedNodes": 2,
+        "ordinaryPreNodesRetained": 0,
+        "decisionCounts": {
+          "omit-formula": 2
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": false,
+        "initialPublishedSnapshot": true,
+        "officialRevisionIdentifier": "BJNR006000998_20130405125030_5c44fe3f8732",
+        "sourceRetrievalAt": "2026-12-13T15:48:47.096523+00:00"
+      },
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-gesamtbeitrv-1998-20130405125030-5c44fe3f8732.html",
+        "httpStatus": 200,
+        "entitySha256": "73df2ee4a079606c3d9dc8aacc5052c8feaed20272f9beb780486e6323f75329",
+        "originEquivalentSha256": "22ab58b1612ac3a7930431a495d72d4544facd4316d9bf5bca47893a7cacb787",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T16:47:52.956086+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      }
+    },
+    {
+      "sourceId": "de-gii-hav-20130405130336-4077adf483ac",
+      "capturePath": "world-law-i18n-01/sources/de-gii-hav-20130405130336-4077adf483ac.json",
+      "captureSha256": "aea1525af641d552ee6d73329cdf0dbc7b2ec31973011099e119fcc707eb25aa",
+      "proof": {
+        "renderer": "de-xml-text-structure-v2",
+        "sourceSha256": "4077adf483ac62ffd26fc77b31302aa7896fb922d233099d6e17788b234c43cc",
+        "sourceTreeSha256": "0245959fad65125b065e84bedc7a0b5360c091b737e187f1dff00ef656d87fa6",
+        "reviewSha256": "28a27e07a24e30302cc3c24b36d140c0dc5844d1f584a31026e3fc706cf71d9d",
+        "globalReviewSha256": "0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5",
+        "allEligiblePreNodesReviewed": true,
+        "reviewedPreNodes": 1,
+        "semanticOmittedNodes": 0,
+        "ordinaryPreNodesRetained": 1,
+        "decisionCounts": {
+          "retain": 1
+        },
+        "allSourcePositionsXpathsSubtreesAndTextHashesBound": true,
+        "outermostOmissionPartitionVerified": true,
+        "processingCorrectionOnly": false,
+        "initialPublishedSnapshot": true,
+        "officialRevisionIdentifier": "BJNR031190974_20130405130336_4077adf483ac",
+        "sourceRetrievalAt": "2026-12-13T15:50:03.177820+00:00"
+      },
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-hav-20130405130336-4077adf483ac.html",
+        "httpStatus": 200,
+        "entitySha256": "4eb3aafa91253e83a2dec9ed336a8086eb98c4179a918c8dfff5594fcf32b1db",
+        "originEquivalentSha256": "f2069d9cc7b25c82822691fb63905b583e2ba490705ce4c584e8d120b4bac3fe",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T16:47:56.789903+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      }
+    }
+  ]
+}

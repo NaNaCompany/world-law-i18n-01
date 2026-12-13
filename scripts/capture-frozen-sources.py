@@ -148,11 +148,11 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
  if mapping.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2'}:
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
-  assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-de'
+  assert mapping['sourceRepository']==capture['sourceRepository'] and capture['sourceRepository'] in {'world-law-de','world-law-de-02'}
   assert mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']
   assert (capture['sourceRepository'],capture['sourcePublishedCommit']) in registered_pins
   d=capture['document'];assert d['documentLanguage']=='de' and d['sourceAdapter']==mapping['sourceAdapter']
-  original_raw=subprocess.check_output([RTK,'bypass','git','show',capture['sourcePublishedCommit']+':'+d['localPath']],cwd=WORKSPACE/'world-law-de')
+  original_raw=subprocess.check_output([RTK,'bypass','git','show',capture['sourcePublishedCommit']+':'+d['localPath']],cwd=WORKSPACE/capture['sourceRepository'])
   assert sha(original_raw)==capture['sourceHtmlSha256']
   assert d['sourceReuseReview']['policy']=='UrhG-5-1' and capture['translationSourceReuseReview']['sourceSha256']==d['sourceSha256']
   verification=capture['adapterVerification'];assert verification['allRetainedLeavesCovered'] and verification['sourceNodesParentsAttributesAndOmissionPartitionVerified'] and verification['rawXmlPublished'] is False

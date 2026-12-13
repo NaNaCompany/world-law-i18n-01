@@ -13,7 +13,7 @@ if ID in review_holds['holdSourceIds']:
 matches=[]
 for inventory_path in (R/'sources').glob('incremental-source-inventory-*.json'):
  candidate=json.loads(inventory_path.read_text(encoding='utf-8'))
- if candidate['repository']=='world-law-de':
+ if candidate['repository'] in {'world-law-de','world-law-de-02'}:
   matches.extend((candidate,d) for d in candidate['documents'] if d['sourceId']==ID)
 if len(sys.argv)>2:
  assert len(sys.argv)==4 and sys.argv[2]=='--candidate-inventory'
@@ -23,7 +23,8 @@ if len(sys.argv)>2:
  assert candidate['status']=='verified-published-v2-adapter-candidate' and candidate['sourceProjection']==SEMANTIC_RENDERER
  matches.extend((candidate,d) for d in candidate['documents'] if d['sourceId']==ID)
 assert len(matches)==1,'Source must occur once in a registered completed publication snapshot'
-inventory,entry=matches[0];PIN=entry['sourcePublishedCommit']
+inventory,entry=matches[0];PIN=entry['sourcePublishedCommit'];SOURCE_REPOSITORY=entry['sourceRepository']
+assert SOURCE_REPOSITORY==inventory['repository'] and SOURCE_REPOSITORY in {'world-law-de','world-law-de-02'}
 assert inventory['exactPagesBuild']['commit']==PIN and inventory['exactPagesBuild']['status']=='built'
 sha=lambda v:hashlib.sha256(v if isinstance(v,bytes) else v.encode('utf-8')).hexdigest()
 js=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':'))
@@ -31,9 +32,9 @@ now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
 def put(path,obj):
  assert path.resolve().is_relative_to(R) or (path.resolve().is_relative_to(W/'.tools') and path.parts[len(W.parts)+1].startswith('world-law-i18n-'))
  path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-def show(path):return subprocess.check_output([T,'bypass','git','show',PIN+':'+path],cwd=W/'world-law-de')
+def show(path):return subprocess.check_output([T,'bypass','git','show',PIN+':'+path],cwd=W/SOURCE_REPOSITORY)
 doc=next(d for d in json.loads(show('content/documents.json'))['documents'] if d['id']==ID)
-assert doc['documentLanguage']=='de'
+assert doc['documentLanguage']=='de' and doc['repository']==SOURCE_REPOSITORY
 if doc.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceOnlyHeadingOrDeletionMarkers') or doc.get('retainedStatutoryBodyNonWhitespaceCharacters')==0:
  raise SystemExit('pending-source-no-body: no substantive statutory body; do not create heading-only translation completions')
 assert doc['kind'] in {'act','ordinance','official-notice','official-decree'}
@@ -47,9 +48,11 @@ if renderer==SEMANTIC_RENDERER:
   assert entry['semanticLayoutReviewSha256']==doc['renderingRevision']['reviewSha256']
  else:
   assert entry['sourceSemanticRenderingMode']=='initial-published-snapshot-not-rendering-correction' and entry['semanticLayoutReview']==doc['semanticLayoutReview']
-  review_path=entry['semanticLayoutReviewPath'];assert review_path=='content/semantic-layout-review-batch5.json'
+  review_path=entry['semanticLayoutReviewPath'];assert review_path in {'content/semantic-layout-review-batch5.json','content/semantic-layout-review-batch6.json'}
   review_raw=show(review_path);assert sha(review_raw)==entry['semanticLayoutReviewSha256']
-  local_review=R/'sources/semantic-layout-review-de-batch5.json';assert local_review.read_bytes()==review_raw
+  local_path=entry.get('localSemanticLayoutReviewPath')
+  if local_path is None:assert SOURCE_REPOSITORY=='world-law-de' and review_path=='content/semantic-layout-review-batch5.json';local_path='sources/semantic-layout-review-de-batch5.json'
+  local_review=(R/local_path).resolve();assert local_review.is_relative_to(R/'sources') and local_review.read_bytes()==review_raw
   initial_publication={'mode':'initial-published-snapshot','sourcePublishedCommit':PIN,'sourceDocumentId':ID,'sourceReviewPath':review_path,'localEvidencePath':local_review.relative_to(R).as_posix(),'rawSha256':sha(review_raw)}
 if doc['kind']=='official-decree':assert doc.get('sourceLawTypeReview'),'Official decree authority/self-identification review must be preserved'
 assert doc['sourceReuseReview']['policy']=='UrhG-5-1' and doc['sourceReuseReview']['sourceSha256']==doc['sourceSha256']
@@ -126,7 +129,7 @@ put(R/policy_path,{'verifiedAt':now(),'policy':'UrhG-5-1','references':reference
 doc['html']=doc['localPath'];doc['sourceAdapter']=renderer;doc['titleLeafIndex']=next(i for i,x in enumerate(leaves) if x['sourceParentTag']=='langue')
 doc['promulgationDate']=None;doc['amendmentPromulgationDate']=None
 review=dict(doc['sourceReuseReview']);review['policyEvidence']=policy_path;review['independentSourceProjectionReview']='Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source.'
-capture={'document':doc,'sourceRepository':'world-law-de','sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'substantiveBodyPresent':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
+capture={'document':doc,'sourceRepository':SOURCE_REPOSITORY,'sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'substantiveBodyPresent':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
 if semantic_review:
  capture['adapterVerification']['semanticLayoutReview']=semantic_review
  if doc.get('renderingRevision'):capture['sourceRenderingRevision']=doc['renderingRevision']
