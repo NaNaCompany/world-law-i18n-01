@@ -206,6 +206,15 @@ for d in manifest['documents']:
     unit=quantity['targetCurrencyTerms'][d['targetLanguage']]
     assert len(re.findall(re.escape(quantity['targetNumberToken'])+r'\s*'+re.escape(unit),translated.leaves[str(quantity['sourceLeafId'])]))==quantity['expectedOccurrences']
     continue
+   if quantity.get('sourceUnit')=='as-published-literal-currency':
+    assert d['sourceId']=='de-gii-lwgenv-20120625145927-a3bf9f74f3e2' and quantity['sourceLeafId']==14
+    match=re.fullmatch(r'([1-9]\d{0,2}(?:\.\d{3})+) (Deutsche Markt)',quantity['sourceToken']);assert match
+    amount=int(match[1].replace('.',''));assert amount==quantity['expectedBaseUnitAmount']==3500000 and leaf['text'].count(quantity['sourceToken'])==quantity['expectedOccurrences']==1
+    assert quantity['sourceUnitLiteral']==match[2] and quantity['sourceUnitSpellingPreserved'] is True and quantity['currencyCorrectionOrConversion'] is False
+    assert re.fullmatch(r'\d+',quantity['targetNumberToken']) and int(quantity['targetNumberToken'])==amount
+    assert quantity['targetCurrencyTerms'][d['targetLanguage']]==match[2]
+    assert len(re.findall(r'(?<!\d)'+re.escape(quantity['targetNumberToken'])+r'\s+'+re.escape(match[2])+r'(?![A-Za-z])',translated.leaves[str(quantity['sourceLeafId'])]))==1
+    continue
    match=re.fullmatch(r'(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)hundert Millionen Deutsche Mark',quantity['sourceToken']);assert match
    digit={'ein':1,'zwei':2,'drei':3,'vier':4,'fünf':5,'sechs':6,'sieben':7,'acht':8,'neun':9}[match[1]]
    amount=digit*100*1_000_000

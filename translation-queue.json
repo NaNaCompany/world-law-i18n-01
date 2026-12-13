@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13T18:35:10.512617+00:00",
+  "snapshotAt": "2026-12-13T19:11:58.374301+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -4692,7 +4692,9 @@
         "initialV2Sources": [
           "de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb"
         ],
-        "ownedAdapterVerified": false
+        "ownedAdapterVerified": true,
+        "ownedAdapterProofPath": "sources/initial-v2-adapter-verification-de02-batch9.json",
+        "ownedAdapterProofSha256": "a0a1f14f7e3de81361b3947340118460321aeceafe25f38ea35e0f31f60e43aa"
       },
       "sourceNoBodyDocuments": [
         "de-gii-nokanalualotsv-2003-20240516220031-6a50cac266f3",
@@ -5184,7 +5186,14 @@
       ],
       "readErrorsBeforeSuccess": [],
       "privateCandidateEvidenceSha256": "36c343366dcb56c4e483b04ec196df8f171bed1b0dd4d528b8bbb5afe1efdfff",
-      "sourceAdmissionDoesNotCountTranslations": true
+      "sourceAdmissionDoesNotCountTranslations": true,
+      "noBodyGuardVerification": {
+        "path": "sources/no-body-guard-verification-de02-batch9.json",
+        "sha256": "b5b427255b0fd6baf4a64a562a4f7736fd0d6bb5410293b0a581b7c97919c42b",
+        "blockedSourceDocuments": 144,
+        "blockedTargets": 1152,
+        "completionCount": 0
+      }
     },
     {
       "repository": "world-law-jp-04",
@@ -5301,7 +5310,7 @@
   ],
   "totalSourceDocuments": 20897,
   "targetTranslations": 167176,
-  "completedTranslations": 624,
+  "completedTranslations": 656,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -751820,9 +751829,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
@@ -784292,9 +784310,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 26,
@@ -797125,9 +797152,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
@@ -798178,9 +798214,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
@@ -862375,8 +862420,9 @@
       "semanticLayoutReviewSha256": "93199657a477f0b9e00afcfda4b43726deedf6e393fef85bb180edf0b1f5b419",
       "semanticLayoutReviewPath": "content/semantic-layout-review-batch9.json",
       "sourceSemanticRenderingMode": "initial-published-snapshot-not-rendering-correction",
-      "ownedInitialV2AdapterVerified": false,
-      "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de02-batch9.json"
+      "ownedInitialV2AdapterVerified": true,
+      "localSemanticLayoutReviewPath": "sources/semantic-layout-review-de02-batch9.json",
+      "ownedInitialV2AdapterProofPath": "sources/initial-v2-adapter-verification-de02-batch9.json"
     },
     {
       "sourceId": "de-gii--lsg-20230614213503-15890068ed0a",
@@ -902375,5 +902421,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T18:36:34.356623+00:00"
+  "updatedAt": "2026-12-13T19:19:29.902233+00:00"
 }
