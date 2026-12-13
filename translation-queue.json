@@ -936,7 +936,7 @@
   ],
   "totalSourceDocuments": 18397,
   "targetTranslations": 147176,
-  "completedTranslations": 464,
+  "completedTranslations": 472,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -552834,8 +552834,17 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-actual-eight-language-translation",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
       "sourceProjection": "de-xml-text-structure-v2",
       "sourceRetainedLeafCount": 55,
       "sourceOmissionCount": 10,
@@ -552856,7 +552865,7 @@
       "processingCorrectionOnly": true,
       "newLegalAmendment": false,
       "newOfficialSourceSnapshot": false,
-      "sourceRightsReview": "Recorded official UrhG-5-1 evidence; private material remains excluded, not reconstructed.",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
       "sourceStructureReview": "Complete private raw XML/tree/attributes/parents/retained-leaf/omission and bound semantic XPath/subtree/text review verified against immutable published HTML and actual HTTP. Actual eight-language retained-body translation remains pending.",
       "versionLabel": "Corrected text-only rendering v2 of the same official XML snapshot. ASCII table/formula/diagram subtrees explicitly omitted; ordinary prose/list/form fields retained. This is a processing correction, not a new legal amendment, updated official consolidation, retrieval or commencement. Non-authentic consolidated portal snapshot; XML build 20260506174930; retrieved 2026-12-13T13:48:34.846705+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
@@ -587728,5 +587737,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-13T16:14:44.320019+00:00"
+  "updatedAt": "2026-12-13T16:23:00.480271+00:00"
 }
