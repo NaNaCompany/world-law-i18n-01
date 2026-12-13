@@ -73,9 +73,20 @@ for entry in korean_inventory['documents']:
  known.add(entry['originalCanonicalUrl'])
 pins=PINS|{r['repository']:r['sourcePublishedCommit'] for r in korean_inventory['repositories']}
 assert len(queue)==15152 and len(known)==len(queue)
+incremental_snapshots=[]
+for incremental_path in sorted((ROOT/'sources').glob('incremental-source-inventory-*.json')):
+ incremental=json.loads(incremental_path.read_text(encoding='utf-8'))
+ assert incremental['oldSourcePinsPreserved'] and incremental['exactPagesBuild']['status']=='built'
+ assert incremental['sourcePublishedCommit']==incremental['exactPagesBuild']['commit']
+ assert len(incremental['documents'])==incremental['newCanonicalRoutes']
+ for entry in incremental['documents']:
+  assert entry['originalCanonicalUrl'] not in known
+  queue.append(entry);known.add(entry['originalCanonicalUrl'])
+ incremental_snapshots.append({k:v for k,v in incremental.items() if k!='documents'})
 write('sources/route-inventory-root.json',root_inventory)
 write('sources/route-inventory-korean.json',korean_inventory)
 write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'publishedPins':pins,
+ 'additionalPublishedSourceSnapshots':incremental_snapshots,
  'totalSourceDocuments':len(queue),'targetTranslations':len(queue)*8,
  'completedTranslations':0,'sourceInventoryComplete':False,
  'enumeratedCanonicalRoutes':len(queue),

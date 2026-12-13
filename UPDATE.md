@@ -1,5 +1,12 @@
 # Update log
 
+## 2026-12-13 — Fifth translation batch and newly published source queue
+
+- Added 32 actual translations from four further published snapshots: health/labour revenue, developmental-disability support rules, food-resource processing methods and the special scope of the industrial survey. The resulting catalog contains 80 translations of ten source snapshots.
+- Preserved all listed developmental-disorder exclusions and both original/amendment commencement provisions. Preserved the food-resource source's historical Article 2(6) enactment references alongside Article 2(7) in its current title and operative clause; these were not silently corrected. Preserved the industrial rule's full quoted substitution, both State and Miyake Village exclusions and application to the Heisei 12 (2000) survey rather than the ordinance's publication year.
+- Appended only the 500 newly published source routes from exact built commit `d4a40f837d2215519a811454a4336ec36e47637f` as a separate pending snapshot. Existing source pins remain unchanged. The queue now contains 15,652 canonical source routes and 125,216 prospective translations; pending new routes do not contribute to completed translation counts.
+- Kept all earlier 48 translated HTML pages byte-identical to published commit `ea780dd19f2226b382be2a2125534c685813497f`. All new generated HTML inherits the four publisher integrations, noscript fallback, central banner loader and local-host guard from shared templates. Exact build/HTTP release receipts are kept separately for each published batch.
+
 ## 2026-12-13 — Fourth translation batch with preserved omissions
 
 - Translated all eleven retained source text leaves of `415M60000002055_20031103_000000000000000` into eight languages, bringing the total to 48 translations from six published snapshots. The source snapshot is partial: its four omitted Table/Fig subtrees remain omitted. All 32 corresponding target-language notices keep the original source positions, source paths and official links. No omitted table, formula, figure or other content is invented.
