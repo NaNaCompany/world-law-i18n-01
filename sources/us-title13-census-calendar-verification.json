@@ -1,0 +1,2480 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T22:04:53.603844+00:00",
+  "stage": "actual-captured-source-semantic-module-registered",
+  "sourceCases": [
+    141
+  ],
+  "semanticConditions": 420,
+  "positiveTotals": {
+    "source141": 420,
+    "sourceBoundSemanticLeaves": 104,
+    "sourceBoundTitleAndOriginalDateNotices": 8,
+    "original1980And1985YearsAndTenYearIntervals": 32,
+    "apportionmentNineMonthDeadline": 8,
+    "orderedStatePlanThreeYearAndAprilFirstReferences": 16,
+    "separateSubjectsAndQuestionsLeadYears": 16,
+    "reviewedTranslatedLexicalLeafIntegrity": 120
+  },
+  "semanticNegativeCases": 460,
+  "reviewedLexicalMutationCases": 120,
+  "sourceNoticeMutationCases": 24,
+  "sourceBindingMutationCases": 8,
+  "combinedNegativeCases": 612,
+  "negativeCases": [
+    {
+      "case": "ko:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "ko:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "ko:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "ko:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "ja:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "ja:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "ja:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:11:11",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:40:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:44:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "zh:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "zh:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "zh:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "es:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "es:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "es:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "es:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "es:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "es:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "de:semantic-anchor:53:2",
+      "rejected": true
+    },
+    {
+      "case": "de:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "de:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "de:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "de:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "de:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "fr:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "fr:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "fr:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "ru:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "ru:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "ru:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:3:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:3:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:3:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:3:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:3:4",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:3:5",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:3:6",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:7:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:7:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:7:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:4",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:5",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:6",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:7",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:8",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:9",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:11:10",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:15:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:15:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:15:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:15:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:15:4",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:22:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:22:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:26:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:26:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:29:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:29:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:29:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:33:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:33:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:33:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:38:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:38:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:38:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:40:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:40:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:40:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:44:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:44:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:48:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:48:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:48:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:48:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:48:4",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:48:5",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:53:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:semantic-anchor:53:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:historical-year-or-deadline:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:historical-year-or-deadline:15",
+      "rejected": true
+    },
+    {
+      "case": "pt:historical-year-or-deadline:7",
+      "rejected": true
+    },
+    {
+      "case": "pt:historical-year-or-deadline:40",
+      "rejected": true
+    },
+    {
+      "case": "pt:historical-year-or-deadline:44",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "ko:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "ja:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "zh:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "es:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "de:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "fr:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "ru:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:7",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:11",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:15",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:20",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:22",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:26",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:29",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:33",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:38",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:40",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:44",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:48",
+      "rejected": true
+    },
+    {
+      "case": "pt:reviewed-lexical:53",
+      "rejected": true
+    },
+    {
+      "case": "ko:source-notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "ko:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "ko:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "ja:source-notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "ja:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "ja:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "zh:source-notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "zh:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "zh:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "es:source-notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "es:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "es:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "de:source-notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "de:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "de:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "fr:source-notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "fr:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "fr:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "ru:source-notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "ru:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "ru:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "pt:source-notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "pt:source-notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "pt:source-notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "source-field:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "source-field:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "source-field:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "wrong-tree",
+      "rejected": true
+    },
+    {
+      "case": "wrong-source-leaf",
+      "rejected": true
+    },
+    {
+      "case": "ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "ordinary-prose-copy-request",
+      "rejected": true
+    }
+  ],
+  "moduleDraftSha256": "d8d546e232de7b2fdad3eed86532c6b7595c6dab3cbed38f4a911e79da669ccc",
+  "reviewScope": "Original1980and1985statutoryinstructionsretainedwithoutclaimingactualmiddecennialcensusheld;EVERY10YEARS/APRILfirstday;decennialAPPORTIONMENTtabulationswithin9MONTHSTO PRESIDENT;STATEPLAN MAYNO LATER3YEARSBEFORE,criteriaSHALLNO LATERAPRIL1FOURTHPRECEDINGYEAR/NONPARTISAN/consultnecessary/Secretaryfinalgeographicformat/unresolvedissuesdetermined;approvedarea AS EXPEDITIOUSAS POSSIBLE AND ALLstateplanplusothersbasic COMPLETE/REPORT/TRANSMITwithinONEYEAR;middecaderegardlessa/b/c&substitutionannualorlessfrequentsurveys;benefitqualificationORamountconditionalBOTHlatestdecennialwouldapplyANDcomparabledatainlatermiddecadeTHENLATESTAVAILABLEeither;middecadeMUSTNOTcongressionalapportionNORdistricts;ALLbothcensusesaORd/reportSUBJECTS&TYPES3YRSbefore/QUESTIONS2YRSbefore/NEWcircumstancesafter1OR2reportBEFOREcensusIFNECESSARYmodificationsreport;populationcensusINCLUDEShousingANDrelatedmatters. No current-force assertion, invented dates, normalization exception, expert human review, omitted notes or underlying private statistical material.",
+  "repositoryPolicyRegistered": true,
+  "sourceSpecificPunctuationOrDateExceptionsAdded": 0,
+  "newPublicCompletedTranslations": 0,
+  "activeWrites": 0
+}
