@@ -60,7 +60,7 @@ class GermanProjection(HTMLParser):
   self.stack.pop()
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
-htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={}
+htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={};announcement_sources_verified={}
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -80,8 +80,18 @@ for f in htmlfiles:
    links+=1
 for d in manifest['documents']:
  source=load('sources/'+d['sourceId']+'.json');m=load('translations/'+d['sourceId']+'.json');values=m['translations'][d['targetLanguage']]
- german=source['document'].get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2'}
+ german=source['document'].get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}
  semantic_v2=source['document'].get('sourceAdapter')=='de-xml-text-structure-v2'
+ announcement_v3=source['document'].get('sourceAdapter')=='de-xml-text-structure-v3-official-announcement'
+ if announcement_v3:
+  document=source['document']
+  if d['sourceId'] not in announcement_sources_verified:
+   from german_announcement_recovery import verify as verify_announcement_recovery
+   private=(ROOT.parent/source['adapterVerification']['privateXmlEvidence']).resolve();assert private.is_relative_to(ROOT.parent/'.tools') and private.parts[len(ROOT.parent.parts)+1].startswith('world-law-i18n-')
+   raw=private.read_bytes();assert hashof(raw)==document['sourceSha256'];registered=next(item for item in queue['documents'] if item['sourceId']==d['sourceId'])
+   proof=verify_announcement_recovery(xml_source_tree(raw),document,registered,source['sourcePublishedCommit'],ROOT);assert proof==source['adapterVerification']['officialAnnouncementRecoveryReview'];announcement_sources_verified[d['sourceId']]=proof
+  assert d['sourceOfficialAnnouncementReview']==document['officialAnnouncementReview'] and d['sourceOfficialAnnouncementReviewVerification']==announcement_sources_verified[d['sourceId']]
+  assert d['sourceRenderingRevision']==document['renderingRevision'] and d['sourceOriginalOfficialRevisionIdentifier']==document['originalSourceRevisionIdentifier'] and d['sourceProcessingCorrectionTranslation']==m['processingCorrectionTranslations'][d['targetLanguage']]
  if semantic_v2:
   document=source['document']
   if d['sourceId'] not in semantic_sources_verified:
@@ -100,6 +110,9 @@ for d in manifest['documents']:
    assert not m.get('processingCorrectionTranslations') and 'sourceRenderingRevision' not in d and 'sourceProcessingCorrectionTranslation' not in d
  original=Projection();original.feed(source['originalArticleHtml']);translated=Projection();translated.feed((ROOT/d['html']).read_text(encoding='utf-8'))
  assert translated.article_count==1 and translated.html_lang==translated.article_lang==d['targetLanguage']
+ if announcement_v3:
+  output=(ROOT/d['html']).read_text(encoding='utf-8');assert output.count('data-de-renderer="de-xml-text-structure-v3-official-announcement"')==1
+  assert html.escape(m['processingCorrectionTranslations'][d['targetLanguage']]['notice'],quote=True) in output and document['renderingRevision']['previousCanonicalUrl'] in translated.links
  if semantic_v2:
   output=(ROOT/d['html']).read_text(encoding='utf-8')
   assert output.count('data-de-renderer="de-xml-text-structure-v2"')==1
@@ -129,7 +142,7 @@ for d in manifest['documents']:
  markers=m.get('sourceStructuralMarkers',{})
  assert d['sourceStructuralMarkers']==markers
  if markers:
-  assert source['document'].get('sourceAdapter') in {'flat-source-page-v1','de-xml-text-structure-v1','de-xml-text-structure-v2'}
+  assert source['document'].get('sourceAdapter') in {'flat-source-page-v1','de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}
   by_id={str(leaf['id']):leaf['text'] for leaf in source['leaves']}
   by_leaf_id={str(leaf['id']):leaf for leaf in source['leaves']}
   assert set(markers).issubset(by_id)
@@ -358,6 +371,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'sourceAdditionalKindAuthoritySources':len({x['sourceId'] for x in manifest['documents'] if x.get('sourceAdditionalKindAuthorityReview')}),
  'correctedV2SourcesWithRawSemanticVerification':sum(proof.get('processingCorrectionOnly') is True for proof in semantic_sources_verified.values()),
  'initialV2SourcesWithRawSemanticVerification':sum(proof.get('initialPublishedSnapshot') is True for proof in semantic_sources_verified.values()),
+ 'correctedV3SourcesWithRawOfficialAnnouncementVerification':len(announcement_sources_verified),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,

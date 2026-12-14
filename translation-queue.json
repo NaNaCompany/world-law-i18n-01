@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-14T01:23:24.143621+00:00",
+  "snapshotAt": "2026-12-14T01:59:31.653769+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -5839,6 +5839,40 @@
     {
       "status": "verified-published-pending-inventory",
       "repository": "world-law-de-03",
+      "sourcePublishedCommit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20",
+      "capturedAt": "2026-12-14T01:42:02.875081+00:00",
+      "newCanonicalRoutes": 3,
+      "newOfficialSourceIDs": 0,
+      "newLegalAmendments": 0,
+      "processingCorrectionOnly": true,
+      "officialEditionOrRetrievalChanged": false,
+      "oldSourcePinsPreserved": true,
+      "exactPagesBuild": {
+        "status": "built",
+        "commit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20",
+        "evidence": "Completed immutable exact Pages/source-chain receipt plus independently matched raw Git and current source HTTP."
+      },
+      "latestPagesObserved": {
+        "status": "built",
+        "commit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20"
+      },
+      "sourceProjection": "de-xml-text-structure-v3-official-announcement",
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-i18n-de-announcement-v3-input/raw-sources",
+      "immutableManifestSha256": "9ad15667531aa11250d190b4e239fcaee4db429043c7c29dbe24b61348cffb6b",
+      "classificationReviewSha256": "fe7bfbc659bfeb123cb31c77f41e12e5882bc999c24c4cbf0c17953d266a67d3",
+      "independentInputReviewSha256": "4779d361d55058faef862c31fc40d625a15d906e5b2405cfb5935be011195925",
+      "sourceAdmissionDoesNotCountTranslations": true,
+      "newTranslationsCompleted": 0,
+      "oldRetainedBodyEmptyRoutesUnchanged": 174,
+      "generalNoindexRetentionPermitted": false,
+      "ownedV3AdapterVerified": true,
+      "ownedV3AdapterProof": "sources/official-announcement-adapter-verification-de03-v3.json",
+      "ownedV3AdapterProofSha256": "61c011fbbe9a52afc07819d01000fb9924445cf4dfc7113470a9cb78b64cde89",
+      "archivedRetainedBodyEmptyGuardVerified": 174
+    },
+    {
+      "status": "verified-published-pending-inventory",
+      "repository": "world-law-de-03",
       "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
       "previousPublishedCommit": null,
       "separateSourceRepository": true,
@@ -7242,9 +7276,9 @@
       "oldSourcePinsPreserved": true
     }
   ],
-  "totalSourceDocuments": 22952,
-  "targetTranslations": 183616,
-  "completedTranslations": 912,
+  "totalSourceDocuments": 22955,
+  "targetTranslations": 183640,
+  "completedTranslations": 936,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -7447,7 +7481,7 @@
     "de-gii-amsachkv-20130405125156-200a6437a28f",
     "de-gii-amverkrv-20260506175018-021874c951b3"
   ],
-  "enumeratedCanonicalRoutes": 22952,
+  "enumeratedCanonicalRoutes": 22955,
   "routeInventoryStatus": "All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.",
   "scope": "Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.",
   "documents": [
@@ -929088,6 +929122,531 @@
       "currentLegalForce": "not-independently-resolved"
     },
     {
+      "sourceId": "de-gii-fzulbvinkrbek-official-notice-v3-20200824213004-fd0eddf9d78f",
+      "title": "Bekanntmachung über das Inkrafttreten der Forschungszulagen-Bescheinigungsverordnung",
+      "sourceRepository": "world-law-de-03",
+      "sourcePublishedCommit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable metadata documentLanguage plus article lang de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-fzulbvinkrbek-official-notice-v3-20200824213004-fd0eddf9d78f.html",
+      "sourceHtml": "world-laws/de-gii-fzulbvinkrbek-official-notice-v3-20200824213004-fd0eddf9d78f.html",
+      "sourceGitBlob": "8721dc4542c2ee5e605f15923275e57e53be4823",
+      "sourceHtmlSha256": "36e2bbf25214e4af7b42a2de89d614eb5717a14f9a034a2ed5ff4a4c6662db79",
+      "sourceSha256": "fd0eddf9d78f554707f17c80c21a2fd7a43c5945bfc2e7c00f50622b566189b7",
+      "revisionIdentifier": "BJNR195400020_20200824213004_fd0eddf9d78f_render_official_notice_v3",
+      "effectiveDate": null,
+      "originalExecutionDate": "2020-08-19",
+      "sourceBuildDate": "20200824213004",
+      "sourceRetrievedAt": "2026-12-13T15:48:08.448699+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "official-notice",
+      "sourceLawTypeReview": {
+        "sourceSlug": "fzulbvinkrbek",
+        "title": "Bekanntmachung über das Inkrafttreten der Forschungszulagen-Bescheinigungsverordnung",
+        "sourceSha256": "fd0eddf9d78f554707f17c80c21a2fd7a43c5945bfc2e7c00f50622b566189b7",
+        "kind": "official-notice",
+        "method": "Reviewed actual official own title, promulgation, statutory/constitutional adoption and government announcement/approval where needed; not an API type enum or a cited-word classifier.",
+        "evidence": [
+          {
+            "sourceSlug": "fzulbvinkrbek",
+            "sourceSha256": "fd0eddf9d78f554707f17c80c21a2fd7a43c5945bfc2e7c00f50622b566189b7",
+            "metadataLocation": "norm[0]/metadaten/langue",
+            "exactTitle": "Bekanntmachung über das Inkrafttreten der Forschungszulagen-Bescheinigungsverordnung",
+            "officialPublications": [
+              {
+                "type": "amtlich",
+                "periodical": "BGBl I",
+                "citation": "2020, 1954"
+              }
+            ],
+            "scope": "Own official instrument title/form and actual promulgation citation reviewed; a cited Gesetz/Verordnung/Bekanntmachung does not replace the own leading form. Normative body independently projected."
+          }
+        ],
+        "officialPromulgationReferences": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl I",
+            "citation": "2020, 1954"
+          }
+        ],
+        "parentSourceRelationship": null,
+        "reusePolicy": "UrhG-5-1",
+        "reuseBasis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+        "factualHeadingNotice": null,
+        "currentLegalForceCertified": false
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "fd0eddf9d78f554707f17c80c21a2fd7a43c5945bfc2e7c00f50622b566189b7",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T15:54:12.732812+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T15:54:13.596672+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/gg/art_53a.html",
+            "sha256": "d536d73a2149fa1a05c2d0334374ccef22e512f2364bf97babc6db2490d1412e",
+            "retrievedAt": "2026-12-13T15:54:14.442742+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/gg/art_115d.html",
+            "sha256": "58d7c263dc0cd6764c01b467bd12ad013c22a583f6d7014abb5d8a81cd783359",
+            "retrievedAt": "2026-12-13T15:54:15.300449+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/seearbg/__108.html",
+            "sha256": "df715904d2907f0bd0c6cb6ad10774d594dd88968473264cb712a877715ffecd",
+            "retrievedAt": "2026-12-13T15:54:16.158511+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same official XML/ZIP/source/retrieval/build/execution facts. Own government announcement independently verified in official HTML and scoped to one exact source tree/node/text hash; no global annotation inclusion. Previous rendering preserved."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-i18n-de-announcement-v3-input/raw-sources",
+      "sourceProjection": "de-xml-text-structure-v3-official-announcement",
+      "sourceRetainedLeafCount": 7,
+      "sourceOmissionCount": 0,
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Exact registered v3 raw XML/tree/XPath/subtree/text/attributes/leaves/outer omissions and official normative HTML verified; original empty route remains byte-identical and blocked. Actual eight-language output still requires build, independent validation and exact publication readback.",
+      "officialSourceExcerpt": false,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 229,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v3-official-announcement",
+        "previousDocumentId": "de-gii-fzulbvinkrbek-20200824213004-fd0eddf9d78f",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-fzulbvinkrbek-20200824213004-fd0eddf9d78f.html",
+        "previousRepository": "world-law-de-02",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR195400020_20200824213004_fd0eddf9d78f",
+        "sourceSha256Unchanged": "fd0eddf9d78f554707f17c80c21a2fd7a43c5945bfc2e7c00f50622b566189b7",
+        "reviewSha256": "fe7bfbc659bfeb123cb31c77f41e12e5882bc999c24c4cbf0c17953d266a67d3",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-14T00:31:27.248169+00:00"
+      },
+      "officialAnnouncementReview": {
+        "id": "de-gii-fzulbvinkrbek-20200824213004-fd0eddf9d78f",
+        "sourceSlug": "fzulbvinkrbek",
+        "sourceSha256": "fd0eddf9d78f554707f17c80c21a2fd7a43c5945bfc2e7c00f50622b566189b7",
+        "sourceTreeSha256": "07b720fc0b65e653d6f32e8bf42f44dfa00a8463e3132ce07c05310a118c264b",
+        "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+        "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/noindex[1]",
+        "subtreeSha256": "6750bad22a30ad590d2a2be094a32e095accc9099f965115a7674897152eb692",
+        "textSha256": "030c8ac34558dc50eb893e47a2308586d579f08af3985f64ff0b07d9fbe40614",
+        "tag": "noindex",
+        "decision": "retain-reviewed-official-announcement",
+        "officialHTMLURL": "https://www.gesetze-im-internet.de/fzulbvinkrbek/BJNR195400020.html",
+        "officialHTMLSha256": "e43a63807efe23fd938b0992528886ac3d79f2c46e4d0b1287023004f2ba3853",
+        "ownOfficialPromulgation": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl I",
+            "citation": "2020, 1954"
+          }
+        ],
+        "rightsURL": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "rightsHTMLSha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "reuseBasis": "UrhG section5(1), exact own officially promulgated governmental announcement wording, not source editorial commentary or a referenced private work. XML noindex is a source markup element, not a public HTML robots instruction.",
+        "classificationReason": "Own promulgated notice title/citation and operative governmental announcement. Exact wording is independently supplied in the official notice HTML. Only this source/hash/tree/position/subtree/text tuple is approved; all other source annotations remain excluded.",
+        "newLegalAmendment": false,
+        "currentLegalForceCertified": false
+      },
+      "ownedOfficialAnnouncementClassificationPath": "sources/official-announcement-classification-review-de03-v3.json",
+      "ownedOfficialAnnouncementClassificationSha256": "fe7bfbc659bfeb123cb31c77f41e12e5882bc999c24c4cbf0c17953d266a67d3",
+      "ownedOfficialAnnouncementInputProofPath": "sources/official-announcement-input-verification-de03-v3.json",
+      "ownedOfficialAnnouncementInputProofSha256": "c045e26c426d93763725c31e35bbff4da365a85680f3e502b7563549193b0af1",
+      "previousEmptySourceStillBlocked": true,
+      "versionLabel": "Corrected rendering of the same official XML snapshot: independently reviewed official announcement wording retained from one source-bound XML noindex element. Earlier rendering remains available. Not a new law, legal amendment, official consolidation, source retrieval or certification of current force. Official-source heading/metadata or deletion-marker excerpt; no missing statutory wording is reconstructed. Non-authentic consolidated portal snapshot; XML build 20200824213004; retrieved 2026-12-13T15:48:08.448699+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "ownedV3AdapterVerified": true
+    },
+    {
+      "sourceId": "de-gii-hochseeschginkrbek-official-notice-v3-20261022215511-ba8ca4cb13c6",
+      "title": "Bekanntmachung über das Inkrafttreten des Hochseeschutzgesetzes",
+      "sourceRepository": "world-law-de-03",
+      "sourcePublishedCommit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable metadata documentLanguage plus article lang de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-hochseeschginkrbek-official-notice-v3-20261022215511-ba8ca4cb13c6.html",
+      "sourceHtml": "world-laws/de-gii-hochseeschginkrbek-official-notice-v3-20261022215511-ba8ca4cb13c6.html",
+      "sourceGitBlob": "9f79a71334aa876aee74d97bc4e00438e3b8146e",
+      "sourceHtmlSha256": "cdc4f6032a9180e4c12c8b3ee58169fcba1540f20b6eb41ed9cca12869883350",
+      "sourceSha256": "ba8ca4cb13c60529f4d0b1e2f9d0a00e3faefb977f1fb1a01ec5926b16ecce01",
+      "revisionIdentifier": "BJNR13B0A0026_20261022215511_ba8ca4cb13c6_render_official_notice_v3",
+      "effectiveDate": null,
+      "originalExecutionDate": "2026-10-16",
+      "sourceBuildDate": "20261022215511",
+      "sourceRetrievedAt": "2026-12-13T16:36:35.533116+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "official-notice",
+      "sourceLawTypeReview": {
+        "sourceSlug": "hochseeschginkrbek",
+        "title": "Bekanntmachung über das Inkrafttreten des Hochseeschutzgesetzes",
+        "sourceSha256": "ba8ca4cb13c60529f4d0b1e2f9d0a00e3faefb977f1fb1a01ec5926b16ecce01",
+        "kind": "official-notice",
+        "method": "Reviewed own official form/promulgation, operative legal self-identification and actual parliamentary assent/publication where needed. No inference of present legal force.",
+        "evidence": [
+          {
+            "sourceSlug": "hochseeschginkrbek",
+            "sourceSha256": "ba8ca4cb13c60529f4d0b1e2f9d0a00e3faefb977f1fb1a01ec5926b16ecce01",
+            "metadataLocation": "norm[0]/metadaten/langue",
+            "exactTitle": "Bekanntmachung über das Inkrafttreten des Hochseeschutzgesetzes",
+            "officialPublications": [
+              {
+                "type": "amtlich",
+                "periodical": "BGBl. I",
+                "citation": "2026, Nr. 315"
+              }
+            ],
+            "scope": "Own official law/ordinance/notice title and actual official publication reviewed. A merely cited instrument does not establish the own legal form. All retained body leaves are independently projected."
+          }
+        ],
+        "officialPromulgationReferences": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl. I",
+            "citation": "2026, Nr. 315"
+          }
+        ],
+        "parentSourceRelationship": null,
+        "reusePolicy": "UrhG-5-1",
+        "reuseBasis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+        "factualHeadingNotice": null,
+        "currentLegalForceCertified": false
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "ba8ca4cb13c60529f4d0b1e2f9d0a00e3faefb977f1fb1a01ec5926b16ecce01",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same official XML/ZIP/source/retrieval/build/execution facts. Own government announcement independently verified in official HTML and scoped to one exact source tree/node/text hash; no global annotation inclusion. Previous rendering preserved."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-i18n-de-announcement-v3-input/raw-sources",
+      "sourceProjection": "de-xml-text-structure-v3-official-announcement",
+      "sourceRetainedLeafCount": 7,
+      "sourceOmissionCount": 0,
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Exact registered v3 raw XML/tree/XPath/subtree/text/attributes/leaves/outer omissions and official normative HTML verified; original empty route remains byte-identical and blocked. Actual eight-language output still requires build, independent validation and exact publication readback.",
+      "officialSourceExcerpt": false,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 476,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v3-official-announcement",
+        "previousDocumentId": "de-gii-hochseeschginkrbek-20261022215511-ba8ca4cb13c6",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-hochseeschginkrbek-20261022215511-ba8ca4cb13c6.html",
+        "previousRepository": "world-law-de-02",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR13B0A0026_20261022215511_ba8ca4cb13c6",
+        "sourceSha256Unchanged": "ba8ca4cb13c60529f4d0b1e2f9d0a00e3faefb977f1fb1a01ec5926b16ecce01",
+        "reviewSha256": "fe7bfbc659bfeb123cb31c77f41e12e5882bc999c24c4cbf0c17953d266a67d3",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-14T00:31:27.256475+00:00"
+      },
+      "officialAnnouncementReview": {
+        "id": "de-gii-hochseeschginkrbek-20261022215511-ba8ca4cb13c6",
+        "sourceSlug": "hochseeschginkrbek",
+        "sourceSha256": "ba8ca4cb13c60529f4d0b1e2f9d0a00e3faefb977f1fb1a01ec5926b16ecce01",
+        "sourceTreeSha256": "1d2d3db28825cdfca840d11e0bf502220d346744b0e6f17603f4ddf513ae2cb1",
+        "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+        "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/noindex[1]",
+        "subtreeSha256": "c60ee0e410a933ffa2f707332299fbab3f649747105c04c1d888b1e7c2779552",
+        "textSha256": "fedf00088a7582cadedf6a3737597bc962e33d6a65123a71abd66420090062e3",
+        "tag": "noindex",
+        "decision": "retain-reviewed-official-announcement",
+        "officialHTMLURL": "https://www.gesetze-im-internet.de/hochseeschginkrbek/BJNR13B0A0026.html",
+        "officialHTMLSha256": "7adb92b4e6785c7ba14dfdbf62b275f59500aeb6fa904609393cc4db9a9158ac",
+        "ownOfficialPromulgation": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl. I",
+            "citation": "2026, Nr. 315"
+          }
+        ],
+        "rightsURL": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "rightsHTMLSha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "reuseBasis": "UrhG section5(1), exact own officially promulgated governmental announcement wording, not source editorial commentary or a referenced private work. XML noindex is a source markup element, not a public HTML robots instruction.",
+        "classificationReason": "Own promulgated notice title/citation and operative governmental announcement. Exact wording is independently supplied in the official notice HTML. Only this source/hash/tree/position/subtree/text tuple is approved; all other source annotations remain excluded.",
+        "newLegalAmendment": false,
+        "currentLegalForceCertified": false
+      },
+      "ownedOfficialAnnouncementClassificationPath": "sources/official-announcement-classification-review-de03-v3.json",
+      "ownedOfficialAnnouncementClassificationSha256": "fe7bfbc659bfeb123cb31c77f41e12e5882bc999c24c4cbf0c17953d266a67d3",
+      "ownedOfficialAnnouncementInputProofPath": "sources/official-announcement-input-verification-de03-v3.json",
+      "ownedOfficialAnnouncementInputProofSha256": "c045e26c426d93763725c31e35bbff4da365a85680f3e502b7563549193b0af1",
+      "previousEmptySourceStillBlocked": true,
+      "versionLabel": "Corrected rendering of the same official XML snapshot: independently reviewed official announcement wording retained from one source-bound XML noindex element. Earlier rendering remains available. Not a new law, legal amendment, official consolidation, source retrieval or certification of current force. Official-source heading/metadata or deletion-marker excerpt; no missing statutory wording is reconstructed. Non-authentic consolidated portal snapshot; XML build 20261022215511; retrieved 2026-12-13T16:36:35.533116+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "ownedV3AdapterVerified": true
+    },
+    {
+      "sourceId": "de-gii-stvgart9s1inkrbek-official-notice-v3-20261022215512-6a77fc43b6a2",
+      "title": "Bekanntmachung über das Inkrafttreten der Artikel 2, 4 und 7 des Fünften Gesetzes zur Änderung des Straßenverkehrsgesetzes und anderer straßenverkehrsrechtlicher Vorschriften",
+      "sourceRepository": "world-law-de-03",
+      "sourcePublishedCommit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20",
+      "sourceLanguage": "de",
+      "sourceLanguageEvidence": "Immutable metadata documentLanguage plus article lang de; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stvgart9s1inkrbek-official-notice-v3-20261022215512-6a77fc43b6a2.html",
+      "sourceHtml": "world-laws/de-gii-stvgart9s1inkrbek-official-notice-v3-20261022215512-6a77fc43b6a2.html",
+      "sourceGitBlob": "80b02b7435e5626bb86c3dddb65c7d9d0d8aa8ae",
+      "sourceHtmlSha256": "b269dff0335172b3a975dd0cd36bdcd56898b6fa1dcb3282c68a513127b40682",
+      "sourceSha256": "6a77fc43b6a24afb87086ad4526e8638a0070dbb503c91a12a9ab7b29437654b",
+      "revisionIdentifier": "BJNR13C0A0026_20261022215512_6a77fc43b6a2_render_official_notice_v3",
+      "effectiveDate": null,
+      "originalExecutionDate": "2026-10-19",
+      "sourceBuildDate": "20261022215512",
+      "sourceRetrievedAt": "2026-12-13T19:51:13.321389+00:00",
+      "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+      "officialDocumentKind": "official-notice",
+      "sourceLawTypeReview": {
+        "sourceSlug": "stvgart9s1inkrbek",
+        "title": "Bekanntmachung über das Inkrafttreten der Artikel 2, 4 und 7 des Fünften Gesetzes zur Änderung des Straßenverkehrsgesetzes und anderer straßenverkehrsrechtlicher Vorschriften",
+        "sourceSha256": "6a77fc43b6a24afb87086ad4526e8638a0070dbb503c91a12a9ab7b29437654b",
+        "kind": "official-notice",
+        "method": "Actual own form and official promulgation with source-bound operative evidence for every exception.",
+        "evidence": [
+          {
+            "sourceSlug": "stvgart9s1inkrbek",
+            "sourceSha256": "6a77fc43b6a24afb87086ad4526e8638a0070dbb503c91a12a9ab7b29437654b",
+            "metadataLocation": "norm[0]/metadaten/langue",
+            "exactTitle": "Bekanntmachung über das Inkrafttreten der Artikel 2, 4 und 7 des Fünften Gesetzes zur Änderung des Straßenverkehrsgesetzes und anderer straßenverkehrsrechtlicher Vorschriften",
+            "officialPublications": [
+              {
+                "type": "amtlich",
+                "periodical": "BGBl. I",
+                "citation": "2026, Nr. 316"
+              }
+            ],
+            "scope": "Own exact official law/ordinance/notice title and actual own official promulgation; absent body independently labelled without reconstruction."
+          }
+        ],
+        "officialPromulgationReferences": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl. I",
+            "citation": "2026, Nr. 316"
+          }
+        ],
+        "parentSourceRelationship": null,
+        "reusePolicy": "UrhG-5-1",
+        "reuseBasis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+        "factualHeadingNotice": null,
+        "currentLegalForceCertified": false
+      },
+      "sourceReuseReview": {
+        "policy": "UrhG-5-1",
+        "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sourceSha256": "6a77fc43b6a24afb87086ad4526e8638a0070dbb503c91a12a9ab7b29437654b",
+        "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+        "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+        "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+        "referenceEvidence": [
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/impressum.html",
+            "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+            "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+            "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+            "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+          },
+          {
+            "url": "https://www.gesetze-im-internet.de/hinweise.html",
+            "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+            "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+          }
+        ],
+        "renderingCorrectionNotice": "Same official XML/ZIP/source/retrieval/build/execution facts. Own government announcement independently verified in official HTML and scoped to one exact source tree/node/text hash; no global annotation inclusion. Previous rendering preserved."
+      },
+      "sourceRawXmlEvidenceRoot": ".tools/world-law-i18n-de-announcement-v3-input/raw-sources",
+      "sourceProjection": "de-xml-text-structure-v3-official-announcement",
+      "sourceRetainedLeafCount": 7,
+      "sourceOmissionCount": 0,
+      "targetLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Exact registered v3 raw XML/tree/XPath/subtree/text/attributes/leaves/outer omissions and official normative HTML verified; original empty route remains byte-identical and blocked. Actual eight-language output still requires build, independent validation and exact publication readback.",
+      "officialSourceExcerpt": false,
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 447,
+      "renderingRevision": {
+        "renderer": "de-xml-text-structure-v3-official-announcement",
+        "previousDocumentId": "de-gii-stvgart9s1inkrbek-20261022215512-6a77fc43b6a2",
+        "previousCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-stvgart9s1inkrbek-20261022215512-6a77fc43b6a2.html",
+        "previousRepository": "world-law-de-03",
+        "officialSourceRevisionIdentifierUnchanged": "BJNR13C0A0026_20261022215512_6a77fc43b6a2",
+        "sourceSha256Unchanged": "6a77fc43b6a24afb87086ad4526e8638a0070dbb503c91a12a9ab7b29437654b",
+        "reviewSha256": "fe7bfbc659bfeb123cb31c77f41e12e5882bc999c24c4cbf0c17953d266a67d3",
+        "newLegalAmendment": false,
+        "officialEditionOrRetrievalChanged": false,
+        "processingCorrectedAt": "2026-12-14T00:31:27.263204+00:00"
+      },
+      "officialAnnouncementReview": {
+        "id": "de-gii-stvgart9s1inkrbek-20261022215512-6a77fc43b6a2",
+        "sourceSlug": "stvgart9s1inkrbek",
+        "sourceSha256": "6a77fc43b6a24afb87086ad4526e8638a0070dbb503c91a12a9ab7b29437654b",
+        "sourceTreeSha256": "6264d584f50d8cfb0de0ed7c198bbf7e24d955e8de9adbe1d6edaadeea10beb9",
+        "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+        "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/noindex[1]",
+        "subtreeSha256": "7db0ec1166ed68ee164396dbd732048dafd08046f87ed95cb3184118428a0315",
+        "textSha256": "6149cde53fbcf64b8ffcf23f6b7624e6836b4d19fc0fab67054f48621f5766a4",
+        "tag": "noindex",
+        "decision": "retain-reviewed-official-announcement",
+        "officialHTMLURL": "https://www.gesetze-im-internet.de/stvgart9s1inkrbek/BJNR13C0A0026.html",
+        "officialHTMLSha256": "b4343157e0f80faf378ae496fe7ec53053bc08abd16966ffddd650ec56fb90d4",
+        "ownOfficialPromulgation": [
+          {
+            "type": "amtlich",
+            "periodical": "BGBl. I",
+            "citation": "2026, Nr. 316"
+          }
+        ],
+        "rightsURL": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "rightsHTMLSha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "reuseBasis": "UrhG section5(1), exact own officially promulgated governmental announcement wording, not source editorial commentary or a referenced private work. XML noindex is a source markup element, not a public HTML robots instruction.",
+        "classificationReason": "Own promulgated notice title/citation and operative governmental announcement. Exact wording is independently supplied in the official notice HTML. Only this source/hash/tree/position/subtree/text tuple is approved; all other source annotations remain excluded.",
+        "newLegalAmendment": false,
+        "currentLegalForceCertified": false
+      },
+      "ownedOfficialAnnouncementClassificationPath": "sources/official-announcement-classification-review-de03-v3.json",
+      "ownedOfficialAnnouncementClassificationSha256": "fe7bfbc659bfeb123cb31c77f41e12e5882bc999c24c4cbf0c17953d266a67d3",
+      "ownedOfficialAnnouncementInputProofPath": "sources/official-announcement-input-verification-de03-v3.json",
+      "ownedOfficialAnnouncementInputProofSha256": "c045e26c426d93763725c31e35bbff4da365a85680f3e502b7563549193b0af1",
+      "previousEmptySourceStillBlocked": true,
+      "versionLabel": "Corrected rendering of the same official XML snapshot: independently reviewed official announcement wording retained from one source-bound XML noindex element. Earlier rendering remains available. Not a new law, legal amendment, official consolidation, source retrieval or certification of current force. Source-body excerpt: official XML contains the operative notice inside source noindex markup excluded by the unchanged renderer policy. No retained normative body and no complete translation. Non-authentic consolidated portal snapshot; XML build 20261022215512; retrieved 2026-12-13T19:51:13.321389+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "authoritativePromulgatedOriginal": false,
+      "currentLegalForce": "not-independently-resolved",
+      "ownedV3AdapterVerified": true
+    },
+    {
       "sourceId": "de-gii-rwbestv-2017-20260506175500-9f5cd8385179",
       "title": "Verordnung zur Bestimmung der Rentenwerte in der gesetzlichen Rentenversicherung und in der Alterssicherung der Landwirte zum 1. Juli 2017",
       "sourceRepository": "world-law-de-03",
@@ -1152019,5 +1152578,5 @@
       "sourceRightsReview": "required-before-translation"
     }
   ],
-  "updatedAt": "2026-12-14T01:23:48.121928+00:00"
+  "updatedAt": "2026-12-14T02:00:01.366374+00:00"
 }

@@ -1,7 +1,8 @@
 """Capture only a registered, published German source projection; raw XML stays in private owned evidence."""
 import datetime,hashlib,html,io,json,pathlib,re,subprocess,sys,urllib.request,xml.etree.ElementTree as ET
 from html.parser import HTMLParser
-from german_semantic_layout import validate_semantic_layout,VERSION as SEMANTIC_RENDERER
+from german_semantic_layout import validate_semantic_layout,xml_source_tree,VERSION as SEMANTIC_RENDERER
+from german_announcement_recovery import verify as verify_announcement_recovery,VERSION as ANNOUNCEMENT_RENDERER
 from http_origin_equivalence import origin_equivalent_html
 W=pathlib.Path(r'C:\Users\needl\Desktop\게임공장');R=pathlib.Path(__file__).resolve().parent.parent
 assert R==W/'world-law-i18n-01'
@@ -53,9 +54,12 @@ if doc['kind'] not in {'act','ordinance','official-notice','official-decree'}:
  else:
   from german_additional_authority import verify as verify_additional_authority
   additional_kind_review=verify_additional_authority(R,W,doc,entry,PIN)
-renderer=doc['structuredRendering']['renderer'];assert renderer in {'de-xml-text-structure-v1',SEMANTIC_RENDERER}
+renderer=doc['structuredRendering']['renderer'];assert renderer in {'de-xml-text-structure-v1',SEMANTIC_RENDERER,ANNOUNCEMENT_RENDERER}
 if len(sys.argv)>2:assert renderer==SEMANTIC_RENDERER
 initial_publication=None
+recovery_review=None
+if renderer==ANNOUNCEMENT_RENDERER:
+ assert PIN=='19af0520cd4e079ca1c9ce1e42eba78daa8caa20' and inventory['processingCorrectionOnly'] is True and entry['sourceProjection']==ANNOUNCEMENT_RENDERER and entry['renderingRevision']==doc['renderingRevision']
 if renderer==SEMANTIC_RENDERER:
  if doc.get('renderingRevision'):
   assert entry['renderingRevision']==doc['renderingRevision'] and inventory['processingCorrectionOnly'] is True
@@ -78,10 +82,12 @@ fragment=re.search(r'(<div class="de-structured-source"[^>]*>.*)</article>',full
 assert sha(fragment)==doc['structuredRendering']['htmlSha256']
 private=W/'.tools'/('world-law-i18n-de-source-'+ID);assert private.resolve().parent==W/'.tools' and private.name.startswith('world-law-i18n-')
 source_root=(W/entry.get('sourceRawXmlEvidenceRoot',inventory.get('sourceRawXmlEvidenceRoot','.tools/world-law-de-20261213-batch1/sources'))).resolve()
-assert source_root.is_relative_to(W/'.tools') and source_root.name=='sources' and source_root.parent.name.startswith('world-law-de-')
+if renderer==ANNOUNCEMENT_RENDERER:assert source_root==W/'.tools/world-law-i18n-de-announcement-v3-input/raw-sources'
+else:assert source_root.is_relative_to(W/'.tools') and source_root.name=='sources' and source_root.parent.name.startswith('world-law-de-')
 assert re.fullmatch(r'[a-z0-9_-]+',doc['sourceSlug'])
 source_xml=(source_root/doc['sourceSlug']/'source.xml').read_bytes()
 assert sha(source_xml)==doc['sourceSha256']
+if renderer==ANNOUNCEMENT_RENDERER:recovery_review=verify_announcement_recovery(xml_source_tree(source_xml),doc,entry,PIN,R)
 private.mkdir(exist_ok=True);xml_out=private/'source.xml';assert xml_out.resolve().is_relative_to(private)
 if xml_out.exists():assert xml_out.read_bytes()==source_xml
 else:xml_out.write_bytes(source_xml)
@@ -146,6 +152,9 @@ doc['promulgationDate']=None;doc['amendmentPromulgationDate']=None
 review=dict(doc['sourceReuseReview']);review['policyEvidence']=policy_path;review['independentSourceProjectionReview']='Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source.'
 capture={'document':doc,'sourceRepository':SOURCE_REPOSITORY,'sourcePublishedCommit':PIN,'sourceHtmlSha256':sha(raw),'originalPublishedArticleHtml':full_article,'originalArticleHtml':'<article lang="de" class="law-document">'+fragment+'</article>','originalSourceProjectionHtml':fragment,'leaves':leaves,'translationSourceReuseReview':review,'adapterVerification':{'allRetainedLeavesCovered':True,'substantiveBodyPresent':True,'sourceProjectionSha256':sha(fragment),'rawSourceXmlSha256':sha(source_xml),'sourceTreeSha256':sha(js(tree)),'retainedLeafSequenceSha256':sha(js([x['text'] for x in leaves])),'retainedTextSha256':sha(''.join(x['text'] for x in leaves)),'sourceNodesParentsAttributesAndOmissionPartitionVerified':True,'privateXmlEvidence':xml_out.relative_to(W).as_posix(),'rawXmlPublished':False,'translatableSourceLeaves':sum(x['role']=='translatable-text' for x in leaves)},'sourceLiveVerification':{'url':doc['canonicalUrl'],'httpStatus':http_status,'entitySha256':sha(live),'originEquivalentSha256':sha(normalized),'normalization':'Only known Cloudflare edge-injected module beacon removed; no statutory source normalization.','verifiedAt':now()}}
 if additional_kind_review:capture['adapterVerification']['additionalDocumentKindAuthorityReview']=additional_kind_review
+if recovery_review:
+ capture['adapterVerification']['officialAnnouncementRecoveryReview']=recovery_review
+ capture['sourceRenderingRevision']=doc['renderingRevision']
 if semantic_review:
  capture['adapterVerification']['semanticLayoutReview']=semantic_review
  if doc.get('renderingRevision'):capture['sourceRenderingRevision']=doc['renderingRevision']

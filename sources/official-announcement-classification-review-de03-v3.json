@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "sourceBodiesReviewed": 3,
+  "newOfficialSourceIDs": 0,
+  "newLegalAmendments": 0,
+  "oldHTMLUnmodified": true,
+  "rights": {
+    "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "resolvedUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "status": 200,
+    "bytes": 4525,
+    "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+    "contentType": "text/html",
+    "retrievedAt": "2026-12-14T00:30:44.801684+00:00"
+  },
+  "documents": [
+    {
+      "id": "de-gii-fzulbvinkrbek-20200824213004-fd0eddf9d78f",
+      "sourceSlug": "fzulbvinkrbek",
+      "sourceSha256": "fd0eddf9d78f554707f17c80c21a2fd7a43c5945bfc2e7c00f50622b566189b7",
+      "sourceTreeSha256": "07b720fc0b65e653d6f32e8bf42f44dfa00a8463e3132ce07c05310a118c264b",
+      "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+      "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/noindex[1]",
+      "subtreeSha256": "6750bad22a30ad590d2a2be094a32e095accc9099f965115a7674897152eb692",
+      "textSha256": "030c8ac34558dc50eb893e47a2308586d579f08af3985f64ff0b07d9fbe40614",
+      "tag": "noindex",
+      "decision": "retain-reviewed-official-announcement",
+      "officialHTMLURL": "https://www.gesetze-im-internet.de/fzulbvinkrbek/BJNR195400020.html",
+      "officialHTMLSha256": "e43a63807efe23fd938b0992528886ac3d79f2c46e4d0b1287023004f2ba3853",
+      "ownOfficialPromulgation": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl I",
+          "citation": "2020, 1954"
+        }
+      ],
+      "rightsURL": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "rightsHTMLSha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+      "reuseBasis": "UrhG section5(1), exact own officially promulgated governmental announcement wording, not source editorial commentary or a referenced private work. XML noindex is a source markup element, not a public HTML robots instruction.",
+      "classificationReason": "Own promulgated notice title/citation and operative governmental announcement. Exact wording is independently supplied in the official notice HTML. Only this source/hash/tree/position/subtree/text tuple is approved; all other source annotations remain excluded.",
+      "newLegalAmendment": false,
+      "currentLegalForceCertified": false
+    },
+    {
+      "id": "de-gii-hochseeschginkrbek-20261022215511-ba8ca4cb13c6",
+      "sourceSlug": "hochseeschginkrbek",
+      "sourceSha256": "ba8ca4cb13c60529f4d0b1e2f9d0a00e3faefb977f1fb1a01ec5926b16ecce01",
+      "sourceTreeSha256": "1d2d3db28825cdfca840d11e0bf502220d346744b0e6f17603f4ddf513ae2cb1",
+      "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+      "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/noindex[1]",
+      "subtreeSha256": "c60ee0e410a933ffa2f707332299fbab3f649747105c04c1d888b1e7c2779552",
+      "textSha256": "fedf00088a7582cadedf6a3737597bc962e33d6a65123a71abd66420090062e3",
+      "tag": "noindex",
+      "decision": "retain-reviewed-official-announcement",
+      "officialHTMLURL": "https://www.gesetze-im-internet.de/hochseeschginkrbek/BJNR13B0A0026.html",
+      "officialHTMLSha256": "7adb92b4e6785c7ba14dfdbf62b275f59500aeb6fa904609393cc4db9a9158ac",
+      "ownOfficialPromulgation": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2026, Nr. 315"
+        }
+      ],
+      "rightsURL": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "rightsHTMLSha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+      "reuseBasis": "UrhG section5(1), exact own officially promulgated governmental announcement wording, not source editorial commentary or a referenced private work. XML noindex is a source markup element, not a public HTML robots instruction.",
+      "classificationReason": "Own promulgated notice title/citation and operative governmental announcement. Exact wording is independently supplied in the official notice HTML. Only this source/hash/tree/position/subtree/text tuple is approved; all other source annotations remain excluded.",
+      "newLegalAmendment": false,
+      "currentLegalForceCertified": false
+    },
+    {
+      "id": "de-gii-stvgart9s1inkrbek-20261022215512-6a77fc43b6a2",
+      "sourceSlug": "stvgart9s1inkrbek",
+      "sourceSha256": "6a77fc43b6a24afb87086ad4526e8638a0070dbb503c91a12a9ab7b29437654b",
+      "sourceTreeSha256": "6264d584f50d8cfb0de0ed7c198bbf7e24d955e8de9adbe1d6edaadeea10beb9",
+      "sourcePosition": "/dokumente/children/0/children/1/children/0/children/0/children/0/children/0",
+      "sourceXPath": "/dokumente/norm[1]/textdaten[1]/text[1]/Content[1]/P[1]/noindex[1]",
+      "subtreeSha256": "7db0ec1166ed68ee164396dbd732048dafd08046f87ed95cb3184118428a0315",
+      "textSha256": "6149cde53fbcf64b8ffcf23f6b7624e6836b4d19fc0fab67054f48621f5766a4",
+      "tag": "noindex",
+      "decision": "retain-reviewed-official-announcement",
+      "officialHTMLURL": "https://www.gesetze-im-internet.de/stvgart9s1inkrbek/BJNR13C0A0026.html",
+      "officialHTMLSha256": "b4343157e0f80faf378ae496fe7ec53053bc08abd16966ffddd650ec56fb90d4",
+      "ownOfficialPromulgation": [
+        {
+          "type": "amtlich",
+          "periodical": "BGBl. I",
+          "citation": "2026, Nr. 316"
+        }
+      ],
+      "rightsURL": "https://www.gesetze-im-internet.de/urhg/__5.html",
+      "rightsHTMLSha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+      "reuseBasis": "UrhG section5(1), exact own officially promulgated governmental announcement wording, not source editorial commentary or a referenced private work. XML noindex is a source markup element, not a public HTML robots instruction.",
+      "classificationReason": "Own promulgated notice title/citation and operative governmental announcement. Exact wording is independently supplied in the official notice HTML. Only this source/hash/tree/position/subtree/text tuple is approved; all other source annotations remain excluded.",
+      "newLegalAmendment": false,
+      "currentLegalForceCertified": false
+    }
+  ]
+}

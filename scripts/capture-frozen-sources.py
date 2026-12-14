@@ -169,7 +169,7 @@ selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
- if mapping.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2'}:
+ if mapping.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}:
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
   assert mapping['sourceRepository']==capture['sourceRepository'] and capture['sourceRepository'] in {'world-law-de','world-law-de-02','world-law-de-03'}
   assert mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']
@@ -183,6 +183,10 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
   assert sha(xml_path.read_bytes())==d['sourceSha256']
   if d['sourceAdapter']=='de-xml-text-structure-v2':
    assert validate_semantic_layout(xml_source_tree(xml_path.read_bytes()),d,capture.get('sourceSemanticLayoutReviewPublication'))==verification['semanticLayoutReview']
+  if d['sourceAdapter']=='de-xml-text-structure-v3-official-announcement':
+   from german_announcement_recovery import verify as verify_announcement_recovery
+   registered=next(entry for entry in queue if entry['sourceId']==mapping['sourceId'])
+   assert verify_announcement_recovery(xml_source_tree(xml_path.read_bytes()),d,registered,capture['sourcePublishedCommit'],ROOT)==verification['officialAnnouncementRecoveryReview']
   policy_path=(ROOT/capture['translationSourceReuseReview']['policyEvidence']).resolve();assert policy_path.is_relative_to(ROOT/'sources')
   policy=json.loads(policy_path.read_text(encoding='utf-8'));assert policy['policy']=='UrhG-5-1' and all(r['httpStatus']==200 for r in policy['references'])
   assert set(mapping['translations'])==set(x for x in LANGS if x!='de')

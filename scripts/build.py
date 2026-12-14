@@ -70,9 +70,11 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  assert m['sourcePublishedCommit']==s['sourcePublishedCommit'] and set(m['translations'])==set(targets)
  names={l:LANGUAGE_NAMES[l] for l in targets}
  leaves=s['leaves'];assert len(leaves)==m['semanticReview']['sourceLeafCount']
- german=d.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2'}
+ german=d.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}
  semantic_v2=d.get('sourceAdapter')=='de-xml-text-structure-v2'
- processing_correction=semantic_v2 and bool(d.get('renderingRevision'))
+ announcement_v3=d.get('sourceAdapter')=='de-xml-text-structure-v3-official-announcement'
+ processing_correction=(semantic_v2 or announcement_v3) and bool(d.get('renderingRevision'))
+ if announcement_v3:assert processing_correction and s['adapterVerification']['officialAnnouncementRecoveryReview']['reviewedOfficialAnnouncementNodes']==1
  if german:assert m['sourceAdapter']==d['sourceAdapter']==d['structuredRendering']['renderer']
  markers=m.get('sourceStructuralMarkers',{})
  if markers:
@@ -98,7 +100,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   rendered=re.sub(r'^(<article\b[^>]*\blang=")'+re.escape(source_lang)+r'("[^>]*>)',r'\g<1>'+lang+r'\2',rendered)
   if d['omissions']:
    omission=m['omissionTranslations'][lang]
-   if semantic_v2:
+   if semantic_v2 or announcement_v3:
     seen=set();expected_nodes={item['sourceNode'] for item in d['omissions']}
     def localize_v2_notice(match):
      node=int(match[2]);assert node in expected_nodes and node not in seen;seen.add(node)
@@ -158,6 +160,13 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    provenance['sourceRomanReferenceChecks']=m['sourceRomanReferenceChecks']
   if s.get('adapterVerification',{}).get('additionalDocumentKindAuthorityReview'):
    provenance['sourceAdditionalKindAuthorityReview']=s['adapterVerification']['additionalDocumentKindAuthorityReview']
+  if announcement_v3:
+   assert set(m['processingCorrectionTranslations'])==set(targets)
+   provenance['sourceOfficialAnnouncementReview']=d['officialAnnouncementReview']
+   provenance['sourceOfficialAnnouncementReviewVerification']=s['adapterVerification']['officialAnnouncementRecoveryReview']
+   provenance['sourceRenderingRevision']=d['renderingRevision']
+   provenance['sourceOriginalOfficialRevisionIdentifier']=d['originalSourceRevisionIdentifier']
+   provenance['sourceProcessingCorrectionTranslation']=m['processingCorrectionTranslations'][lang]
   if semantic_v2:
    provenance['sourceSemanticLayoutReview']=d['semanticLayoutReview']
    provenance['sourceSemanticLayoutReviewVerification']=s['adapterVerification']['semanticLayoutReview']
@@ -183,6 +192,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   if german:
    fields={'Law ID':d['lawIdentifier'],'Source revision':d['revisionIdentifier'],'Execution date (not commencement)':d['originalExecutionDate'],'Commencement':d['effectiveDateMeaning'],'Source XML build date (not commencement)':d['sourceBuildDate'],'Source retrieved at':d['retrievedAt'],'Source edition':d['versionLabel'],'Published source commit':s['sourcePublishedCommit']}
    if processing_correction:fields.update({'Official source revision unchanged':d['originalSourceRevisionIdentifier'],'Processing corrected at (not a legal amendment)':d['renderingRevision']['processingCorrectedAt']})
+   if announcement_v3:fields['Source-provided version notice (includes prior rendering description)']=fields.pop('Source edition')
   metadata='<dl class="source-metadata">'+''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in fields.items())+'</dl>'
   credit='<section class="provenance"><h2>Source and reuse</h2><p>Source: e-Gov Law Search, Digital Agency, Japan. Original official legislative wording; translated and formatted by NaNa Law Library. This is processed material, not an unmodified government original. No government endorsement is implied.</p><p><a href="https://laws.e-gov.go.jp/law/345AC0000000048">Japanese Copyright Act Article 13(1)</a> · <a href="https://laws.e-gov.go.jp/terms">e-Gov terms</a> · <a href="https://www.digital.go.jp/resources/open_data/public_data_license_v1.0">PDL1.0</a></p><p>No third-party commentary, government logos or source media are reproduced. Source attributes are retained as metadata, separate from translated statutory wording.</p><ul>'+''.join('<li>'+esc(x)+'</li>' for x in d['reuseConditions'])+'</ul></section>'
   title_index=d.get('titleLeafIndex',1)
@@ -192,10 +202,11 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   elif german:
    credit='<section class="provenance"><h2>Source and reuse</h2><p>Source: '+esc(d['publisher'])+'. Official statutory wording and factual identifiers from the non-authentic consolidated portal snapshot. Source XML was projected into a partial text-only reproduction; the retained wording is further translated using an LLM.</p><p><a href="https://www.gesetze-im-internet.de/urhg/__5.html">UrhG §5(1)</a> · <a href="https://www.gesetze-im-internet.de/hinweise.html">Official portal guidance</a></p><p>No official status, authenticity, completeness, government endorsement or present legal force is certified. Private referenced standards, omitted editorial material, media, tables, figures, formulas and external files are not reconstructed. Source node attributes and identifiers are retained as metadata.</p><ul>'+''.join('<li>'+esc(x)+'</li>' for x in d['reuseConditions'])+'</ul></section>'
    processing=''
+   official_extra=' · <a href="'+esc(d['officialAnnouncementReview']['officialHTMLURL'])+'">Reviewed official notice text</a>' if announcement_v3 else ''
    if processing_correction:
     notice=m['processingCorrectionTranslations'][lang]
     processing='<p class="processing-correction">'+esc(notice['notice'])+' <a href="'+esc(d['renderingRevision']['previousCanonicalUrl'])+'">'+esc(notice['previousLinkLabel'])+'</a></p>'
-   body=f'<h1>{esc(values[title_index])}</h1><p class="scope">{SCOPE[lang]}</p><p class="edition">{esc(m["editionNoticeTranslations"][lang])}</p>{processing}{metadata}<p><a lang="de" href="{d["canonicalUrl"]}">Deutsch · Original published source</a> · <a href="{d["sourcePage"]}">Official portal source</a> · <a href="{d["sourceData"]}">Official XML archive</a></p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
+   body=f'<h1>{esc(values[title_index])}</h1><p class="scope">{SCOPE[lang]}</p><p class="edition">{esc(m["editionNoticeTranslations"][lang])}</p>{processing}{metadata}<p><a lang="de" href="{d["canonicalUrl"]}">Deutsch · Original published source</a> · <a href="{d["sourcePage"]}">Official portal source</a> · <a href="{d["sourceData"]}">Official XML archive</a>{official_extra}</p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
   else:
    body=f'<h1>{esc(values[1])}</h1><p class="scope">{SCOPE[lang]}</p>{metadata}<p><a lang="ja" href="{d["canonicalUrl"]}">日本語 · Original published source</a> · <a href="{d["sourcePage"]}">Official e-Gov source</a> · <a href="{esc(d["sourceDataUrl"] if "sourceDataUrl" in d else "https://laws.e-gov.go.jp/api/2/law_data/"+d["revisionIdentifier"])}">Exact official revision</a></p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
   extra_head=f'<link rel="stylesheet" href="{BASE}de-structured.css"><style>.de-source-annotation{{display:none}}</style>' if german else ''
