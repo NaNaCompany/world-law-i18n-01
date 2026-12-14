@@ -20,6 +20,9 @@ def preserved_citations(source,mapping):
  if source['document']['sourceIdentifier']=='/us/usc/t4/s7':
   from us_flag_position_reference import preserved
   return preserved(source,mapping)
+ if source['document']['sourceIdentifier']=='/us/usc/t3/s15':
+  from us_electoral_count_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier']=='/us/usc/t3/s5':
   from us_title3_projection import PIN as PIN3,XML_SHA as XML3
   assert source['sourcePublishedCommit']==PIN3 and source['document']['sourceSha256']==XML3

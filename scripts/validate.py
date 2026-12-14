@@ -64,7 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter();us_flag_calendar_checks=0;us_flag_respect_checks=0;us_flag_position_checks=0;us_flag_position_labels=0;us_flag_position_romanI=0;us_flag_position_code=0;us_flag_position_punctuation=0;us_compact_congress_service_tax_checks=collections.Counter();us_judgment_appropriation_checks=collections.Counter();us_territorial_archives_checks=collections.Counter();us_archival_distribution_checks=collections.Counter();us_archival_cost_periods=0;us_certificate_transmission_checks=collections.Counter();us_debate_limits_checks=collections.Counter();us_joint_session_recess_checks=0;us_acting_succession_checks=collections.Counter();us_term_compensation_travel_checks=collections.Counter();us_vp_salary_adjustment_checks=collections.Counter();us_retirement_income_checks=collections.Counter()
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter();us_flag_calendar_checks=0;us_flag_respect_checks=0;us_flag_position_checks=0;us_flag_position_labels=0;us_flag_position_romanI=0;us_flag_position_code=0;us_flag_position_punctuation=0;us_compact_congress_service_tax_checks=collections.Counter();us_judgment_appropriation_checks=collections.Counter();us_territorial_archives_checks=collections.Counter();us_archival_distribution_checks=collections.Counter();us_archival_cost_periods=0;us_certificate_transmission_checks=collections.Counter();us_debate_limits_checks=collections.Counter();us_joint_session_recess_checks=0;us_acting_succession_checks=collections.Counter();us_term_compensation_travel_checks=collections.Counter();us_vp_salary_adjustment_checks=collections.Counter();us_retirement_income_checks=collections.Counter();us_electoral_count_checks=collections.Counter();us_electoral_count_heading_separators=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -185,6 +185,8 @@ for d in manifest['documents']:
    assert all(translated.leaves[key]==value for key,value in preserved_us_references.items())
    if source['document']['sourceIdentifier']=='/us/usc/t1/s111':us_preserved_reference_checks+=len(preserved_us_references)
    elif source['document']['sourceIdentifier']=='/us/usc/t3/s5':us_title3_heading_punctuation_checks+=13
+   elif source['document']['sourceIdentifier']=='/us/usc/t3/s15':
+    assert len(preserved_us_references)==15;us_electoral_count_heading_separators+=15
    elif source['document']['sourceIdentifier']=='/us/usc/t4/s7':
     assert preserved_us_references=={'70':'34 U.S.C. 10284','71':').'};us_flag_position_code+=1;us_flag_position_punctuation+=1
    elif source['document']['sourceIdentifier']=='/us/usc/t4/s143':
@@ -255,6 +257,8 @@ for d in manifest['documents']:
   us_vp_salary_adjustment_checks.update(check_us_vp_salary_adjustment(source,d['targetLanguage'],values))
   from us_retirement_income_review import check as check_us_retirement_income
   us_retirement_income_checks.update(check_us_retirement_income(source,d['targetLanguage'],values))
+  from us_electoral_count_review import check as check_us_electoral_count
+  us_electoral_count_checks.update(check_us_electoral_count(source,m,d['targetLanguage'],values))
   us_distribution_checks.update(check_us_distribution(source,d['targetLanguage'],values))
   us_code_citation_template_checks+=section204_citation_checks(source,values)
   us_code_evidence_distinction_checks+=check_code_evidence_distinction(source,d['targetLanguage'],values)
@@ -556,6 +560,8 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundTitle3TermSalaryAllowanceTravelChecks':dict(us_term_compensation_travel_checks),
  'USSourceBoundTitle3VPSalaryRoundingFiscalCalendarCapChecks':dict(us_vp_salary_adjustment_checks),
  'USSourceBoundTitle4RetirementIncomeResidencePlanUniformServiceSavingsChecks':dict(us_retirement_income_checks),
+ 'USSourceBoundTitle3ElectoralCountQuorumSeparateChambersDenominatorChecks':dict(us_electoral_count_checks),
+ 'USSourceBoundTitle3ElectoralCountHeadingSeparators':us_electoral_count_heading_separators,
  'USTitle4V2SectionsWithRawProjectionVerification':sum(p.get('sourceCodeTitle')==4 for p in manifest['documents'])//8,
  'USSourceBoundTitle3Section5HeadingPunctuationChecks':us_title3_heading_punctuation_checks,
  'USSourceBoundTitle3Section5ReferenceChecks':us_title3_section5_reference_checks,
