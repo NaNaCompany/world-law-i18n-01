@@ -1,0 +1,526 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T10:17:33.082203+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "exactSectionBinding": {
+    "sourceSectionXMLSha256": "58038ff6bf49135760632e36e7e97224d1e9b116f6af91da585de47013936e4f",
+    "retainedStatutoryBodySha256": "87c6c53e4994980fb0263d6ea45eeb364034646b47a55bb0d1ef1141f3948fa2"
+  },
+  "positiveChecks": {
+    "ko": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    },
+    "ja": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    },
+    "zh": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    },
+    "es": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    },
+    "de": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    },
+    "fr": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    },
+    "ru": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    },
+    "pt": {
+      "scopeConditions": 12,
+      "orderedCabinetPositions": 15,
+      "sourceParentheticalReferences": 23
+    }
+  },
+  "positiveTotals": {
+    "scopeConditions": 96,
+    "orderedCabinetPositions": 120,
+    "sourceParentheticalReferences": 184
+  },
+  "negativeCases": [
+    {
+      "case": "ko:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ko:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "ja:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ja:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "zh:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "zh:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "es:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "es:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "de:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "de:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "fr:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "fr:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "ru:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ru:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "pt:4:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:19:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:19:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:33:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:33:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:37:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:42:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:42:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:42:condition2",
+      "rejected": true
+    },
+    {
+      "case": "pt:46:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:swapped-first-two-cabinet-offices",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-d-reference",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.Entire title+eleven prose leaves. Dual resignations for Speaker/protempore, acting not accession, current-term exceptions for both elects failure or either disability, exact15cabinetorder and not-disabled highest, prior-entitled qualification and higher-cabinet restoration nontermination exception, oath deemed resignation. a/b/dconstitutionaleligibility;dSenateadviceconsent appointment beforePROTEMPOREtrigger, noHouseimpeachmentatdevolution; then-legal Presidentpay. Exactparentheticalreferences checked; no actual persons/current force or proceeding outcome invented.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
