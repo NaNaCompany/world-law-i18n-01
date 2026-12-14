@@ -29,13 +29,13 @@ class Projection(HTMLParser):
   if tag=='a' and 'href' in a:self.links.append(a['href'])
   if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a['href'])
   if tag=='article':self.article_lang=a.get('lang');self.article_count+=1
-  if 'data-jp' in a or 'data-dn' in a:self.nodes.append((tag,attrs))
-  for marker in ['data-jp','data-jl','data-dn','data-dl','data-omitted-node']:
+  if 'data-jp' in a or 'data-dn' in a or 'data-un' in a:self.nodes.append((tag,attrs))
+  for marker in ['data-jp','data-jl','data-dn','data-dl','data-omitted-node','data-un','data-ul','data-uo']:
    if marker in a:self.sourceOrder.append((marker,a[marker]))
-  if 'data-omitted-node' in a:self.omissions.append((tag,attrs))
-  if 'data-jl' in a or 'data-dl' in a:
+  if 'data-omitted-node' in a or 'data-uo' in a:self.omissions.append((tag,attrs))
+  if 'data-jl' in a or 'data-dl' in a or 'data-ul' in a:
    assert self.current is None
-   self.current=a.get('data-jl',a.get('data-dl'));assert self.current not in self.leaves;self.leaves[self.current]=''
+   self.current=a.get('data-jl',a.get('data-dl',a.get('data-ul')));assert self.current not in self.leaves;self.leaves[self.current]=''
  def handle_data(self,data):
   if self.current is not None:self.leaves[self.current]+=data
  def handle_endtag(self,tag):
@@ -60,7 +60,7 @@ class GermanProjection(HTMLParser):
   self.stack.pop()
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
-htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={};announcement_sources_verified={}
+htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={};announcement_sources_verified={};us_sources_verified={}
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -81,6 +81,7 @@ for f in htmlfiles:
 for d in manifest['documents']:
  source=load('sources/'+d['sourceId']+'.json');m=load('translations/'+d['sourceId']+'.json');values=m['translations'][d['targetLanguage']]
  german=source['document'].get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}
+ us=source['document'].get('sourceAdapter')=='uslm-section-text-v1'
  semantic_v2=source['document'].get('sourceAdapter')=='de-xml-text-structure-v2'
  announcement_v3=source['document'].get('sourceAdapter')=='de-xml-text-structure-v3-official-announcement'
  if announcement_v3:
@@ -151,7 +152,7 @@ for d in manifest['documents']:
    if german:assert by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value in {'-','–'}) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-'
    else:assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value)
    assert translated.leaves[key]==value
- assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
+ assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or (german or us) and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
  if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
  if source['document'].get('sourceAdapter')=='flat-source-page-v1':
   assert hashof(('\n'.join(x['text'] for x in source['leaves'])+'\n').encode())==source['document']['textSha256']
@@ -164,6 +165,27 @@ for d in manifest['documents']:
   assert shape_original.nodes==shape_translated.nodes,(d['html'],'flat source element structure changed')
   assert d['sourceReuseReview']['policy']=='OGL-3.0' and d['sourceLanguage']=='en' and d['targetLanguage']!='en'
   assert d['effectiveDate']==source['document']['effectiveDate'] and d['promulgationDate']==source['document']['promulgationDate']
+ if us:
+  from us_section_projection import verify as verify_us,Projection as USProjection,PIN as US_PIN,POLICY as US_POLICY
+  document=source['document'];assert d['sourceLanguage']=='en' and d['targetLanguage']!='en' and d['sourceReuseReview']['policy']==US_POLICY
+  assert d['sourcePublishedCommit']==US_PIN and source['sourceRepository']=='world-law-us'
+  if d['sourceId'] not in us_sources_verified:
+   private=(ROOT.parent/source['adapterVerification']['privateXmlEvidence']).resolve();assert private.is_relative_to(ROOT.parent/'.tools/world-law-i18n-us-title1-input')
+   leaves,proof=verify_us(private.read_bytes(),document,US_PIN,source['originalSourceProjectionHtml']);assert leaves==source['leaves'] and all(source['adapterVerification'][k]==v for k,v in proof.items())
+   us_sources_verified[d['sourceId']]=proof
+  assert d['sourceSectionProjectionVerification']==source['adapterVerification']
+  output=(ROOT/d['html']).read_text(encoding='utf-8');article=re.search(r'<article\b.*?</article>',output,re.S).group();assert article.count('data-us-renderer="uslm-section-text-v1"')==1
+  a=USProjection();a.feed(source['originalArticleHtml']);a.close();b=USProjection();b.feed(article);b.close()
+  assert not a.stack and not b.stack and a.nodes==b.nodes and [(i,p) for i,p,t in a.leaves]==[(i,p) for i,p,t in b.leaves] and a.omissions==b.omissions
+  identifiers={}
+  for leaf,value,(i,parent,text) in zip(source['leaves'],values,a.leaves):
+   role='structural-whitespace' if not text.strip() else 'source-identifier' if parent.split(':')[0]=='num' else 'translatable-text'
+   assert leaf['id']==i and leaf['sourceParentNode']==parent and leaf['text']==text and leaf['role']==role
+   if role!='translatable-text':assert value==text;identifiers[str(i)]=role
+  assert d['sourceIdentifierAndWhitespaceLeaves']==identifiers and d['sourceSectionXMLSha256']==document['sourceSectionXMLSha256']
+  assert d['sourceReleasePointDate']==document['releasePointDate'] and d['sourceXMLCreatedMetadata']==document['sourceXMLCreatedMetadata'] and d['sourceCredit']==document['sourceCredit']
+  assert d['effectiveDate'] is None and d['promulgationDate'] is None and (ROOT/'us-structured.css').is_file()
+  assert all(s not in article for s in ['Omitted:','This source subtree is omitted','This notice is not statutory wording.'])
  if german:
   assert d['sourceLanguage']=='de' and d['targetLanguage']!='de' and d['sourceReuseReview']['policy']=='UrhG-5-1'
   assert d['effectiveDate'] is None and d['promulgationDate'] is None
@@ -372,6 +394,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'correctedV2SourcesWithRawSemanticVerification':sum(proof.get('processingCorrectionOnly') is True for proof in semantic_sources_verified.values()),
  'initialV2SourcesWithRawSemanticVerification':sum(proof.get('initialPublishedSnapshot') is True for proof in semantic_sources_verified.values()),
  'correctedV3SourcesWithRawOfficialAnnouncementVerification':len(announcement_sources_verified),
+ 'USOwnCodeSectionsWithRawNamespaceProjectionVerification':len(us_sources_verified),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-14T01:59:31.653769+00:00",
+  "snapshotAt": "2026-12-14T02:23:33.571657+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -7274,11 +7274,29 @@
       "capturedAt": "2026-12-13T09:39:27.515185+00:00",
       "newCanonicalRoutes": 217,
       "oldSourcePinsPreserved": true
+    },
+    {
+      "status": "verified-published-pending-inventory",
+      "repository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "capturedAt": "2026-12-14T02:19:34.984915+00:00",
+      "newCanonicalRoutes": 39,
+      "oldSourcePinsPreserved": true,
+      "exactPagesBuild": {
+        "status": "built",
+        "commit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "evidence": "Completed immutable native Pages/HTTP release plus independent rawGit/XML/officialHTML/current portal entity readback."
+      },
+      "sourceProjection": "uslm-section-text-v1",
+      "immutableManifestSha256": "24d83a60f762eeb152b6bba2f0df2ba9e9ab09607811b76fe98d42365fd90aec",
+      "sourceAdmissionDoesNotCountTranslations": true,
+      "newTranslationsCompleted": 0,
+      "scope": "39 own Code sections from one Title1 package, not39Acts or complete US law;14note-contained sections excluded."
     }
   ],
-  "totalSourceDocuments": 22955,
-  "targetTranslations": 183640,
-  "completedTranslations": 936,
+  "totalSourceDocuments": 22994,
+  "targetTranslations": 183952,
+  "completedTranslations": 1000,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -7481,7 +7499,7 @@
     "de-gii-amsachkv-20130405125156-200a6437a28f",
     "de-gii-amverkrv-20260506175018-021874c951b3"
   ],
-  "enumeratedCanonicalRoutes": 22955,
+  "enumeratedCanonicalRoutes": 22994,
   "routeInventoryStatus": "All original article routes enumerated for the listed immutable root and Japanese pins; Korean routes verified against immutable publication/sitemap and current built commits without cloning. Per-document source and reuse review remains pending. No global repository-discovery guarantee.",
   "scope": "Published original canonical routes at the listed fixed pins, pending complete source/rights/structure review. New publications require a separate verified snapshot.",
   "documents": [
@@ -1152576,7 +1152594,2731 @@
       "completedLanguages": [],
       "status": "pending-newly-published-source",
       "sourceRightsReview": "required-before-translation"
+    },
+    {
+      "sourceId": "us-usc-t1-s1-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §1 — Words denoting number, gender, and so forth",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s1-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s1-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "668920d85966540c17eb6c0469acb793ca1b318b5f04ee454d863c4f2e9d6bf0",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 893,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s1",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s2-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §2 — “County” as including “parish”, and so forth",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s2-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s2-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "73d408904ecce2ce2ea6cc86ed9e3c055cb4547c462b89ba50442833a766f633",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 99,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s2",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s3-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §3 — “Vessel” as including all means of water transportation",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s3-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s3-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "dc63ddb781fccff2822c90d4d951445de6955469c9fb9bead9daa9ba0e1c1bb1",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 137,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s3",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s4-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §4 — “Vehicle” as including all means of land transportation",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s4-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s4-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "3a51e795e74657e97add7eb2178a6cfcf12d8e82f54a0a0676de4e729fc66417",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 135,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s4",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s5-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §5 — “Company” or “association” as including successors and assigns",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s5-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s5-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "41404e4f2fe02354b516618ac7d94aa6784311d20bd230cc145b03aa80bae380",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 219,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s5",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s6-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §6 — Limitation of term “products of American fisheries”",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s6-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s6-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "9454bdafc3cb709a3508d38581b145648c2fa20da93f1e722f2432dae4aa7fc0",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 498,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s6",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s7-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §7 — Marriage",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s7-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s7-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "726795519a1a3c4d7212d14dec0fd4afb9023f9432d0d5c163b5f22a9862468f",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 730,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s7",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s8-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §8 — “Person”, “human being”, “child”, and “individual” as including born-alive infant",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s8-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s8-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "ccf3ac337eaf4212b862dfafa6437b4f27ff6642a518a7a63d05001855ef54c1",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 956,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s8",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s101-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §101 — Enacting clause",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s101-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s101-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "b969daf2ffb963d2a51aeae8f3bfc212cb7de3c803ad54e3181c03a757f5ce2b",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 157,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s101",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s102-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §102 — Resolving clause",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s102-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s102-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "b3b792975e2db98e99876f5354f257f4ba8d84f1d4f29bff947c932f6f75bcc6",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 157,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s102",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s103-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §103 — Enacting or resolving words after first section",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s103-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s103-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "f1cef2369ae99080b177ae8b73ac3404aa1f6715c3d132ba497ea25dca5f6f6f",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 95,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s103",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s104-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §104 — Numbering of sections; single proposition",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s104-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s104-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "d043ca101e8ad65fcd3a6d3734c0972244cbed97b6c4ac81d55d7ce13c846fb8",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 89,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s104",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s105-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §105 — Title of appropriation Acts",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s105-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s105-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "8190cdc7e9fca24d1542bba31f6235485554df5fcc5233b55c76b2afda5dd0e8",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 190,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s105",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s106-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §106 — Printing bills and joint resolutions",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s106-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s106-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "b5aa8e84071af7bbf217ee86d18788842ae613872bc649508321605995a64191",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 799,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s106",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s106a-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §106a — Promulgation of laws",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s106a-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s106a-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "2e949da0fc766fc5ccd5353327cc53a226b81107932ef18493576fcaf23f57c0",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 660,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s106a",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s106b-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §106b — Amendments to Constitution",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s106b-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s106b-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "f66ebf227d608e0d0c7ae504844a12ffc114262239279424d9e91946e63905e8",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 432,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s106b",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s107-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §107 — Parchment or paper for printing enrolled bills or resolutions",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s107-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s107-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "70f394657737e2fb0b78bf988d81cf8ab81c8caad9717df90886b434d07070cc",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 148,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s107",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s108-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §108 — Repeal of repealing act",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s108-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s108-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "6b2d43c61b2f2d35917f6549f20722d105ee487e0f99aa9ca866b1054553aeab",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 121,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s108",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s109-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §109 — Repeal of statutes as affecting existing liabilities",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s109-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s109-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "60bb699d4ef060ffeeb1abd99a771e0ca0178efa5229d4c6fa0f12a155ac0b94",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 663,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s109",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s110-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §110 — Saving clause of Revised Statutes",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s110-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s110-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "594f697431a4ed9cf0a7f687e5d1c3635838c5a2bf3bb7b80cf922cf430447ca",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 418,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s110",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s111-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §111 — Repeals as evidence of prior effectiveness",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s111-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s111-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "9eab40e2234df7b2cc91fc96314e9b5bb3d2a5008f7fdfcb68c0d9a34b61c48c",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 284,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s111",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s112-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §112 — Statutes at Large; contents; admissibility in evidence",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s112-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s112-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "9a13aacf3047b58e22813d0b1ed329e68a56511253d0d219e78f8cb960b1c985",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 1138,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s112",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s112a-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §112a — United States Treaties and Other International Agreements; contents; admissibility in evidence",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s112a-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s112a-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "cfb54018b90f69fc15a6b316cbd8831ed38a0712204ea510f42d1773e9b6e53a",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 1010,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s112a",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s112b-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §112b — United States international agreements and non-binding instruments; transparency provisions",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s112b-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s112b-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "b3ed29d39b69467a34a1eeb700de3feda9597b0011ca1427654e1023993f9011",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 12234,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s112b",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s113-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §113 — “Little and Brown’s” edition of laws and treaties; slip laws; Treaties and Other International Acts Series; admissibility in evidence",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s113-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s113-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "a64342d06c4ffa1e713c6a07987619c619cbdce95706ded79774f7380df0581c",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 703,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s113",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s114-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §114 — Sealing of instruments",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s114-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s114-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "c5de29299db905b15bb192505009f4a9a8fd6ea4aeb2126625677fee98d0d4c1",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 274,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s114",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s201-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §201 — Publication and distribution of Code of Laws of United States and Supplements and District of Columbia Code and Supplements",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s201-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s201-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "8ed985756a71832bc30e1998d9ba8c597ac3e68b48771b912d100f8aa083f846",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 1036,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s201",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s202-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §202 — Preparation and publication of Codes and Supplements",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s202-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s202-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "fc211da335c03b665264ce3ea3dfe499e3c642cb66d5db53f9efe102b376cfc7",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 1143,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s202",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s203-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §203 — District of Columbia Code; preparation and publication; cumulative supplements",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s203-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s203-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "510dbecfb0217d06ec6815704ec9d2d31c05231f812e61c345069ccb9719bd0a",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 359,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s203",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s204-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §204 — Codes and Supplements as evidence of the laws of United States and District of Columbia; citation of Codes and Supplements",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s204-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s204-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "3fb7a06ccfdb31c35becd6f67492fce2384f469aa8410c99afa3587e3921d961",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 1768,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s204",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s205-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §205 — Codes and Supplement; where printed; form and style; ancillaries",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s205-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s205-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "1b6013d7e0bafb2faa6594224f0652597ad205b9b9d67609e797ffede9d95980",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 579,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s205",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s206-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §206 — Bills and resolutions of Committee on the Judiciary of House of Representatives; form and style; ancillaries; curtailment of copies",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s206-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s206-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "4d395c5a6234f26c6232372a07de1ac6a4714f6e5fee54bcc1279138e4a20a64",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 428,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s206",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s207-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §207 — Copies of acts and resolutions in slip form; additional number printed for Committee on the Judiciary of House of Representatives",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s207-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s207-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "f69d68c89437a9a2b5e05ffff30254f7446cb909de587e15bf5e52df84f99d62",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 273,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s207",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s208-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §208 — Delegation of function of Committee on the Judiciary to other agencies; printing, and so forth, under direction of Joint Committee on Printing",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s208-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s208-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "e4a58829958ca915857cd4c07808a49dd5a8a14e2c9dbcf4d8d32ea05ea9523a",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 368,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s208",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s209-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §209 — Copies of Supplements to Code of Laws of United States and of District of Columbia Code and Supplements; conclusive evidence of original",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s209-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s209-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "211fab84ca3a23ca81dc062b970034a4d586c0c77118b37811ad80372e5c6322",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 287,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s209",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s210-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §210 — Distribution of Supplements to Code of Laws of United States and of District of Columbia Code and Supplements; slip and pamphlet copies",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s210-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s210-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "0dd129d8a342627c59ff0fc847b8f8d94f7b4cf54087870e2007c35d3733f3b4",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 376,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s210",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s211-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §211 — Copies to Members of Congress",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s211-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s211-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "82cc06bccc42d90fa0d96c85399abcda8ec01ce12c858892d844958e371f6f64",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 745,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s211",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s212-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §212 — Additional distribution at each new Congress",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s212-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s212-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "9f23b1de2b21121cd32b7f93397ddd501fdc85bf84c591176c9153803d86c741",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 589,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s212",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
+    },
+    {
+      "sourceId": "us-usc-t1-s213-pl119-154-0a8058de6a64",
+      "title": "1 U.S.C. §213 — Appropriation for preparing and editing supplements",
+      "sourceRepository": "world-law-us",
+      "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "sourceLanguage": "en",
+      "sourceLanguageEvidence": "Fixed metadata documentLanguage and article lang; interface language ignored.",
+      "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s213-pl119-154-0a8058de6a64.html",
+      "sourceHtml": "world-laws/us-usc-t1-s213-pl119-154-0a8058de6a64.html",
+      "sourceHtmlSha256": "64c7682c94b049afc37175e1522bf2ad61a7ff1dfb25cde0a895303e34306758",
+      "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+      "revisionIdentifier": "Online@119-154",
+      "effectiveDate": null,
+      "sourceProjection": "uslm-section-text-v1",
+      "sourceOnlyHeadingOrDeletionMarkers": false,
+      "sourceHasNoRetainedStatutoryBody": false,
+      "retainedStatutoryBodyNonWhitespaceCharacters": 117,
+      "targetLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "completedLanguages": [],
+      "status": "pending-source-translation",
+      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "sourceStructureReview": "Raw title XML, own section, namespace/tree/leaf/attributes/omission partition, own official HTML statutory container and published fixed Git verified. Translation not counted at admission.",
+      "sourceReuseReview": {
+        "policy": "US-government-legislative-text-17USC105",
+        "sourceSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+        "sourceIdentifier": "/us/usc/t1/s213",
+        "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work,not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers are excluded from statutory body; factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+        "rightsSources": [
+          {
+            "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+            "status": 200,
+            "bytes": 26149,
+            "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.132131+00:00"
+          },
+          {
+            "url": "https://uscode.house.gov/about_code.html",
+            "resolvedURL": "https://uscode.house.gov/about_code.html",
+            "status": 200,
+            "bytes": 8317,
+            "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.300274+00:00"
+          },
+          {
+            "url": "https://www.govinfo.gov/about/policies",
+            "resolvedURL": "https://www.govinfo.gov/about/policies",
+            "status": 200,
+            "bytes": 64169,
+            "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+            "contentType": "text/html",
+            "retrievedAt": "2026-12-14T01:21:24.729734+00:00"
+          }
+        ],
+        "retainedBodyOnlyApproved": true
+      }
     }
   ],
-  "updatedAt": "2026-12-14T02:00:01.366374+00:00"
+  "updatedAt": "2026-12-14T02:24:19.925654+00:00"
 }

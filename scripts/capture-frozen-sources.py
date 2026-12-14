@@ -146,7 +146,7 @@ for entry in queue:
   entry['completedLanguages']=[p['targetLanguage'] for p in completed]
   entry['status']='complete-8-languages'
   policy=completed[0]['sourceReuseReview']['policy']
-  entry['sourceRightsReview']={'PDL1.0':'official-wording-Article13-and-PDL1.0-verified','OGL-3.0':'official-wording-OGL-3.0-verified','UrhG-5-1':'official-wording-UrhG-5-1-verified'}[policy]
+  entry['sourceRightsReview']={'PDL1.0':'official-wording-Article13-and-PDL1.0-verified','OGL-3.0':'official-wording-OGL-3.0-verified','UrhG-5-1':'official-wording-UrhG-5-1-verified','US-government-legislative-text-17USC105':'own-federal-statutory-wording-17USC105-verified'}[policy]
 write('sources/route-inventory-root.json',root_inventory)
 write('sources/route-inventory-korean.json',korean_inventory)
 write('translation-queue.json',{'schemaVersion':1,'snapshotAt':now(), 'publishedPins':pins,
@@ -169,6 +169,18 @@ selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
+ if mapping.get('sourceAdapter')=='uslm-section-text-v1':
+  from us_section_projection import verify as verify_us, PIN as US_PIN, POLICY as US_POLICY
+  capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_bytes());d=capture['document']
+  assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-us' and mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']==US_PIN
+  assert ('world-law-us',US_PIN) in registered_pins
+  original_raw=subprocess.check_output([RTK,'bypass','git','show',US_PIN+':'+d['localPath']],cwd=WORKSPACE/'world-law-us');assert sha(original_raw)==capture['sourceHtmlSha256']
+  private=(WORKSPACE/capture['adapterVerification']['privateXmlEvidence']).resolve();assert private.is_relative_to(WORKSPACE/'.tools/world-law-i18n-us-title1-input')
+  leaves,verification=verify_us(private.read_bytes(),d,US_PIN,capture['originalSourceProjectionHtml']);assert leaves==capture['leaves']
+  assert all(capture['adapterVerification'][k]==v for k,v in verification.items())
+  policy=json.loads((ROOT/capture['translationSourceReuseReview']['policyEvidence']).read_bytes());assert policy['policy']==US_POLICY and policy['retainedStatutoryBodyOnlyApproved'] and all(x['status']==200 for x in policy['references'])
+  assert set(mapping['translations'])==set(x for x in LANGS if x!='en')
+  receipts.append(capture['sourceLiveVerification']);continue
  if mapping.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}:
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_text(encoding='utf-8'))
   assert mapping['sourceRepository']==capture['sourceRepository'] and capture['sourceRepository'] in {'world-law-de','world-law-de-02','world-law-de-03'}

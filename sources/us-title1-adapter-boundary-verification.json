@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-14T02:24:59.642594+00:00",
+  "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+  "rawXMLSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+  "all39OwnSectionsReverifiedWithBoundedSourceNumberLabels": 39,
+  "negativeCases": [
+    {
+      "case": "changed-statutory-text",
+      "rejected": true
+    },
+    {
+      "case": "changed-source-attribute",
+      "rejected": true
+    },
+    {
+      "case": "changed-full-namespace",
+      "rejected": true
+    },
+    {
+      "case": "changed-omission-partition",
+      "rejected": true
+    },
+    {
+      "case": "changed-source-leaf-identity",
+      "rejected": true
+    },
+    {
+      "case": "unapproved-title3-or-other-published-pin",
+      "rejected": true
+    },
+    {
+      "case": "title-only-no-body-metadata",
+      "rejected": true
+    },
+    {
+      "case": "note-contained-section-promotion",
+      "rejected": true
+    },
+    {
+      "case": "blanket-rights-policy",
+      "rejected": true
+    },
+    {
+      "case": "XML-created-date-as-release-date",
+      "rejected": true
+    },
+    {
+      "case": "release-date-as-commencement",
+      "rejected": true
+    }
+  ],
+  "rawXMLPublished": false,
+  "sourceNotesReconstructed": false,
+  "browserRenderingVerified": false,
+  "newCompletedTranslations": 0
+}

@@ -1,0 +1,1663 @@
+{
+  "staticReview": {
+    "checkedAt": "2026-12-14T02:16:20.754752+00:00",
+    "passed": true,
+    "sourceRepository": "world-law-us",
+    "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+    "sourceXMLSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+    "sourceZIPSha256": "593a431a056d7269bb488e956953993a2c21965bb11a74bf17488bb74601c36c",
+    "catalogSha256": "24d83a60f762eeb152b6bba2f0df2ba9e9ab09607811b76fe98d42365fd90aec",
+    "sourceReviewSha256": "c34d06679dd1ffd72086c15d3fb3c0d71ae7bad33b94be53845beb4c6b9997ce",
+    "ownCodeSections": 39,
+    "retainedSourceLeaves": 631,
+    "sourcePositionOmissions": 59,
+    "statutoryBodyNonWhitespaceCharacters": 31307,
+    "allOwnSectionsHaveActualNonemptyStatutoryBody": true,
+    "noteContainedSectionsNotPromoted": 14,
+    "newCompletedTranslations": 0,
+    "officialCurrentnessCertified": false,
+    "privateOriginalXMLNotModified": true,
+    "documents": [
+      {
+        "sourceId": "us-usc-t1-s1-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s1",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "668920d85966540c17eb6c0469acb793ca1b318b5f04ee454d863c4f2e9d6bf0",
+        "sourceHtml": "world-laws/us-usc-t1-s1-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 27,
+        "sourceBodySha256": "7f0b3a8d7f11e4d4cdc9c3910e30d99c3b7ff3da5c5133be66b26546144d7660",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 893,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s2-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s2",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "73d408904ecce2ce2ea6cc86ed9e3c055cb4547c462b89ba50442833a766f633",
+        "sourceHtml": "world-laws/us-usc-t1-s2-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "8a1c7dcb0eaa24bb47f40a989d58c69124caf69bc3bcd92b46bf0c10e05a960d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 99,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s3-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s3",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "dc63ddb781fccff2822c90d4d951445de6955469c9fb9bead9daa9ba0e1c1bb1",
+        "sourceHtml": "world-laws/us-usc-t1-s3-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "1ade9479af9b660992ddd0cd23e93b7e8a3ae2a934e29c4abb4bf8707187780a",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 137,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s4-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s4",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "3a51e795e74657e97add7eb2178a6cfcf12d8e82f54a0a0676de4e729fc66417",
+        "sourceHtml": "world-laws/us-usc-t1-s4-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "b5150e6c0320b2d9cf486fe393926a9af342ac2a71fcb9770a62fcc76172e8c8",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 135,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s5-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s5",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "41404e4f2fe02354b516618ac7d94aa6784311d20bd230cc145b03aa80bae380",
+        "sourceHtml": "world-laws/us-usc-t1-s5-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "8675de3a6110774bd6756b5408f03bac18c389e246af24392cb7d6f4e316cfcf",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 219,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s6-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s6",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "9454bdafc3cb709a3508d38581b145648c2fa20da93f1e722f2432dae4aa7fc0",
+        "sourceHtml": "world-laws/us-usc-t1-s6-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "1dc20ef6a19d00e829ca337c4fc1158d6f932998c346f86d7c445a61a32ad547",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 498,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s7-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s7",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "726795519a1a3c4d7212d14dec0fd4afb9023f9432d0d5c163b5f22a9862468f",
+        "sourceHtml": "world-laws/us-usc-t1-s7-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 16,
+        "sourceBodySha256": "a3bd2661934a549d7e28d28d08a5aa3747a0cf011424ced1a9833fb62df9690c",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 730,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s8-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s8",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "ccf3ac337eaf4212b862dfafa6437b4f27ff6642a518a7a63d05001855ef54c1",
+        "sourceHtml": "world-laws/us-usc-t1-s8-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 15,
+        "sourceBodySha256": "e81d641ef672bb73a8afb9a0fb3407c20616bf24011dfbf82f0c546dc299b580",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 956,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s101-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s101",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "b969daf2ffb963d2a51aeae8f3bfc212cb7de3c803ad54e3181c03a757f5ce2b",
+        "sourceHtml": "world-laws/us-usc-t1-s101-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "64a66d93d3be02203d26814d44d244a868af6dc24b755071a7872d14c11bd2d9",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 157,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s102-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s102",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "b3b792975e2db98e99876f5354f257f4ba8d84f1d4f29bff947c932f6f75bcc6",
+        "sourceHtml": "world-laws/us-usc-t1-s102-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "aa8e71648c619a129d5f3d52b807c8ed614a05274ac4000b71ba1e47cef875f5",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 157,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s103-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s103",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "f1cef2369ae99080b177ae8b73ac3404aa1f6715c3d132ba497ea25dca5f6f6f",
+        "sourceHtml": "world-laws/us-usc-t1-s103-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "d5d8df0cb2363810b56c5cd8c6eeb3ead6d3365a4dd0ff85e4ce14e091ddf07d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 95,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s104-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s104",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "d043ca101e8ad65fcd3a6d3734c0972244cbed97b6c4ac81d55d7ce13c846fb8",
+        "sourceHtml": "world-laws/us-usc-t1-s104-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "6ecad4436d0bb229e942842e8ae3ae917d084e045420488088276b22eda43ab0",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 89,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s105-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s105",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "8190cdc7e9fca24d1542bba31f6235485554df5fcc5233b55c76b2afda5dd0e8",
+        "sourceHtml": "world-laws/us-usc-t1-s105-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "7d331a9fe758bba4a3f9e3d040f94b31c194a5a100b924ccc13e34dd03512d2e",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 190,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s106-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s106",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "b5aa8e84071af7bbf217ee86d18788842ae613872bc649508321605995a64191",
+        "sourceHtml": "world-laws/us-usc-t1-s106-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "d1ba857d4249f2b7485f5bf322a5d1af3d0d431c20dfbdfadefa9b4b8866133d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 799,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s106a-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s106a",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "2e949da0fc766fc5ccd5353327cc53a226b81107932ef18493576fcaf23f57c0",
+        "sourceHtml": "world-laws/us-usc-t1-s106a-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "85a5fc82ba9897e0acf2f824048b135063a7ce8e4db2a099a9804173828840d6",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 660,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s106b-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s106b",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "f66ebf227d608e0d0c7ae504844a12ffc114262239279424d9e91946e63905e8",
+        "sourceHtml": "world-laws/us-usc-t1-s106b-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "2bb29164778fc98f3079098ba62eb96f5854e7d6f993227aa6775b7c90181b02",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 432,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s107-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s107",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "70f394657737e2fb0b78bf988d81cf8ab81c8caad9717df90886b434d07070cc",
+        "sourceHtml": "world-laws/us-usc-t1-s107-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "1c1a4a832d27c5da932d982cccb88271296f34a64aba882a9f3619e48ffad9d7",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 148,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s108-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s108",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "6b2d43c61b2f2d35917f6549f20722d105ee487e0f99aa9ca866b1054553aeab",
+        "sourceHtml": "world-laws/us-usc-t1-s108-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "13046210fae67cd408ca3d6bc02252d497d9da3642bc45feee9ce54042158ea7",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 121,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s109-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s109",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "60bb699d4ef060ffeeb1abd99a771e0ca0178efa5229d4c6fa0f12a155ac0b94",
+        "sourceHtml": "world-laws/us-usc-t1-s109-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "8fdeae3b8db966fe07c38bc8cd4c109800e31cd860091c24f8d9f5c1a09deec9",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 663,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s110-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s110",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "594f697431a4ed9cf0a7f687e5d1c3635838c5a2bf3bb7b80cf922cf430447ca",
+        "sourceHtml": "world-laws/us-usc-t1-s110-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "40cdf91897f2b50af5493c16a68adeeec606ca9e8a67fa5c229a0645a858848d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 418,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s111-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s111",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "9eab40e2234df7b2cc91fc96314e9b5bb3d2a5008f7fdfcb68c0d9a34b61c48c",
+        "sourceHtml": "world-laws/us-usc-t1-s111-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 13,
+        "sourceBodySha256": "6312ea5e69a727e5dec44bdad3e382ec242ae6b67b69703fca0026f60cd6d285",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 284,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s112-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s112",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "9a13aacf3047b58e22813d0b1ed329e68a56511253d0d219e78f8cb960b1c985",
+        "sourceHtml": "world-laws/us-usc-t1-s112-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 9,
+        "sourceBodySha256": "1a74c35950b136c081328fe22316a8cc1e081d447e92e1710e8227a0dae66c2d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1138,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s112a-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s112a",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "cfb54018b90f69fc15a6b316cbd8831ed38a0712204ea510f42d1773e9b6e53a",
+        "sourceHtml": "world-laws/us-usc-t1-s112a-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 14,
+        "sourceBodySha256": "58e51fb6c5015df9f309ca799da117b602ba25391dbc61e1b3e0a00e20c614cb",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1010,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s112b-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s112b",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "b3ed29d39b69467a34a1eeb700de3feda9597b0011ca1427654e1023993f9011",
+        "sourceHtml": "world-laws/us-usc-t1-s112b-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 267,
+        "sourceBodySha256": "a21ace5c4fdc612386f76e9815df489c8678c1ef8aca71bc48907bfd3950d4f7",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 12234,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s113-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s113",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "a64342d06c4ffa1e713c6a07987619c619cbdce95706ded79774f7380df0581c",
+        "sourceHtml": "world-laws/us-usc-t1-s113-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "bd8cd74b5d2f330937a938336b623a4d748b9abd16ffcb9d9d55f1dea5747bc1",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 703,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s114-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s114",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "c5de29299db905b15bb192505009f4a9a8fd6ea4aeb2126625677fee98d0d4c1",
+        "sourceHtml": "world-laws/us-usc-t1-s114-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "6bebe990ff400b549ae29360d87de8ea82990d47f244441e10ed4104258b1585",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 274,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s201-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s201",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "8ed985756a71832bc30e1998d9ba8c597ac3e68b48771b912d100f8aa083f846",
+        "sourceHtml": "world-laws/us-usc-t1-s201-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 21,
+        "sourceBodySha256": "593f9122de602fb05c0e8dbafec89139607eff58dd634b3073455a84e41b5f7f",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1036,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s202-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s202",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "fc211da335c03b665264ce3ea3dfe499e3c642cb66d5db53f9efe102b376cfc7",
+        "sourceHtml": "world-laws/us-usc-t1-s202-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 21,
+        "sourceBodySha256": "c234b473e1ae9f4940fd3c20a0309a62276a47cdc47f172660d9ba29c7373249",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1143,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s203-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s203",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "510dbecfb0217d06ec6815704ec9d2d31c05231f812e61c345069ccb9719bd0a",
+        "sourceHtml": "world-laws/us-usc-t1-s203-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "5d66e563d30d6d519e3c256e49efa53d90256b7f084b28bc6ba6909735f99562",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 359,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s204-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s204",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "3fb7a06ccfdb31c35becd6f67492fce2384f469aa8410c99afa3587e3921d961",
+        "sourceHtml": "world-laws/us-usc-t1-s204-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 33,
+        "sourceBodySha256": "dcbfa746c1a55b2cc3fe7cd6841703b09c0ba84931819a80fa8e2e70624ae234",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1768,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s205-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s205",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "1b6013d7e0bafb2faa6594224f0652597ad205b9b9d67609e797ffede9d95980",
+        "sourceHtml": "world-laws/us-usc-t1-s205-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "13f337bc471adb18203d0a069343bfca910c291d27dffc542ebb5c67df5f8c08",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 579,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s206-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s206",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "4d395c5a6234f26c6232372a07de1ac6a4714f6e5fee54bcc1279138e4a20a64",
+        "sourceHtml": "world-laws/us-usc-t1-s206-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "48a499bffe2e2c44c1962d0d59ecc81d550f586bb53679f58db88db53121eb3c",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 428,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s207-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s207",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "f69d68c89437a9a2b5e05ffff30254f7446cb909de587e15bf5e52df84f99d62",
+        "sourceHtml": "world-laws/us-usc-t1-s207-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "029a1619968c6e17e1acbcf80ba9b714a471f55bcd2c90d761e12757de4f2e46",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 273,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s208-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s208",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "e4a58829958ca915857cd4c07808a49dd5a8a14e2c9dbcf4d8d32ea05ea9523a",
+        "sourceHtml": "world-laws/us-usc-t1-s208-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 8,
+        "sourceBodySha256": "8d7f62fd9c5fdf475bee0c61001f9b90d48f53dd2ce36b8203c0789c08ec328e",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 368,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s209-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s209",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "211fab84ca3a23ca81dc062b970034a4d586c0c77118b37811ad80372e5c6322",
+        "sourceHtml": "world-laws/us-usc-t1-s209-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 7,
+        "sourceBodySha256": "6a7c796ea41714fdc6e4f594bd48f271eac6871acf53beb2b98640a7f906ee0a",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 287,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s210-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s210",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "0dd129d8a342627c59ff0fc847b8f8d94f7b4cf54087870e2007c35d3733f3b4",
+        "sourceHtml": "world-laws/us-usc-t1-s210-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 9,
+        "sourceBodySha256": "4ef7bc373bab6edd705f8b81f6b29fb9ac47798e4bea4bfe1865056df9d13e25",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 376,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s211-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s211",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "82cc06bccc42d90fa0d96c85399abcda8ec01ce12c858892d844958e371f6f64",
+        "sourceHtml": "world-laws/us-usc-t1-s211-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 9,
+        "sourceBodySha256": "64070f318138e683f03af749b14797502d4687eb052134182afe65cb23953d7e",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 745,
+        "omissions": 2
+      },
+      {
+        "sourceId": "us-usc-t1-s212-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s212",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "9f23b1de2b21121cd32b7f93397ddd501fdc85bf84c591176c9153803d86c741",
+        "sourceHtml": "world-laws/us-usc-t1-s212-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 10,
+        "sourceBodySha256": "9f271e5f8d277b8969fb13890ee865e4507a34ec43cd15daf80e57015e562e64",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 589,
+        "omissions": 1
+      },
+      {
+        "sourceId": "us-usc-t1-s213-pl119-154-0a8058de6a64",
+        "sourceIdentifier": "/us/usc/t1/s213",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "sourceHtmlSha256": "64c7682c94b049afc37175e1522bf2ad61a7ff1dfb25cde0a895303e34306758",
+        "sourceHtml": "world-laws/us-usc-t1-s213-pl119-154-0a8058de6a64.html",
+        "retainedLeaves": 6,
+        "sourceBodySha256": "6b4c4fc7b47b79672bf7440723eb100348a7789da3396338d938d5ba4674df08",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 117,
+        "omissions": 1
+      }
+    ]
+  },
+  "httpAndRightsReview": {
+    "passed": true,
+    "checkedAt": "2026-12-14T02:17:41.944172+00:00",
+    "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+    "ownOfficialStatutoryContainersVerified": 39,
+    "all39PortalEntitiesMatchFixedGit": true,
+    "sourceXMLSha256": "0a8058de6a64014bbd16d68e3c697b15b1c6b527e8551cb49d1a445820f3853e",
+    "positiveLawTitleEnactmentTextSha256": "a03c19ef19d71334b05197a8420048ab6d967c0e4c5aaa609383bcc93d2f2b60",
+    "positiveLawTitleEnactmentCitation": "ActJuly30,1947,ch388,section1,61Stat633",
+    "rightsPolicy": "US-government-legislative-text-17USC105",
+    "rightsScope": "Only own enacted federal statutory wording and factual identifiers. Section105 assigned copyrights and covered-faculty-work exceptions observed. Private annotations, transferred rights, contractor/faculty works, standards, notes, media and website design are not authorized. No general government-site copyright clearance.",
+    "rightsSources": [
+      {
+        "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+        "status": 200,
+        "bytes": 26149,
+        "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+        "contentType": "text/html",
+        "retrievedAt": "2026-12-14T02:17:28.783858+00:00"
+      },
+      {
+        "url": "https://uscode.house.gov/about_code.html",
+        "status": 200,
+        "bytes": 8317,
+        "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+        "contentType": "text/html",
+        "retrievedAt": "2026-12-14T02:17:28.829916+00:00"
+      },
+      {
+        "url": "https://www.govinfo.gov/about/policies",
+        "status": 200,
+        "bytes": 64169,
+        "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+        "contentType": "text/html",
+        "retrievedAt": "2026-12-14T02:17:29.261702+00:00"
+      }
+    ],
+    "currentLegalForceCertified": false,
+    "documents": [
+      {
+        "sourceId": "us-usc-t1-s1-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s1/",
+          "status": 200,
+          "bytes": 43151,
+          "sha256": "0b47bbe53a2c12bc6ab5491f328f5c8bf94946239fd3251adacbb0835cab1456",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:29.353149+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s1-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 11828,
+          "sha256": "c2c480f36b36f9237fd65bd5cabce1167c9478745891fb074902326c09f7ccdf",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:29.976084+00:00"
+        },
+        "publishedOriginalGitSha256": "668920d85966540c17eb6c0469acb793ca1b318b5f04ee454d863c4f2e9d6bf0",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s2-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s2/",
+          "status": 200,
+          "bytes": 7081,
+          "sha256": "4e127dc4cec30028193a8f9cbdf10f421d2831c9ddbc446dfe39851bc84277bb",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:29.343142+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s2-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7902,
+          "sha256": "92455669524655992fab0511d31ade213d9b1e7bdbaf4da3d25125541ff16ad2",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:29.932871+00:00"
+        },
+        "publishedOriginalGitSha256": "73d408904ecce2ce2ea6cc86ed9e3c055cb4547c462b89ba50442833a766f633",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s3-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s3/",
+          "status": 200,
+          "bytes": 7145,
+          "sha256": "522ac06e70f0c8fd64faa9c15e2fbfb7ea67bb6dff45eb3d8836d8175a103908",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:30.001461+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s3-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7966,
+          "sha256": "eada8cd1e4c1a2fd6f311beae568669d3caeeedb9815b6a59bead2e5ad45744d",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:30.556028+00:00"
+        },
+        "publishedOriginalGitSha256": "dc63ddb781fccff2822c90d4d951445de6955469c9fb9bead9daa9ba0e1c1bb1",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s4-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s4/",
+          "status": 200,
+          "bytes": 7143,
+          "sha256": "ac43c9a79a825e5d192dc2b8ac99d2bace66ab595d83d5221e262bf6f0bb0d27",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:30.023904+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s4-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7964,
+          "sha256": "47d05d820fb4bd83eeba838c5eabc621b3a62eb6382c8473247f7651ad330f75",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:30.591970+00:00"
+        },
+        "publishedOriginalGitSha256": "3a51e795e74657e97add7eb2178a6cfcf12d8e82f54a0a0676de4e729fc66417",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s5-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s5/",
+          "status": 200,
+          "bytes": 7285,
+          "sha256": "8629933766a63f878b3f5cb80fdde8c107df61de9b5f80fa2161ba691d037393",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:30.601819+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s5-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8106,
+          "sha256": "88d1027e66f6d72b767b4ac77781214deec0cb8fe426464d5c502e79ad3386f0",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:31.203869+00:00"
+        },
+        "publishedOriginalGitSha256": "41404e4f2fe02354b516618ac7d94aa6784311d20bd230cc145b03aa80bae380",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s6-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s6/",
+          "status": 200,
+          "bytes": 7569,
+          "sha256": "67aab8fffce000cd622503984bf2692bb406204ef7d3f350a982e803ea9ade2a",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:30.664766+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s6-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8390,
+          "sha256": "98b6d1463654847c100fd3b6e8a364e18407c79e82095caacdfb2fe42abada7b",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:31.211134+00:00"
+        },
+        "publishedOriginalGitSha256": "9454bdafc3cb709a3508d38581b145648c2fa20da93f1e722f2432dae4aa7fc0",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s7-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s7/",
+          "status": 200,
+          "bytes": 14052,
+          "sha256": "a58cd804e16fb7e75c4fc88744fa7c095ccde07dd28a3631070bdf0dfcafcecd",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:31.285467+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s7-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 10542,
+          "sha256": "8db1032c938c1bae68a22a1f6eeedfd82b2789be9ae6cfd5cf22864cc3af11c6",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:31.851787+00:00"
+        },
+        "publishedOriginalGitSha256": "726795519a1a3c4d7212d14dec0fd4afb9023f9432d0d5c163b5f22a9862468f",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s8-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s8/",
+          "status": 200,
+          "bytes": 8398,
+          "sha256": "5faab6f2c204bf0be63bdeaaf85c0e5161ef5a0ba69e8eba0034b2d3543f7343",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:31.259501+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s8-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 10686,
+          "sha256": "572497ac505f79a6dd67ad9962f8104590600f8ca3cd5d87d856cc9bfdc2b674",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:31.845546+00:00"
+        },
+        "publishedOriginalGitSha256": "ccf3ac337eaf4212b862dfafa6437b4f27ff6642a518a7a63d05001855ef54c1",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s101-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s101/",
+          "status": 200,
+          "bytes": 7119,
+          "sha256": "2ad24eab855c183b09c24a20e16094b09a658cbf4a67af3f9cbfaac6d03adbe2",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:31.899695+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s101-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7886,
+          "sha256": "a6100fcf38ca3dd096527eeebad51b82da009fef9535d9cd59b0d92bc46aeceb",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:32.517685+00:00"
+        },
+        "publishedOriginalGitSha256": "b969daf2ffb963d2a51aeae8f3bfc212cb7de3c803ad54e3181c03a757f5ce2b",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s102-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s102/",
+          "status": 200,
+          "bytes": 7111,
+          "sha256": "7be7b971a8eb5be485e85cc4e453065699f788604155e33756dffae385e538e2",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:31.901750+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s102-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7888,
+          "sha256": "e61b08802c9f84827212990c37c15bdac1da104e92eac1279f4f7fa789e8bb63",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:32.617883+00:00"
+        },
+        "publishedOriginalGitSha256": "b3b792975e2db98e99876f5354f257f4ba8d84f1d4f29bff947c932f6f75bcc6",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s103-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s103/",
+          "status": 200,
+          "bytes": 7130,
+          "sha256": "c29b7bb5a81857a9a66494d26803a3ce44c0e6318d8b2c9daa2ade3272a2cee3",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:32.574736+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s103-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7907,
+          "sha256": "4fc1b83026976fc39566744a5514a5ac64de926a4a6a83c5ddfeaa740193876a",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:33.183881+00:00"
+        },
+        "publishedOriginalGitSha256": "f1cef2369ae99080b177ae8b73ac3404aa1f6715c3d132ba497ea25dca5f6f6f",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s104-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s104/",
+          "status": 200,
+          "bytes": 7102,
+          "sha256": "1868fa30c0725ee1564ee027f7d29272c9614fb0d40a56f8b8bedc6c4970faba",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:32.666847+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s104-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7879,
+          "sha256": "04716e0a080d605e0a7ab1fa1ebc32e97cf6740b07b31d9a5c1eca9c9970b762",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:33.273148+00:00"
+        },
+        "publishedOriginalGitSha256": "d043ca101e8ad65fcd3a6d3734c0972244cbed97b6c4ac81d55d7ce13c846fb8",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s105-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s105/",
+          "status": 200,
+          "bytes": 8892,
+          "sha256": "3378ec4bda09fbb6a7fb64f7c7fbadca72d91cd7202e623ff8e394b95683d4b2",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:33.229562+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s105-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8364,
+          "sha256": "95ddfa5a279e324b254171d0c5556ff19e317181c623e3fc12c7e14c16a9c123",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:33.832817+00:00"
+        },
+        "publishedOriginalGitSha256": "8190cdc7e9fca24d1542bba31f6235485554df5fcc5233b55c76b2afda5dd0e8",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s106-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s106/",
+          "status": 200,
+          "bytes": 45547,
+          "sha256": "8a7e24750164fa739ae409c20d9a6353d47025705d5fba98fa0f3eb80b46c3f6",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:33.341055+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s106-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 9065,
+          "sha256": "15949aa8335224e1b04882cd67da7b3611b5b62cfec8df1556809db269bb2802",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:33.957240+00:00"
+        },
+        "publishedOriginalGitSha256": "b5aa8e84071af7bbf217ee86d18788842ae613872bc649508321605995a64191",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s106a-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s106a/",
+          "status": 200,
+          "bytes": 10276,
+          "sha256": "d319c12f949480de3f6124a9b19834d53b891f20e24f72c113cb8f94e6b73706",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:33.881691+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s106a-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8946,
+          "sha256": "9619591ea26a64308533e2c172f0bb5386d62948e846ddffea05394fe63d3d75",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:34.469661+00:00"
+        },
+        "publishedOriginalGitSha256": "2e949da0fc766fc5ccd5353327cc53a226b81107932ef18493576fcaf23f57c0",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s106b-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s106b/",
+          "status": 200,
+          "bytes": 9956,
+          "sha256": "90cdb175dc217451ff0b02a96c711eaeaddb201636d82cd08cf25f0631d1cc72",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:34.044178+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s106b-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8684,
+          "sha256": "31908807c209b5a426c6de3cd7da77a1ca7b834039ec8ccb28e9a0cb0a3a9c1e",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:34.718841+00:00"
+        },
+        "publishedOriginalGitSha256": "f66ebf227d608e0d0c7ae504844a12ffc114262239279424d9e91946e63905e8",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s107-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s107/",
+          "status": 200,
+          "bytes": 7233,
+          "sha256": "5de62561fa7a167d6b7bd39b40b487502d3bc09e7efb5b18c9b4a6682aa7e2fa",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:34.516901+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s107-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8010,
+          "sha256": "10315e72b4e701087e60bbf1868b98b592a7696e7506551129524ae79715bfa3",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:35.083666+00:00"
+        },
+        "publishedOriginalGitSha256": "70f394657737e2fb0b78bf988d81cf8ab81c8caad9717df90886b434d07070cc",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s108-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s108/",
+          "status": 200,
+          "bytes": 7087,
+          "sha256": "520e11367f5c7e4465403ca273c96865240f7970152a6cd64c751752d43bdfab",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:34.761715+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s108-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7864,
+          "sha256": "ffbde4591258779d508f8d3f8e2e9c0020fff35fb6a422494f6a652b372d05f3",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:35.356135+00:00"
+        },
+        "publishedOriginalGitSha256": "6b2d43c61b2f2d35917f6549f20722d105ee487e0f99aa9ca866b1054553aeab",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s109-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s109/",
+          "status": 200,
+          "bytes": 7814,
+          "sha256": "0c9c265fdb9959ed87b98ec6c0eec0716cde99ffaff6f23f62981399258a308e",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:35.127814+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s109-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8591,
+          "sha256": "6bc64c8415f2a076f839a620396a1a45e358f1b886d3a3117849776756add043",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:35.700785+00:00"
+        },
+        "publishedOriginalGitSha256": "60bb699d4ef060ffeeb1abd99a771e0ca0178efa5229d4c6fa0f12a155ac0b94",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s110-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s110/",
+          "status": 200,
+          "bytes": 7470,
+          "sha256": "7a7b5af42e29d3634dafd4d3db422c7fcddc76bcede25f61e2ed2bbd1ae062dc",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:35.399980+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s110-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8247,
+          "sha256": "5481ee7bf72f089a710f00e99c4c962ac35a743dbbae68f4393b2a33eb923b86",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:35.969560+00:00"
+        },
+        "publishedOriginalGitSha256": "594f697431a4ed9cf0a7f687e5d1c3635838c5a2bf3bb7b80cf922cf430447ca",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s111-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s111/",
+          "status": 200,
+          "bytes": 7978,
+          "sha256": "9acdeb1f81436478172e340f272963f1c6a69aa961d07d3c2a4a8183f1fbca14",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:35.757848+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s111-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8972,
+          "sha256": "f5c8d6444b9c47bed7d2f8f2a011502e4cab7d0fce3bf8300a50ad914ccf1f6c",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:36.321654+00:00"
+        },
+        "publishedOriginalGitSha256": "9eab40e2234df7b2cc91fc96314e9b5bb3d2a5008f7fdfcb68c0d9a34b61c48c",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s112-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s112/",
+          "status": 200,
+          "bytes": 19718,
+          "sha256": "5949cb27dfb002bb877b5dfe50cda143cce2f52dc8b1f7537f39d08fb355de53",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:36.026742+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s112-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 9852,
+          "sha256": "3eb1cf87617dc8f96426107dbd5e618476ec24a69e8ecb97465eda703520bba0",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:36.596843+00:00"
+        },
+        "publishedOriginalGitSha256": "9a13aacf3047b58e22813d0b1ed329e68a56511253d0d219e78f8cb960b1c985",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s112a-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s112a/",
+          "status": 200,
+          "bytes": 13169,
+          "sha256": "8bfd7d22358b76544557dd83aa81fb0f1ace30f53c37ac5e31d9ba37add61049",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:36.379696+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s112a-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 10844,
+          "sha256": "7699ad42dc4514710e151897d2b308a22fa69f9a9cda6e931ecc7995c5dd6c71",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:36.948877+00:00"
+        },
+        "publishedOriginalGitSha256": "cfb54018b90f69fc15a6b316cbd8831ed38a0712204ea510f42d1773e9b6e53a",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s112b-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s112b/",
+          "status": 200,
+          "bytes": 34886,
+          "sha256": "cfbe462934c9e8a85a81465807ff4534aa217aec50e4716c536736c79661b06e",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:36.665029+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s112b-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 68550,
+          "sha256": "0d321210057c01aad815da15b89b46e27479715bda30c12ce51b932d2547faf4",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:37.380939+00:00"
+        },
+        "publishedOriginalGitSha256": "b3ed29d39b69467a34a1eeb700de3feda9597b0011ca1427654e1023993f9011",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s113-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s113/",
+          "status": 200,
+          "bytes": 9851,
+          "sha256": "86d26bb10357b7ac93b71ff5ebe46e2e981af8e27fdb7ad056824829289db74f",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:37.024056+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s113-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 9366,
+          "sha256": "56105bfa3b1e40e52fcdc0f93aa43d7069e02c0ca6290f13359d205d0a096c56",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:37.588119+00:00"
+        },
+        "publishedOriginalGitSha256": "a64342d06c4ffa1e713c6a07987619c619cbdce95706ded79774f7380df0581c",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s114-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s114/",
+          "status": 200,
+          "bytes": 7282,
+          "sha256": "1f0cb13db7afce1bb0d3a841616db7393b99603a54fcd7c0d9b9caa6400317a6",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:37.441460+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s114-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8051,
+          "sha256": "d205379ca406995da3b54868a373bd6b1036722c58918b6937c2a9baa4836721",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:37.999783+00:00"
+        },
+        "publishedOriginalGitSha256": "c5de29299db905b15bb192505009f4a9a8fd6ea4aeb2126625677fee98d0d4c1",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s201-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s201/",
+          "status": 200,
+          "bytes": 10985,
+          "sha256": "e5c0009648f72b8616ea4284d2249e725f0fe857245cb7fb6d72685256dd3eea",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:37.634740+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s201-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 12006,
+          "sha256": "abc623c27ee49e719082d95d2b657f6018794c2a5341c331851d2c152c06c225",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:38.201473+00:00"
+        },
+        "publishedOriginalGitSha256": "8ed985756a71832bc30e1998d9ba8c597ac3e68b48771b912d100f8aa083f846",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s202-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s202/",
+          "status": 200,
+          "bytes": 9533,
+          "sha256": "386b22d5f678d46724c332e5f313497687b9e3e1b987e86f66c2437175acfed8",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:38.049872+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s202-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 11720,
+          "sha256": "e09e8657712d253729fb04ae0fb042b7988d28342ff4675f920aa5d9e5727760",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:38.637777+00:00"
+        },
+        "publishedOriginalGitSha256": "fc211da335c03b665264ce3ea3dfe499e3c642cb66d5db53f9efe102b376cfc7",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s203-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s203/",
+          "status": 200,
+          "bytes": 9247,
+          "sha256": "4cf4f01d6eeea4edcf6c552a8297ded5283edb71f4b6e01c09bf14d27c62871c",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:38.249844+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s203-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8644,
+          "sha256": "c8390e4d081a2195311e25c58d2ffd498a8b29119f3fea862fcb1d8bc5c585fe",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:38.799683+00:00"
+        },
+        "publishedOriginalGitSha256": "510dbecfb0217d06ec6815704ec9d2d31c05231f812e61c345069ccb9719bd0a",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s204-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+          "status": 200,
+          "bytes": 17187,
+          "sha256": "15a51c8f84fe9fb05925527c7b8ed2a2bc658d44066f9648ca10058e97cc6109",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:38.687867+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s204-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 14450,
+          "sha256": "f14586acb1e133a4bbf53ae76942c0c024a1389becd5c456af0bb5786c890ad0",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:39.260134+00:00"
+        },
+        "publishedOriginalGitSha256": "3fb7a06ccfdb31c35becd6f67492fce2384f469aa8410c99afa3587e3921d961",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s205-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s205/",
+          "status": 200,
+          "bytes": 8611,
+          "sha256": "f1c5e3a1767e80ad245bece57dd7474a5eb8b1670da53ebfdb8b2d3e318c8886",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:38.847878+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s205-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8948,
+          "sha256": "e328bacc7832c53deb63c9e7db1a2f18662ad97f960e35fb70f86597d011eb6c",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:39.424028+00:00"
+        },
+        "publishedOriginalGitSha256": "1b6013d7e0bafb2faa6594224f0652597ad205b9b9d67609e797ffede9d95980",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s206-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s206/",
+          "status": 200,
+          "bytes": 7788,
+          "sha256": "ac3bc76f1ee7df707db7071a35d137d49a9acd44270b12717b8251a9fe45e971",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:39.309845+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s206-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8556,
+          "sha256": "fb077a7cabe019635ac8addbd1a45bf0d92480a99a41fc36dc855d8b7cd89494",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:39.905193+00:00"
+        },
+        "publishedOriginalGitSha256": "4d395c5a6234f26c6232372a07de1ac6a4714f6e5fee54bcc1279138e4a20a64",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s207-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s207/",
+          "status": 200,
+          "bytes": 8442,
+          "sha256": "d7cbc05b8aa0c8d688da1e439f7372b11c658ff165a9105945fefdf4e3b4ca6f",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:39.494834+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s207-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8779,
+          "sha256": "4c264b1776cb8f3bf6d8ea84536e6611f89c7c44238f0a4ac7f1b7eda9c77ce7",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:40.067999+00:00"
+        },
+        "publishedOriginalGitSha256": "f69d68c89437a9a2b5e05ffff30254f7446cb909de587e15bf5e52df84f99d62",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s208-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s208/",
+          "status": 200,
+          "bytes": 7757,
+          "sha256": "fb69a035da35789827c17a7274e5eac670c5159c600c46e67aa6d9ba7f631207",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:39.953470+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s208-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8659,
+          "sha256": "6af0f4ce127513191121cf8258978790f57418517ef5131d1f9a7f3199b8a8f4",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:40.505467+00:00"
+        },
+        "publishedOriginalGitSha256": "e4a58829958ca915857cd4c07808a49dd5a8a14e2c9dbcf4d8d32ea05ea9523a",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s209-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s209/",
+          "status": 200,
+          "bytes": 9113,
+          "sha256": "19a2c35dad8a8616004aa58bb38f422328c52dcf037a3f9680ce8553fcb47439",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:40.119762+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s209-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8865,
+          "sha256": "303fd36d56cff7f7a48f93f1bd05b44ffde00b03eee21787d543a11ec13adf9c",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:40.684879+00:00"
+        },
+        "publishedOriginalGitSha256": "211fab84ca3a23ca81dc062b970034a4d586c0c77118b37811ad80372e5c6322",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s210-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s210/",
+          "status": 200,
+          "bytes": 8319,
+          "sha256": "7ca99e0659f8d1528c9b720881d3042d192b67160ef0a5cc421c387e577f2529",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:40.547770+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s210-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8985,
+          "sha256": "f8f3c9e5294893ed52b95fece479c07ae29d43a421e693cd70d10e1993c2d7f8",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:41.101046+00:00"
+        },
+        "publishedOriginalGitSha256": "0dd129d8a342627c59ff0fc847b8f8d94f7b4cf54087870e2007c35d3733f3b4",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s211-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s211/",
+          "status": 200,
+          "bytes": 9440,
+          "sha256": "62e8c2beaee3b577efa9ec5246678d7d236718b4556cec330fb7a2725d0ef28d",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:40.727903+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s211-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 9160,
+          "sha256": "7c309a71fbc4d90eccb344a93d28bbae88dcdee3895288c51b9ff80317352575",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:41.294855+00:00"
+        },
+        "publishedOriginalGitSha256": "82cc06bccc42d90fa0d96c85399abcda8ec01ce12c858892d844958e371f6f64",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s212-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s212/",
+          "status": 200,
+          "bytes": 7736,
+          "sha256": "2ebc5da9a7c2d81396da2500699df21892e6b9e63a4a94b4ef84105515840211",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:41.153570+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s212-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 8772,
+          "sha256": "f8f048d8b7fac50684a282c7dc2c7b5f6d3d58899dcd4ef39a65e54511369734",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:41.701433+00:00"
+        },
+        "publishedOriginalGitSha256": "9f23b1de2b21121cd32b7f93397ddd501fdc85bf84c591176c9153803d86c741",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      {
+        "sourceId": "us-usc-t1-s213-pl119-154-0a8058de6a64",
+        "officialHTML": {
+          "url": "https://uscode.house.gov/us/usc/119-154/t1/s213/",
+          "status": 200,
+          "bytes": 7170,
+          "sha256": "96fa0c3c0f8df2f9c2dde2ae0342012b873272ba420c7537dbcb35c9e9e4ae66",
+          "contentType": "text/html",
+          "retrievedAt": "2026-12-14T02:17:41.375870+00:00"
+        },
+        "publishedOriginalHTML": {
+          "url": "https://nanalab.kr/world-law-us/world-laws/us-usc-t1-s213-pl119-154-0a8058de6a64.html",
+          "status": 200,
+          "bytes": 7820,
+          "sha256": "b18c19a0c8d708f9b94a7be0728698a413d70bf82e5b8782ef152bd646e9cf82",
+          "contentType": "text/html; charset=utf-8",
+          "retrievedAt": "2026-12-14T02:17:41.941586+00:00"
+        },
+        "publishedOriginalGitSha256": "64c7682c94b049afc37175e1522bf2ad61a7ff1dfb25cde0a895303e34306758",
+        "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+        "officialOwnStatutoryContainerMatchesRawXML": true,
+        "comparisonOnlyIgnoresHTMLPresentationWhitespaceAndWORDJOINER": true,
+        "sourceXMLNotModified": true,
+        "portalEdgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      }
+    ]
+  }
+}
