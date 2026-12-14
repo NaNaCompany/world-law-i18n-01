@@ -1,0 +1,105 @@
+{
+  "sourceId": "de-gii-gebav-3-20260506175950-69e2d08fcc7a",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-gebav-3-20260506175950-69e2d08fcc7a.html",
+  "sourceHtmlSha256": "71af4e081f43046db08ecea9ae784dc12f0a5afff21d96a8ca12f95012a41886",
+  "sourceSha256": "69e2d08fcc7a1dcbee2e86ca122a97b718b1d083dbb6787604c169e9adcf17ea",
+  "sourceTextSha256": "9775610ebf6e09eb3ac0e013786924f0a0632968b032b931edfb4b0891001700",
+  "sourceLanguage": "de",
+  "targetLanguage": "ko",
+  "revisionIdentifier": "BJNR388800994_20260506175950_69e2d08fcc7a",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175950; retrieved 2026-12-13T12:17:58.634930+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1994-12-16",
+  "sourceXmlBuildDate": "20260506175950",
+  "sourceRetrievalAt": "2026-12-13T12:17:58.634930+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "69e2d08fcc7a1dcbee2e86ca122a97b718b1d083dbb6787604c169e9adcf17ea",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-gebav-3-20260506175950-69e2d08fcc7a.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "4884ecb9d2d1f715ea80de0d102c3c5490709a2b081c2a1e3b40fbf44a6408bd",
+  "sourceLeafCount": 13,
+  "translatedLeafCount": 13,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-14T23:29:42.225906+00:00",
+  "verifiedAt": "2026-12-14T23:49:52.590498+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 13,
+    "actualTitleAndOperativeProseLeavesPerLanguage": 5,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-14T23:28:56.190929+00:00",
+    "reviewScope": "Exactly24fixedpublishedGermanownbodies,18designationdecreesand6otherinstruments. Eightnon-Germanfamilies. OriginalassignedtitlesspellingsANDqualifiersretainedwithactualtargetmeanings;PresidentversusVicePresident,directorATversusOF,andprofessorcomposedtitlespreserved. Historicallysplitcuratorandfederalinstitutephrasesretainoriginalleafpositions. SeparateGermanBundestagPresidentauthority29March1968foradministrativehead;otherBBG81historicalbasesincluding1October1961and19July1960policelawpreserved. Qualificationasspecialistgrouphead,seniorofficial,permanentdeputyandlargefacultyheadretained. 2007rates19,9general/26,4minersnotcurrentrates. Ownannouncementsof2014courtplenaryresolution,1964continental-shelfproclamationand1978Balticfishingzoneproclamationarenotunderlyingrules/proclamationsorannexreconstruction. InsuranceconventionsimplementationReichlawsandrelativepromulgationnextdaycommencementpreserved. MidwiferyfeesBerlinterritorialrestrictionandfrom1January1995discountremovalpreserved;notallBerlin/allmedicalfees. Historicalinstitutionsnotmodernizedandprivateartworks/standardsnotlicensed. AllcapturedrawXML/rights/tree/attrs/leaves/omission/fixedGit/actualcanonicalHTTPindependentlyreviewed. Source-boundsemantic/mutationchecksandwholepublicgatesstillrequired."
+  },
+  "sourceOmissionCount": 4,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "18": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 5,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "원문 생략",
+    "types": {
+      "fussnoten": "편집 주석",
+      "kommentar": "편집 주석",
+      "preformatted table": "ASCII 표·상자형 다중 셀 서식",
+      "standangabe": "편집상 판본 상태 주석"
+    },
+    "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+    "officialSourceLabel": "공식 원문"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ko/de-gii-gebav-3-20260506175950-69e2d08fcc7a.html",
+  "html": "ko/de-gii-gebav-3-20260506175950-69e2d08fcc7a.html",
+  "htmlSha256": "6d70243dc14c4eea48da5d4dc64b8e1597e4ba4090a6cc27d225ab1a3d21b5f6"
+}
