@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T03:23:35.209325+00:00",
+  "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+  "positiveSourceBoundChecks": {
+    "dates": 16,
+    "preservedCitation": 8,
+    "compound": 8,
+    "RomanV": 8
+  },
+  "negativeCases": [
+    {
+      "case": "wrong-source-date-record",
+      "rejected": true
+    },
+    {
+      "case": "one-day-target-date-error",
+      "rejected": true
+    },
+    {
+      "case": "month-day-numeric-reference-swap",
+      "rejected": true
+    },
+    {
+      "case": "changed-XML-date-attribute",
+      "rejected": true
+    },
+    {
+      "case": "unbound-publication-volume",
+      "rejected": true
+    },
+    {
+      "case": "extra-parent-leaf-copy-exemption",
+      "rejected": true
+    },
+    {
+      "case": "changed-official-reference-href",
+      "rejected": true
+    },
+    {
+      "case": "citation-copy-waiver-in-another-section",
+      "rejected": true
+    },
+    {
+      "case": "compound-reference-last-letter-error",
+      "rejected": true
+    },
+    {
+      "case": "Constitution-article-V-to-VI",
+      "rejected": true
+    }
+  ],
+  "privateSourceOrCompletedTranslationFilesChanged": false,
+  "sourceProseCopyExemptionIntroduced": false,
+  "newCompletedTranslations": 0
+}

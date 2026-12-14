@@ -73,6 +73,10 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  german=d.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}
  us=d.get('sourceAdapter')=='uslm-section-text-v1'
  structured=german or us
+ preserved_us_references={};preserved_us_reference_review=None
+ if us:
+  from us_reference_review import preserved_citations
+  preserved_us_references,preserved_us_reference_review=preserved_citations(s,m)
  semantic_v2=d.get('sourceAdapter')=='de-xml-text-structure-v2'
  announcement_v3=d.get('sourceAdapter')=='de-xml-text-structure-v3-official-announcement'
  processing_correction=(semantic_v2 or announcement_v3) and bool(d.get('renderingRevision'))
@@ -92,7 +96,8 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  links={lang:BASE+f'{lang}/{id}.html' for lang in targets}
  for lang,values in m['translations'].items():
   assert len(values)==len(leaves) and all(isinstance(v,str) and (v.strip() or structured and v==leaf['text'] and not leaf['text'].strip()) for v,leaf in zip(values,leaves))
-  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(values[next(i for i,x in enumerate(leaves) if str(x['id'])==key)]==value for key,value in preserved_us_references.items())
   if structured:
    assert all(v==leaf['text'] for v,leaf in zip(values,leaves) if leaf['role'] in {'source-identifier','structural-whitespace'})
   byid={str(leaf['id']):v for leaf,v in zip(leaves,values)}
@@ -152,7 +157,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'sourceQuantityChecks':m.get('sourceQuantityChecks',[]),'terminologyEvidence':m.get('terminologyEvidence',[]),
    'sourceStructuralMarkers':markers,
    'sourceIdentifierAndWhitespaceLeaves':{str(leaf['id']):leaf['role'] for leaf in leaves if structured and leaf['role'] in {'source-identifier','structural-whitespace'}},
-   'translatableSourceLeafCount':sum(leaf.get('role','translatable-text')=='translatable-text' for leaf in leaves),
+   'translatableSourceLeafCount':sum(leaf.get('role','translatable-text')=='translatable-text' and str(leaf['id']) not in preserved_us_references for leaf in leaves),
    'sourceSnapshotPartial':bool(d['omissions']),'translationCompleteForPublishedSourceSnapshot':True,
    'omissionNoticeTranslations':m.get('omissionTranslations',{}).get(lang),
    'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}
@@ -171,6 +176,11 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   if s.get('adapterVerification',{}).get('additionalDocumentKindAuthorityReview'):
    provenance['sourceAdditionalKindAuthorityReview']=s['adapterVerification']['additionalDocumentKindAuthorityReview']
   if us:
+   if preserved_us_references:
+    provenance['sourcePreservedReferenceLeaves']=preserved_us_references;provenance['sourcePreservedReferenceVerification']=preserved_us_reference_review
+   if m.get('sourceDateTranslationChecks'):provenance['sourceDateTranslationChecks']=m['sourceDateTranslationChecks']
+   for reference_key in ['sourceUSCompoundReferenceChecks','sourceUSRomanReferenceChecks']:
+    if m.get(reference_key):provenance[reference_key]=m[reference_key]
    provenance['sourceSectionProjectionVerification']=s['adapterVerification']
    provenance['sourceCodeTitle']=d['codeTitle'];provenance['sourceSectionNumber']=d['sectionNumber']
    provenance['sourceOfficialIdentifier']=d['sourceIdentifier'];provenance['sourceSectionXMLSha256']=d['sourceSectionXMLSha256']

@@ -62,6 +62,8 @@ manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');qu
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
 htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={};announcement_sources_verified={};us_sources_verified={};us_amount_checks=0
 us_procedure_checks=collections.Counter()
+us_preserved_reference_checks=0;us_source_date_checks=0
+us_compound_reference_checks=0;us_roman_reference_checks=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -83,6 +85,10 @@ for d in manifest['documents']:
  source=load('sources/'+d['sourceId']+'.json');m=load('translations/'+d['sourceId']+'.json');values=m['translations'][d['targetLanguage']]
  german=source['document'].get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}
  us=source['document'].get('sourceAdapter')=='uslm-section-text-v1'
+ preserved_us_references={};preserved_us_reference_review=None
+ if us:
+  from us_reference_review import preserved_citations
+  preserved_us_references,preserved_us_reference_review=preserved_citations(source,m)
  semantic_v2=source['document'].get('sourceAdapter')=='de-xml-text-structure-v2'
  announcement_v3=source['document'].get('sourceAdapter')=='de-xml-text-structure-v3-official-announcement'
  if announcement_v3:
@@ -153,7 +159,7 @@ for d in manifest['documents']:
    if german:assert by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value in {'-','–'}) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-'
    else:assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value)
    assert translated.leaves[key]==value
- assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or (german or us) and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
+ assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or (german or us) and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
  if d['targetLanguage'] not in {'zh','ja'}:assert not re.search(r'[\u3040-\u30ff]',''.join(values)),d['html']
  if source['document'].get('sourceAdapter')=='flat-source-page-v1':
   assert hashof(('\n'.join(x['text'] for x in source['leaves'])+'\n').encode())==source['document']['textSha256']
@@ -167,6 +173,16 @@ for d in manifest['documents']:
   assert d['sourceReuseReview']['policy']=='OGL-3.0' and d['sourceLanguage']=='en' and d['targetLanguage']!='en'
   assert d['effectiveDate']==source['document']['effectiveDate'] and d['promulgationDate']==source['document']['promulgationDate']
  if us:
+  from us_reference_review import date_checks
+  us_source_date_checks+=date_checks(source,m,values)
+  from us_reference_review import compound_and_roman_checks
+  compound_count,roman_count=compound_and_roman_checks(source,m,values);us_compound_reference_checks+=compound_count;us_roman_reference_checks+=roman_count
+  for reference_key in ['sourceUSCompoundReferenceChecks','sourceUSRomanReferenceChecks']:assert d.get(reference_key,[])==m.get(reference_key,[])
+  assert d.get('sourceDateTranslationChecks',[])==m.get('sourceDateTranslationChecks',[])
+  if preserved_us_references:
+   assert d['sourcePreservedReferenceLeaves']==preserved_us_references and d['sourcePreservedReferenceVerification']==preserved_us_reference_review
+   assert all(translated.leaves[key]==value for key,value in preserved_us_references.items());us_preserved_reference_checks+=len(preserved_us_references)
+  assert d['translatableSourceLeafCount']==sum(x['role']=='translatable-text' and str(x['id']) not in preserved_us_references for x in source['leaves'])
   from us_translation_semantics import check as check_us_semantics
   from us_translation_semantics import check_legislative_procedure
   us_amount_checks+=check_us_semantics(source,m,d['targetLanguage'],values)
@@ -423,6 +439,10 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundLastSixDaysProcedureChecks':us_procedure_checks['sixDayProcedure'],
  'USSourceBoundTwoThirdsEachHouseChecks':us_procedure_checks['twoThirdsEachHouse'],
  'USSourceBoundTwoDistinctSavingsExceptionChecks':us_procedure_checks['twoDistinctSavingsExceptions'],
+ 'USSourceBoundPreservedStatutesAtLargeCitations':us_preserved_reference_checks,
+ 'USSourceBoundISODateTranslations':us_source_date_checks,
+ 'USSourceBoundCompoundReferenceChecks':us_compound_reference_checks,
+ 'USSourceBoundRomanArticleChecks':us_roman_reference_checks,
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
