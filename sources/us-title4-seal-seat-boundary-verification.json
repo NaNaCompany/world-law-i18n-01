@@ -1,0 +1,619 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T07:19:08.273950+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "41": {
+      "sourceSectionXMLSha256": "1b1e637ae431c9c854b2ff973e8f06d78d79370d4b7eeed358fafcc977e01fc6",
+      "retainedStatutoryBodySha256": "39c9609438be8731548e8a1759c4ba9a44cc53d508fdb680b2e981a3f216f385"
+    },
+    "42": {
+      "sourceSectionXMLSha256": "d745339aae6c0b1fb76e024d51848d024cfb6a634211b3218fb868c1be0530d8",
+      "retainedStatutoryBodySha256": "c7ecda7ee20202627dc2b5b8583a9f20a5684a1f94a7d7642961c0a0fcef1cb3"
+    },
+    "71": {
+      "sourceSectionXMLSha256": "1ca72bd119c64358ced7f1cfd15f010717b964e71c78e52e664d407934284602",
+      "retainedStatutoryBodySha256": "a89989cf4ce97eedaa6445da22f034aea544ba208e847ec56d7d3037470f4259"
+    },
+    "72": {
+      "sourceSectionXMLSha256": "7ad6bdf2cc3a575c3fb4666b82955d5bf22d281d0f65fcf4404e5c3c51ba05e6",
+      "retainedStatutoryBodySha256": "270429fc2941e92f904baf6d03a98d68f4760a3fbc1a5e4629b0ddfa87d0ccae"
+    },
+    "73": {
+      "sourceSectionXMLSha256": "f8a4aee23006bee0b6726aea0260963e6a8b5871b75b13a4964985a1fcd26621",
+      "retainedStatutoryBodySha256": "5f610547b283315cf5f5991e4c91fd87029dbe25fe4795c5f26ea49aa83265a9"
+    }
+  },
+  "positiveChecks": {
+    "41:ko": {
+      "41": 1
+    },
+    "41:ja": {
+      "41": 1
+    },
+    "41:zh": {
+      "41": 1
+    },
+    "41:es": {
+      "41": 1
+    },
+    "41:de": {
+      "41": 1
+    },
+    "41:fr": {
+      "41": 1
+    },
+    "41:ru": {
+      "41": 1
+    },
+    "41:pt": {
+      "41": 1
+    },
+    "42:ko": {
+      "42": 4
+    },
+    "42:ja": {
+      "42": 4
+    },
+    "42:zh": {
+      "42": 4
+    },
+    "42:es": {
+      "42": 4
+    },
+    "42:de": {
+      "42": 4
+    },
+    "42:fr": {
+      "42": 4
+    },
+    "42:ru": {
+      "42": 4
+    },
+    "42:pt": {
+      "42": 4
+    },
+    "71:ko": {
+      "71": 2
+    },
+    "71:ja": {
+      "71": 2
+    },
+    "71:zh": {
+      "71": 2
+    },
+    "71:es": {
+      "71": 2
+    },
+    "71:de": {
+      "71": 2
+    },
+    "71:fr": {
+      "71": 2
+    },
+    "71:ru": {
+      "71": 2
+    },
+    "71:pt": {
+      "71": 2
+    },
+    "72:ko": {
+      "72": 2
+    },
+    "72:ja": {
+      "72": 2
+    },
+    "72:zh": {
+      "72": 2
+    },
+    "72:es": {
+      "72": 2
+    },
+    "72:de": {
+      "72": 2
+    },
+    "72:fr": {
+      "72": 2
+    },
+    "72:ru": {
+      "72": 2
+    },
+    "72:pt": {
+      "72": 2
+    },
+    "73:ko": {
+      "73": 3
+    },
+    "73:ja": {
+      "73": 3
+    },
+    "73:zh": {
+      "73": 3
+    },
+    "73:es": {
+      "73": 3
+    },
+    "73:de": {
+      "73": 3
+    },
+    "73:fr": {
+      "73": 3
+    },
+    "73:ru": {
+      "73": 3
+    },
+    "73:pt": {
+      "73": 3
+    }
+  },
+  "negativeCases": [
+    {
+      "case": "41:ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "41:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "41:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "41:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "41:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "42:ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:ko:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:ko:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:ko:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:ja:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:ja:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:ja:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:zh:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:zh:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:zh:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:es:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:es:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:es:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:de:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:de:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:de:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:fr:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:fr:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:fr:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:ru:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:ru:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:ru:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:pt:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "42:pt:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "42:pt:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "42:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "42:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "42:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "42:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "71:ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:ko:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:ja:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:zh:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:es:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:de:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:fr:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:ru:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "71:pt:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "71:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "71:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "71:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "71:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "72:ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:ko:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:ja:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:zh:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:es:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:de:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:fr:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:ru:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "72:pt:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "72:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "72:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "72:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "72:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "73:ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:ko:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:ko:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:ja:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:ja:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:zh:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:zh:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:es:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:es:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:de:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:de:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:fr:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:fr:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:ru:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:ru:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "73:pt:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "73:pt:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "73:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "73:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "73:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "73:wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review. Heretofore seal identity, not invented seal design. Secretary custody plus 2902(a) exception and special Presidential warrant with negative affixing rule. Source-relative present DC boundaries/permanent seat, no actual-map claim. Office location no elsewhere except expressly otherwise by law. At-seat contagious OR epidemic disease condition, MAYpermitANDdirect any/all offices to other place(s) deemed most safe AND convenient; no general emergency or current-order claim.",
+  "activeWrites": 0,
+  "newPublishedCompletedTranslations": 0
+}
