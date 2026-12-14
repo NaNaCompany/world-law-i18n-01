@@ -1,0 +1,499 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T09:43:38.783169+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "141": {
+      "sourceSectionXMLSha256": "11964bd42ba748f291d16fcff285cb7d85f8f71fd26ee68d31941cf70e48295e",
+      "retainedStatutoryBodySha256": "ef69c73a8f2cb3e4de8a924bd78f72261eff2e83f65814b7e874dca6b0cdefd4"
+    },
+    "142": {
+      "sourceSectionXMLSha256": "54f959e992acdb30ecafaccb5de8675f5a6facfb805f70d453f85b7af46b6740",
+      "retainedStatutoryBodySha256": "722c4a8d09ad9eb48c91b4cde900c8222e061ea3a336c021cfbd4d56af1fa58d"
+    },
+    "144": {
+      "sourceSectionXMLSha256": "26daca5c71a6e329f065c5fc9333bea9e688cd5df87166aced58e34ac94b59e0",
+      "retainedStatutoryBodySha256": "37850ab9c7cf188de76e873a403ca771fa8f732861b6f99000ce8703d4665dfa"
+    }
+  },
+  "positiveChecks": {
+    "141:ko": {
+      "141": 4
+    },
+    "141:ja": {
+      "141": 4
+    },
+    "141:zh": {
+      "141": 4
+    },
+    "141:es": {
+      "141": 4
+    },
+    "141:de": {
+      "141": 4
+    },
+    "141:fr": {
+      "141": 4
+    },
+    "141:ru": {
+      "141": 4
+    },
+    "141:pt": {
+      "141": 4
+    },
+    "142:ko": {
+      "142": 5
+    },
+    "142:ja": {
+      "142": 5
+    },
+    "142:zh": {
+      "142": 5
+    },
+    "142:es": {
+      "142": 5
+    },
+    "142:de": {
+      "142": 5
+    },
+    "142:fr": {
+      "142": 5
+    },
+    "142:ru": {
+      "142": 5
+    },
+    "142:pt": {
+      "142": 5
+    },
+    "144:ko": {
+      "144": 2
+    },
+    "144:ja": {
+      "144": 2
+    },
+    "144:zh": {
+      "144": 2
+    },
+    "144:es": {
+      "144": 2
+    },
+    "144:de": {
+      "144": 2
+    },
+    "144:fr": {
+      "144": 2
+    },
+    "144:ru": {
+      "144": 2
+    },
+    "144:pt": {
+      "144": 2
+    }
+  },
+  "negativeCases": [
+    {
+      "case": "141:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:ko:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:ja:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:zh:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:es:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:de:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:fr:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:ru:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "141:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "141:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "141:pt:3:3",
+      "rejected": true
+    },
+    {
+      "case": "141:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "141:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "141:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "141:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "142:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:ko:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:ko:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:ko:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:ko:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:ja:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:ja:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:ja:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:ja:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:zh:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:zh:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:zh:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:zh:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:es:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:es:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:es:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:es:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:de:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:de:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:de:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:de:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:fr:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:fr:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:fr:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:fr:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:ru:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:ru:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:ru:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:ru:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "142:pt:5:1",
+      "rejected": true
+    },
+    {
+      "case": "142:pt:5:2",
+      "rejected": true
+    },
+    {
+      "case": "142:pt:5:3",
+      "rejected": true
+    },
+    {
+      "case": "142:pt:5:4",
+      "rejected": true
+    },
+    {
+      "case": "142:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "142:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "142:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "142:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "144:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "144:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "144:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "144:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "144:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "144:wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.141 duty through completion, official archival territorial papers and Parker148/to1873 bibliographic citation, government publication and additional similar papers preserved.142 discretionary maximum FIVE historians, inside/outside DC, bounded ClassificationAct1949/civilservice waiver, historic knowledge AND editorial qualification.144 department/independent-agency heads duty to cooperate by access to records Archivist deems necessary, not general public disclosure. No referenced book contents or omitted notes/media reproduced.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
