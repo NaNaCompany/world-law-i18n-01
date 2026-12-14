@@ -7401,7 +7401,7 @@
   ],
   "totalSourceDocuments": 23099,
   "targetTranslations": 184792,
-  "completedTranslations": 1584,
+  "completedTranslations": 1600,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1162958,9 +1162958,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-Title4federal-statutory-words-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly47own chapter sections/fullXML/treepins;498qualifiedXHTMLnodes only in bound omitted notes,retainedforeign0. Nodes/attrs/leaves/omission partition/officialHTML/fixedGitportalHTTP independently verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1163103,9 +1163112,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-Title4federal-statutory-words-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly47own chapter sections/fullXML/treepins;498qualifiedXHTMLnodes only in bound omitted notes,retainedforeign0. Nodes/attrs/leaves/omission partition/officialHTML/fixedGitportalHTTP independently verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1163222,5 +1163240,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T09:44:06.027508+00:00"
+  "updatedAt": "2026-12-14T09:51:40.335573+00:00"
 }

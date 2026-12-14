@@ -1,0 +1,575 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T09:51:25.534548+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "143": {
+      "sourceSectionXMLSha256": "9cbe2a1e1e111f1a77b3a0262f114174d323852ede83775342f1b60e0fde01f1",
+      "retainedStatutoryBodySha256": "195b0689f56dbc8266cd87c3aecaf9ffb8eab004b371307453ce9b5eba6c5527"
+    },
+    "145": {
+      "sourceSectionXMLSha256": "cfb0b4453e394dfe748d068c34939dbb24c24633b0b50deb2cc1d8ac82fd9d28",
+      "retainedStatutoryBodySha256": "23d89736e589802b9cdcf9dea20395654cf123a4e2940b437d0f6b1d9037edb5"
+    }
+  },
+  "positiveChecks": {
+    "143:ko": {
+      "143": 6
+    },
+    "143:ja": {
+      "143": 6
+    },
+    "143:zh": {
+      "143": 6
+    },
+    "143:es": {
+      "143": 6
+    },
+    "143:de": {
+      "143": 6
+    },
+    "143:fr": {
+      "143": 6
+    },
+    "143:ru": {
+      "143": 6
+    },
+    "143:pt": {
+      "143": 6
+    },
+    "145:ko": {
+      "145": 8
+    },
+    "145:ja": {
+      "145": 8
+    },
+    "145:zh": {
+      "145": 8
+    },
+    "145:es": {
+      "145": 8
+    },
+    "145:de": {
+      "145": 8
+    },
+    "145:fr": {
+      "145": 8
+    },
+    "145:ru": {
+      "145": 8
+    },
+    "145:pt": {
+      "145": 8
+    }
+  },
+  "negativeCases": [
+    {
+      "case": "143:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:ko:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:ko:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:ko:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:ko:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:ko:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:ja:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:ja:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:ja:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:ja:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:ja:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:zh:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:zh:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:zh:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:zh:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:zh:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:es:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:es:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:es:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:es:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:es:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:de:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:de:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:de:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:de:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:de:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:fr:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:fr:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:fr:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:fr:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:fr:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:ru:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:ru:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:ru:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:ru:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:ru:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "143:pt:9:0",
+      "rejected": true
+    },
+    {
+      "case": "143:pt:9:1",
+      "rejected": true
+    },
+    {
+      "case": "143:pt:9:2",
+      "rejected": true
+    },
+    {
+      "case": "143:pt:9:3",
+      "rejected": true
+    },
+    {
+      "case": "143:pt:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "143:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "143:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "143:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "143:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "143:period-boundary:request",
+      "rejected": true
+    },
+    {
+      "case": "143:period-boundary:text",
+      "rejected": true
+    },
+    {
+      "case": "143:period-boundary:parent",
+      "rejected": true
+    },
+    {
+      "case": "143:period-boundary:preceding-ref",
+      "rejected": true
+    },
+    {
+      "case": "143:period-boundary:href",
+      "rejected": true
+    },
+    {
+      "case": "143:period-boundary:extra-prose",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:ko:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:ja:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:zh:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:es:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:es:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:es:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:es:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:es:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:es:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:de:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:de:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:de:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:de:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:de:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:de:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:fr:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:ru:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:5:1",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:5:2",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:9:0",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:18:0",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:18:1",
+      "rejected": true
+    },
+    {
+      "case": "145:pt:punctuation-or-reference",
+      "rejected": true
+    },
+    {
+      "case": "145:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "145:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "145:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "145:wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.143 discretionary necessary clerical staff, regular editorial staff duty, monthly time/annual-salary proration charged annual146funds.145 actualwritten420/100/100counts, onecopyeach/max8institutionsperState/Territory/Possession, NARAuse and JointCommittee-directed100, existence-bound succession and newGovernor designation ONLY cessation OR legalpermission. Onlyfixed143period11retained; bothreferenceprosesactuallytranslated; no general copy waiver.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
