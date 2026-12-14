@@ -1,0 +1,1671 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T13:56:28.080161+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "sourceBindings": {
+    "401": {
+      "sourceSectionXMLSha256": "3d044d13b38e1c862ce32c065a957b7f27e2b5a9c4492d0f17977757e698e64a",
+      "retainedStatutoryBodySha256": "9942c5698d87f2327ebd6bc49b4b785030fe42de4b81b84455b8541359e1cdfa"
+    },
+    "402": {
+      "sourceSectionXMLSha256": "93754f15c2ff470622535431083bc9745d99854c9526938c22b0afff8959049e",
+      "retainedStatutoryBodySha256": "9c647e561f72fdae58d6b7581e7b32f47aa9772ea22b23d1160d652cca436997"
+    },
+    "417": {
+      "sourceSectionXMLSha256": "de5455911abf644d19ccb7882959b2d209d80538dcee57226ce5def3f37aa114",
+      "retainedStatutoryBodySha256": "639d4b48ca6705187e4aff04cc340e66d4e77d9b761d27adb8f56aaf311d980c"
+    }
+  },
+  "positiveChecks": {
+    "401:ko": {
+      "source401": 13,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "401:ja": {
+      "source401": 13,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "401:zh": {
+      "source401": 14,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "401:es": {
+      "source401": 14,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "401:de": {
+      "source401": 15,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "401:fr": {
+      "source401": 14,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "401:ru": {
+      "source401": 14,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "401:pt": {
+      "source401": 14,
+      "sourceParentheticalReferences": 16,
+      "exactHeadingTailLeaves": 6,
+      "exactSpecialDefinitionReferences": 3
+    },
+    "402:ko": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "402:ja": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "402:zh": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "402:es": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "402:de": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "402:fr": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "402:ru": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "402:pt": {
+      "source402": 6,
+      "sourceParentheticalReferences": 11,
+      "retainedCivilRightsRomanTitleVII": 1
+    },
+    "417:ko": {
+      "source417": 10,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    },
+    "417:ja": {
+      "source417": 10,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    },
+    "417:zh": {
+      "source417": 10,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    },
+    "417:es": {
+      "source417": 10,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    },
+    "417:de": {
+      "source417": 10,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    },
+    "417:fr": {
+      "source417": 12,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    },
+    "417:ru": {
+      "source417": 12,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    },
+    "417:pt": {
+      "source417": 10,
+      "sourceParentheticalReferences": 4,
+      "exactHeadingTailLeaves": 2,
+      "separateProtectedConductSubsectionReferences": 2
+    }
+  },
+  "positiveTotals": {
+    "source401": 111,
+    "sourceParentheticalReferences": 248,
+    "exactHeadingTailLeaves": 64,
+    "exactSpecialDefinitionReferences": 24,
+    "source402": 48,
+    "retainedCivilRightsRomanTitleVII": 8,
+    "source417": 84,
+    "separateProtectedConductSubsectionReferences": 16
+  },
+  "totalSemanticConditions": 243,
+  "negativeCases": [
+    {
+      "case": "401:ko:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:ko:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:ja:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:61:2",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:zh:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:es:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:es:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:es:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:es:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:es:61:2",
+      "rejected": true
+    },
+    {
+      "case": "401:es:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:es:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:es:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:es:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:de:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:de:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:de:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:de:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:de:61:2",
+      "rejected": true
+    },
+    {
+      "case": "401:de:61:3",
+      "rejected": true
+    },
+    {
+      "case": "401:de:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:de:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:de:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:de:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:61:2",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:fr:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:61:2",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:ru:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:6:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:6:1",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:18:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:25:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:34:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:34:1",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:42:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:53:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:53:1",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:57:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:61:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:61:1",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:61:2",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:65:0",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:57:412(a)(2)(B)",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:61:413(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:pt:65:416(a)(2)",
+      "rejected": true
+    },
+    {
+      "case": "401:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "401:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "401:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "401:pin",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:es:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:es:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:es:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:es:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:es:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:es:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:es:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:de:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:de:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:de:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:de:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:de:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:de:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:de:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:9:0",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:29:0",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:45:0",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:9:VII",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:5:1938",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:29:71",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:45:43",
+      "rejected": true
+    },
+    {
+      "case": "402:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "402:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "402:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "402:pin",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:ko:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:ja:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:zh:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:es:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:es:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:es:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:es:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:es:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:es:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:es:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:es:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:es:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:es:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:de:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:de:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:de:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:de:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:de:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:de:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:de:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:de:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:de:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:de:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:6",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:6:7",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:fr:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:6",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:6:7",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:ru:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:6:0",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:6:1",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:6:2",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:6:3",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:6:4",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:6:5",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:13:1",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:13:2",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:13:3",
+      "rejected": true
+    },
+    {
+      "case": "417:pt:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "417:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "417:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "417:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "417:pin",
+      "rejected": true
+    }
+  ],
+  "nonlexicalPositiveChecks": {
+    "401": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "3d044d13b38e1c862ce32c065a957b7f27e2b5a9c4492d0f17977757e698e64a",
+      "sourceBodySha256": "9942c5698d87f2327ebd6bc49b4b785030fe42de4b81b84455b8541359e1cdfa",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 5,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:5",
+          "sourceGrandparentNode": "subsection:3",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        },
+        {
+          "sourceLeafId": 10,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:10",
+          "sourceGrandparentNode": "paragraph:8",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        },
+        {
+          "sourceLeafId": 17,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:15",
+          "sourceGrandparentNode": "paragraph:13",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        },
+        {
+          "sourceLeafId": 24,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:20",
+          "sourceGrandparentNode": "paragraph:18",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        },
+        {
+          "sourceLeafId": 31,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:25",
+          "sourceGrandparentNode": "paragraph:23",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        },
+        {
+          "sourceLeafId": 50,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:39",
+          "sourceGrandparentNode": "subsection:37",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        }
+      ],
+      "scope": "Only exact eight period/em-dash heading tails. No lexical heading, statutory prose, other source, generic punctuation or namespace exemption."
+    },
+    "417": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "de5455911abf644d19ccb7882959b2d209d80538dcee57226ce5def3f37aa114",
+      "sourceBodySha256": "639d4b48ca6705187e4aff04cc340e66d4e77d9b761d27adb8f56aaf311d980c",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 5,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:5",
+          "sourceGrandparentNode": "subsection:3",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        },
+        {
+          "sourceLeafId": 12,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:10",
+          "sourceGrandparentNode": "subsection:8",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail"
+        }
+      ],
+      "scope": "Only exact eight period/em-dash heading tails. No lexical heading, statutory prose, other source, generic punctuation or namespace exemption."
+    }
+  },
+  "nonlexicalNegativeCases": [
+    {
+      "case": "401:5:text",
+      "rejected": true
+    },
+    {
+      "case": "401:5:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "401:5:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "401:5:mapping",
+      "rejected": true
+    },
+    {
+      "case": "401:10:text",
+      "rejected": true
+    },
+    {
+      "case": "401:10:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "401:10:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "401:10:mapping",
+      "rejected": true
+    },
+    {
+      "case": "401:17:text",
+      "rejected": true
+    },
+    {
+      "case": "401:17:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "401:17:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "401:17:mapping",
+      "rejected": true
+    },
+    {
+      "case": "401:24:text",
+      "rejected": true
+    },
+    {
+      "case": "401:24:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "401:24:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "401:24:mapping",
+      "rejected": true
+    },
+    {
+      "case": "401:31:text",
+      "rejected": true
+    },
+    {
+      "case": "401:31:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "401:31:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "401:31:mapping",
+      "rejected": true
+    },
+    {
+      "case": "401:50:text",
+      "rejected": true
+    },
+    {
+      "case": "401:50:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "401:50:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "401:50:mapping",
+      "rejected": true
+    },
+    {
+      "case": "401:copied-heading",
+      "rejected": true
+    },
+    {
+      "case": "417:5:text",
+      "rejected": true
+    },
+    {
+      "case": "417:5:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "417:5:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "417:5:mapping",
+      "rejected": true
+    },
+    {
+      "case": "417:12:text",
+      "rejected": true
+    },
+    {
+      "case": "417:12:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "417:12:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "417:12:mapping",
+      "rejected": true
+    },
+    {
+      "case": "417:copied-heading",
+      "rejected": true
+    }
+  ],
+  "combinedNegativeCases": 353,
+  "semanticAssessment": "Full retained ownTitle3sections401/402/417 each eightnonEnglish.401chapter-specificexception;MSPBTitle5chapter12;coveredemployeeANYemployeeemployingoffice;employeeINCLUDESapplicantsANDformer;employingofficeALLcomponentsEOP/ExecutiveResidence/VPofficialTEMPORARYOROTHERresidence. Specialpractice-specificdefinitions411BOTHemployingofficeANDcoveredemployee,412specific(a)(2)(B),413EXCLUDESinternsANDvolunteers(a)(2),416specific(a)(2),notblanketallchapterexclusion.402ALLofficesASchapterPRESCRIBESincluding411officesONLYEXTENTtherein;exact11law/chapterlistwith1938/1964TitleVII/1990/1967/1993/1970/Title5chapter71/1988/WARN/1973/Title38chapter43;noadditionalActdatesorinventednewcurrentrules.417UNLAWFULintimidationORreprisalORotherdiscriminationBECAUSEemployeeopposedchapter-unlawfulpractice ORinitiatedproceeding/charge/testified/assisted/ANYMANNERparticipatedinhearingORotherchapterproceeding;remedyMAYANYavailablelegalremedyforopposedpracticeORotherlawviolationwithprotectedconduct(a),notnewautomaticdamageaward. Allfixedsourcehierarchy/attributes/omissions/editionspreserved. No actuallegaladvice/currentforce/employmentfinding/humanreviewclaim. Generating LLM review only; humanReviewed=false, machine-unreviewed. These three local sources will be grouped with five more before the next public push/fullHTTP.",
+  "activeWrites": 0,
+  "newPublishedCompleteBodies": 0
+}
