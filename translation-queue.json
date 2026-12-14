@@ -7401,7 +7401,7 @@
   ],
   "totalSourceDocuments": 23099,
   "targetTranslations": 184792,
-  "completedTranslations": 1664,
+  "completedTranslations": 1688,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1157243,9 +1157243,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly approved Title3rawXML/ownchapter-subchapter-part paths/namespace/attrs/leaves/omission partition/officialstatutorycontainer/publicfixedGitHTTP verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1157311,9 +1157320,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly approved Title3rawXML/ownchapter-subchapter-part paths/namespace/attrs/leaves/omission partition/officialstatutorycontainer/publicfixedGitHTTP verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1157379,9 +1157397,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly approved Title3rawXML/ownchapter-subchapter-part paths/namespace/attrs/leaves/omission partition/officialstatutorycontainer/publicfixedGitHTTP verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1163312,5 +1163339,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T10:17:58.064975+00:00"
+  "updatedAt": "2026-12-14T10:23:27.145520+00:00"
 }

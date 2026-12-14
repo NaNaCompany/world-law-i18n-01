@@ -1,0 +1,595 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T10:22:49.340166+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "exactSectionBindings": {
+    "101": {
+      "sourceSectionXMLSha256": "ab7feda94547d16ec3c2bcaedce27fd3703ad4a0468ee6c4dfbf864591951e0d",
+      "retainedStatutoryBodySha256": "030d58e05ed01bfaadffd09b477b1e64b13fd9b38778d355bd5bbfa1175672cd"
+    },
+    "102": {
+      "sourceSectionXMLSha256": "4f5bf8ea32418a754de1a45fad8e68b4cb24778580887df1e7a26faca4742dff",
+      "retainedStatutoryBodySha256": "a4292ff8810bfacdbb2d67b471e23ac428cba88a7c6da0f3fe3c8dbafca183dc"
+    },
+    "103": {
+      "sourceSectionXMLSha256": "8acf31306b6e8217faf3662e3c3fa425ce01158589915fe60a96b9538b12c8b7",
+      "retainedStatutoryBodySha256": "16efb16333834316261de8e18395c93ee3924d82acfca9aafd804385fc4898a9"
+    }
+  },
+  "positiveChecks": {
+    "101:ko": {
+      "101": 3
+    },
+    "101:ja": {
+      "101": 3
+    },
+    "101:zh": {
+      "101": 3
+    },
+    "101:es": {
+      "101": 3
+    },
+    "101:de": {
+      "101": 3
+    },
+    "101:fr": {
+      "101": 3
+    },
+    "101:ru": {
+      "101": 3
+    },
+    "101:pt": {
+      "101": 3
+    },
+    "102:ko": {
+      "102": 6
+    },
+    "102:ja": {
+      "102": 6
+    },
+    "102:zh": {
+      "102": 6
+    },
+    "102:es": {
+      "102": 6
+    },
+    "102:de": {
+      "102": 6
+    },
+    "102:fr": {
+      "102": 6
+    },
+    "102:ru": {
+      "102": 6
+    },
+    "102:pt": {
+      "102": 6
+    },
+    "103:ko": {
+      "103": 5
+    },
+    "103:ja": {
+      "103": 5
+    },
+    "103:zh": {
+      "103": 5
+    },
+    "103:es": {
+      "103": 5
+    },
+    "103:de": {
+      "103": 5
+    },
+    "103:fr": {
+      "103": 5
+    },
+    "103:ru": {
+      "103": 5
+    },
+    "103:pt": {
+      "103": 5
+    }
+  },
+  "negativeCases": [
+    {
+      "case": "101:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "101:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "101:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "101:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "101:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "101:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "101:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "102:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:ko:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:ko:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:ja:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:ja:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:zh:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:zh:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:es:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:es:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:de:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:de:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:fr:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:fr:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:ru:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:ru:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "102:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "102:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "102:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "102:pt:5:1",
+      "rejected": true
+    },
+    {
+      "case": "102:pt:wrong-allowance",
+      "rejected": true
+    },
+    {
+      "case": "102:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "102:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "102:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "102:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "103:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:ko:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:ko:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:ja:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:ja:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:zh:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:zh:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:es:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:es:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:de:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:de:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:fr:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:fr:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:ru:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:ru:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "103:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "103:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "103:pt:3:3",
+      "rejected": true
+    },
+    {
+      "case": "103:pt:3:4",
+      "rejected": true
+    },
+    {
+      "case": "103:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "103:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "103:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "103:wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.101fouryears, Jan20nextafterelectorvote inallcases without invented actualyear/noon.102400000annualsalarymonthly+50000expenseallowance(noaddedperiod), unusedTreasuryreversion31USC1552, allowanceexcludedgrossincomeonly, USEnotownershipofUSfurniture/effects.103permissiveCongressappropriatedtravelmax100000perannum/whenappropriatedPresidentdiscretion/exclusivecertificateaccounting. Numericgroupvaluespreserved inunambiguousnativedollarformats, notconverted; no actual appropriation or presentpaycertificate claimed.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}

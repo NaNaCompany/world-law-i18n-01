@@ -64,7 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter();us_flag_calendar_checks=0;us_flag_respect_checks=0;us_flag_position_checks=0;us_flag_position_labels=0;us_flag_position_romanI=0;us_flag_position_code=0;us_flag_position_punctuation=0;us_compact_congress_service_tax_checks=collections.Counter();us_judgment_appropriation_checks=collections.Counter();us_territorial_archives_checks=collections.Counter();us_archival_distribution_checks=collections.Counter();us_archival_cost_periods=0;us_certificate_transmission_checks=collections.Counter();us_debate_limits_checks=collections.Counter();us_joint_session_recess_checks=0;us_acting_succession_checks=collections.Counter()
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter();us_flag_calendar_checks=0;us_flag_respect_checks=0;us_flag_position_checks=0;us_flag_position_labels=0;us_flag_position_romanI=0;us_flag_position_code=0;us_flag_position_punctuation=0;us_compact_congress_service_tax_checks=collections.Counter();us_judgment_appropriation_checks=collections.Counter();us_territorial_archives_checks=collections.Counter();us_archival_distribution_checks=collections.Counter();us_archival_cost_periods=0;us_certificate_transmission_checks=collections.Counter();us_debate_limits_checks=collections.Counter();us_joint_session_recess_checks=0;us_acting_succession_checks=collections.Counter();us_term_compensation_travel_checks=collections.Counter()
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -249,6 +249,8 @@ for d in manifest['documents']:
   us_joint_session_recess_checks+=check_us_joint_session_recess(source,d['targetLanguage'],values)
   from us_acting_succession_review import check as check_us_acting_succession
   us_acting_succession_checks.update(check_us_acting_succession(source,d['targetLanguage'],values))
+  from us_term_compensation_travel_review import check as check_us_term_compensation_travel
+  us_term_compensation_travel_checks.update(check_us_term_compensation_travel(source,d['targetLanguage'],values))
   us_distribution_checks.update(check_us_distribution(source,d['targetLanguage'],values))
   us_code_citation_template_checks+=section204_citation_checks(source,values)
   us_code_evidence_distinction_checks+=check_code_evidence_distinction(source,d['targetLanguage'],values)
@@ -547,6 +549,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundTitle3DebateLimitsWithdrawalCompoundReferenceChecks':dict(us_debate_limits_checks),
  'USSourceBoundTitle3JointSessionSeatingRecessRelativeCalendarChecks':us_joint_session_recess_checks,
  'USSourceBoundTitle3ActingSuccessionCabinetEligibilityChecks':dict(us_acting_succession_checks),
+ 'USSourceBoundTitle3TermSalaryAllowanceTravelChecks':dict(us_term_compensation_travel_checks),
  'USTitle4V2SectionsWithRawProjectionVerification':sum(p.get('sourceCodeTitle')==4 for p in manifest['documents'])//8,
  'USSourceBoundTitle3Section5HeadingPunctuationChecks':us_title3_heading_punctuation_checks,
  'USSourceBoundTitle3Section5ReferenceChecks':us_title3_section5_reference_checks,
