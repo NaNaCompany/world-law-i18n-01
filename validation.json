@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-14T10:00:17.119184+00:00",
+  "verifiedAt": "2026-12-14T10:05:17.300131+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 204,
-  "translations": 1632,
-  "retainedTranslatedLeaves": 30336,
+  "sourceDocuments": 206,
+  "translations": 1648,
+  "retainedTranslatedLeaves": 30568,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -14,7 +14,7 @@
   "correctedV2SourcesWithRawSemanticVerification": 3,
   "initialV2SourcesWithRawSemanticVerification": 4,
   "correctedV3SourcesWithRawOfficialAnnouncementVerification": 3,
-  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 87,
+  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 89,
   "USSourceBoundAnnualAppropriationChecks": 8,
   "USSourceBoundLastSixDaysProcedureChecks": 8,
   "USSourceBoundTwoThirdsEachHouseChecks": 8,
@@ -111,6 +111,10 @@
     "13": 32,
     "20": 32
   },
+  "USSourceBoundTitle3DebateLimitsWithdrawalCompoundReferenceChecks": {
+    "17": 64,
+    "18": 32
+  },
   "USTitle4V2SectionsWithRawProjectionVerification": 35,
   "USSourceBoundTitle3Section5HeadingPunctuationChecks": 104,
   "USSourceBoundTitle3Section5ReferenceChecks": 248,
@@ -121,9 +125,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 1643,
-  "localLinksChecked": 32772,
-  "sitemapUrls": 1643,
+  "htmlPages": 1659,
+  "localLinksChecked": 33092,
+  "sitemapUrls": 1659,
   "queueDocuments": 23099,
   "queueTranslations": 184792,
   "sourceNoBodyDocuments": 174,
@@ -134,8 +138,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 244195521,
-  "maximumFileBytes": 61856226,
+  "sourceBytes": 244838113,
+  "maximumFileBytes": 61856446,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [
