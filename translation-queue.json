@@ -7507,7 +7507,7 @@
   ],
   "totalSourceDocuments": 23164,
   "targetTranslations": 185312,
-  "completedTranslations": 2608,
+  "completedTranslations": 2672,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -483176,10 +483176,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 1,
@@ -483188,7 +483197,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 280,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175338; retrieved 2026-12-13T13:06:18.735199+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "a4b46620ecafcaa4933edf0fed2cbe98c9e8a350b4416d141496ac65f1798c74"
     },
     {
       "sourceId": "de-gii-bkorgerl-1984-20260506175348-56708fefc642",
@@ -511880,10 +511890,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 1,
@@ -511892,7 +511911,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 254,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120803043438; retrieved 2026-12-13T13:47:22.157145+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "15bd238265f645fb0798288f7d30e721bda19ea485f5e1cd96d19eb3796b7d37"
     },
     {
       "sourceId": "de-gii-bpr-sernano-2004-20120625151039-07e91afecb54",
@@ -513059,10 +513079,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 1,
@@ -513071,7 +513100,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 188,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174731; retrieved 2026-12-13T13:47:24.649983+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "60be901223cb7842cbc2c650e60dab32b186c700f22a74f1549ea1890410312f"
     },
     {
       "sourceId": "de-gii-bpr-skldgbvgano-20260506174743-374476301625",
@@ -513321,10 +513351,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 1,
@@ -513333,7 +513372,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 205,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174824; retrieved 2026-12-13T13:47:25.291675+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "56bab074bcd93b3894c6e35c1e39e90566137679037b71ca5478677761076787"
     },
     {
       "sourceId": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4",
@@ -513452,10 +513492,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 2,
@@ -513464,7 +513513,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 201,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174742; retrieved 2026-12-13T13:47:25.477271+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "cd63452a1827d3bdccfef7426e78cc50b5b0f67b4b05277a9d3a6a147928be28"
     },
     {
       "sourceId": "de-gii-bpr-skldgforstano-2011-20120625150907-da2cc0130630",
@@ -513714,10 +513764,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 1,
@@ -513726,7 +513785,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 160,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174912; retrieved 2026-12-13T13:47:26.124533+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "5b3703701c6e1f0b8e17b0612e9a32e83b6bfa425542038d407427eb1fd37268"
     },
     {
       "sourceId": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c",
@@ -513845,10 +513905,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 2,
@@ -513857,7 +513926,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 244,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20121214215008; retrieved 2026-12-13T13:47:26.311012+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "12c30df3bbd1ef59ea3f049093971bfbe4299a4d9182c244d120ea6aefb4b7d5"
     },
     {
       "sourceId": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316",
@@ -513976,10 +514046,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 10,
       "sourceOmissionCount": 2,
@@ -513988,7 +514067,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 197,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174834; retrieved 2026-12-13T13:47:26.880867+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "d48a8e1c4325a3021d4c691fe120ce1ea359afa30ccc1ca6b78662c1cc271f18"
     },
     {
       "sourceId": "de-gii-bpr-skldgpfbmvgano-20260506174853-ebac8e4dca9e",
@@ -1168900,7 +1168980,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T22:05:01.939781+00:00",
+  "updatedAt": "2026-12-14T22:38:21.271804+00:00",
   "pendingPublishedCatalogIntakes": {
     "recordedAt": "2026-12-14T11:08:12.687181+00:00",
     "purpose": "Persist newly approved published source catalog pins as intake backlog, without representing approval as independent body/rights/adapter verification.",
@@ -1169412,6 +1169492,45 @@
         "completionAccounting": "No admitted source or completed translation added.1564catalogrecords remain outside independently admitted counters.",
         "catalogPinObservedAt": "2026-12-14T20:54:24.819251+00:00",
         "recordedInQueueAt": "2026-12-14T20:57:44.840530+00:00"
+      },
+      {
+        "codeTitle": 21,
+        "sourceRepository": "world-law-us-04",
+        "sourcePublishedCommit": "e96272de0e3ea489ed9cab636bd815362fad7706",
+        "catalogPath": "catalog-shards/us-title21-pl119-154-20261215.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us-04/catalog-shards/us-title21-pl119-154-20261215.json",
+        "catalogRawGitBlobSha256": "d6d60e1ea1952c6e06eb5d1e016705ef05df9b21aee7ba1edfebe5680df1ae12",
+        "catalogBytes": 8285524,
+        "sourceSnapshotsObservedInCatalog": 664,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent completed immutable release; read-only .tools/world-law-us-20261215-title21/completion.json. Eligibility for independent intake review only.",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256/bytes",
+          "Uncollapsed664records and integer codeTitle21",
+          "Actual metadata documentLanguage family=en; UI language ignored"
+        ],
+        "notVerifiedHere": [
+          "All664actual own statutory bodies/headings/credits, namespaces/renderer/tree pins, source rights and source-bound comparison rules",
+          "Two omitted tables/two partial source views and350a5table-footer boundaries",
+          "848(g)retained range heading versus omitted attached editorial note;960(c)amendment reference is not renumbering",
+          "94route aliases and original identifiers,operative provisos and same-prose contexts",
+          "Private standards/materials and editorial/status/note sections are not automatically licensed or completed bodies",
+          "Eight actual non-English translations"
+        ],
+        "prospectiveTargetLanguages": [
+          "ko",
+          "ja",
+          "zh",
+          "es",
+          "de",
+          "fr",
+          "ru",
+          "pt"
+        ],
+        "completionAccounting": "No admitted source or completed translation added.664catalogrecords remain outside independently admitted counters.",
+        "catalogPinObservedAt": "2026-12-14T22:01:59.764655+00:00",
+        "recordedInQueueAt": "2026-12-14T22:36:35.344039+00:00"
       }
     ],
     "admittedSourceDocumentsAdded": 0,

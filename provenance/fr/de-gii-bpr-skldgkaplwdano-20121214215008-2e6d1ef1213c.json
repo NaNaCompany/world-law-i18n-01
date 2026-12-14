@@ -1,0 +1,156 @@
+{
+  "sourceId": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "b9974edccd706e093effda0f9c98e960c4ee6b4e",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c.html",
+  "sourceHtmlSha256": "403a9b8c735cded681a353bf5fa93c4591550a9ec23d4e194c453a2763128461",
+  "sourceSha256": "2e6d1ef1213cb9b647c902374c6dd9421cbc85189f988ca0bbd491ef7b6ad793",
+  "sourceTextSha256": "0606b05e47ea5fe10d0507fbda645a1157516c1598eb9b74d9c51a5e425453a0",
+  "sourceLanguage": "de",
+  "targetLanguage": "fr",
+  "revisionIdentifier": "BJNR008690960_20121214215008_2e6d1ef1213c",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20121214215008; retrieved 2026-12-13T13:47:26.311012+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1960-11-25",
+  "sourceXmlBuildDate": "20121214215008",
+  "sourceRetrievalAt": "2026-12-13T13:47:26.311012+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "2e6d1ef1213cb9b647c902374c6dd9421cbc85189f988ca0bbd491ef7b6ad793",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only official normative wording and factual identifiers. Normative procedural rules and separately published annexes are official promulgated rules/decisions under UrhG §5(1), not copied commentary, website design or third-party standards; references and transformation/omission notices retained.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_40.html",
+        "sha256": "1338063a7a75ce4fd8487c84e927ab0c4c2ace7ce7a595eb3df371cf7f1c2afd",
+        "retrievedAt": "2026-12-13T13:53:08.463842+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/gg/art_52.html",
+        "sha256": "60730ae4768676c8978acc64c198469aecac62d823c3e85c6bcf54265844c972",
+        "retrievedAt": "2026-12-13T13:53:09.305328+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/bverfgg/__1.html",
+        "sha256": "56cbecd5e926acd93a033a70a2e1e391326da4e7395164a4e910e995b5560e0e",
+        "retrievedAt": "2026-12-13T13:53:10.159789+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/btgo_2025/",
+        "sha256": "9f7539aae0664ef886d5135dfae2c45b70a9b215b2384941f20bb82005a3757e",
+        "retrievedAt": "2026-12-13T13:53:11.031384+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T13:53:11.890388+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T13:53:12.747040+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "cf8d9636c4dd9cd387e07e39c92d3b7258798a0a30404458c37ecde566ecdbaa",
+  "sourceLeafCount": 10,
+  "translatedLeafCount": 10,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-14T21:58:24.051553+00:00",
+  "verifiedAt": "2026-12-14T22:38:21.271804+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "actualTitleAndOperativeProseLeavesPerLanguage": 2,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-14T21:54:53.655456+00:00",
+    "reviewScope": "Eight complete retained operative paragraphs plus titles translated into exactly8non-Germanfamilies. Literal(XXXX)norm-label preserved as a structural marker, not counted as actual lexical translation. First decree transfers CIVILIANALTERNATIVESERVICE from LABOURAND SOCIALORDER toYOUTH FAMILY HEALTH; transition detail AGREEDbetweenMINISTERSandCOMMUNICATEDtoCHANCELLERYHEAD. Second delegatesOFFICIALTITLEpower for TWOdistinctADMINHEADS torespectiveBUNDESTAGandBUNDESRATPRESIDENTS,originalBBG81paragraph1. RemaininghistoricalBBG76uniformprovisionauthority:DEFENCEforFIREPROTECTION/CIVILSERVICECREW/NAUTICALCERTIFICATEHOLDERS;POSTANDTELECOMMUNICATIONSforGERMANFEDERALPOSTscope;INTERIORforFEDERALCOURTUSHERS;FOOD AGRICULTURE FORESTRYforCIVILSERVANTCAPTAINSintheFEDERALAGRICULTURALnauticalservice. ExceptcourtusherdirectPOWERdelegation, otheruniformcasesdelegateEXERCISEofthePOWER. No MAY/SHALL substitute for actual I-TRANSFER operative act, no new uniform standard or appearance invented, no former ministry modernized. Maritime Patentinhaber means nautical competency-certificate holder in this auxiliary-ship context, not invention-patent ownership. Source dates/build/retrieval/commencement/currentforce remain distinct; exclusion of editorial notes and private material retained. RawXML/projection/rights/actualcanonicalHTTP and own official normative/promulgation evidence independently checked before drafts. No expert human review or authenticity/current-force certification.",
+    "sourceLeafCount": 10
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [
+    {
+      "url": "https://www.hamburg.de/service/info/11285091/",
+      "resolvedURL": "https://www.hamburg.de/service/info/11285091/",
+      "httpStatus": 200,
+      "bytes": 261991,
+      "sha256": "ef1d4b22cf73907115ab0ebd79938a9af1b172aa1a576d66c905319f785d993f",
+      "verifiedAt": "2026-12-14T21:53:52.066439+00:00",
+      "scope": "Terminology evidence only. No later legal rule, competency requirements, qualifications, procedures or private content is imported into these immutable historical decrees."
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/ersdig/__1.html",
+      "resolvedURL": "https://www.gesetze-im-internet.de/ersdig/__1.html",
+      "httpStatus": 200,
+      "bytes": 3557,
+      "sha256": "21e939ed463e16cba0c42d3138b2bbba2d154f5f9fcc3a4270ef49fb917c7c6a",
+      "verifiedAt": "2026-12-14T21:54:53.654451+00:00",
+      "httpReadAt": "2026-12-14T21:53:55.123900+00:00",
+      "declaredCharset": "iso-8859-1",
+      "certificateVerification": "Schannel defaults, existing OS trust store, no insecure switches",
+      "scope": "Terminology only; no later legal rule or private material imported into immutable historical decrees."
+    }
+  ],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "10": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 3,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omission de l’original",
+    "types": {
+      "fussnoten": "Notes éditoriales",
+      "kommentar": "Notes éditoriales",
+      "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules"
+    },
+    "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+    "officialSourceLabel": "Original officiel"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/fr/de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c.html",
+  "html": "fr/de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c.html",
+  "htmlSha256": "708124f4d089260a3f0d74a4f1c9907b51ffaffd7d7c8fd9fe7a41a2d8e3dbaa"
+}

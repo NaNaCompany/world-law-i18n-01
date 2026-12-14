@@ -1,0 +1,3496 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T22:36:23.796714+00:00",
+  "stage": "actual-captured-source-semantic-module-registered",
+  "sourceCases": 8,
+  "semanticConditions": 441,
+  "positiveTotals": {
+    "sourceBoundOperativeScopeConditions": 441,
+    "source0": 64,
+    "separateSourceExecutionBuildRetrievalNoticeChecks": 192,
+    "preservedOriginalStructuralMarkers": 64,
+    "reviewedTranslatedLexicalLeafIntegrity": 128,
+    "source1": 48,
+    "historicalAuthorityCitationChecks": 56,
+    "source2": 56,
+    "exerciseVersusDirectPowerDelegationChecks": 48,
+    "source3": 56,
+    "source4": 57,
+    "source5": 48,
+    "source6": 56,
+    "source7": 56
+  },
+  "semanticNegativeCases": 441,
+  "reviewedLexicalMutationCases": 128,
+  "sourceNoticeMutationCases": 192,
+  "sourceBindingMutationCases": 104,
+  "combinedNegativeCases": 865,
+  "negativeCases": [
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:operative-scope:7",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:operative-scope:0",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:operative-scope:1",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:operative-scope:2",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:operative-scope:3",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:operative-scope:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:operative-scope:5",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:operative-scope:6",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:reviewed-lexical:4",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:reviewed-lexical:9",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:metadata-date:originalExecutionDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:metadata-date:sourceBuildDate",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:metadata-date:retrievedAt",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1981-20260506175338-50a6aa57af2b:ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbez-bano-20120803043438-6869831f8d23:ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbrdschano-20260506174731-c791d8d87926:ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgbwschano-20260506174824-1dc6e2237611:ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgdbpano-20260506174742-1502a0e3d3a4:ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgjwano-20260506174912-a241cf57de57:ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgkaplwdano-20121214215008-2e6d1ef1213c:ninth-source-language",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ko:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:en:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ja:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:zh:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:es:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:fr:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ru:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:pt:missing-original-marker",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:wrong-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:wrong-source-xml",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:wrong-source-tree",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:wrong-operative-source",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgpatano-20260506174834-806aac9a4316:ninth-source-language",
+      "rejected": true
+    }
+  ],
+  "moduleDraftSha256": "19f4cb9a747ce0103df3e48f6a855d4020cc8fef84a20c3bad8609a3e3a2923c",
+  "reviewScope": "Eight complete retained operative paragraphs plus titles translated into exactly8non-Germanfamilies. Literal(XXXX)norm-label preserved as a structural marker, not counted as actual lexical translation. First decree transfers CIVILIANALTERNATIVESERVICE from LABOURAND SOCIALORDER toYOUTH FAMILY HEALTH; transition detail AGREEDbetweenMINISTERSandCOMMUNICATEDtoCHANCELLERYHEAD. Second delegatesOFFICIALTITLEpower for TWOdistinctADMINHEADS torespectiveBUNDESTAGandBUNDESRATPRESIDENTS,originalBBG81paragraph1. RemaininghistoricalBBG76uniformprovisionauthority:DEFENCEforFIREPROTECTION/CIVILSERVICECREW/NAUTICALCERTIFICATEHOLDERS;POSTANDTELECOMMUNICATIONSforGERMANFEDERALPOSTscope;INTERIORforFEDERALCOURTUSHERS;FOOD AGRICULTURE FORESTRYforCIVILSERVANTCAPTAINSintheFEDERALAGRICULTURALnauticalservice. ExceptcourtusherdirectPOWERdelegation, otheruniformcasesdelegateEXERCISEofthePOWER. No MAY/SHALL substitute for actual I-TRANSFER operative act, no new uniform standard or appearance invented, no former ministry modernized. Maritime Patentinhaber means nautical competency-certificate holder in this auxiliary-ship context, not invention-patent ownership. Source dates/build/retrieval/commencement/currentforce remain distinct; exclusion of editorial notes and private material retained. RawXML/projection/rights/actualcanonicalHTTP and own official normative/promulgation evidence independently checked before drafts. No expert human review or authenticity/current-force certification.",
+  "repositoryPolicyRegistered": true,
+  "newLiteralOrDateExceptions": 0,
+  "newPublicCompletedTranslations": 0,
+  "activeWrites": 0
+}
