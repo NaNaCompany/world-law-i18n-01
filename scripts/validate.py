@@ -64,7 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter()
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter()
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -196,6 +196,8 @@ for d in manifest['documents']:
   from us_reference_review import section204_citation_checks
   from us_translation_semantics import check_code_evidence_distinction
   from us_distribution_review import check as check_us_distribution
+  from us_electoral_review import check as check_us_electoral
+  us_electoral_checks.update(check_us_electoral(source,d['targetLanguage'],values))
   us_distribution_checks.update(check_us_distribution(source,d['targetLanguage'],values))
   us_code_citation_template_checks+=section204_citation_checks(source,values)
   us_code_evidence_distinction_checks+=check_code_evidence_distinction(source,d['targetLanguage'],values)
@@ -468,6 +470,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundCodeCitationTemplateChecks':us_code_citation_template_checks,
  'USSourceBoundCodeEvidenceDistinctionChecks':us_code_evidence_distinction_checks,
  'USSourceBoundDistributionRuleChecks':dict(us_distribution_checks),
+ 'USSourceBoundElectoralTemporalQuantityChecks':dict(us_electoral_checks),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
