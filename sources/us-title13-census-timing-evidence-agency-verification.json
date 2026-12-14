@@ -1,0 +1,3983 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T17:36:55.508145+00:00",
+  "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+  "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+  "sourceBindings": {
+    "303": {
+      "sourceId": "us-usc-t13-s303-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s303",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "95ae33c036ccba0b3711eb8ff34dbf2a2bd1abd0db337d2196aecca9fb1f3ae6",
+      "sourceBodySha256": "1617ffa75b528a902f14d300b4353e8ca1fa5e6c8d917c1bd2223c61f0eb7ed0",
+      "lexicalIds": [
+        1,
+        3
+      ]
+    },
+    "12": {
+      "sourceId": "us-usc-t13-s12-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s12",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "54226eac6ac7e790d7b5f00d23c9391763caf563ff82bf2353ab2d562c47b60e",
+      "sourceBodySha256": "e5a4f2e3d411b5708c1ae556e0607d3f9f98a64e7d4889cf00fc768abcc983ef",
+      "lexicalIds": [
+        1,
+        3
+      ]
+    },
+    "184": {
+      "sourceId": "us-usc-t13-s184-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s184",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "2054f80ed02e227e3681352cd4c8859d729ea78845e1d3de5f7db61d76aa41c6",
+      "sourceBodySha256": "076ba64aa24f5aa00ca37badb453e2ac6844db781a45cfc07118c25daa82341c",
+      "lexicalIds": [
+        1,
+        3,
+        5,
+        9
+      ]
+    },
+    "161": {
+      "sourceId": "us-usc-t13-s161-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s161",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "3560d134e02e9538e681ccb533a64e4fd3174405f3be2760e422c8664a5b9c32",
+      "sourceBodySha256": "b661d4579fe9115574e5e8caa1c0e0afc4698ef0109479bb12c4e8afa7c4cb35",
+      "lexicalIds": [
+        1,
+        3
+      ]
+    },
+    "45": {
+      "sourceId": "us-usc-t13-s45-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s45",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "b896ad4a8d7ec43bee0a77e6847e1a37f6ecf1bb1d1ef066a0750afa7d280b5d",
+      "sourceBodySha256": "548825e15728722196139c2073770320e410e73c34e2ecebe7533471e653ae9d",
+      "lexicalIds": [
+        1,
+        3
+      ]
+    },
+    "241": {
+      "sourceId": "us-usc-t13-s241-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s241",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "e5d26b85cc700b56899a3382d9fe8d8bd57b896f0f94b7543c50f5f3cead7fa4",
+      "sourceBodySha256": "8acf664eed0e36cffb17f242d54e58ded4c88e6361f3f266ca48b79f722fa805",
+      "lexicalIds": [
+        1,
+        3
+      ]
+    },
+    "4": {
+      "sourceId": "us-usc-t13-s4-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s4",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "54c9358249676474360a23f8dd9ca0c1349c23ba8ee5fb37b03e0427d8cc1e2d",
+      "sourceBodySha256": "35ed4e46a3d5af5f636539ddde99e97c128ba19a57b31bba2b8d375f1445268a",
+      "lexicalIds": [
+        1,
+        3
+      ]
+    },
+    "402": {
+      "sourceId": "us-usc-t13-s402-pl119-154-6bacc3f098e6",
+      "sourceIdentifier": "/us/usc/t13/s402",
+      "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+      "sourceSectionXMLSha256": "b8b8d1e2203121815dbcdd1b001493ace588b0fbebc64bc078a46794425422b6",
+      "sourceBodySha256": "bf40ff2607a392d67db1fdff30163ad49f21afb5955c5296469dd4de5e2576a8",
+      "lexicalIds": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "positiveChecks": {
+    "303": {
+      "ko": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ja": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "zh": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "es": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "de": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "fr": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ru": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "pt": {
+        "source303": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      }
+    },
+    "12": {
+      "ko": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ja": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "zh": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "es": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "de": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "fr": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ru": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "pt": {
+        "source12": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      }
+    },
+    "184": {
+      "ko": {
+        "source184": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      },
+      "ja": {
+        "source184": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      },
+      "zh": {
+        "source184": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      },
+      "es": {
+        "source184": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      },
+      "de": {
+        "source184": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      },
+      "fr": {
+        "source184": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      },
+      "ru": {
+        "source184": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      },
+      "pt": {
+        "source184": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 4
+      }
+    },
+    "161": {
+      "ko": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ja": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "zh": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "es": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "de": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "fr": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ru": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "pt": {
+        "source161": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 1,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      }
+    },
+    "45": {
+      "ko": {
+        "source45": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ja": {
+        "source45": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "zh": {
+        "source45": 8,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "es": {
+        "source45": 8,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "de": {
+        "source45": 8,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "fr": {
+        "source45": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ru": {
+        "source45": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "pt": {
+        "source45": 8,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 1,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      }
+    },
+    "241": {
+      "ko": {
+        "source241": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ja": {
+        "source241": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "zh": {
+        "source241": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "es": {
+        "source241": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "de": {
+        "source241": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "fr": {
+        "source241": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ru": {
+        "source241": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "pt": {
+        "source241": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      }
+    },
+    "4": {
+      "ko": {
+        "source4": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ja": {
+        "source4": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "zh": {
+        "source4": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "es": {
+        "source4": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "de": {
+        "source4": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "fr": {
+        "source4": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "ru": {
+        "source4": 6,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      },
+      "pt": {
+        "source4": 5,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 0,
+        "sourceBoundClosingPeriod": 0,
+        "reviewedTranslatedLexicalLeafIntegrity": 2
+      }
+    },
+    "402": {
+      "ko": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      },
+      "ja": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      },
+      "zh": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      },
+      "es": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      },
+      "de": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      },
+      "fr": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      },
+      "ru": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      },
+      "pt": {
+        "source402": 7,
+        "sourceBoundTitleAndOriginalDateNotices": 1,
+        "exactHistoricalCensusYear1957": 0,
+        "exactAfternoonHourAndMonthDeadline": 0,
+        "exact3576eTitle44Reference": 1,
+        "sourceBoundClosingPeriod": 1,
+        "reviewedTranslatedLexicalLeafIntegrity": 3
+      }
+    }
+  },
+  "positiveTotals": {
+    "source303": 48,
+    "sourceBoundTitleAndOriginalDateNotices": 64,
+    "reviewedTranslatedLexicalLeafIntegrity": 152,
+    "source12": 40,
+    "source184": 46,
+    "source161": 56,
+    "exactHistoricalCensusYear1957": 8,
+    "source45": 60,
+    "exactAfternoonHourAndMonthDeadline": 8,
+    "source241": 46,
+    "source4": 45,
+    "source402": 56,
+    "exact3576eTitle44Reference": 8,
+    "sourceBoundClosingPeriod": 8
+  },
+  "semanticConditions": 397,
+  "semanticReferenceNumericNegativeCases": [
+    {
+      "case": "303:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:es:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:de:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "303:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "303:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "303:pin",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "12:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "12:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "12:pin",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "184:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:es:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "184:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "184:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "184:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "184:pin",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:es:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:es:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:es:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:de:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:de:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:de:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:historical-year",
+      "rejected": true
+    },
+    {
+      "case": "161:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "161:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "161:pin",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:semantic-anchor:7",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:es:semantic-anchor:7",
+      "rejected": true
+    },
+    {
+      "case": "45:es:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:de:semantic-anchor:7",
+      "rejected": true
+    },
+    {
+      "case": "45:de:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:semantic-anchor:7",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:swap-hour-and-day-same-numeric-multiset",
+      "rejected": true
+    },
+    {
+      "case": "45:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "45:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "45:pin",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:de:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "241:de:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "241:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "241:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "241:pin",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:es:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:de:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "4:de:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:shall-to-may",
+      "rejected": true
+    },
+    {
+      "case": "4:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "4:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "4:pin",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:es:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:es:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:es:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:es:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:es:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:es:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:es:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:es:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:es:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:es:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:de:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:de:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:de:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:de:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:de:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:de:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:de:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:de:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:de:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:de:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:semantic-anchor:0",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:semantic-anchor:1",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:semantic-anchor:2",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:semantic-anchor:3",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:semantic-anchor:4",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:semantic-anchor:5",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:semantic-anchor:6",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:required-purpose-AND-written-agreement-to-OR",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:reference-subsection-letter",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:source-bound-closing-period",
+      "rejected": true
+    },
+    {
+      "case": "402:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "402:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "402:pin",
+      "rejected": true
+    }
+  ],
+  "reviewedTargetIntegrityNegativeCases": [
+    {
+      "case": "303:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "303:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "303:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "184:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:es:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:es:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "184:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:de:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:de:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:reviewed-leaf:5",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:reviewed-leaf:9",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "161:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "161:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:reviewed-leaf:4",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:reviewed-leaf:4",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:reviewed-leaf:4",
+      "rejected": true
+    },
+    {
+      "case": "402:es:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:es:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:es:reviewed-leaf:4",
+      "rejected": true
+    },
+    {
+      "case": "402:de:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:de:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:de:reviewed-leaf:4",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:reviewed-leaf:4",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:reviewed-leaf:4",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:reviewed-leaf:1",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:reviewed-leaf:3",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:reviewed-leaf:4",
+      "rejected": true
+    }
+  ],
+  "titleAndOriginalDateNoticeNegativeCases": [
+    {
+      "case": "303:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "303:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "303:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "303:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "303:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "12:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "12:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "12:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "184:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "184:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "184:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "161:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "161:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "161:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "45:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "45:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "45:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "241:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "241:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "241:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "4:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "4:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:notice:제13편",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:ko:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:notice:第13編",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:ja:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:notice:第13编",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:zh:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:es:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "402:es:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:es:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:de:notice:Titel 13",
+      "rejected": true
+    },
+    {
+      "case": "402:de:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:de:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:notice:titre 13",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:fr:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:notice:титула 13",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:ru:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:notice:Título 13",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:notice:2025-08-11T12:10:45",
+      "rejected": true
+    },
+    {
+      "case": "402:pt:notice:2026-12-14T11:31:07.716340+00:00",
+      "rejected": true
+    }
+  ],
+  "combinedNegativeCases": 813,
+  "actualTranslatedLexicalLeafOccurrences": 152,
+  "retainedOrLocalizedSourceBoundClosingPeriods": 8,
+  "semanticAssessment": "303TreasurySHALLcollecttoASSISTSecretaryinTHISCHAPTER/fromforeigncommerceORtradepersonsANDcarrierOWNERSOROPERATORS/FORMANDMANNERprescribedBYchapterregulations.12AUTHORITYhaveMECHANICALANDELECTRONICdevelopmentconductedasSecretaryNEEDEDjudgmentTOFURTHERtitlefunctionsandduties/MAYdevelopmentcontractsHEdeterminesBESTgovernmentINTEREST,notmandatorycontracts.184ONLYsubchapterdefinitions/general-purposeLOCALgovernmentunit/generalgovernmentcountymunicipalitytownshipIndiantribeAlaskannativevillageORotherunit/EXCEPTSTATE/stateINCLUDESDCnotlimitedtoDC.161SHALLTAKECOMPILEPUBLISH/governmentcensus1957ANDEVERYFIFTHYEARTHEREAFTER/nonexclusiveTAXESANDTAXVALUATIONS/RECEIPTS/EXPENDITURES/INDEBTEDNESS/EMPLOYEESofSTATESCOUNTIESCITIESandOTHERunits,notnewcommencement.45ginningreferenceDATESsameasrequiredAGRICULTUREcropDATES/SIMULTANEOUSreports/SAMEPLACE/3POSTMERIDIAN/ONORBEFORE12thOFRESPECTIVEREPORTMONTH,notfixedmonth/year/March/deadlineextension.241ANYSecretaryORauthorizedCommerceORbureauagencyofficerORemployeeREQUESTsentREGISTEREDORCERTIFIEDMAILORTELEGRAM/RETURNRECEIPTOROTHERWRITTENRECEIPT/PRIMAFACIEevidenceOFFICIALREQUESTinANYPROSECUTIONunderSUCHSECTION,notconclusiveevidenceofguilt/norautomaticliability/norinventedsectionlink.4SHALLtitlefunctionsDUTIES/MAYnecessaryrulesANDregulations/MAYdelegateBOTHfunctionsDUTIESANDRULEMAKINGAUTHORITYtoDESIGNATEDCommerceofficersANDemployees.402MAYCensusbusinessDATAtoBEAANDBLSDesignatedStatisticalAgencies/IFauthorizedSTATISTICALPURPOSEREQUIREDANDPROVISIONsubjectWRITTENAGREEMENTwithTHATAGENCYORsuccessors/EXACT44USC3576(e)definition,notunconditionalreleaseornonstatisticalpurpose. Allretainedownstatutorywordsactuallytranslated; no privatebusinessrecords/licenseapproval, modernizedagency names/currentfine/dateorcaseoutcome invented. Only own source-bound section applies. Eight non-English families, original hierarchy/attrs/omissions, actualTitle13 and source creation/retrieval/release dates preserved. Human legal review not performed.",
+  "reviewedTargetIntegrityMeaning": "Generating-LLM-reviewed wording frozen separately from source-bound semantic/ref/number/notice checks. No human legal approval.",
+  "newPublicCompletedTranslations": 0,
+  "activeWrites": 0
+}
