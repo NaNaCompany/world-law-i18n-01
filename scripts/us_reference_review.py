@@ -14,6 +14,9 @@ def preserved_citations(source,mapping):
  if source['document']['sourceIdentifier'] in {'/us/usc/t4/s105','/us/usc/t4/s106'}:
   from us_title4_tax_review import preserved
   return preserved(source,mapping)
+ if source['document']['sourceIdentifier']=='/us/usc/t4/s116':
+  from us_mobile_scope_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier']=='/us/usc/t4/s120':
   from us_mobile_zip_reference import preserved
   return preserved(source,mapping)
@@ -73,6 +76,9 @@ def preserved_citations(source,mapping):
 def date_checks(source,mapping,values):
  checks=mapping.get('sourceDateTranslationChecks',[])
  if not checks:return 0
+ if source['document']['sourceIdentifier']=='/us/usc/t4/s116':
+  from us_mobile_scope_reference import date_check
+  return date_check(source,mapping,values)
  assert source['sourcePublishedCommit']==PIN and source['document']['sourceSha256']==XML_SHA
  allowed={'/us/usc/t1/s111':(4,'March 3, 1933','1933-03-03'),'/us/usc/t1/s112a':(4,'January 1, 1950','1950-01-01')}
  assert source['document']['sourceIdentifier'] in allowed and len(checks)==1
