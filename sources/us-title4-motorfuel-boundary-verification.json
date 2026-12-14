@@ -1,0 +1,233 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T06:43:23.564496+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "sourceSectionXMLSha256": "cd99b49664beff1fcf958440eb13d3879bc78bd3335b079ad658c1704c551219",
+    "retainedStatutoryBodySha256": "5dc025f97cdb17386f97127fb727b07cb345fd2515fdfbb1c707657b4ed2c5ad"
+  },
+  "positiveChecks": {
+    "ko": 6,
+    "ja": 6,
+    "zh": 6,
+    "es": 6,
+    "de": 6,
+    "fr": 6,
+    "ru": 6,
+    "pt": 6
+  },
+  "negativeCases": [
+    {
+      "case": "ko:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "ja:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "zh:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "es:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "de:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "fr:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "ru:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "pt:7:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:7:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:11:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-reference",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review. All five retained prose/title leaves actually translated per language, including heading tail after source footnote. Numeric footnote1 and reference(a) preserved. Tax MAY same manner/extent where fuel NOTexclusiveUSuse, not ownership. Mandatory payment, agency list and situs retained. Monthly fifteenth-day deadline for preceding month, not business days, and inclusive Guam definition preserved.",
+  "activeWrites": 0,
+  "newPublishedCompletedTranslations": 0
+}
