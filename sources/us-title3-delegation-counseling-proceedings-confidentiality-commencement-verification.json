@@ -1,0 +1,2889 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T13:47:10.169279+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "sourceBindings": {
+    "302": {
+      "sourceSectionXMLSha256": "7fc2adcca191b5084cc73b93131a2091a0a12afc0f48d7e66b9c365f769baa99",
+      "retainedStatutoryBodySha256": "f0455c45232a419d2285053a4a35e48d4f9bb546325ce045be7313d773453bdb"
+    },
+    "303": {
+      "sourceSectionXMLSha256": "0727b71ef33584cde4e69744c91ecb673f519ac060265e5f1880e9508641ae9c",
+      "retainedStatutoryBodySha256": "7793e31fc485544ccc3c3b83c4c3727ff0c2668da738321d562751899a5c49ac"
+    },
+    "451": {
+      "sourceSectionXMLSha256": "a8e05bf87266b156d0ce54ccd04b8fb0ceac3572335bdd529295401f229eadd2",
+      "retainedStatutoryBodySha256": "903ce760763e46379d1d857b5d6a08dc11c48b16b710717eb8c38ec0d9111b11"
+    },
+    "452": {
+      "sourceSectionXMLSha256": "a8dfb2e0ddf1139c45f75e442513cfb3c951a0eff3fabad74c8669f480567b47",
+      "retainedStatutoryBodySha256": "46feca1e74be75eb9f52e031c3c24a5f05afa98bc95a4b8c984a4b1d31f2fbc9"
+    },
+    "453": {
+      "sourceSectionXMLSha256": "28b6baa8a2a517af10dc13290cf3ff38846a89711ef7f80e61522b4bc9413ccc",
+      "retainedStatutoryBodySha256": "f3181cbf7d71cdeaf10e8b25e2c812742ec0c26918916d4d5933c055b3e29b26"
+    },
+    "455": {
+      "sourceSectionXMLSha256": "f71b7cfc4becf525031a8fe90eded0d08b77e74b984806fd33c6cd6fbd9a975b",
+      "retainedStatutoryBodySha256": "5ac3d7bf3f47e08e5e497d9831e3f268b9e0489bebb6839a20db3fc4151ad5f9"
+    },
+    "456": {
+      "sourceSectionXMLSha256": "30694d2ca6962999e50a323841b8d0a5349acdc758db43bda0e2bfa5137ebb65",
+      "retainedStatutoryBodySha256": "1209953d20851276d89d02ce77685b3afb50eb4d7eec96952bf7b46d800206a6"
+    },
+    "471": {
+      "sourceSectionXMLSha256": "0a25b456b4e0cfb0e748a8461512ca3b3eac1b4d40728a87f13f2e23b5f61143",
+      "retainedStatutoryBodySha256": "84819e2873843000f4333cfb6a5631db5b626d52dd0ab48020a0b9c891ebbdd5"
+    }
+  },
+  "positiveChecks": {
+    "302:ko": {
+      "source302": 6,
+      "sourceParentheticalReferences": 0
+    },
+    "302:ja": {
+      "source302": 6,
+      "sourceParentheticalReferences": 0
+    },
+    "302:zh": {
+      "source302": 6,
+      "sourceParentheticalReferences": 0
+    },
+    "302:es": {
+      "source302": 7,
+      "sourceParentheticalReferences": 0
+    },
+    "302:de": {
+      "source302": 7,
+      "sourceParentheticalReferences": 0
+    },
+    "302:fr": {
+      "source302": 7,
+      "sourceParentheticalReferences": 0
+    },
+    "302:ru": {
+      "source302": 7,
+      "sourceParentheticalReferences": 0
+    },
+    "302:pt": {
+      "source302": 7,
+      "sourceParentheticalReferences": 0
+    },
+    "303:ko": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "303:ja": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "303:zh": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "303:es": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "303:de": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "303:fr": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "303:ru": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "303:pt": {
+      "source303": 4,
+      "sourceParentheticalReferences": 0
+    },
+    "451:ko": {
+      "source451": 10,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "451:ja": {
+      "source451": 10,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "451:zh": {
+      "source451": 10,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "451:es": {
+      "source451": 11,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "451:de": {
+      "source451": 11,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "451:fr": {
+      "source451": 11,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "451:ru": {
+      "source451": 11,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "451:pt": {
+      "source451": 11,
+      "sourceParentheticalReferences": 6,
+      "exactNonlexicalLeaves": 1,
+      "partAAndSubchapterII": 2,
+      "administrativeAndCivilCodeReferences": 2
+    },
+    "452:ko": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "452:ja": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "452:zh": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "452:es": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "452:de": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "452:fr": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "452:ru": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "452:pt": {
+      "source452": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 2,
+      "partAAndSubchapterII": 2
+    },
+    "453:ko": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "453:ja": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "453:zh": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "453:es": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "453:de": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "453:fr": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "453:ru": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "453:pt": {
+      "source453": 7,
+      "sourceParentheticalReferences": 3,
+      "exactNonlexicalLeaves": 1,
+      "notLater90NotSooner30Days": 2,
+      "civilCodeReference": 1
+    },
+    "455:ko": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "455:ja": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "455:zh": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "455:es": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "455:de": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "455:fr": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "455:ru": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "455:pt": {
+      "source455": 5,
+      "sourceParentheticalReferences": 1,
+      "administrativeCodeReference": 1
+    },
+    "456:ko": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "456:ja": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "456:zh": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "456:es": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "456:de": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "456:fr": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "456:ru": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "456:pt": {
+      "source456": 5,
+      "sourceParentheticalReferences": 2,
+      "exactNonlexicalLeaves": 2
+    },
+    "471:ko": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "471:ja": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "471:zh": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "471:es": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "471:de": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "471:fr": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "471:ru": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "471:pt": {
+      "source471": 3,
+      "sourceParentheticalReferences": 14,
+      "exactNonlexicalLeaves": 3,
+      "boundHistoricalCommencementDate": 1,
+      "orderedRelativeCommencementSubsections": 12,
+      "retainedNumericFootnoteMarkers": 1
+    }
+  },
+  "positiveTotals": {
+    "source302": 53,
+    "sourceParentheticalReferences": 232,
+    "source303": 32,
+    "source451": 85,
+    "exactNonlexicalLeaves": 72,
+    "partAAndSubchapterII": 32,
+    "administrativeAndCivilCodeReferences": 16,
+    "source452": 56,
+    "source453": 56,
+    "notLater90NotSooner30Days": 16,
+    "civilCodeReference": 8,
+    "source455": 40,
+    "administrativeCodeReference": 8,
+    "source456": 40,
+    "source471": 24,
+    "boundHistoricalCommencementDate": 8,
+    "orderedRelativeCommencementSubsections": 96,
+    "retainedNumericFootnoteMarkers": 8
+  },
+  "totalSemanticConditions": 386,
+  "negativeCases": [
+    {
+      "case": "302:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:ko:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:ko:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:ko:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:ja:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:ja:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:ja:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:zh:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:zh:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:zh:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:es:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:es:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:es:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:es:3:6",
+      "rejected": true
+    },
+    {
+      "case": "302:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:de:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:de:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:de:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:de:3:6",
+      "rejected": true
+    },
+    {
+      "case": "302:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:fr:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:fr:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:fr:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:fr:3:6",
+      "rejected": true
+    },
+    {
+      "case": "302:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:ru:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:ru:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:ru:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:ru:3:6",
+      "rejected": true
+    },
+    {
+      "case": "302:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "302:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "302:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "302:pt:3:3",
+      "rejected": true
+    },
+    {
+      "case": "302:pt:3:4",
+      "rejected": true
+    },
+    {
+      "case": "302:pt:3:5",
+      "rejected": true
+    },
+    {
+      "case": "302:pt:3:6",
+      "rejected": true
+    },
+    {
+      "case": "302:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "302:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "302:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "302:pin",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:ko:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:ja:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:zh:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:es:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:de:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:fr:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:ru:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "303:pt:3:3",
+      "rejected": true
+    },
+    {
+      "case": "303:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "303:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "303:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "303:pin",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:ko:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:ja:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:zh:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:es:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:es:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:es:9:1",
+      "rejected": true
+    },
+    {
+      "case": "451:es:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:es:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:es:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:es:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:es:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:es:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:es:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:es:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:de:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:de:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:de:9:1",
+      "rejected": true
+    },
+    {
+      "case": "451:de:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:de:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:de:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:de:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:de:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:de:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:de:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:de:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:9:1",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:fr:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:9:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:ru:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:5:1",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:9:0",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:9:1",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:11:0",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:11:1",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:17:0",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:17:1",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:3:II",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:3:A",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:11:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "451:pt:18:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "451:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "451:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "451:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "451:pin",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:ko:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:ja:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:zh:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:es:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:es:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:es:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:es:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:es:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:es:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:es:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:es:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:es:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:de:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:de:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:de:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:de:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:de:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:de:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:de:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:de:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:de:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:fr:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:ru:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:6:0",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:6:1",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:6:2",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:6:3",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:13:1",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:13:2",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:6:II",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:6:402",
+      "rejected": true
+    },
+    {
+      "case": "452:pt:13:(a)",
+      "rejected": true
+    },
+    {
+      "case": "452:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "452:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "452:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "452:pin",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:ko:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:ja:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:zh:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:es:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:es:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:es:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:es:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:es:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:es:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:de:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:de:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:de:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:de:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:de:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:de:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:fr:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:ru:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:3:3",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:5:1",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:9:0",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:3:90",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:3:30",
+      "rejected": true
+    },
+    {
+      "case": "453:pt:10:1346(g)",
+      "rejected": true
+    },
+    {
+      "case": "453:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "453:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "453:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "453:pin",
+      "rejected": true
+    },
+    {
+      "case": "455:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:ko:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:ko:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:ko:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:ja:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:ja:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:ja:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:zh:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:zh:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:zh:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:es:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:es:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:es:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:de:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:de:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:de:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:fr:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:fr:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:fr:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:ru:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:ru:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:ru:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "455:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "455:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "455:pt:3:3",
+      "rejected": true
+    },
+    {
+      "case": "455:pt:3:4",
+      "rejected": true
+    },
+    {
+      "case": "455:pt:3:453(1)",
+      "rejected": true
+    },
+    {
+      "case": "455:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "455:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "455:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "455:pin",
+      "rejected": true
+    },
+    {
+      "case": "456:ko:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:ko:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:ko:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:ko:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:ja:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:ja:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:ja:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:ja:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:zh:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:zh:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:zh:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:zh:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:es:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:es:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:es:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:es:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:de:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:de:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:de:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:de:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:fr:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:fr:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:fr:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:fr:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:ru:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:ru:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:ru:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:ru:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:pt:6:0",
+      "rejected": true
+    },
+    {
+      "case": "456:pt:6:1",
+      "rejected": true
+    },
+    {
+      "case": "456:pt:6:2",
+      "rejected": true
+    },
+    {
+      "case": "456:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "456:pt:13:1",
+      "rejected": true
+    },
+    {
+      "case": "456:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "456:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "456:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "456:pin",
+      "rejected": true
+    },
+    {
+      "case": "471:ko:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:ko:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:ko:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:ko:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:ko:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:ko:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:ko:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:ja:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:ja:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:ja:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:ja:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:ja:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:ja:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:ja:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:zh:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:zh:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:zh:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:zh:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:zh:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:zh:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:zh:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:es:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:es:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:es:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:es:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:es:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:es:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:es:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:de:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:de:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:de:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:de:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:de:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:de:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:de:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:fr:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:fr:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:fr:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:fr:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:fr:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:fr:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:fr:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:ru:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:ru:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:ru:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:ru:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:ru:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:ru:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:ru:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:pt:6:0",
+      "rejected": true
+    },
+    {
+      "case": "471:pt:6:1",
+      "rejected": true
+    },
+    {
+      "case": "471:pt:15:0",
+      "rejected": true
+    },
+    {
+      "case": "471:pt:7:1997-10-01",
+      "rejected": true
+    },
+    {
+      "case": "471:pt:15:411(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:pt:15:431(d)",
+      "rejected": true
+    },
+    {
+      "case": "471:pt:16:1",
+      "rejected": true
+    },
+    {
+      "case": "471:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "471:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "471:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "471:pin",
+      "rejected": true
+    }
+  ],
+  "nonlexicalPositiveChecks": {
+    "451": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "a8e05bf87266b156d0ce54ccd04b8fb0ceac3572335bdd529295401f229eadd2",
+      "sourceBodySha256": "903ce760763e46379d1d857b5d6a08dc11c48b16b710717eb8c38ec0d9111b11",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 19,
+          "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+          "sourceParentNode": "content:16",
+          "sourceGrandparentNode": "subparagraph:14",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        }
+      ],
+      "scope": "Only these exact nonlexical source leaves. No lexical heading, statutory prose, other dates, general punctuation or namespace exemption."
+    },
+    "452": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "a8dfb2e0ddf1139c45f75e442513cfb3c951a0eff3fabad74c8669f480567b47",
+      "sourceBodySha256": "46feca1e74be75eb9f52e031c3c24a5f05afa98bc95a4b8c984a4b1d31f2fbc9",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 5,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:5",
+          "sourceGrandparentNode": "subsection:3",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        },
+        {
+          "sourceLeafId": 12,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:10",
+          "sourceGrandparentNode": "subsection:8",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        }
+      ],
+      "scope": "Only these exact nonlexical source leaves. No lexical heading, statutory prose, other dates, general punctuation or namespace exemption."
+    },
+    "453": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "28b6baa8a2a517af10dc13290cf3ff38846a89711ef7f80e61522b4bc9413ccc",
+      "sourceBodySha256": "f3181cbf7d71cdeaf10e8b25e2c812742ec0c26918916d4d5933c055b3e29b26",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 11,
+          "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+          "sourceParentNode": "content:9",
+          "sourceGrandparentNode": "paragraph:7",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        }
+      ],
+      "scope": "Only these exact nonlexical source leaves. No lexical heading, statutory prose, other dates, general punctuation or namespace exemption."
+    },
+    "456": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "30694d2ca6962999e50a323841b8d0a5349acdc758db43bda0e2bfa5137ebb65",
+      "sourceBodySha256": "1209953d20851276d89d02ce77685b3afb50eb4d7eec96952bf7b46d800206a6",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 5,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:5",
+          "sourceGrandparentNode": "subsection:3",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        },
+        {
+          "sourceLeafId": 12,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:10",
+          "sourceGrandparentNode": "subsection:8",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        }
+      ],
+      "scope": "Only these exact nonlexical source leaves. No lexical heading, statutory prose, other dates, general punctuation or namespace exemption."
+    },
+    "471": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "0a25b456b4e0cfb0e748a8461512ca3b3eac1b4d40728a87f13f2e23b5f61143",
+      "sourceBodySha256": "84819e2873843000f4333cfb6a5631db5b626d52dd0ab48020a0b9c891ebbdd5",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 5,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:5",
+          "sourceGrandparentNode": "subsection:3",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        },
+        {
+          "sourceLeafId": 8,
+          "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+          "sourceParentNode": "content:7",
+          "sourceGrandparentNode": "subsection:3",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        },
+        {
+          "sourceLeafId": 14,
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:11",
+          "sourceGrandparentNode": "subsection:9",
+          "sourceParentAttributes": {},
+          "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+        }
+      ],
+      "scope": "Only these exact nonlexical source leaves. No lexical heading, statutory prose, other dates, general punctuation or namespace exemption."
+    }
+  },
+  "nonlexicalAndDateNegativeCases": [
+    {
+      "case": "451:19:text",
+      "rejected": true
+    },
+    {
+      "case": "451:19:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "451:19:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "451:19:mapping",
+      "rejected": true
+    },
+    {
+      "case": "451:copied-heading",
+      "rejected": true
+    },
+    {
+      "case": "452:5:text",
+      "rejected": true
+    },
+    {
+      "case": "452:5:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "452:5:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "452:5:mapping",
+      "rejected": true
+    },
+    {
+      "case": "452:12:text",
+      "rejected": true
+    },
+    {
+      "case": "452:12:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "452:12:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "452:12:mapping",
+      "rejected": true
+    },
+    {
+      "case": "452:copied-heading",
+      "rejected": true
+    },
+    {
+      "case": "453:11:text",
+      "rejected": true
+    },
+    {
+      "case": "453:11:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "453:11:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "453:11:mapping",
+      "rejected": true
+    },
+    {
+      "case": "453:copied-heading",
+      "rejected": true
+    },
+    {
+      "case": "456:5:text",
+      "rejected": true
+    },
+    {
+      "case": "456:5:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "456:5:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "456:5:mapping",
+      "rejected": true
+    },
+    {
+      "case": "456:12:text",
+      "rejected": true
+    },
+    {
+      "case": "456:12:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "456:12:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "456:12:mapping",
+      "rejected": true
+    },
+    {
+      "case": "456:copied-heading",
+      "rejected": true
+    },
+    {
+      "case": "471:5:text",
+      "rejected": true
+    },
+    {
+      "case": "471:5:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "471:5:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "471:5:mapping",
+      "rejected": true
+    },
+    {
+      "case": "471:8:text",
+      "rejected": true
+    },
+    {
+      "case": "471:8:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "471:8:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "471:8:mapping",
+      "rejected": true
+    },
+    {
+      "case": "471:14:text",
+      "rejected": true
+    },
+    {
+      "case": "471:14:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "471:14:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "471:14:mapping",
+      "rejected": true
+    },
+    {
+      "case": "471:copied-heading",
+      "rejected": true
+    },
+    {
+      "case": "471:date:text",
+      "rejected": true
+    },
+    {
+      "case": "471:date:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "471:date:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "471:date:mapping-date",
+      "rejected": true
+    },
+    {
+      "case": "471:date:mapping-number-order",
+      "rejected": true
+    }
+  ],
+  "combinedNegativeCases": 584,
+  "semanticAssessment": "Full retained ownTitle3sections302/303/451/452/453/455/456/471.302delegationonlyiflawNEITHERaffirmativelyprohibitsNORspecificallydesignatesrecipient;existingORinherentPresidentdelegationrightsnotlimited;NOexpressauthorizationrequiredwherelegalpresumptionofficeractedbyPresidentauthority/direction.303functioncoversduty/power/responsibility/authority/discretion;perform/performanceMAYconstrueexercise.451partA/subchapterII counselingANDmediationTHENchoiceadmin453(1)+judicialreview1296Title28 ORcivilactiondistrictcourt1346(g)Title28;notbothbranchesmandatory.452PresidentORdesigneeSHALLregulationSUBSTANTIALLYsimilar402AND403CongressionalAccountabilityAct1995;coveredemployeeNOTexhaustedBOTHcounselingmediationINELIGIBLE453choiceORANYfurtherreliefthissubchapter.453MAYEITHERchoiceNOTLATER90daysANDNOTSOONER30daysAFTERRECEIPTofENDmediationperiodnotice;notaftermediationstart/notcalendar-dateinvented.455IFrequiredregulationNOTissuedbyPresident/designee in453(1)agencySHALLapplyMOSTrelevantsubstantiveexecutiveagencyregulationimplementingATISSUEstatutoryprovisionONLYnecessaryANDappropriateextent;notautomaticcasefailure/nogenericnewrulepower.456ALLcounselingSTRICTconfidentialEXCEPTcoveredemployeeCONSENTpermitsNOTrequiresnotifyemployingoffice;ALLmediationSTRICTconfidentialwithoutimportingcounselingexception.471GENERAL1997-10-01EXCEPTotherwisechapter;EXACT12listedsubsectionsdifferentrelativeACTENACTMENTDATE,notallsectionsgeneraldate/noinventedenactmentdate;numericfootnote1preservedbutomittednotecontentnotrestored. No actuallegaladvice/currentforce/eventorhumanreviewclaim. Allsource hierarchy,attributes,editions,omissions preserved. Generating LLM review only; humanReviewed=false, machine-unreviewed. No statutory procedure modernized and no excluded editorial notes reconstructed.",
+  "activeWrites": 0,
+  "newPublishedCompleteBodies": 0
+}

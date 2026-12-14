@@ -1,0 +1,190 @@
+{
+  "sourceId": "us-usc-t3-s471-pl119-154-0df1529b3d38",
+  "sourceRepository": "world-law-us",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-us/world-laws/us-usc-t3-s471-pl119-154-0df1529b3d38.html",
+  "sourceHtmlSha256": "46833294de803be33bc543ab5898253d70d33c86412f955e45e7e318e576ee9e",
+  "sourceSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "sourceTextSha256": "f29bfcc6ef7bb338356f5ae102afb2e044f723dd3c1b90bdfd858aa1d5344817",
+  "sourceLanguage": "en",
+  "targetLanguage": "zh",
+  "revisionIdentifier": "Online@119-154",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "own-positive-law-US-Code-section",
+  "sourceVersionLabel": "Official OLRC source release Online@119-154, current-through label Public Law119-154(2026-12-02). Processed original English text-only reproduction; source notes/media omitted. Current legal force not independently certified.",
+  "sourceAdapter": "uslm-section-text-v1",
+  "effectiveDateMeaning": "Individual commencement not resolved; release/XML-created/retrieval dates are not commencement.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": null,
+  "sourceXmlBuildDate": null,
+  "sourceRetrievalAt": "2026-12-14T02:03:25.738113+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "US-government-legislative-text-17USC105",
+    "sourceSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+    "sourceIdentifier": "/us/usc/t3/s471",
+    "basis": "Only own officially enacted federal statutory code wording/factual identification published by the U.S.House Office of the Law Revision Counsel. Government edict/government work;not private annotation,contractor/faculty work,transferred copyrighted work or referenced private standard. Editorial/statutory notes and source-credit containers excluded from statutory body;factual source citations retained separately. No private images,seals,tables,formulas or external material copied.",
+    "rightsSources": [
+      {
+        "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+        "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+        "status": 200,
+        "bytes": 26149,
+        "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+        "contentType": "text/html",
+        "retrievedAt": "2026-12-14T02:05:33.650528+00:00"
+      },
+      {
+        "url": "https://uscode.house.gov/about_code.html",
+        "resolvedURL": "https://uscode.house.gov/about_code.html",
+        "status": 200,
+        "bytes": 8317,
+        "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+        "contentType": "text/html",
+        "retrievedAt": "2026-12-14T02:05:33.822121+00:00"
+      },
+      {
+        "url": "https://www.govinfo.gov/about/policies",
+        "resolvedURL": "https://www.govinfo.gov/about/policies",
+        "status": 200,
+        "bytes": 64169,
+        "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+        "contentType": "text/html",
+        "retrievedAt": "2026-12-14T02:05:34.266917+00:00"
+      }
+    ],
+    "retainedBodyOnlyApproved": true,
+    "policyEvidence": "sources/reuse-policy-us-title3-17usc105.json",
+    "documentNature": "own-positive-law-US-Code-section"
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "f5ed39d4126000bb3273693043133fafd6806305876356ca5c25f8a1806e6a40",
+  "sourceLeafCount": 21,
+  "translatedLeafCount": 21,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-14T13:43:48.617039+00:00",
+  "verifiedAt": "2026-12-14T13:47:16.457375+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceSnapshotPartial": true,
+    "sourceLeafCount": 21,
+    "actualTitleProseDateLeavesTranslatedPerLanguage": 6,
+    "exactNonlexicalLeavesPerLanguage": 3,
+    "numericFootnoteMarkersPreserved": 1,
+    "reviewScope": "Full retained ownTitle3sections302/303/451/452/453/455/456/471.302delegationonlyiflawNEITHERaffirmativelyprohibitsNORspecificallydesignatesrecipient;existingORinherentPresidentdelegationrightsnotlimited;NOexpressauthorizationrequiredwherelegalpresumptionofficeractedbyPresidentauthority/direction.303functioncoversduty/power/responsibility/authority/discretion;perform/performanceMAYconstrueexercise.451partA/subchapterII counselingANDmediationTHENchoiceadmin453(1)+judicialreview1296Title28 ORcivilactiondistrictcourt1346(g)Title28;notbothbranchesmandatory.452PresidentORdesigneeSHALLregulationSUBSTANTIALLYsimilar402AND403CongressionalAccountabilityAct1995;coveredemployeeNOTexhaustedBOTHcounselingmediationINELIGIBLE453choiceORANYfurtherreliefthissubchapter.453MAYEITHERchoiceNOTLATER90daysANDNOTSOONER30daysAFTERRECEIPTofENDmediationperiodnotice;notaftermediationstart/notcalendar-dateinvented.455IFrequiredregulationNOTissuedbyPresident/designee in453(1)agencySHALLapplyMOSTrelevantsubstantiveexecutiveagencyregulationimplementingATISSUEstatutoryprovisionONLYnecessaryANDappropriateextent;notautomaticcasefailure/nogenericnewrulepower.456ALLcounselingSTRICTconfidentialEXCEPTcoveredemployeeCONSENTpermitsNOTrequiresnotifyemployingoffice;ALLmediationSTRICTconfidentialwithoutimportingcounselingexception.471GENERAL1997-10-01EXCEPTotherwisechapter;EXACT12listedsubsectionsdifferentrelativeACTENACTMENTDATE,notallsectionsgeneraldate/noinventedenactmentdate;numericfootnote1preservedbutomittednotecontentnotrestored. No actuallegaladvice/currentforce/eventorhumanreviewclaim. Allsource hierarchy,attributes,editions,omissions preserved."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "2": "source-identifier",
+    "3": "structural-whitespace",
+    "9": "structural-whitespace",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "12": "structural-whitespace",
+    "19": "structural-whitespace",
+    "20": "structural-whitespace",
+    "28": "structural-whitespace",
+    "41": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 7,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文省略",
+    "types": {
+      "factual-source-credit-outside-statutory-body": "制定法正文以外的事实性来源引文",
+      "editorial-or-separately-classifiable-notes": "编辑性或须另行分类的注释",
+      "editorial-or-separately-classifiable-note": "编辑性或须另行分类的注释"
+    },
+    "body": "此纯文本再现省略了本位置的原文子树。本说明不是法律条文。",
+    "officialSourceLabel": "官方原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/zh/us-usc-t3-s471-pl119-154-0df1529b3d38.html",
+  "html": "zh/us-usc-t3-s471-pl119-154-0df1529b3d38.html",
+  "sourcePreservedReferenceLeaves": {
+    "5": ".—",
+    "8": ".",
+    "14": ".—"
+  },
+  "sourcePreservedReferenceVerification": {
+    "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+    "sourceSectionXMLSha256": "0a25b456b4e0cfb0e748a8461512ca3b3eac1b4d40728a87f13f2e23b5f61143",
+    "sourceBodySha256": "84819e2873843000f4333cfb6a5631db5b626d52dd0ab48020a0b9c891ebbdd5",
+    "preservedLeaves": [
+      {
+        "sourceLeafId": 5,
+        "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+        "sourceParentNode": "heading:5",
+        "sourceGrandparentNode": "subsection:3",
+        "sourceParentAttributes": {},
+        "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+      },
+      {
+        "sourceLeafId": 8,
+        "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "sourceParentNode": "content:7",
+        "sourceGrandparentNode": "subsection:3",
+        "sourceParentAttributes": {},
+        "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+      },
+      {
+        "sourceLeafId": 14,
+        "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+        "sourceParentNode": "heading:11",
+        "sourceGrandparentNode": "subsection:9",
+        "sourceParentAttributes": {},
+        "kind": "exact-nonlexical-heading-tail-or-citation/date-closing-period"
+      }
+    ],
+    "scope": "Only these exact nonlexical source leaves. No lexical heading, statutory prose, other dates, general punctuation or namespace exemption."
+  },
+  "sourceDateTranslationChecks": [
+    {
+      "sourceLeafId": 7,
+      "sourceText": "October 1, 1997",
+      "sourceDateISO": "1997-10-01",
+      "sourceAttribute": "date",
+      "rendering": "ISO-8601-calendar-date"
+    }
+  ],
+  "sourceSectionProjectionVerification": {
+    "sourceAdapter": "uslm-section-text-v1",
+    "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+    "rawSourceXmlSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+    "ownSectionSubtreeXmlSha256": "0a25b456b4e0cfb0e748a8461512ca3b3eac1b4d40728a87f13f2e23b5f61143",
+    "sourceTreeSha256": "40c8ed6b931ac616c43882357ec78534890aed08b8e922ef47977c44e9384e9c",
+    "retainedTextSha256": "f29bfcc6ef7bb338356f5ae102afb2e044f723dd3c1b90bdfd858aa1d5344817",
+    "retainedLeafSequenceSha256": "cbb1e3988b1d1b62a4e1d306554d1a3b048db0f9d79169e66a448b84e119b352",
+    "retainedStatutoryBodySha256": "84819e2873843000f4333cfb6a5631db5b626d52dd0ab48020a0b9c891ebbdd5",
+    "retainedStatutoryBodyNonWhitespaceCharacters": 251,
+    "allRetainedLeavesCovered": true,
+    "sourceNodesParentsNamespacesAttributesAndOmissionPartitionVerified": true,
+    "ownCodeSectionNotNoteContainedSection": true,
+    "rawXmlPublished": false,
+    "currentLegalForceCertified": false,
+    "privateXmlEvidence": ".tools/world-law-i18n-us-title3-input/title03-source.xml",
+    "policyEvidence": "sources/reuse-policy-us-title3-17usc105.json"
+  },
+  "sourceCodeTitle": 3,
+  "sourceSectionNumber": "471",
+  "sourceOfficialIdentifier": "/us/usc/t3/s471",
+  "sourceSectionXMLSha256": "0a25b456b4e0cfb0e748a8461512ca3b3eac1b4d40728a87f13f2e23b5f61143",
+  "sourceReleasePointDate": "2026-12-02",
+  "sourceXMLCreatedMetadata": "2026-03-26T12:24:07",
+  "sourceCredit": "(Added Pub. L. 104–331, § 2(a), Oct. 26, 1996, 110 Stat. 4068.)",
+  "sourceOwnSectionEnactmentScope": "Official positive-law Title3code section. Release/currency/XML-created/retrieval dates are distinct and do not certify individual commencement or present force.",
+  "htmlSha256": "8bd9ea2381ef1a516d9cc3be27f4087fbda39ac5b204becd93681f81ab90ecca"
+}
