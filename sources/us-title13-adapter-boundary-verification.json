@@ -1,0 +1,929 @@
+{
+  "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+  "sourceBoundStaticChecks": {
+    "passed": true,
+    "checkedAt": "2026-12-14T16:15:01.540369+00:00",
+    "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+    "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+    "sourceZIPSha256": "6f0a4024be41ce98bcbd8f266e8e9a3864cbb9bffe52267aee70f2f247dd0277",
+    "sourceReviewSha256": "6de0af188b946d4e91c0cac828eabb4e52134809b8edf03b7745edb291ce3f88",
+    "catalogSha256": "2b9143140132bc2521d57fef12018736fab4f3091fed6b27885249d265463a6f",
+    "ownSourceSectionCandidates": 70,
+    "ownRetainedStatutorySections": 65,
+    "sourceNoBodyCandidatesNotCanonicalBodyPages": 5,
+    "noteContainedSectionsNotPromoted": 0,
+    "statutoryNonWhitespaceCharacters": 53558,
+    "retainedLeaves": 1215,
+    "sourcePositionOmissions": 125,
+    "positiveLawEnactmentTextSha256": "eb697ed56549846846aaa03bd6ca3b2c9d97730c7a276f28d718114b78a0e9c7",
+    "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+    "entireTitleEnactmentNotEveryCurrentSectionEnactment": true,
+    "qualifiedNamespacesInOwnSections": 0,
+    "newNamespacePermission": false,
+    "newRetainedElementPermission": false,
+    "negativeCases": [
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:documentLanguage",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:codeTitle",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:sourceXMLCreatedMetadata",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:sourceIdentifier",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:wrong-published-commit",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:raw-XML-byte-change",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s1-pl119-154-6bacc3f098e6:wrong-renderer",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:documentLanguage",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:codeTitle",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:sourceXMLCreatedMetadata",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:sourceIdentifier",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:wrong-published-commit",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:raw-XML-byte-change",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s2-pl119-154-6bacc3f098e6:wrong-renderer",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:documentLanguage",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:codeTitle",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:sourceXMLCreatedMetadata",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:sourceIdentifier",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:wrong-published-commit",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:raw-XML-byte-change",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s3-pl119-154-6bacc3f098e6:wrong-renderer",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:documentLanguage",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:codeTitle",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:sourceXMLCreatedMetadata",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:sourceIdentifier",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:wrong-published-commit",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:raw-XML-byte-change",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s4-pl119-154-6bacc3f098e6:wrong-renderer",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:documentLanguage",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:codeTitle",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:sourceXMLCreatedMetadata",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:sourceIdentifier",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:wrong-published-commit",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:raw-XML-byte-change",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s5-pl119-154-6bacc3f098e6:wrong-renderer",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:documentLanguage",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:codeTitle",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:sourceXMLCreatedMetadata",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:sourceIdentifier",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:wrong-published-commit",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:raw-XML-byte-change",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t13-s6-pl119-154-6bacc3f098e6:wrong-renderer",
+        "rejected": true
+      },
+      {
+        "case": "rehash:retained-text",
+        "rejected": true
+      },
+      {
+        "case": "rehash:node-namespace",
+        "rejected": true
+      },
+      {
+        "case": "rehash:omission-marker",
+        "rejected": true
+      },
+      {
+        "case": "exact-tree-attribute",
+        "rejected": true
+      },
+      {
+        "case": "unknown-namespace-root",
+        "rejected": true
+      }
+    ],
+    "unchangedPriorAdapters": {
+      "scripts/us_section_projection.py": "e0c91f4c21326a807ed4d0f443a4ee3d65c33bcc0a99a3c94a8e4acd65dd4e18",
+      "scripts/us_title3_projection.py": "734d5a5bbdcc14d61cf86794ce6ff4434c81992f6b3543df24834e18d3dc27a5",
+      "scripts/us_title4_projection.py": "259df4ef2b69721b9971cbcdb77bffe82aec42baca6790b316c99ffe2f1244e9"
+    },
+    "documents": [
+      {
+        "sourceId": "us-usc-t13-s1-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s1",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "7eeecb63459837a853e9217bafd1cacb507e8ce05e422b41a44e93aa648e5b2c",
+        "sourceBodySha256": "4b94567a640c1701b13266d3ed54704963eff6dfd85c3d1e2f0dfadfab74ca0b",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 446
+      },
+      {
+        "sourceId": "us-usc-t13-s2-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s2",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "94caf9cb79ce987b52d090874a0ac37aaea7e09a7b53deff0efdba0e7f9a1c1a",
+        "sourceBodySha256": "31a3748a48876f72e28fab96f057e12cb1edf984479c3cc7d0e3bbcf21715cbb",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 87
+      },
+      {
+        "sourceId": "us-usc-t13-s3-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s3",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "38b58347c5ff2a9092dc4cd773ae0776a4999dcfc1f9349723306fbefb1dc89b",
+        "sourceBodySha256": "ab1ba6ac209e1859910ac2d791846b8d996aded9c9f1acb19bb261ff8b14bd1f",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 381
+      },
+      {
+        "sourceId": "us-usc-t13-s4-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s4",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "e4ccb587b19943734631153d3afb64b45f20b1074e955822972d7c1adad0be0f",
+        "sourceBodySha256": "35ed4e46a3d5af5f636539ddde99e97c128ba19a57b31bba2b8d375f1445268a",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 318
+      },
+      {
+        "sourceId": "us-usc-t13-s5-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s5",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "5dccc241f982c93636306d10043d7cf552870e8c93c30ad40c41425989b06092",
+        "sourceBodySha256": "17e60a27a0a2f2c25f719010cd9db030848f8e24677e63d6759e75860e4b7119",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 169
+      },
+      {
+        "sourceId": "us-usc-t13-s6-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s6",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "9a90dd7486f37f5301d21e7662b84652ea93bd2378b50b4d1a4a74753dc34d6f",
+        "sourceBodySha256": "b7c19f3979686c9cdb147e9609746c33ec658e534662df72768ef689035a19ed",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 760
+      },
+      {
+        "sourceId": "us-usc-t13-s7-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s7",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "071d1299128a7786eca8b876f21788899cae579673c1d28dd9e84093c2be7ae0",
+        "sourceBodySha256": "580571af5b639052ed657d059b30124ea788607e841f91e0835afda502364929",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 405
+      },
+      {
+        "sourceId": "us-usc-t13-s8-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s8",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "ed8856df031ad9e148331fdb50bb16a672144e2769237d16ccc8cf573d6c4c4c",
+        "sourceBodySha256": "84588910e6c7da1418042522155de7028bb5426684e4dfdd10d024f567fe86d6",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1629
+      },
+      {
+        "sourceId": "us-usc-t13-s9-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s9",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "27e23bce53ea92ae9cdbb787b1670b4854e4375d835c0f3046558645e348065b",
+        "sourceBodySha256": "6fcdde642bf6e2ad732bfda8576d8b06405d829d39490f25d0538ee2856a5e71",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1591
+      },
+      {
+        "sourceId": "us-usc-t13-s11-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s11",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "efe832c62909e44ae9f6289d4c4ea1012bc51a6b8161b6efcfdeec81bab209e5",
+        "sourceBodySha256": "e9bbf19a91b32228eb1adb60c09dea01dd489ea8884ba862b9410e1251f75432",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 127
+      },
+      {
+        "sourceId": "us-usc-t13-s12-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s12",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "c1e1c903bddbebfff0668b4f4eb7a0d5824eecec93e06214be095a1e29377762",
+        "sourceBodySha256": "e5a4f2e3d411b5708c1ae556e0607d3f9f98a64e7d4889cf00fc768abcc983ef",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 258
+      },
+      {
+        "sourceId": "us-usc-t13-s13-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s13",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "96525bf4f6ee1c5247cd92e2594f3245c988f1a0500003d872bc8ec309079812",
+        "sourceBodySha256": "77960914522e915898ab6f696bdfb450633945a7cbb0f0c0f29484e7d90d7158",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 157
+      },
+      {
+        "sourceId": "us-usc-t13-s15-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s15",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "0d32fa0aea35eb96bccfe8d255fd8bee0e277c7361db93a88421316861ae5e15",
+        "sourceBodySha256": "b90b4195f9efbf58497d7b196ffa5e9e6c6f9e39a271d7748018b723291dd94a",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 375
+      },
+      {
+        "sourceId": "us-usc-t13-s16-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s16",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "daa7bd555755ad3b0364ea2aec40a523a784e520d7c257ca9059e8561104092b",
+        "sourceBodySha256": "c32391b4349d9922dbdd7c98306c96ecea6f20249d9dc251d172f68ac1a8b81f",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 2219
+      },
+      {
+        "sourceId": "us-usc-t13-s21-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s21",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "cd070b9b5750bf8d4b6cdea73fb63c9702e64898a31f59fba5b210a1c88c8a07",
+        "sourceBodySha256": "a8fc656a973fd7b021732117912a68dbbd906f5e75f100d5acd340c7facd9255",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1371
+      },
+      {
+        "sourceId": "us-usc-t13-s22-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s22",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "c741c923842a351320f1a194e92f91bf548a78586597166b8c12baa4018cdace",
+        "sourceBodySha256": "50ba13ed4ea3b427602e704026f83e699d7f88319ef2df54df6c0d277c0553b4",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 76
+      },
+      {
+        "sourceId": "us-usc-t13-s23-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s23",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "2eb558118aad056ac567fadf4f7b7af46c41d3530891ef8011458055580f144b",
+        "sourceBodySha256": "edc174cbbbeebaf1a76308937674bc2190c89c93d11739c065d7afd999c8a0b1",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1002
+      },
+      {
+        "sourceId": "us-usc-t13-s24-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s24",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "485a1328ff4badc753a867b8d697f78edec24b5b1fea98bd4d9fd5f52e4c6e79",
+        "sourceBodySha256": "fd6ef0a987e240ad17326ad87a8204cba55905392fd3695e6fe3d8e91affda3e",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 2606
+      },
+      {
+        "sourceId": "us-usc-t13-s25-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s25",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "9d63c945f40a39d5a5032314ef45c6f57a4a17143891535793c778f7ce077763",
+        "sourceBodySha256": "c715fbdcba1406bb074fff47d360ec697c2680858e48e398ca2743bfc6d88e4d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 414
+      },
+      {
+        "sourceId": "us-usc-t13-s26-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s26",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "2f7920c58ea292d57a24765511165cff86c5832e1ba7a8db80a4b2c0b61c93cb",
+        "sourceBodySha256": "5a0c0a9b785cf42126d6c9b00e969522c7cdc4013d26b384d0edab0f297eb4cd",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 719
+      },
+      {
+        "sourceId": "us-usc-t13-s41-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s41",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "8143056616a9220ed351a4e9fcb49dda7075747eb36e926062484101e2900507",
+        "sourceBodySha256": "f5c83874aed71e17b58f707cb89c1d2359c2e7a72c9a9104ca9ed0e429cefe65",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 339
+      },
+      {
+        "sourceId": "us-usc-t13-s42-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s42",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "d96c1a5f1835dca4e6df52893f6bb307025975a918088ac9168cb5c6224d7cba",
+        "sourceBodySha256": "d0b676e615343516d818eb5d91ece7d0a27f211611af1e9f56ba5c47cd1d076f",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1211
+      },
+      {
+        "sourceId": "us-usc-t13-s43-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s43",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "22abb05c7f5e271979614bfc66e1e468f1c73420e433eb60d6fdf0dc6c44f2ab",
+        "sourceBodySha256": "20a07d10dc85ff58d60039f54a426c8996c0faa50ba2c30feee6effe38e50173",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 251
+      },
+      {
+        "sourceId": "us-usc-t13-s44-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s44",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "9be0cbc0acb04fe899c0fddc2b2215d021722dc3dfa0767930e87944dc436732",
+        "sourceBodySha256": "d9996de70b8122c29c5b3b7d1c625c9487eb26d74aa1fd2dcbe8a375bd3a80f4",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 688
+      },
+      {
+        "sourceId": "us-usc-t13-s45-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s45",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "5bf54db29e040bf371f254a0a2845b8d6870e152eb81542b86cd958e73e68f9c",
+        "sourceBodySha256": "548825e15728722196139c2073770320e410e73c34e2ecebe7533471e653ae9d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 300
+      },
+      {
+        "sourceId": "us-usc-t13-s61-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s61",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "a61bd559496926a999211e9419e74f240028ff675308a0823621fe3a003aaf1c",
+        "sourceBodySha256": "6df0e0d9000659405ec803b59c45d2f5d426ba94162bc17c77e32eaf81e0b6f9",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1442
+      },
+      {
+        "sourceId": "us-usc-t13-s62-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s62",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "66a03db27e5ab593c97c894b166bb0151002c9cddc2347cd97fd8c5781cb0753",
+        "sourceBodySha256": "1e01108959058a5bca6f717012cc79c0a2c80c31f01dfe1fcf04bcf99943f54a",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 236
+      },
+      {
+        "sourceId": "us-usc-t13-s63-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s63",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "953c1830c33a859f1f43357a7cc3163164bf778bf27aa2844b00d784069eda67",
+        "sourceBodySha256": "b16b50e88c785c4304c92b25208a39b846c18d9a482921564457654409a15f98",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 413
+      },
+      {
+        "sourceId": "us-usc-t13-s81-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s81",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "98a57f7eef2e6d23c409a7403189ea2c59057f2c0aeda1c2671a2c1477517edb",
+        "sourceBodySha256": "35450c191536c1ed3b4f04b0bf90b69d408693c62e75e79463127b6a8e159d4e",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 99
+      },
+      {
+        "sourceId": "us-usc-t13-s91-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s91",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "42675899427326317dcac2a278d782f0baf0a696826b6299b33e1d9bc2001e1b",
+        "sourceBodySha256": "03593879c69c7f2f36dd95195f6dea7a812258fc270d32f19d42f3b1163eecce",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 2495
+      },
+      {
+        "sourceId": "us-usc-t13-s101-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s101",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "e0551feedd4925b77211f1263cb9145422341f28e257490b8107f115fc607b35",
+        "sourceBodySha256": "b446ecee26f7b9834016e3b2a5b0d28506c009addc98bd7d155cec9f56c69ca2",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 616
+      },
+      {
+        "sourceId": "us-usc-t13-s102-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s102",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "4c7cbb3bfda3c037a9df240f19ba3a1ac1b363c1d0228f2e8ef58b4797c025bc",
+        "sourceBodySha256": "100221c458ea2aa14217ddbdba929bbe0bdff4c488600fe0321222b846779a40",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 69
+      },
+      {
+        "sourceId": "us-usc-t13-s103-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s103",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "00b9b801a13495b0874f42eb14a4ec04b197a4c046cd1bc98ce66fb5d66031f3",
+        "sourceBodySha256": "779c9c5555360454c69020c6116e9f7b250bf5b2d75652a9eaa963d63b3fb3a6",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 240
+      },
+      {
+        "sourceId": "us-usc-t13-s131-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s131",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "d0d9f6686794cb403c048965740229744ba04e1b229a0bd3271f29ab667281b5",
+        "sourceBodySha256": "dd14f4e361c3562132102359bc406ce3788e2a1aa722e7aff0f19c83d2617313",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 445
+      },
+      {
+        "sourceId": "us-usc-t13-s132-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s132",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "3ac80ecb854cd2aec3983a947a1c485e1255dc5b4e8b08b02275786e7844d327",
+        "sourceBodySha256": "34cabb243bac9ae5dba6740e19de006fff47b2624910c70a2b4bcf0a19346e52",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 343
+      },
+      {
+        "sourceId": "us-usc-t13-s141-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s141",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "7936c3b38d573a3c0e4cb9c97ab32d52a5d7ebd48d3f74557bd41d36a568dab6",
+        "sourceBodySha256": "2bfc6a1c19e9d7546fc5d33b840f7925a6ed0f574fb20d36054bf3bacd686ee4",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 4328
+      },
+      {
+        "sourceId": "us-usc-t13-s161-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s161",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "23621deb58a43d119e38a60f2a0cc5b6150555d30006ddfb344f479da2d16db5",
+        "sourceBodySha256": "b661d4579fe9115574e5e8caa1c0e0afc4698ef0109479bb12c4e8afa7c4cb35",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 293
+      },
+      {
+        "sourceId": "us-usc-t13-s163-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s163",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "10c72fc2bab81b6b66a8151ddbbf916b85b08f1a5c9cf3d5e462c206ff841a64",
+        "sourceBodySha256": "55914ca91c642df5f6df92336552d89a29a6ccd0250945d8e738566a91df067a",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 119
+      },
+      {
+        "sourceId": "us-usc-t13-s181-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s181",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "144944cc241a2416dccb6c13f22b22169b40758849493a87a7b8c249be2a02e9",
+        "sourceBodySha256": "52c65d98c83077b95ce67dc10770a7b2d94af68bae7c43674a21d87a17f0eea0",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1148
+      },
+      {
+        "sourceId": "us-usc-t13-s182-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s182",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "1ba4ab90a808e99254365a0d4b4c98220fdd42360b65ac5ecf58f0b44b01f131",
+        "sourceBodySha256": "55b4c8343db58e4b331f262c250ef3c4420591d6f7058759f9fb68591143f6cc",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 138
+      },
+      {
+        "sourceId": "us-usc-t13-s183-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s183",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "3072f0e8f684944eb03ea5a9b98ddefc4a1e5562b9eb59c90e933747fabca950",
+        "sourceBodySha256": "3abd4aca1815be585e8cbd2e4a56dc9a82ec06df18ab72ef5216d0c96d5366bb",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 687
+      },
+      {
+        "sourceId": "us-usc-t13-s184-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s184",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "069027bfb17f23b63b10a3c7d46db0363c04d2944c8e7f5036cb9832b2f89d0f",
+        "sourceBodySha256": "076ba64aa24f5aa00ca37badb453e2ac6844db781a45cfc07118c25daa82341c",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 280
+      },
+      {
+        "sourceId": "us-usc-t13-s191-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s191",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "fee5725c691b0f9db012189303e0a66d8ed2a7439d5556bad3f8f8828c9ec7e5",
+        "sourceBodySha256": "f4a36ed86803723b8816ba9d56971370d0444e100d59fde073ff0ccc3226156d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1131
+      },
+      {
+        "sourceId": "us-usc-t13-s193-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s193",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "2b25310eb8542191f74c1f506eb63926e26e532a2d130b45575a9a755195a54c",
+        "sourceBodySha256": "4aa741aa156f986cdbd8f13858c65a0888894d4755e25ff6a9398878c843ea67",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 249
+      },
+      {
+        "sourceId": "us-usc-t13-s195-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s195",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "45da8d2186e221c77d9ae2a4211e7e7eeec2077be786a582fabf7700006c7027",
+        "sourceBodySha256": "6bc0a270ebbbe02181501781e267bda3d9dfcd220dee8c6cdae2074b4fe7277e",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 246
+      },
+      {
+        "sourceId": "us-usc-t13-s196-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s196",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "1a439e95ceb071ef64feafaa3d7073ffe8ee04dd4c5242648fd188e9b20f61cc",
+        "sourceBodySha256": "9ff63413a53bb4cbf3c0faf26394a4b825ba7fb183265a7a9f7355c5e0899d6e",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 543
+      },
+      {
+        "sourceId": "us-usc-t13-s211-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s211",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "8c967cec5622105abc22ce67f85c4ac7815e0a163f3a9a4da22d59b0efb4b12c",
+        "sourceBodySha256": "50c649f02dd8d85467ee38db7c0bf40023777818fe57fd32a1037bc536d2991b",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 417
+      },
+      {
+        "sourceId": "us-usc-t13-s212-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s212",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "08ef2178b06e9d62b7cf512588c012c09a4b85ff34c161f6c45a5ddcf42b9af3",
+        "sourceBodySha256": "3ff33b927602b84c2954efed3ab067c8314dd89481203fcd89cf8449292bb776",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 234
+      },
+      {
+        "sourceId": "us-usc-t13-s213-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s213",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "6c8644c00309d76e79f1cb534e9fa82ff8c0cf180d43422f800931ccf445062a",
+        "sourceBodySha256": "dcd6bf8771e2d1376c114251d77c2f46bb9c7b7750c6d4a19397dff698869f71",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 926
+      },
+      {
+        "sourceId": "us-usc-t13-s214-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s214",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "feeb2655c2fe7c863ea378d448ecd4e105ed995d69bb63e5fefb0389648ab20e",
+        "sourceBodySha256": "53f770669692141b5a1621fc98e84ef82bdddab80b7ec2fb47cbb763af0d1e1a",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 571
+      },
+      {
+        "sourceId": "us-usc-t13-s221-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s221",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "87570bf706b2e7b289ecb2c9d5f16de9e1b64994c2b2ab86a16e7527623a29bb",
+        "sourceBodySha256": "d810513299514ff52952d066a9318a7a747aedc71f01ba1a2ebb2336ff19159c",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 895
+      },
+      {
+        "sourceId": "us-usc-t13-s222-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s222",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "1640e3fdeef4976c6ea35000e064a86380e6ddf95f6035cbe5e9956e8f319b49",
+        "sourceBodySha256": "ffa77b768752cf1fa8b54486aa4df278b8c23d2255a4e03b494eb0afbe91d049",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 402
+      },
+      {
+        "sourceId": "us-usc-t13-s223-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s223",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "c704edb62286c282a5d9805f45ec305fbd34e12f78b1e01248b1b492ea316aff",
+        "sourceBodySha256": "e5db33e5eda82215a57a81e25201f2ce38c9c035c95de612dc4bc07573027341",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 901
+      },
+      {
+        "sourceId": "us-usc-t13-s224-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s224",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "98cb22ca4e99672092840143cda40c353e3bf9a796787132d67815564d312790",
+        "sourceBodySha256": "c255130f5538ff649bfc4b7c51ab2c521f3a89b6582d8772da4b4d5b01ee1e9c",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 724
+      },
+      {
+        "sourceId": "us-usc-t13-s225-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s225",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "9db648d50a8cca322a2a6a13dfd0b411252fc2dd5c5698bbdaece431269fa9f8",
+        "sourceBodySha256": "f43205e9392d2dcc4bccd461baf129edd6a815ba796b2a0ac8972f15afb47062",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1915
+      },
+      {
+        "sourceId": "us-usc-t13-s241-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s241",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "1bb402d3e4d6a6e01f9b3cee468665576e955392c07909e0487ac8806c974ff6",
+        "sourceBodySha256": "8acf664eed0e36cffb17f242d54e58ded4c88e6361f3f266ca48b79f722fa805",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 303
+      },
+      {
+        "sourceId": "us-usc-t13-s301-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s301",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "235d66d9ec3400ad5b53881c80c035216fafde9efd7bc7e00e5c172b317c6894",
+        "sourceBodySha256": "881214442dc9c72443f777b7035a1b532d99a49172298ba1d218dd8effa92503",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 4182
+      },
+      {
+        "sourceId": "us-usc-t13-s302-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s302",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "141bb8ecd1d2fbe1aa5e1082359307e00ded2f8f1e9a123f828a1b41d2f80e2d",
+        "sourceBodySha256": "38bb7adbeb5b98e4f13711b5f1ce9644ec0876d7da81cece3da45b182c410103",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 769
+      },
+      {
+        "sourceId": "us-usc-t13-s303-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s303",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "ce2e078582b3765b8428955f2f9b2d95eb8ea3f20e4ba2f0c729ec31da948b40",
+        "sourceBodySha256": "1617ffa75b528a902f14d300b4353e8ca1fa5e6c8d917c1bd2223c61f0eb7ed0",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 256
+      },
+      {
+        "sourceId": "us-usc-t13-s304-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s304",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "563de856d30046a067dc2a1ecdd6bd7a96ea16b21b3a8b99cb6a00dfdf0c9079",
+        "sourceBodySha256": "cb308b69d078b355e81c44a2ac8870239a8bfdd8570486f392c15efe222ac100",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1747
+      },
+      {
+        "sourceId": "us-usc-t13-s305-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s305",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "5644fcf36580255f92c70fc0cc3f4468a0078075fc8087f07cca753b08b7ce25",
+        "sourceBodySha256": "36dace5ac26ef18f21933bad97e7895b298d276ecec5283beab981b3d7d33451",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 3931
+      },
+      {
+        "sourceId": "us-usc-t13-s306-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s306",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "aca98c94bd096c644d34534a05cb79fbdd7f1189f7dbfa9f5d4df75090c731be",
+        "sourceBodySha256": "e9fb174f807f8150d5c51538bd80525a9a38ae6ec7d699d254e471904bda168d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 371
+      },
+      {
+        "sourceId": "us-usc-t13-s307-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s307",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "1b67cfdb38f7e56d977ce7451680239b78f84d573a46cd1d6baaa66ec74cebbc",
+        "sourceBodySha256": "e0d956e8f77955f78c6485897e7f69d1e5ba8573edd80e104eeff55854885a1b",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 130
+      },
+      {
+        "sourceId": "us-usc-t13-s401-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s401",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "158e7d8939eff4cef4763eeecc9320418c06387dfc188ced0db63c07a75c59dd",
+        "sourceBodySha256": "b623ac3ba7da88f40fd72cde77c6eb3613484f542bbf1c13b16c29ca8e2b614d",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 1097
+      },
+      {
+        "sourceId": "us-usc-t13-s402-pl119-154-6bacc3f098e6",
+        "sourceIdentifier": "/us/usc/t13/s402",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "sourceHtmlSha256": "571170026cc04209f3c0b33b7b7ed1f6c5bfb9a5aa79b90a5cfa1b9505444a3d",
+        "sourceBodySha256": "bf40ff2607a392d67db1fdff30163ad49f21afb5955c5296469dd4de5e2576a8",
+        "retainedStatutoryBodyNonWhitespaceCharacters": 328
+      }
+    ],
+    "newAdmittedSources": 0,
+    "newCompletedTranslations": 0,
+    "activeWrites": 0
+  },
+  "emptyOwnCandidateGuards": {
+    "passed": true,
+    "checkedAt": "2026-12-14T16:27:05.835497+00:00",
+    "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+    "sourceXMLSha256": "6bacc3f098e6536c37ffb6565769f7ccce7449a56b8a6f11cdf33765ec3aa75e",
+    "sourceNoBodyCandidatesNotCanonicalBodyPages": 5,
+    "blockedNonCanonicalTranslationCandidates": 40,
+    "fabricatedCanonicalURLs": 0,
+    "documents": [
+      {
+        "sourceIdentifier": "/us/usc/t13/s10",
+        "sourceNumber": "[§ 10.",
+        "heading": " Repealed. ",
+        "sourceXMLSubtreeSha256": "efc656b4424fa951bec89ad83e65a9715d3ceb46f2dcec85be5a1c86775a06f1",
+        "retainedBodyCharacters": 0,
+        "status": "blocked-source-no-body",
+        "completedLanguages": [],
+        "canonicalPortalURL": null,
+        "exactEmptyBodyGuardRejected": true,
+        "scope": "Actual own empty status placeholder. No published body route invented. Mutated candidate metadata used only to test rejection, never admitted as a source document."
+      },
+      {
+        "sourceIdentifier": "/us/usc/t13/s14",
+        "sourceNumber": "[§ 14.",
+        "heading": " Repealed. ",
+        "sourceXMLSubtreeSha256": "ff58527b726cf94eb4f9b78276dd0f174e1503fc6683621371ec1aae8155189f",
+        "retainedBodyCharacters": 0,
+        "status": "blocked-source-no-body",
+        "completedLanguages": [],
+        "canonicalPortalURL": null,
+        "exactEmptyBodyGuardRejected": true,
+        "scope": "Actual own empty status placeholder. No published body route invented. Mutated candidate metadata used only to test rejection, never admitted as a source document."
+      },
+      {
+        "sourceIdentifier": "/us/usc/t13/s142",
+        "sourceNumber": "[§ 142.",
+        "heading": " Repealed. ",
+        "sourceXMLSubtreeSha256": "2ec28a0bbbc26dbdcdf6ed3cc9716402a8e46538d284c58f6d67fe4dd5d374e3",
+        "retainedBodyCharacters": 0,
+        "status": "blocked-source-no-body",
+        "completedLanguages": [],
+        "canonicalPortalURL": null,
+        "exactEmptyBodyGuardRejected": true,
+        "scope": "Actual own empty status placeholder. No published body route invented. Mutated candidate metadata used only to test rejection, never admitted as a source document."
+      },
+      {
+        "sourceIdentifier": "/us/usc/t13/s143...146",
+        "sourceNumber": "[§§ 143 to 146.",
+        "heading": " Repealed. ",
+        "sourceXMLSubtreeSha256": "3f70a1d7dae6b040505cdb67f2e30e0122b3465ea98b94b4c776a79fc022b753",
+        "retainedBodyCharacters": 0,
+        "status": "blocked-source-no-body",
+        "completedLanguages": [],
+        "canonicalPortalURL": null,
+        "exactEmptyBodyGuardRejected": true,
+        "scope": "Actual own empty status placeholder. No published body route invented. Mutated candidate metadata used only to test rejection, never admitted as a source document."
+      },
+      {
+        "sourceIdentifier": "/us/usc/t13/s162",
+        "sourceNumber": "[§ 162.",
+        "heading": " Repealed. ",
+        "sourceXMLSubtreeSha256": "c3e8718195d98221541c0899991a3c7d170663fab894120230616b065ace870b",
+        "retainedBodyCharacters": 0,
+        "status": "blocked-source-no-body",
+        "completedLanguages": [],
+        "canonicalPortalURL": null,
+        "exactEmptyBodyGuardRejected": true,
+        "scope": "Actual own empty status placeholder. No published body route invented. Mutated candidate metadata used only to test rejection, never admitted as a source document."
+      }
+    ],
+    "newAdmittedSources": 0,
+    "newCompletedTranslations": 0,
+    "activeWrites": 0
+  },
+  "sealedPrivateReview": {
+    "passed": true,
+    "sealedAt": "2026-12-14T16:32:48.358145+00:00",
+    "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+    "ownTitle13AdapterSha256": "f42977cb867cbd96b5cf79a590826f6181d7b0e0024a5d2dd9e9b624dfd1ceda",
+    "ownTitle13AdapterBytes": 8763,
+    "positiveOwnSourceBodiesReverifiedWithThisCode": 65,
+    "privateEvidenceFiles": {
+      "source-profile.json": {
+        "sha256": "dd785b8235e75da9f122079ec59f43d3058775c6c8fb8583de8e066269282610",
+        "bytes": 38531
+      },
+      "independent-static-input-review.json": {
+        "sha256": "83f18cafb2e4130eeb97539075f4ada6246933f5ec717bbd1b330e84eecfc7c3",
+        "bytes": 37053
+      },
+      "independent-http-and-rights-review.json": {
+        "sha256": "d3f5a02a3f7ee01d6df0757474259f9f380c471657323352a854d2294f5b2eb6",
+        "bytes": 636898
+      },
+      "independent-empty-own-candidate-guards.json": {
+        "sha256": "76ef0ea7f3914963af0c1fc2c079437f61ce0e4cb2ae3a092efa36c033bc91cc",
+        "bytes": 3449
+      },
+      "rights-release119-154-addendum.json": {
+        "sha256": "a16abcae5c09dbbc77cc502fd117839dd89fe8ee73db10432867a2d773e1f205",
+        "bytes": 4066
+      }
+    },
+    "sourceReferencesAndCurrentRightsEvidenceRemainScoped": true,
+    "oldTitle1Title3Title4AdaptersUnmodified": true,
+    "registrationDeferredUntilTitle4AttributionCorrectionFullRelease": true,
+    "newAdmittedSources": 0,
+    "newCompletedTranslations": 0,
+    "activeWrites": 0
+  },
+  "sourceAdapterSha256": "f42977cb867cbd96b5cf79a590826f6181d7b0e0024a5d2dd9e9b624dfd1ceda",
+  "scope": "Only65exact Title13trees; zero new namespace/retained-element permission. Existing Title1/3/4 adapter bytes unchanged. Empty candidates are never canonical bodypages or completed translations."
+}

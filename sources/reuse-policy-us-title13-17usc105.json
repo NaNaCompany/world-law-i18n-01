@@ -1,0 +1,137 @@
+{
+  "policy": "US-government-legislative-text-17USC105",
+  "verifiedAt": "2026-12-14T16:24:42.571455+00:00",
+  "references": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title17/html/USCODE-2024-title17-chap1-sec105.htm",
+      "resolvedURL": "https://www.govinfo.gov/content/pkg/USCODE-2024-title17/html/USCODE-2024-title17-chap1-sec105.htm",
+      "status": 200,
+      "bytes": 18316,
+      "sha256": "be9a8a2918c3f674506e80087565ce9f5479ea358394313daf02e3aa0a1491ba",
+      "retrievedAt": "2026-12-14T16:17:31.335314+00:00",
+      "responseHeaders": {
+        "Content-Type": "text/html"
+      },
+      "responseHeaderItems": [
+        [
+          "Content-Type",
+          "text/html"
+        ]
+      ],
+      "attempt": 1
+    },
+    {
+      "url": "https://www.govinfo.gov/about/policies",
+      "resolvedURL": "https://www.govinfo.gov/about/policies",
+      "status": 200,
+      "bytes": 64169,
+      "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "retrievedAt": "2026-12-14T16:17:31.771420+00:00",
+      "responseHeaders": {
+        "Content-Type": "text/html"
+      },
+      "responseHeaderItems": [
+        [
+          "Content-Type",
+          "text/html"
+        ]
+      ],
+      "attempt": 1
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "status": 200,
+      "bytes": 26149,
+      "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+      "retrievedAt": "2026-12-14T16:24:42.526215+00:00",
+      "responseHeaders": {
+        "Content-Type": "text/html"
+      },
+      "responseHeaderItems": [
+        [
+          "Content-Type",
+          "text/html"
+        ]
+      ],
+      "attempt": 1
+    },
+    {
+      "url": "https://uscode.house.gov/about_code.html",
+      "resolvedURL": "https://uscode.house.gov/about_code.html",
+      "status": 200,
+      "bytes": 8317,
+      "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+      "retrievedAt": "2026-12-14T16:24:42.569451+00:00",
+      "responseHeaders": {
+        "Content-Type": "text/html"
+      },
+      "responseHeaderItems": [
+        [
+          "Content-Type",
+          "text/html"
+        ]
+      ],
+      "attempt": 1
+    }
+  ],
+  "reviewScope": "Only own official federal statutory wording in this exact Title13 snapshot. Section105(a) government-work rule assessed with its transferred-copyright and covered-author provisions; no blanket clearance for contractor/faculty/private works, government-held private IP, standards, media, source-credit editorial material or excluded notes. GPO policy expressly distinguishes included copyrighted material. Factual source citations remain attributed; title codification and later individual source credits are distinct. Current legal force is not certified.",
+  "currentRightsRelease": "Online@119-154",
+  "currentRightsAddendum": {
+    "passed": true,
+    "checkedAt": "2026-12-14T16:24:42.571455+00:00",
+    "sourceTitle13PublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+    "exactOfficialRightsRelease": "Online@119-154",
+    "rightsStatuteActualHTTP": {
+      "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "status": 200,
+      "bytes": 26149,
+      "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+      "retrievedAt": "2026-12-14T16:24:42.526215+00:00",
+      "responseHeaders": {
+        "Content-Type": "text/html"
+      },
+      "responseHeaderItems": [
+        [
+          "Content-Type",
+          "text/html"
+        ]
+      ],
+      "attempt": 1
+    },
+    "rightsStatuteOwnContainerTextSha256": "ecb08ce38d66540957600c13b6c16dc69a273729658f163392380c0231109621",
+    "olrcSourceGuidanceActualHTTP": {
+      "url": "https://uscode.house.gov/about_code.html",
+      "resolvedURL": "https://uscode.house.gov/about_code.html",
+      "status": 200,
+      "bytes": 8317,
+      "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+      "retrievedAt": "2026-12-14T16:24:42.569451+00:00",
+      "responseHeaders": {
+        "Content-Type": "text/html"
+      },
+      "responseHeaderItems": [
+        [
+          "Content-Type",
+          "text/html"
+        ]
+      ],
+      "attempt": 1
+    },
+    "previous2024GPOCitationEvidencePreserved": true,
+    "subsectionAGovernmentWorkRuleObservedInBothEditions": true,
+    "release119154CoveredInstitutionProvisionsAlsoRead": true,
+    "editionDifferenceObserved": "Release119-154 includes Uniformed Services University of the Health Sciences and shifted covered-institution references; 2024GPOedition is not asserted identical to2026release. No covered-author/faculty/contractor/transferred private copyrights are cleared by the statutory-government-work scope.",
+    "reviewScope": "Own federal Title13 statutory wording only; source attribution retained. Private/editorial notes/media/standards/creative works remain excluded. No full Title17 translation intake or current-force certification is implied.",
+    "newAdmittedSources": 0,
+    "newCompletedTranslations": 0,
+    "activeWrites": 0
+  },
+  "positiveLawTitleEnactmentCitation": "ActAugust31,1954,ch1158,68Stat1012",
+  "positiveLawTitleEnactmentTextSha256": "eb697ed56549846846aaa03bd6ca3b2c9d97730c7a276f28d718114b78a0e9c7",
+  "allCurrentSectionsEnactedOnThatDateAsserted": false,
+  "retainedStatutoryBodyOnlyApproved": true,
+  "privateAndEditorialMaterialCleared": false,
+  "currentLegalForceCertified": false
+}

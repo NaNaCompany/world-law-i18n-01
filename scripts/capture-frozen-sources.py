@@ -43,6 +43,10 @@ def write(rel, value):
  p = ROOT / rel
  assert p.resolve().is_relative_to(ROOT)
  p.parent.mkdir(parents=True, exist_ok=True)
+ if rel=='translation-queue.json' and p.exists():
+  previous_queue=json.loads(p.read_bytes())
+  for retained_field in ('pendingPublishedCatalogIntakes','lastIncrementalSourceIntakeAt'):
+   if retained_field in previous_queue:value[retained_field]=previous_queue[retained_field]
  p.write_text(json.dumps(value, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 def show(repo, path, pin=None):
  assert repo in PINS
@@ -169,14 +173,14 @@ selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
- if mapping.get('sourceAdapter') in {'uslm-section-text-v1','uslm-section-text-v2-omitted-xhtml'}:
+ if mapping.get('sourceAdapter') in {'uslm-section-text-v1','uslm-section-text-v2-omitted-xhtml','uslm-section-text-v12-title13'}:
   from us_registered_sections import verify as verify_us, case as us_case
   from us_section_projection import POLICY as US_POLICY
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_bytes());d=capture['document']
   configuration=us_case(d,capture['sourcePublishedCommit']);US_PIN=configuration['pin'];assert mapping['sourceAdapter']==d['sourceAdapter']==configuration['adapter']
-  assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-us' and mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']==US_PIN
-  assert ('world-law-us',US_PIN) in registered_pins
-  original_raw=subprocess.check_output([RTK,'bypass','git','show',US_PIN+':'+d['localPath']],cwd=WORKSPACE/'world-law-us');assert sha(original_raw)==capture['sourceHtmlSha256']
+  assert mapping['sourceRepository']==capture['sourceRepository']==configuration.get('sourceRepository','world-law-us') and mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']==US_PIN
+  assert (configuration.get('sourceRepository','world-law-us'),US_PIN) in registered_pins
+  original_raw=subprocess.check_output([RTK,'bypass','git','show',US_PIN+':'+d['localPath']],cwd=WORKSPACE/configuration.get('sourceRepository','world-law-us'));assert sha(original_raw)==capture['sourceHtmlSha256']
   private=(WORKSPACE/capture['adapterVerification']['privateXmlEvidence']).resolve();assert private==WORKSPACE/'.tools'/configuration['privateDirectory']/configuration['xmlFile']
   leaves,verification=verify_us(private.read_bytes(),d,US_PIN,capture['originalSourceProjectionHtml']);assert leaves==capture['leaves']
   assert all(capture['adapterVerification'][k]==v for k,v in verification.items())
