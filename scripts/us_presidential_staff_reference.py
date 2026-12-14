@@ -1,0 +1,14 @@
+"""Only fixed105 three citation-closing periods, one chapeau dash and original numeric footnote marker."""
+from us_title3_projection import PIN,XML_SHA
+BOUND={'hashes': {'sourceSectionXMLSha256': 'd91fd22ab0d7ee0fef4e8d63eb1027c0d7d3d3e98b3c23971e5739b64bb037d3', 'retainedStatutoryBodySha256': '424a5752fe0b37892c9c461c6b08804acd86b7b38ba2b9f11a75284fe92e702c'}, 'rows': [(34, 'content:28', 'subparagraph:26', '.', 'content'), (55, 'content:44', 'subparagraph:42', '.', 'content'), (63, 'chapeau:48', 'subsection:46', '—', 'chapeau'), (73, 'content:56', 'paragraph:54', '.', 'content')], 'marker': (5, 'ref:8', 'content:7', '{http://xml.house.gov/schemas/uslm/1.0}ref', {'class': 'footnoteRef', 'idref': 'fn002005'})}
+def preserved(source,mapping):
+ d=source['document'];assert d['sourceIdentifier']=='/us/usc/t3/s105' and source['sourcePublishedCommit']==PIN and d['sourceSha256']==XML_SHA and d['sourceAdapter']=='uslm-section-text-v1' and all(d[k]==v for k,v in BOUND['hashes'].items())
+ from us_reference_review import source_nodes
+ from us_section_projection import sha
+ nodes=source_nodes(source);leaves={x['id']:x for x in source['leaves']};requested=mapping.get('preservedSourceReferenceLeaves',{});assert requested=={str(i):text for i,node,parent,text,tag in BOUND['rows']};rows=[]
+ for index,node,parent,text,tag in BOUND['rows']:
+  leaf=leaves[index];assert leaf['text']==text and leaf['sourceParentTag']==tag and leaf['sourceParentNode']==node and nodes[node]==(parent,'{http://xml.house.gov/schemas/uslm/1.0}'+tag,{})
+  position=next(i for i,x in enumerate(source['leaves']) if x['id']==index);assert source['leaves'][position-1]['id']==index-1 and source['leaves'][position-1]['sourceParentTag']=='ref'
+  rows.append({'sourceLeafId':index,'sourceTextSha256':sha(text),'sourceParentNode':node,'sourceGrandparentNode':parent,'sourceParentAttributes':{},'immediatelyPrecedingReferenceLeaf':index-1,'kind':'exact-chapeau-separator' if index==63 else 'exact-citation-closing-period'})
+ index,node,parent,qname,attrs=BOUND['marker'];leaf=leaves[index];assert leaf['text']=='1' and leaf['sourceParentTag']=='ref' and leaf['sourceParentNode']==node and nodes[node]==(parent,qname,attrs)
+ return requested,{'sourcePublishedCommit':PIN,'sourceSectionXMLSha256':BOUND['hashes']['sourceSectionXMLSha256'],'sourceBodySha256':BOUND['hashes']['retainedStatutoryBodySha256'],'preservedLeaves':rows,'numericFootnoteMarker':{'sourceLeafId':5,'sourceText':'1','sourceParentNode':node,'sourceParentAttributes':attrs},'scope':'Only fixed105 three periods immediately after exact statutory citations and a chapeau dash immediately after its3109(b) reference. Original numeric marker1 remains; note contents are not reconstructed. No lexical heading, statutory prose, other references, general punctuation or namespace waived.'}
