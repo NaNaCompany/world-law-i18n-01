@@ -14,6 +14,9 @@ def preserved_citations(source,mapping):
  if source['document']['sourceIdentifier'] in {'/us/usc/t4/s105','/us/usc/t4/s106'}:
   from us_title4_tax_review import preserved
   return preserved(source,mapping)
+ if source['document']['sourceIdentifier'] in {'/us/usc/t4/s110','/us/usc/t4/s111'}:
+  from us_definitions_employee_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier']=='/us/usc/t4/s143':
   from us_archival_cost_reference import preserved
   return preserved(source,mapping)

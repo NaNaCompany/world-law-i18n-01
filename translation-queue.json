@@ -7401,7 +7401,7 @@
   ],
   "totalSourceDocuments": 23099,
   "targetTranslations": 184792,
-  "completedTranslations": 1712,
+  "completedTranslations": 1728,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1161720,9 +1161720,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-Title4federal-statutory-words-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly47own chapter sections/fullXML/treepins;498qualifiedXHTMLnodes only in bound omitted notes,retainedforeign0. Nodes/attrs/leaves/omission partition/officialHTML/fixedGitportalHTTP independently verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1161788,9 +1161797,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-Title4federal-statutory-words-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly47own chapter sections/fullXML/treepins;498qualifiedXHTMLnodes only in bound omitted notes,retainedforeign0. Nodes/attrs/leaves/omission partition/officialHTML/fixedGitportalHTTP independently verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1163366,5 +1163384,215 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T10:55:30.505351+00:00"
+  "updatedAt": "2026-12-14T11:09:08.978074+00:00",
+  "pendingPublishedCatalogIntakes": {
+    "recordedAt": "2026-12-14T11:08:12.687181+00:00",
+    "purpose": "Persist newly approved published source catalog pins as intake backlog, without representing approval as independent body/rights/adapter verification.",
+    "catalogs": [
+      {
+        "codeTitle": 2,
+        "sourceRepository": "world-law-us-02",
+        "sourcePublishedCommit": "f05a277f078a86dd5fe2c2cc568ff67f8fec3889",
+        "catalogPath": "catalog-shards/us-title2-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title2-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "0d2dcf3ad9aaefc59e51fd5d4d0d007a24351e31974ad2f47c348961a4caf3b6",
+        "catalogBytes": 9916819,
+        "sourceSnapshotsObservedInCatalog": 1028,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title2/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 5,
+        "sourceRepository": "world-law-us",
+        "sourcePublishedCommit": "4efef2769d50fa2c8e18ac44c83f024db3f3cd5d",
+        "catalogPath": "catalog-shards/us-title5-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title5-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "413f8edef8ccd0de54ef99453f773cb4d7909a65171c5e6b579c1bfdbb475ebc",
+        "catalogBytes": 10928367,
+        "sourceSnapshotsObservedInCatalog": 1129,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title5/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 6,
+        "sourceRepository": "world-law-us",
+        "sourcePublishedCommit": "bb7cf50da700189bb22fa72693250d80efa9e9dc",
+        "catalogPath": "catalog-shards/us-title6-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title6-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "188b9f05374963b814ec16e37ec949c6d4600b5eb003fde8b20769fb1d4d891c",
+        "catalogBytes": 5306487,
+        "sourceSnapshotsObservedInCatalog": 552,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title6/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 7,
+        "sourceRepository": "world-law-us",
+        "sourcePublishedCommit": "9ac918443f1ba69d2fbf1c52f934a36d67d7da19",
+        "catalogPath": "catalog-shards/us-title7-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title7-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "5199d8022f9606fa1f4eccd5825121068bc37e000aab89819b8555fe60f1d5a2",
+        "catalogBytes": 23697776,
+        "sourceSnapshotsObservedInCatalog": 2465,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title7/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 8,
+        "sourceRepository": "world-law-us",
+        "sourcePublishedCommit": "0c59775bec5ae594f0adfd2a291f55f38f486521",
+        "catalogPath": "catalog-shards/us-title8-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title8-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "7488429fdc5f6ee88f5c4b7047328a77bc53bf02ea9f9a4e10b93248f91d6207",
+        "catalogBytes": 2905188,
+        "sourceSnapshotsObservedInCatalog": 286,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title8/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 9,
+        "sourceRepository": "world-law-us",
+        "sourcePublishedCommit": "037ec6e921358600f7b9a68568ea3172af5a9c91",
+        "catalogPath": "catalog-shards/us-title9-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title9-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "d9c86dafb3a1c3e4cf5c35e858dc5bd50ab2bd8792ca5d9fb14c9e6d7c1623be",
+        "catalogBytes": 299677,
+        "sourceSnapshotsObservedInCatalog": 33,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title9/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 10,
+        "sourceRepository": "world-law-us",
+        "sourcePublishedCommit": "202d886cec61ff1a9c8ca648ec9dc345febbb2f2",
+        "catalogPath": "catalog-shards/us-title10-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title10-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "3fdbb99a2296fc308a963c5066295df87470f9ec1bdc0af71b0295efb6572f17",
+        "catalogBytes": 38751972,
+        "sourceSnapshotsObservedInCatalog": 3518,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title10/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 11,
+        "sourceRepository": "world-law-us",
+        "sourcePublishedCommit": "e8a25d989feed59cefb3858582e20380258bac0f",
+        "catalogPath": "catalog-shards/us-title11-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title11-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "99681b5023ec524cc991de7ac725a08418c2cec3a7bc1a57b464eba662755b3e",
+        "catalogBytes": 2778532,
+        "sourceSnapshotsObservedInCatalog": 278,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title11/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      }
+    ],
+    "admittedSourceDocumentsAdded": 0,
+    "completedTranslationBodiesAdded": 0,
+    "activeStateWrites": 0,
+    "counterScope": "Separate catalog backlog. Existing totalSourceDocuments/targetTranslations count only enumerated admitted frozen documents; these eight catalogs are not silently counted as independently verified inputs or completed translations."
+  }
 }

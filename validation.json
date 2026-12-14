@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-14T10:56:02.397490+00:00",
+  "verifiedAt": "2026-12-14T11:11:27.297178+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 214,
-  "translations": 1712,
-  "retainedTranslatedLeaves": 33440,
+  "sourceDocuments": 216,
+  "translations": 1728,
+  "retainedTranslatedLeaves": 34088,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -14,7 +14,7 @@
   "correctedV2SourcesWithRawSemanticVerification": 3,
   "initialV2SourcesWithRawSemanticVerification": 4,
   "correctedV3SourcesWithRawOfficialAnnouncementVerification": 3,
-  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 97,
+  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 99,
   "USSourceBoundAnnualAppropriationChecks": 8,
   "USSourceBoundLastSixDaysProcedureChecks": 8,
   "USSourceBoundTwoThirdsEachHouseChecks": 8,
@@ -151,7 +151,15 @@
     "exactHeadingSeparators": 120
   },
   "USSourceBoundTitle3ElectoralCountHeadingSeparators": 120,
-  "USTitle4V2SectionsWithRawProjectionVerification": 36,
+  "USSourceBoundTitle4DefinitionsEmployeeTaxHydroConditions": {
+    "110": 72,
+    "111": 132
+  },
+  "USSourceBoundTitle4DefinitionsEmployeePunctuation": {
+    "110": 8,
+    "111": 24
+  },
+  "USTitle4V2SectionsWithRawProjectionVerification": 38,
   "USSourceBoundTitle3Section5HeadingPunctuationChecks": 104,
   "USSourceBoundTitle3Section5ReferenceChecks": 248,
   "USSourceBoundTitle3CertificationRuleChecks": {
@@ -161,9 +169,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 1723,
-  "localLinksChecked": 34372,
-  "sitemapUrls": 1723,
+  "htmlPages": 1739,
+  "localLinksChecked": 34692,
+  "sitemapUrls": 1739,
   "queueDocuments": 23099,
   "queueTranslations": 184792,
   "sourceNoBodyDocuments": 174,
@@ -174,8 +182,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 248516458,
-  "maximumFileBytes": 61857319,
+  "sourceBytes": 249428482,
+  "maximumFileBytes": 61869453,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [
