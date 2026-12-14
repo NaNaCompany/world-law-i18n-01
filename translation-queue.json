@@ -7401,7 +7401,7 @@
   ],
   "totalSourceDocuments": 23099,
   "targetTranslations": 184792,
-  "completedTranslations": 1776,
+  "completedTranslations": 1784,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1162481,9 +1162481,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-Title4federal-statutory-words-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly47own chapter sections/fullXML/treepins;498qualifiedXHTMLnodes only in bound omitted notes,retainedforeign0. Nodes/attrs/leaves/omission partition/officialHTML/fixedGitportalHTTP independently verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1163438,7 +1163447,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T11:48:38.931306+00:00",
+  "updatedAt": "2026-12-14T11:56:33.019150+00:00",
   "pendingPublishedCatalogIntakes": {
     "recordedAt": "2026-12-14T11:08:12.687181+00:00",
     "purpose": "Persist newly approved published source catalog pins as intake backlog, without representing approval as independent body/rights/adapter verification.",
@@ -1163642,11 +1163651,37 @@
           "Document language and eight actual translations"
         ],
         "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds."
+      },
+      {
+        "codeTitle": 12,
+        "sourceRepository": "world-law-us-02",
+        "sourcePublishedCommit": "de6653e29ec00400c81584508fb34b58554c83cc",
+        "catalogPath": "catalog-shards/us-title12-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title12-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "af31bfc626119f07be979251a44f1fd0ac36425ba95acca1d981209cb82e5e1a",
+        "catalogBytes": 17269425,
+        "sourceSnapshotsObservedInCatalog": 1685,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title12/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds.",
+        "catalogPinObservedAt": "2026-12-14T11:51:58.843226+00:00"
       }
     ],
     "admittedSourceDocumentsAdded": 0,
     "completedTranslationBodiesAdded": 0,
     "activeStateWrites": 0,
-    "counterScope": "Separate catalog backlog. Existing totalSourceDocuments/targetTranslations count only enumerated admitted frozen documents; these eight catalogs are not silently counted as independently verified inputs or completed translations."
+    "counterScope": "Separate catalog backlog. Existing totalSourceDocuments/targetTranslations count only enumerated admitted frozen documents; these catalog entries are not silently counted as independently verified inputs or completed translations."
   }
 }

@@ -1,0 +1,1354 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T11:56:12.315191+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "positiveChecks": {
+    "ko": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    },
+    "ja": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    },
+    "zh": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    },
+    "es": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    },
+    "de": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    },
+    "fr": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    },
+    "ru": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    },
+    "pt": {
+      "scopeConditions": 31,
+      "exactLaterOfMonthThresholds": 2,
+      "sourceParentheticalReferences": 11
+    }
+  },
+  "positiveTotals": {
+    "scopeConditions": 248,
+    "exactLaterOfMonthThresholds": 16,
+    "sourceParentheticalReferences": 88
+  },
+  "negativeCases": [
+    {
+      "case": "ko:6:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:4",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:5",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:6",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:7",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:8",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:9",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:10",
+      "rejected": true
+    },
+    {
+      "case": "ko:6:11",
+      "rejected": true
+    },
+    {
+      "case": "ko:8:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:8:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:8:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:12:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:12:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:12:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:16:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:16:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:16:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:16:3",
+      "rejected": true
+    },
+    {
+      "case": "ko:24:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:24:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:24:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:26:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:26:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:26:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:30:0",
+      "rejected": true
+    },
+    {
+      "case": "ko:30:1",
+      "rejected": true
+    },
+    {
+      "case": "ko:30:2",
+      "rejected": true
+    },
+    {
+      "case": "ko:26:18",
+      "rejected": true
+    },
+    {
+      "case": "ko:30:6",
+      "rejected": true
+    },
+    {
+      "case": "ko:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "ko:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "ko:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "ko:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:4",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:5",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:6",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:7",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:8",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:9",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:10",
+      "rejected": true
+    },
+    {
+      "case": "ja:6:11",
+      "rejected": true
+    },
+    {
+      "case": "ja:8:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:8:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:8:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:12:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:12:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:12:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:16:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:16:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:16:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:16:3",
+      "rejected": true
+    },
+    {
+      "case": "ja:24:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:24:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:24:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:26:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:26:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:26:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:30:0",
+      "rejected": true
+    },
+    {
+      "case": "ja:30:1",
+      "rejected": true
+    },
+    {
+      "case": "ja:30:2",
+      "rejected": true
+    },
+    {
+      "case": "ja:26:18",
+      "rejected": true
+    },
+    {
+      "case": "ja:30:6",
+      "rejected": true
+    },
+    {
+      "case": "ja:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "ja:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "ja:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "ja:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:4",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:5",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:6",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:7",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:8",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:9",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:10",
+      "rejected": true
+    },
+    {
+      "case": "zh:6:11",
+      "rejected": true
+    },
+    {
+      "case": "zh:8:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:8:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:8:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:12:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:12:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:12:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:16:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:16:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:16:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:16:3",
+      "rejected": true
+    },
+    {
+      "case": "zh:24:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:24:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:24:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:26:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:26:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:26:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:30:0",
+      "rejected": true
+    },
+    {
+      "case": "zh:30:1",
+      "rejected": true
+    },
+    {
+      "case": "zh:30:2",
+      "rejected": true
+    },
+    {
+      "case": "zh:26:18",
+      "rejected": true
+    },
+    {
+      "case": "zh:30:6",
+      "rejected": true
+    },
+    {
+      "case": "zh:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "zh:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "zh:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "zh:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "es:6:0",
+      "rejected": true
+    },
+    {
+      "case": "es:6:1",
+      "rejected": true
+    },
+    {
+      "case": "es:6:2",
+      "rejected": true
+    },
+    {
+      "case": "es:6:3",
+      "rejected": true
+    },
+    {
+      "case": "es:6:4",
+      "rejected": true
+    },
+    {
+      "case": "es:6:5",
+      "rejected": true
+    },
+    {
+      "case": "es:6:6",
+      "rejected": true
+    },
+    {
+      "case": "es:6:7",
+      "rejected": true
+    },
+    {
+      "case": "es:6:8",
+      "rejected": true
+    },
+    {
+      "case": "es:6:9",
+      "rejected": true
+    },
+    {
+      "case": "es:6:10",
+      "rejected": true
+    },
+    {
+      "case": "es:6:11",
+      "rejected": true
+    },
+    {
+      "case": "es:8:0",
+      "rejected": true
+    },
+    {
+      "case": "es:8:1",
+      "rejected": true
+    },
+    {
+      "case": "es:8:2",
+      "rejected": true
+    },
+    {
+      "case": "es:12:0",
+      "rejected": true
+    },
+    {
+      "case": "es:12:1",
+      "rejected": true
+    },
+    {
+      "case": "es:12:2",
+      "rejected": true
+    },
+    {
+      "case": "es:16:0",
+      "rejected": true
+    },
+    {
+      "case": "es:16:1",
+      "rejected": true
+    },
+    {
+      "case": "es:16:2",
+      "rejected": true
+    },
+    {
+      "case": "es:16:3",
+      "rejected": true
+    },
+    {
+      "case": "es:24:0",
+      "rejected": true
+    },
+    {
+      "case": "es:24:1",
+      "rejected": true
+    },
+    {
+      "case": "es:24:2",
+      "rejected": true
+    },
+    {
+      "case": "es:26:0",
+      "rejected": true
+    },
+    {
+      "case": "es:26:1",
+      "rejected": true
+    },
+    {
+      "case": "es:26:2",
+      "rejected": true
+    },
+    {
+      "case": "es:30:0",
+      "rejected": true
+    },
+    {
+      "case": "es:30:1",
+      "rejected": true
+    },
+    {
+      "case": "es:30:2",
+      "rejected": true
+    },
+    {
+      "case": "es:26:18",
+      "rejected": true
+    },
+    {
+      "case": "es:30:6",
+      "rejected": true
+    },
+    {
+      "case": "es:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "es:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "es:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "es:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "de:6:0",
+      "rejected": true
+    },
+    {
+      "case": "de:6:1",
+      "rejected": true
+    },
+    {
+      "case": "de:6:2",
+      "rejected": true
+    },
+    {
+      "case": "de:6:3",
+      "rejected": true
+    },
+    {
+      "case": "de:6:4",
+      "rejected": true
+    },
+    {
+      "case": "de:6:5",
+      "rejected": true
+    },
+    {
+      "case": "de:6:6",
+      "rejected": true
+    },
+    {
+      "case": "de:6:7",
+      "rejected": true
+    },
+    {
+      "case": "de:6:8",
+      "rejected": true
+    },
+    {
+      "case": "de:6:9",
+      "rejected": true
+    },
+    {
+      "case": "de:6:10",
+      "rejected": true
+    },
+    {
+      "case": "de:6:11",
+      "rejected": true
+    },
+    {
+      "case": "de:8:0",
+      "rejected": true
+    },
+    {
+      "case": "de:8:1",
+      "rejected": true
+    },
+    {
+      "case": "de:8:2",
+      "rejected": true
+    },
+    {
+      "case": "de:12:0",
+      "rejected": true
+    },
+    {
+      "case": "de:12:1",
+      "rejected": true
+    },
+    {
+      "case": "de:12:2",
+      "rejected": true
+    },
+    {
+      "case": "de:16:0",
+      "rejected": true
+    },
+    {
+      "case": "de:16:1",
+      "rejected": true
+    },
+    {
+      "case": "de:16:2",
+      "rejected": true
+    },
+    {
+      "case": "de:16:3",
+      "rejected": true
+    },
+    {
+      "case": "de:24:0",
+      "rejected": true
+    },
+    {
+      "case": "de:24:1",
+      "rejected": true
+    },
+    {
+      "case": "de:24:2",
+      "rejected": true
+    },
+    {
+      "case": "de:26:0",
+      "rejected": true
+    },
+    {
+      "case": "de:26:1",
+      "rejected": true
+    },
+    {
+      "case": "de:26:2",
+      "rejected": true
+    },
+    {
+      "case": "de:30:0",
+      "rejected": true
+    },
+    {
+      "case": "de:30:1",
+      "rejected": true
+    },
+    {
+      "case": "de:30:2",
+      "rejected": true
+    },
+    {
+      "case": "de:26:18",
+      "rejected": true
+    },
+    {
+      "case": "de:30:6",
+      "rejected": true
+    },
+    {
+      "case": "de:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "de:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "de:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "de:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:4",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:5",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:6",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:7",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:8",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:9",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:10",
+      "rejected": true
+    },
+    {
+      "case": "fr:6:11",
+      "rejected": true
+    },
+    {
+      "case": "fr:8:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:8:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:8:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:12:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:12:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:12:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:16:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:16:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:16:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:16:3",
+      "rejected": true
+    },
+    {
+      "case": "fr:24:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:24:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:24:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:26:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:26:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:26:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:30:0",
+      "rejected": true
+    },
+    {
+      "case": "fr:30:1",
+      "rejected": true
+    },
+    {
+      "case": "fr:30:2",
+      "rejected": true
+    },
+    {
+      "case": "fr:26:18",
+      "rejected": true
+    },
+    {
+      "case": "fr:30:6",
+      "rejected": true
+    },
+    {
+      "case": "fr:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "fr:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "fr:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "fr:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:4",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:5",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:6",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:7",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:8",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:9",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:10",
+      "rejected": true
+    },
+    {
+      "case": "ru:6:11",
+      "rejected": true
+    },
+    {
+      "case": "ru:8:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:8:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:8:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:12:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:12:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:12:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:16:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:16:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:16:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:16:3",
+      "rejected": true
+    },
+    {
+      "case": "ru:24:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:24:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:24:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:26:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:26:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:26:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:30:0",
+      "rejected": true
+    },
+    {
+      "case": "ru:30:1",
+      "rejected": true
+    },
+    {
+      "case": "ru:30:2",
+      "rejected": true
+    },
+    {
+      "case": "ru:26:18",
+      "rejected": true
+    },
+    {
+      "case": "ru:30:6",
+      "rejected": true
+    },
+    {
+      "case": "ru:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "ru:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "ru:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "ru:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:4",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:5",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:6",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:7",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:8",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:9",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:10",
+      "rejected": true
+    },
+    {
+      "case": "pt:6:11",
+      "rejected": true
+    },
+    {
+      "case": "pt:8:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:8:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:8:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:12:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:12:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:12:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:16:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:16:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:16:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:16:3",
+      "rejected": true
+    },
+    {
+      "case": "pt:24:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:24:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:24:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:26:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:26:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:26:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:30:0",
+      "rejected": true
+    },
+    {
+      "case": "pt:30:1",
+      "rejected": true
+    },
+    {
+      "case": "pt:30:2",
+      "rejected": true
+    },
+    {
+      "case": "pt:26:18",
+      "rejected": true
+    },
+    {
+      "case": "pt:30:6",
+      "rejected": true
+    },
+    {
+      "case": "pt:24:(a)",
+      "rejected": true
+    },
+    {
+      "case": "pt:26:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "pt:30:119(a)",
+      "rejected": true
+    },
+    {
+      "case": "pt:5:.—",
+      "rejected": true
+    },
+    {
+      "case": "sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "pin",
+      "rejected": true
+    }
+  ],
+  "headingPolicy": {
+    "passed": true,
+    "verifiedAt": "2026-12-14T11:54:24.723145+00:00",
+    "sourceBindings": {
+      "120": {
+        "hashes": {
+          "sourceSectionXMLSha256": "942ea1fde4c3aa906b899e95e6d85f8a76dbc0396de4ad7b9aab77ac6b5c4008",
+          "retainedStatutoryBodySha256": "534652bb8307c63fee21116beb3d087a61088963db5ad7c2a468630f539770f9"
+        },
+        "rows": [
+          [
+            5,
+            "heading:5",
+            "subsection:3"
+          ],
+          [
+            23,
+            "heading:19",
+            "subsection:17"
+          ]
+        ]
+      }
+    },
+    "policy": {
+      "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+      "sourceSectionXMLSha256": "942ea1fde4c3aa906b899e95e6d85f8a76dbc0396de4ad7b9aab77ac6b5c4008",
+      "sourceBodySha256": "534652bb8307c63fee21116beb3d087a61088963db5ad7c2a468630f539770f9",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 5,
+          "kind": "exact-heading-tail-separator",
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:5",
+          "sourceGrandparentNode": "subsection:3",
+          "sourceParentAttributes": {}
+        },
+        {
+          "sourceLeafId": 23,
+          "kind": "exact-heading-tail-separator",
+          "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+          "sourceParentNode": "heading:19",
+          "sourceGrandparentNode": "subsection:17",
+          "sourceParentAttributes": {}
+        }
+      ],
+      "scope": "Only two exact heading tails in fixed120. No title/heading words, statutory prose, citations, dates, general punctuation or namespaces waived."
+    },
+    "negativeCases": [
+      {
+        "case": "5:text",
+        "rejected": true
+      },
+      {
+        "case": "5:sourceParentTag",
+        "rejected": true
+      },
+      {
+        "case": "5:sourceParentNode",
+        "rejected": true
+      },
+      {
+        "case": "23:text",
+        "rejected": true
+      },
+      {
+        "case": "23:sourceParentTag",
+        "rejected": true
+      },
+      {
+        "case": "23:sourceParentNode",
+        "rejected": true
+      },
+      {
+        "case": "sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "pin",
+        "rejected": true
+      },
+      {
+        "case": "copied-title",
+        "rejected": true
+      }
+    ],
+    "activeWrites": 0
+  },
+  "combinedNegativeCases": 311,
+  "semanticAssessment": "Full retained own120/eightnonEnglish. NEITHERStateNORdesignatedprovider119database; liabilitysolelyincorrectstreetaddressassignment, subject121 enhancedZIPatEACHLEVELANDduediligenceeachlevel. OverlapSAMELEVELrequiresONESPECIFICjurisWITHINenhancedZIPforeachlevel. Changed121assignmentDEEMEDcompliant. REBUTTABLEpresumptionIFproviderDEMONSTRATESALLthree: reasonableresourcesdetaileddatabase, reasonableinternalcontrolsPROMPTcorrection, ALLreasonablyobtainableANDusablemunicipalannexation/incorporation/reorganization/otherboundarydatamateriallyaffectingaccuracy. SafeharborcontinuesforCOMPLIANTproviderinstatewithNO119databaseuntilLATEROF18MONTHSafter119(a)CODEapprovalBOTHFTAandMTC OR6MONTHSafterSTATEORDESIGNATEDinstatePROVIDES119(a)database. No earlierdate/automaticfixeddate/inventeddatabaseavailability/conclusivepresumption/currentcomplianceclaim. Allattributes/omissions/sourceeditions retained; no privatestandardsreconstruction. Generating-LLM comparison only; machine-unreviewed, not human legal review.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
