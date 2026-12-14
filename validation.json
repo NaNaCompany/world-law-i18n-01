@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-14T06:24:22.019145+00:00",
+  "verifiedAt": "2026-12-14T06:28:25.079389+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 169,
-  "translations": 1352,
-  "retainedTranslatedLeaves": 26280,
+  "sourceDocuments": 172,
+  "translations": 1376,
+  "retainedTranslatedLeaves": 26440,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -14,7 +14,7 @@
   "correctedV2SourcesWithRawSemanticVerification": 3,
   "initialV2SourcesWithRawSemanticVerification": 4,
   "correctedV3SourcesWithRawOfficialAnnouncementVerification": 3,
-  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 52,
+  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 55,
   "USSourceBoundAnnualAppropriationChecks": 8,
   "USSourceBoundLastSixDaysProcedureChecks": 8,
   "USSourceBoundTwoThirdsEachHouseChecks": 8,
@@ -53,7 +53,12 @@
     "4": 48,
     "5": 40
   },
-  "USTitle4V2SectionsWithRawProjectionVerification": 4,
+  "USSourceBoundTitle4PublicCustomDiscretionOathChecks": {
+    "10": 24,
+    "101": 24,
+    "9": 24
+  },
+  "USTitle4V2SectionsWithRawProjectionVerification": 7,
   "USSourceBoundTitle3Section5HeadingPunctuationChecks": 104,
   "USSourceBoundTitle3Section5ReferenceChecks": 248,
   "USSourceBoundTitle3CertificationRuleChecks": {
@@ -63,9 +68,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 1363,
-  "localLinksChecked": 27172,
-  "sitemapUrls": 1363,
+  "htmlPages": 1387,
+  "localLinksChecked": 27652,
+  "sitemapUrls": 1387,
   "queueDocuments": 23099,
   "queueTranslations": 184792,
   "sourceNoBodyDocuments": 174,
@@ -76,8 +81,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 232264219,
-  "maximumFileBytes": 61852593,
+  "sourceBytes": 233197076,
+  "maximumFileBytes": 61852902,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [
