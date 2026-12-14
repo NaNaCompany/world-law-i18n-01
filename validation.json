@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-14T06:16:20.203210+00:00",
+  "verifiedAt": "2026-12-14T06:24:22.019145+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 167,
-  "translations": 1336,
-  "retainedTranslatedLeaves": 26168,
+  "sourceDocuments": 169,
+  "translations": 1352,
+  "retainedTranslatedLeaves": 26280,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -14,7 +14,7 @@
   "correctedV2SourcesWithRawSemanticVerification": 3,
   "initialV2SourcesWithRawSemanticVerification": 4,
   "correctedV3SourcesWithRawOfficialAnnouncementVerification": 3,
-  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 50,
+  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 52,
   "USSourceBoundAnnualAppropriationChecks": 8,
   "USSourceBoundLastSixDaysProcedureChecks": 8,
   "USSourceBoundTwoThirdsEachHouseChecks": 8,
@@ -49,7 +49,11 @@
     "1": 31,
     "2": 24
   },
-  "USTitle4V2SectionsWithRawProjectionVerification": 2,
+  "USSourceBoundTitle4CivilianCustomPermissionChecks": {
+    "4": 48,
+    "5": 40
+  },
+  "USTitle4V2SectionsWithRawProjectionVerification": 4,
   "USSourceBoundTitle3Section5HeadingPunctuationChecks": 104,
   "USSourceBoundTitle3Section5ReferenceChecks": 248,
   "USSourceBoundTitle3CertificationRuleChecks": {
@@ -59,9 +63,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 1347,
-  "localLinksChecked": 26852,
-  "sitemapUrls": 1347,
+  "htmlPages": 1363,
+  "localLinksChecked": 27172,
+  "sitemapUrls": 1363,
   "queueDocuments": 23099,
   "queueTranslations": 184792,
   "sourceNoBodyDocuments": 174,
@@ -72,8 +76,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 231614028,
-  "maximumFileBytes": 61852387,
+  "sourceBytes": 232264219,
+  "maximumFileBytes": 61852593,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [

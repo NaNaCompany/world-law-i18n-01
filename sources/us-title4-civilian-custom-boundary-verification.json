@@ -1,0 +1,445 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T06:21:08.587208+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "positiveChecks": {
+    "4:ko": {
+      "4": 6
+    },
+    "4:ja": {
+      "4": 6
+    },
+    "4:zh": {
+      "4": 6
+    },
+    "4:es": {
+      "4": 6
+    },
+    "4:de": {
+      "4": 6
+    },
+    "4:fr": {
+      "4": 6
+    },
+    "4:ru": {
+      "4": 6
+    },
+    "4:pt": {
+      "4": 6
+    },
+    "5:ko": {
+      "5": 5
+    },
+    "5:ja": {
+      "5": 5
+    },
+    "5:zh": {
+      "5": 5
+    },
+    "5:es": {
+      "5": 5
+    },
+    "5:de": {
+      "5": 5
+    },
+    "5:fr": {
+      "5": 5
+    },
+    "5:ru": {
+      "5": 5
+    },
+    "5:pt": {
+      "5": 5
+    }
+  },
+  "negativeCases": [
+    {
+      "case": "4:ko:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:ko:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:ja:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:zh:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:es:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:es:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:es:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:es:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:es:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:es:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:de:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:de:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:de:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:de:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:de:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:de:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:fr:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:ru:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:condition0",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:condition1",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:condition2",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:condition3",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:condition4",
+      "rejected": true
+    },
+    {
+      "case": "4:pt:condition5",
+      "rejected": true
+    },
+    {
+      "case": "4:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "4:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "4:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "4:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "5:ko:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:ko:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:ko:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:ko:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:ko:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:ja:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:ja:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:ja:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:ja:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:ja:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:zh:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:zh:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:zh:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:zh:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:zh:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:es:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:es:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:es:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:es:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:es:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:de:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:de:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:de:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:de:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:de:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:fr:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:fr:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:fr:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:fr:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:fr:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:ru:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:ru:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:ru:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:ru:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:ru:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:pt:condition0",
+      "rejected": true
+    },
+    {
+      "case": "5:pt:condition1",
+      "rejected": true
+    },
+    {
+      "case": "5:pt:condition2",
+      "rejected": true
+    },
+    {
+      "case": "5:pt:condition3",
+      "rejected": true
+    },
+    {
+      "case": "5:pt:condition4",
+      "rejected": true
+    },
+    {
+      "case": "5:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "5:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "5:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "5:wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM assessment, not human legal review. Full pledge includes flag/Republic, one nation under God, indivisible, liberty and justice for all. Source SHOULD customs remain recommendations, with male/nonuniform/nonreligious headcover/right hand/left shoulder conditions intact. Uniform silence/faceflag/salute, MAY option for nonuniform Armed Forces and veterans preserved. Existing customs codification for civilians not required to follow one or more executive departments regulations; chapter-limited definition references1+2+EO10834pursuant thereto retained. No current constitutional enforcement/compelled-speech advice or criminal penalty invented.",
+  "activeWrites": 0,
+  "newPublishedCompletedTranslations": 0
+}
