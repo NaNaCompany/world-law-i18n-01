@@ -1,0 +1,544 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T10:29:31.159370+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "exactSectionBinding": {
+    "sourceSectionXMLSha256": "133d76f318b28ffd712393b9ee66af164f8175b669171648385bb6dbbea35e04",
+    "retainedStatutoryBodySha256": "d527c9976f2d58449dc5d5b57f7adc9dab3d5716f1404d775d16c438a00c8c55"
+  },
+  "positiveChecks": {
+    "ko": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    },
+    "ja": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    },
+    "zh": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    },
+    "es": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    },
+    "de": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    },
+    "fr": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    },
+    "ru": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    },
+    "pt": {
+      "scopeConditions": 10,
+      "sourceDollarRoundingAmounts": 3,
+      "sourceECIAcronyms": 1,
+      "exact704CompoundReferences": 1,
+      "sourceParentheticalReferences": 5
+    }
+  },
+  "positiveTotals": {
+    "scopeConditions": 80,
+    "sourceDollarRoundingAmounts": 24,
+    "sourceECIAcronyms": 8,
+    "exact704CompoundReferences": 8,
+    "sourceParentheticalReferences": 40
+  },
+  "negativeCases": [
+    {
+      "case": "ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ko:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ko:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "ko:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ja:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ja:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "ja:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "zh:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "zh:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "zh:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "es:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "es:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "es:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "de:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "de:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "de:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "fr:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "fr:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "fr:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ru:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ru:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "ru:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:3:condition2",
+      "rejected": true
+    },
+    {
+      "case": "pt:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:5:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:5:condition2",
+      "rejected": true
+    },
+    {
+      "case": "pt:5:condition3",
+      "rejected": true
+    },
+    {
+      "case": "pt:9:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:9:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:9:condition2",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-$100",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-ECI",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-704(a)(1)",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-(b)",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.Entire seven title/prose leaves; annual title2chapter11base, subjectb firstmonthGS5303adjustmenteffect, nearest100/tiehigher (notalwaysroundup), recentECI704(a)(1)/1989, comparisonFIRSTDAYFISCALYEAR, bpercentagecapBEFOREROUNDINGandSAMECALENDARYEAR. No current salary/actualindex/dates computed or invented. Source parenthetical references and source amounts remain strict.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
