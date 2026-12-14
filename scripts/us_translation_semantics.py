@@ -60,3 +60,20 @@ def check_appropriation_title_month(source,language,values):
  month={'ko':'구월','ja':'九月','zh':'九月','es':'septiembre','de':'September','fr':'septembre','ru':'сентября','pt':'setembro'}[language]
  assert values[position].count(month)==1 and re.findall(r'\d+',values[position])==['30']
  return 1
+
+def check_code_edition_interval(source,language,values):
+ if source['document']['sourceIdentifier']!='/us/usc/t1/s202':return 0
+ assert source['sourcePublishedCommit']==PIN and source['document']['sourceAdapter']=='uslm-section-text-v1'
+ position=next(i for i,x in enumerate(source['leaves']) if x['id']==16)
+ assert 'In the case of each code new editions shall not be published oftener than once in each five years.' in source['leaves'][position]['text']
+ bound={
+ 'ko':'오년에 한 번보다 더 자주 간행하여서는 안 된다',
+ 'ja':'五年に一度を超える頻度で刊行してはならない',
+ 'zh':'不得超过每五年一次',
+ 'es':'no se publicarán con una frecuencia superior a una vez cada cinco años',
+ 'de':'dürfen nicht häufiger als einmal in jeweils fünf Jahren veröffentlicht werden',
+ 'fr':'ne doivent pas être publiées plus d’une fois tous les cinq ans',
+ 'ru':'не должны публиковаться чаще одного раза в пять лет',
+ 'pt':'não deverão ser publicadas mais de uma vez a cada cinco anos'}[language]
+ assert values[position].count(bound)==1
+ return 1
