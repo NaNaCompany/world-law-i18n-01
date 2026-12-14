@@ -77,3 +77,22 @@ def check_code_edition_interval(source,language,values):
  'pt':'não deverão ser publicadas mais de uma vez a cada cinco anos'}[language]
  assert values[position].count(bound)==1
  return 1
+
+def check_code_evidence_distinction(source,language,values):
+ if source['document']['sourceIdentifier']!='/us/usc/t1/s204':return 0
+ assert source['sourcePublishedCommit']==PIN
+ positions={x['id']:i for i,x in enumerate(source['leaves'])}
+ for index in [6,13]:assert 'establish prima facie' in source['leaves'][positions[index]]['text']
+ assert 'whenever titles of such Code shall have been enacted into positive law' in source['leaves'][positions[8]]['text'] and 'legal evidence' in source['leaves'][positions[8]]['text']
+ prima,positive,legal={
+ 'ko':('일응 입증','실정법으로 제정된 경우','법률상 증거'),
+ 'ja':('一応立証','実定法として制定されている場合','法律上の証拠'),
+ 'zh':('初步证明','已制定为实定法','法律证据'),
+ 'es':('prima facie','se hayan promulgado como derecho positivo','prueba legal'),
+ 'de':('prima facie','als positives Recht erlassen worden sind','gesetzliches Beweismittel'),
+ 'fr':('prima facie','ont été adoptés en droit positif','preuve légale'),
+ 'ru':('(prima facie)','приняты в качестве позитивного права','юридическим доказательством'),
+ 'pt':('prima facie','tenham sido promulgados como direito positivo','prova legal')}[language]
+ for index in [6,13]:assert values[positions[index]].count(prima)==1
+ assert positive in values[positions[8]] and legal in values[positions[8]]
+ return 1

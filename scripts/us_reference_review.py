@@ -70,3 +70,13 @@ def section112b_reference_checks(source,mapping,values):
   position=next(i for i,x in enumerate(source['leaves']) if x['id']==index);assert 'article II of the Constitution of the United States' in source['leaves'][position]['text']
   assert len(re.findall(r'(?<![A-Za-z])II(?![A-Za-z])',values[position]))==1
  return checked,2
+
+def section204_citation_checks(source,values):
+ if source['document']['sourceIdentifier']!='/us/usc/t1/s204':return 0
+ assert source['sourcePublishedCommit']==PIN and source['document']['sourceSha256']==XML_SHA
+ forms={18:['D.C. Code'],23:['U.S.C., Sup.\u2001\u2001','D.C. Code, Sup.\u2001\u2001'],28:['U.S.C.,\u2001\u2001ed.','D.C. Code, \u2000\u2000\u2000\u2000ed.']};checks=0
+ for index,expected in forms.items():
+  position=next(i for i,x in enumerate(source['leaves']) if x['id']==index)
+  assert re.findall('“([^”]+)”',source['leaves'][position]['text'])==expected
+  for form in expected:assert values[position].count(form)==1;checks+=1
+ return checks
