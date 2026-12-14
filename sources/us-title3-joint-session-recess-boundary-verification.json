@@ -1,0 +1,457 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T10:09:33.639518+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "exactSectionBinding": {
+    "sourceSectionXMLSha256": "ebd816e360bc8d8fa6a307fc879601320af175c84e790f89986d4f70a776012c",
+    "retainedStatutoryBodySha256": "8b11bc5b03cae108abdd374c16ccdcd672516f1335bb0e2c8f4117e2bc883f11"
+  },
+  "positiveChecks": {
+    "ko": 13,
+    "ja": 13,
+    "zh": 13,
+    "es": 13,
+    "de": 13,
+    "fr": 13,
+    "ru": 13,
+    "pt": 13
+  },
+  "negativeCases": [
+    {
+      "case": "ko:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition3",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition4",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition5",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition6",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition7",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition8",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition9",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition10",
+      "rejected": true
+    },
+    {
+      "case": "ko:condition11",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition3",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition4",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition5",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition6",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition7",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition8",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition9",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition10",
+      "rejected": true
+    },
+    {
+      "case": "ja:condition11",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition2",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition3",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition4",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition5",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition6",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition7",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition8",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition9",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition10",
+      "rejected": true
+    },
+    {
+      "case": "zh:condition11",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "es:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:condition2",
+      "rejected": true
+    },
+    {
+      "case": "es:condition3",
+      "rejected": true
+    },
+    {
+      "case": "es:condition4",
+      "rejected": true
+    },
+    {
+      "case": "es:condition5",
+      "rejected": true
+    },
+    {
+      "case": "es:condition6",
+      "rejected": true
+    },
+    {
+      "case": "es:condition7",
+      "rejected": true
+    },
+    {
+      "case": "es:condition8",
+      "rejected": true
+    },
+    {
+      "case": "es:condition9",
+      "rejected": true
+    },
+    {
+      "case": "es:condition10",
+      "rejected": true
+    },
+    {
+      "case": "es:condition11",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "de:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:condition2",
+      "rejected": true
+    },
+    {
+      "case": "de:condition3",
+      "rejected": true
+    },
+    {
+      "case": "de:condition4",
+      "rejected": true
+    },
+    {
+      "case": "de:condition5",
+      "rejected": true
+    },
+    {
+      "case": "de:condition6",
+      "rejected": true
+    },
+    {
+      "case": "de:condition7",
+      "rejected": true
+    },
+    {
+      "case": "de:condition8",
+      "rejected": true
+    },
+    {
+      "case": "de:condition9",
+      "rejected": true
+    },
+    {
+      "case": "de:condition10",
+      "rejected": true
+    },
+    {
+      "case": "de:condition11",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition2",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition3",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition4",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition5",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition6",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition7",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition8",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition9",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition10",
+      "rejected": true
+    },
+    {
+      "case": "fr:condition11",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition2",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition3",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition4",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition5",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition6",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition7",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition8",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition9",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition10",
+      "rejected": true
+    },
+    {
+      "case": "ru:condition11",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition2",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition3",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition4",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition5",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition6",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition7",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition8",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition9",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition10",
+      "rejected": true
+    },
+    {
+      "case": "pt:condition11",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-hour",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.Entire section16 seating list including Speaker immediately SenatePresidentleft and Senators presidingright, Clerkdesk/front/bothsides; dissolution barred until count AND declaration. Conditional eitherHouse separate ownrecess, nextCALENDARDAY Sundayexcepted10AM; nofurtherrecess ifnotcompleteBEFOREFIFTHcalendar-day-afterfirstjointsession. Sundayexception not copied to fifth-day count. No current-meeting/calendar-date reconstruction.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
