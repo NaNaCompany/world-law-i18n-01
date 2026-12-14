@@ -1,0 +1,522 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T07:34:24.254765+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "sourceSectionXMLSha256": "5fc40184188d9e85cdf40ba90a6ccc5eaaaa1144be8aac859f79d88e98ff7e29",
+    "retainedStatutoryBodySha256": "d97b8c6f70e484d7513f4413c7b0df0532a811207c5993e85b31132bdab1e451"
+  },
+  "positiveChecks": {
+    "ko": 15,
+    "ja": 15,
+    "zh": 15,
+    "es": 15,
+    "de": 15,
+    "fr": 15,
+    "ru": 15,
+    "pt": 15
+  },
+  "negativeCases": [
+    {
+      "case": "ko:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "ko:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "ko:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "ja:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "ja:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "zh:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "zh:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "es:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "es:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "de:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "de:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "fr:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "fr:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "ru:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "ru:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday0",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday1",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday2",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday3",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday4",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday5",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday6",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday7",
+      "rejected": true
+    },
+    {
+      "case": "pt:weekday8",
+      "rejected": true
+    },
+    {
+      "case": "pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:3:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:11:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:15:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:ordered-date-numbers-swapped",
+      "rejected": true
+    },
+    {
+      "case": "pt:twentyfour-to-twelve",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review. All32sourceleaves/order, eight actual title/prose leaves per language, complete holiday list. Nine relative weekdays in original order, 11fixedday numbers1/20/12/29/14/4/27/17/27/11/25 in exact sequence, halfstaff until noon, MAY24hours with darkness illumination, inclement-weather exception. No actual current-year dates invented. All daily/public-building/polling-place/schoolday scope and SHOULD recommendations retained.",
+  "numericOverrideIntroduced": false,
+  "activeWrites": 0,
+  "newPublishedCompletedTranslations": 0
+}

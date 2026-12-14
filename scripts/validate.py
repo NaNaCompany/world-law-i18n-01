@@ -64,7 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter()
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter();us_flag_calendar_checks=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -221,6 +221,8 @@ for d in manifest['documents']:
   us_tax_limit_checks.update(check_us_tax_limits(source,d['targetLanguage'],values))
   from us_seal_seat_review import check as check_us_seal_seat
   us_seal_seat_checks.update(check_us_seal_seat(source,d['targetLanguage'],values))
+  from us_flag_calendar_review import check as check_us_flag_calendar
+  us_flag_calendar_checks+=check_us_flag_calendar(source,d['targetLanguage'],values)
   us_distribution_checks.update(check_us_distribution(source,d['targetLanguage'],values))
   us_code_citation_template_checks+=section204_citation_checks(source,values)
   us_code_evidence_distinction_checks+=check_code_evidence_distinction(source,d['targetLanguage'],values)
@@ -503,6 +505,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundTitle4TaxClosingPeriods':us_title4_tax_closing_checks,
  'USSourceBoundTitle4TaxAuthorizationJurisdictionLimits':dict(us_tax_limit_checks),
  'USSourceBoundTitle4SealSeatExpressExceptionDiseaseChecks':dict(us_seal_seat_checks),
+ 'USSourceBoundTitle4FlagCalendarWeekdayLightingWeatherChecks':us_flag_calendar_checks,
  'USTitle4V2SectionsWithRawProjectionVerification':sum(p.get('sourceCodeTitle')==4 for p in manifest['documents'])//8,
  'USSourceBoundTitle3Section5HeadingPunctuationChecks':us_title3_heading_punctuation_checks,
  'USSourceBoundTitle3Section5ReferenceChecks':us_title3_section5_reference_checks,
