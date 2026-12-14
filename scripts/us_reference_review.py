@@ -11,6 +11,18 @@ def source_nodes(source):
 def preserved_citations(source,mapping):
  requested=mapping.get('preservedSourceReferenceLeaves',{})
  if not requested:return {},None
+ if source['document']['sourceIdentifier']=='/us/usc/t3/s5':
+  from us_title3_projection import PIN as PIN3,XML_SHA as XML3
+  assert source['sourcePublishedCommit']==PIN3 and source['document']['sourceSha256']==XML3
+  assert source['document']['sourceSectionXMLSha256']=='1137b226e54a63e1eca2ba91197a532ec4bf656bcf3c4db04920b3263b917646' and source['document']['retainedStatutoryBodySha256']=='cd8f4099eb499dbecc4b0ac81bbba8153362b297c0157a0d4498b4e556dde856'
+  bindings=[(8,'heading:9','paragraph:7'),(15,'heading:14','paragraph:12'),(34,'heading:28','subsection:26'),(48,'heading:39','subsection:37'),(56,'heading:48','subparagraph:46'),(63,'heading:53','subparagraph:51'),(71,'heading:58','paragraph:56'),(82,'heading:67','paragraph:65'),(87,'heading:72','subparagraph:70'),(94,'heading:77','subparagraph:75'),(110,'heading:89','subparagraph:87'),(117,'heading:94','subparagraph:92'),(127,'heading:100','paragraph:98')]
+  assert requested=={str(index):'.—' for index,_,_ in bindings}
+  nodes=source_nodes(source);leaves={x['id']:x for x in source['leaves']};rows=[]
+  for index,node,parent in bindings:
+   leaf=leaves[index];assert leaf['text']=='.—' and leaf['sourceParentTag']=='heading' and leaf['sourceParentNode']==node
+   assert nodes[node]==(parent,'{http://xml.house.gov/schemas/uslm/1.0}heading',{})
+   rows.append({'sourceLeafId':index,'kind':'source-heading-separator-punctuation','sourceTextSha256':sha('.—'),'sourceParentNode':node,'sourceGrandparentNode':parent,'sourceParentAttributes':{}})
+  return requested,{'sourcePublishedCommit':PIN3,'sourceSectionXMLSha256':source['document']['sourceSectionXMLSha256'],'sourceBodySha256':source['document']['retainedStatutoryBodySha256'],'preservedLeaves':rows,'scope':'Only thirteen exact period/em-dash heading-tail leaves in this fixed Title3section5 tree. No statutory words, standalone citation prose, general punctuation or foreign-namespace exemption.'}
  assert source['sourcePublishedCommit']==PIN and source['document']['sourceSha256']==XML_SHA
  if source['document']['sourceIdentifier']=='/us/usc/t1/s112b':
   assert source['document']['sourceSectionXMLSha256']=='38219aab73b8367a1d79b2803585b61889c523ab7160d6d256bddc980bfde799'
@@ -80,3 +92,15 @@ def section204_citation_checks(source,values):
   assert re.findall('“([^”]+)”',source['leaves'][position]['text'])==expected
   for form in expected:assert values[position].count(form)==1;checks+=1
  return checks
+
+def section3_5_reference_checks(source,values):
+ if source['document']['sourceIdentifier']!='/us/usc/t3/s5':return 0
+ from us_title3_projection import PIN as PIN3,XML_SHA as XML3
+ assert source['sourcePublishedCommit']==PIN3 and source['document']['sourceSha256']==XML3
+ assert source['document']['sourceSectionXMLSha256']=='1137b226e54a63e1eca2ba91197a532ec4bf656bcf3c4db04920b3263b917646'
+ checked=0;pattern=r'\([A-Za-z0-9]+\)(?:\([A-Za-z0-9]+\))*'
+ for leaf,value in zip(source['leaves'],values):
+  expected=re.findall(pattern,leaf['text']);actual=re.findall(pattern,value);assert sorted(expected)==sorted(actual),('Title3section5 parenthesized reference changed',leaf['id']);checked+=len(expected)
+ position=next(i for i,x in enumerate(source['leaves']) if x['id']==103);assert '2284(b)(2)' in source['leaves'][position]['text'] and values[position].count('2284(b)(2)')==1
+ assert checked==31
+ return checked

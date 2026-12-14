@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-14T04:54:21.208599+00:00",
+  "snapshotAt": "2026-12-14T05:16:52.900470+00:00",
   "publishedPins": {
     "world-law-portal": "257c695dc2b9d6eb775225fd38ac2e22c619c2e0",
     "world-law-jp-01": "36f9a13ea6851e0257927a488a532bf178dd2d29",
@@ -7382,7 +7382,7 @@
   ],
   "totalSourceDocuments": 23052,
   "targetTranslations": 184416,
-  "completedTranslations": 1312,
+  "completedTranslations": 1320,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1155942,9 +1155942,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly approved Title3rawXML/ownchapter-subchapter-part paths/namespace/attrs/leaves/omission partition/officialstatutorycontainer/publicfixedGitHTTP verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1159701,5 +1159710,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T04:55:54.778728+00:00"
+  "updatedAt": "2026-12-14T05:21:42.136700+00:00"
 }

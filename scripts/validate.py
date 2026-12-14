@@ -64,7 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter()
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter()
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -184,6 +184,7 @@ for d in manifest['documents']:
    assert d['sourcePreservedReferenceLeaves']==preserved_us_references and d['sourcePreservedReferenceVerification']==preserved_us_reference_review
    assert all(translated.leaves[key]==value for key,value in preserved_us_references.items())
    if source['document']['sourceIdentifier']=='/us/usc/t1/s111':us_preserved_reference_checks+=len(preserved_us_references)
+   elif source['document']['sourceIdentifier']=='/us/usc/t3/s5':us_title3_heading_punctuation_checks+=13
    else:
     assert source['document']['sourceIdentifier']=='/us/usc/t1/s112b';us_preserved_code_citations+=4;us_preserved_citation_punctuation+=1
   from us_reference_review import section112b_reference_checks
@@ -197,6 +198,10 @@ for d in manifest['documents']:
   from us_translation_semantics import check_code_evidence_distinction
   from us_distribution_review import check as check_us_distribution
   from us_electoral_review import check as check_us_electoral
+  from us_reference_review import section3_5_reference_checks
+  from us_certification_review import check as check_us_certification
+  us_title3_section5_reference_checks+=section3_5_reference_checks(source,values)
+  us_certification_checks.update(check_us_certification(source,d['targetLanguage'],values))
   us_electoral_checks.update(check_us_electoral(source,d['targetLanguage'],values))
   us_distribution_checks.update(check_us_distribution(source,d['targetLanguage'],values))
   us_code_citation_template_checks+=section204_citation_checks(source,values)
@@ -471,6 +476,9 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundCodeEvidenceDistinctionChecks':us_code_evidence_distinction_checks,
  'USSourceBoundDistributionRuleChecks':dict(us_distribution_checks),
  'USSourceBoundElectoralTemporalQuantityChecks':dict(us_electoral_checks),
+ 'USSourceBoundTitle3Section5HeadingPunctuationChecks':us_title3_heading_punctuation_checks,
+ 'USSourceBoundTitle3Section5ReferenceChecks':us_title3_section5_reference_checks,
+ 'USSourceBoundTitle3CertificationRuleChecks':dict(us_certification_checks),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,

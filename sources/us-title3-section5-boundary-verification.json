@@ -1,0 +1,316 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T05:16:21.569978+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceSectionXMLSha256": "1137b226e54a63e1eca2ba91197a532ec4bf656bcf3c4db04920b3263b917646",
+  "sourceBodySha256": "cd8f4099eb499dbecc4b0ac81bbba8153362b297c0157a0d4498b4e556dde856",
+  "positiveSourceBoundChecks": {
+    "headingPunctuation": 104,
+    "parenthesizedReferences": 248,
+    "numericLeafComparisons": 1128,
+    "certificationRules": {
+      "deadline6": 8,
+      "sixOriginals": 8,
+      "twoCircuitOneDistrict": 8,
+      "nonapplication2284b2": 8,
+      "SupremeCourtReviewMay": 8
+    }
+  },
+  "negativeCases": [
+    {
+      "case": "ko-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "ko-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "ko-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "ko-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "ko-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "ko-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "ko-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "ko-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "ja-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "ja-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "ja-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "ja-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "ja-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "ja-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "ja-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "ja-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "zh-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "zh-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "zh-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "zh-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "zh-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "zh-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "zh-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "zh-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "es-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "es-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "es-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "es-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "es-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "es-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "es-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "es-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "de-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "de-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "de-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "de-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "de-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "de-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "de-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "de-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "fr-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "fr-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "fr-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "fr-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "fr-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "fr-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "fr-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "fr-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "ru-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "ru-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "ru-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "ru-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "ru-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "ru-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "ru-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "ru-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "pt-removed-deadline6",
+      "rejected": true
+    },
+    {
+      "case": "pt-removed-sixOriginals",
+      "rejected": true
+    },
+    {
+      "case": "pt-removed-twoCircuitOneDistrict",
+      "rejected": true
+    },
+    {
+      "case": "pt-removed-nonapplication2284b2",
+      "rejected": true
+    },
+    {
+      "case": "pt-removed-SupremeCourtReviewMay",
+      "rejected": true
+    },
+    {
+      "case": "pt-wrong-procedural-exception-letter",
+      "rejected": true
+    },
+    {
+      "case": "pt-six-to-seven-day-deadline",
+      "rejected": true
+    },
+    {
+      "case": "pt-changed-heading-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "extra-statutory-prose-copy-waiver",
+      "rejected": true
+    },
+    {
+      "case": "different-requested-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "wrong-section-tree-hash",
+      "rejected": true
+    },
+    {
+      "case": "wrong-source-body-hash",
+      "rejected": true
+    },
+    {
+      "case": "wrong-source-published-pin",
+      "rejected": true
+    },
+    {
+      "case": "wrong-punctuation-parent-node",
+      "rejected": true
+    },
+    {
+      "case": "punctuation-waiver-in-another-section",
+      "rejected": true
+    }
+  ],
+  "semanticReview": {
+    "sourceLeafCount": 141,
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceSnapshotPartial": true,
+    "reviewScope": "43actualprose/titleleavesperlanguagefullytranslated;13exactheading-tailperiod/em-dashleavespreservedONLYunderpublishedTitle3pin/XML/sectiontree/bodyhash/leaf/heading/grandparent/attributesbindings;numericheading3preservedunderexistingnumeric-onlyrule,notcountedasLLMprose. StateexecutiveMUSTISSUEBYDATE6DAYSBEFOREmeetingTIME,underappointmentANDascertainmentLAWENACTEDPRIORELECTIONDAY. NamesappointedPLUSofficialcanvassORotherdeterminationofALLvotesforeachpersonreceivingANYappointmentvotes,nounanimity-only/winner-onlyfilter. StateSEALandATLEASTONEState-determinedSECURITYFEATUREforauthenticity,noneinvented. IMMEDIATEFASTESTAVAILABLEArchivisttransmission;SIXDUPLICATEORIGINALSSAMECERTIFICATEtoStateelectorsONORBEFORESECTION7MEETINGDAY,notmerecopies/not6daytriggerforbothduties. FORSECTION15PURPOSES certificateconclusiveINCONGRESSasState-appointed-electordeterminationEXCEPT(B);ANYStateORFederalJUDICIALRELIEFGRANTEDBEFOREMEETINGDATErequiringissueORrevisionREPLACESANDSUPERSEDESALLOTHERSsubmittedhere. FederalcourtdecisiononUSCONSTITUTION/LAWFEDERALQUESTIONSconclusiveINCONGRESS,notallStatequestions/wholecertificateunchecked. AggrievedPresidentORVPcandidateactionUNDERUSConstitutionORlawasissuance(a)(1)ORtransmission(b);literalreferencespreserved,notcorrectedintonewlegalconditions. VENUEfederalDistrictCourtdistrictcontainingSTATECAPITAL,noactualcityinvented. THREEJUDGEPANELUNDER28section2284EXCEPTTWOcircuitappealsjudgesANDONEjudgeofdistrictwhereactionfiled;2284(b)(2)DOESNOTAPPLY,noblanketproceduralwaiver. CourtMUSTprioritize/expeditemaximumpossibleCONSISTENTALLOTHERCHAPTER/USLAWDEADLINES. NOTWITHSTANDING28section1253,finalpanel(B)judgmentMAYdirectSupremeCourtreviewbyCERTIORARIGRANTEDONANYPARTYPETITION,EXPEDITEDsothatLOWERCOURTFINALORDERONREMANDMAYOCCURONORBEFOREDAYBEFOREMEETINGTIME;notautomaticappealright/notguaranteedfinalorderbydate. ConstructionSOLELYVENUE/EXPEDITEDproceduresforstatedaggrievedcandidateactions;DOESNOTPREEMPTORDISPLACEANYEXISTINGSTATEORFEDCAUSEOFACTION. 31parenthesizedreferencesperlanguage,6daydirection/sixoriginals/2+1panel/nonapplication/MAYchecked. Allsourcewordingretainedthroughescapedmappings,namespaces/attrs/numbering/leaforder/nativeomissionpositionspreserved;excludednotes/underlyingmaterialnotreconstructed. Edition/release/XMLcreation/retrievalseparatefromcommencement;machine-unreviewed,nothumanlegalreview/electionadvice/currentforce/authenticitycertification."
+  },
+  "semanticAssessmentIsGeneratingLLMReviewNotHumanLegalReview": true,
+  "sourceOrPriorCompletedTranslationFilesChanged": false,
+  "newPublishedCompletedTranslations": 0
+}
