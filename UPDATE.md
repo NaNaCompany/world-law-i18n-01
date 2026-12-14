@@ -1,3 +1,13 @@
+## 2026-12-14 — Election definitions and conditional constitutional severability
+
+Added eight complete retained-body translations each of Title 3 sections 21 and 22: 227 source snapshots/renderings, 1,816 translations and 1,827 HTML pages. All 1,800 prior law HTML pages remain unchanged. Every seven title/prose leaves per target are translated; no new source-copy or punctuation exemption is used.
+
+Section 21 preserves Tuesday after the first Monday in November, the fourth-year interval, and the cumulative conditions for modifying a popular-vote State's voting period: extraordinary and catastrophic force majeure, necessity and State laws enacted before that day. It includes the District of Columbia within the defined term and keeps the Governor/Mayor default with the express preexisting-law-or-constitution exception for another State executive. No actual election date, disaster or unrestricted postponement authority is asserted. Section 22 keeps the conditional unconstitutionality holding, the provision/application distinction, and the unaffected remainder and applications to persons or circumstances.
+
+Source-bound conditions: section 21=144, section 22=40; 192 semantic/source-pin negative cases. Title 13's catalog is appended only to the pending independent-intake backlog: ten catalogs and 11,039 observed uncollapsed snapshots. Here only its exact frozen catalog Git SHA and 65-record count are verified; no body, rights, adapter, admitted-source or completed-translation claim is added. All nine prior catalog entries and every other queue field remain unchanged.
+
+All original structures, dates, editions, omissions, provenance, original/official/peer links, publisher integrations, GTM noscript, local-host guards, stable shared banner and small gray localized LLM/unofficial notices remain. Originals, shared files and all active-state files receive no writes. Exact Pages/full actual HTTP remain separate release gates. Human legal review, current legal force, browser rendering, ad delivery and indexing are unverified.
+
 ## 2026-12-14 — Mobile-service definitions and complete retained Title 4 source coverage
 
 Added eight complete retained-body translations of Title 4 section 124: 225 source snapshots/renderings, 1,800 translations and 1,811 HTML pages. All 1,792 previous law HTML pages remain unchanged. Each target translates all 39 title/prose leaves and both reference-date leaves. Twelve heading separators and the date-closing period are bound to exact immutable source nodes.

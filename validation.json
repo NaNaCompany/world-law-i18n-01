@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-14T12:21:19.625519+00:00",
+  "verifiedAt": "2026-12-14T12:29:11.776427+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 225,
-  "translations": 1800,
-  "retainedTranslatedLeaves": 37352,
+  "sourceDocuments": 227,
+  "translations": 1816,
+  "retainedTranslatedLeaves": 37544,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -14,7 +14,7 @@
   "correctedV2SourcesWithRawSemanticVerification": 3,
   "initialV2SourcesWithRawSemanticVerification": 4,
   "correctedV3SourcesWithRawOfficialAnnouncementVerification": 3,
-  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 108,
+  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 110,
   "USSourceBoundAnnualAppropriationChecks": 8,
   "USSourceBoundLastSixDaysProcedureChecks": 8,
   "USSourceBoundTwoThirdsEachHouseChecks": 8,
@@ -205,6 +205,10 @@
     "sourceParentheticalReferences": 200
   },
   "USSourceBoundTitle4MobileDefinitionsNonlexicalReferences": 104,
+  "USSourceBoundTitle3ElectionDefinitionsSeverabilityChecks": {
+    "21": 144,
+    "22": 40
+  },
   "USTitle4V2SectionsWithRawProjectionVerification": 47,
   "USSourceBoundTitle3Section5HeadingPunctuationChecks": 104,
   "USSourceBoundTitle3Section5ReferenceChecks": 248,
@@ -215,9 +219,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 1811,
-  "localLinksChecked": 36132,
-  "sitemapUrls": 1811,
+  "htmlPages": 1827,
+  "localLinksChecked": 36452,
+  "sitemapUrls": 1827,
   "queueDocuments": 23099,
   "queueTranslations": 184792,
   "sourceNoBodyDocuments": 174,
@@ -228,8 +232,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 253899074,
-  "maximumFileBytes": 61871868,
+  "sourceBytes": 254531789,
+  "maximumFileBytes": 61873571,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [

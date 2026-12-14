@@ -7401,7 +7401,7 @@
   ],
   "totalSourceDocuments": 23099,
   "targetTranslations": 184792,
-  "completedTranslations": 1800,
+  "completedTranslations": 1816,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1157116,9 +1157116,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly approved Title3rawXML/ownchapter-subchapter-part paths/namespace/attrs/leaves/omission partition/officialstatutorycontainer/publicfixedGitHTTP verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1157184,9 +1157193,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly approved Title3rawXML/ownchapter-subchapter-part paths/namespace/attrs/leaves/omission partition/officialstatutorycontainer/publicfixedGitHTTP verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1163465,7 +1163483,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T12:19:45.322326+00:00",
+  "updatedAt": "2026-12-14T12:27:32.843221+00:00",
   "pendingPublishedCatalogIntakes": {
     "recordedAt": "2026-12-14T11:08:12.687181+00:00",
     "purpose": "Persist newly approved published source catalog pins as intake backlog, without representing approval as independent body/rights/adapter verification.",
@@ -1163695,6 +1163713,32 @@
         ],
         "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds.",
         "catalogPinObservedAt": "2026-12-14T11:51:58.843226+00:00"
+      },
+      {
+        "codeTitle": 13,
+        "sourceRepository": "world-law-us-02",
+        "sourcePublishedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+        "catalogPath": "catalog-shards/us-title13-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title13-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "2b9143140132bc2521d57fef12018736fab4f3091fed6b27885249d265463a6f",
+        "catalogBytes": 638872,
+        "sourceSnapshotsObservedInCatalog": 65,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title13/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific adapter and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds.",
+        "catalogPinObservedAt": "2026-12-14T12:24:50.223394+00:00"
       }
     ],
     "admittedSourceDocumentsAdded": 0,
