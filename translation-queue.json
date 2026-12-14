@@ -7401,7 +7401,7 @@
   ],
   "totalSourceDocuments": 23099,
   "targetTranslations": 184792,
-  "completedTranslations": 2048,
+  "completedTranslations": 2056,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1158810,9 +1158810,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly approved Title3rawXML/ownchapter-subchapter-part paths/namespace/attrs/leaves/omission partition/officialstatutorycontainer/publicfixedGitHTTP verified. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1163744,7 +1163753,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T15:05:44.479259+00:00",
+  "updatedAt": "2026-12-14T15:35:19.925035+00:00",
   "pendingPublishedCatalogIntakes": {
     "recordedAt": "2026-12-14T11:08:12.687181+00:00",
     "purpose": "Persist newly approved published source catalog pins as intake backlog, without representing approval as independent body/rights/adapter verification.",
@@ -1164052,6 +1164061,32 @@
         ],
         "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds.",
         "catalogPinObservedAt": "2026-12-14T14:11:09.396128+00:00"
+      },
+      {
+        "codeTitle": 16,
+        "sourceRepository": "world-law-us-03",
+        "sourcePublishedCommit": "885d47dd729c75b010facf2c12befb48a87ed79a",
+        "catalogPath": "catalog-shards/us-title16-pl119-154-20261214.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us-03/catalog-shards/us-title16-pl119-154-20261214.json",
+        "catalogRawGitBlobSha256": "15d3d1d5e8ed9544ff213efc145406ccdb4eac3600fc3ceaa206598051cc82bf",
+        "catalogBytes": 47159442,
+        "sourceSnapshotsObservedInCatalog": 4461,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent final approved release; workspace read-only .tools/world-law-us-20261214-title16/completion.json",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256",
+          "Uncollapsed top-level source snapshot record count only"
+        ],
+        "notVerifiedHere": [
+          "Raw normative source body",
+          "Official HTML comparison",
+          "Source reuse and legal form",
+          "Source-bound title-specific v15 adapter, repeal/bracketed-Act mappings and negative cases",
+          "Document language and eight actual translations"
+        ],
+        "completionAccounting": "No completed source/translation added; not admitted to existing documents counters until independent intake succeeds. No private works, memorial IP or omitted tables are licensed or reconstructed by this metadata.",
+        "catalogPinObservedAt": "2026-12-14T15:28:21.918344+00:00"
       }
     ],
     "admittedSourceDocumentsAdded": 0,
