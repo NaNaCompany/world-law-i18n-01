@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T23:18:17.719295+00:00",
+  "initialBuildExitCode": 1,
+  "validatorNotStartedAfterFailedBuild": true,
+  "mappingRowsUpdated": 2,
+  "localizedSourceOmissionNotices": 16,
+  "negativeCasesRejected": 16,
+  "actualTranslatedBodyArraysChanged": 0,
+  "sourceOrOmissionRecordsChanged": 0,
+  "moduleSha256": "b5ed0da8304490d104246a2c515f1c2c04901bc89782aeff431d3b01345e2818",
+  "documents": [
+    {
+      "sourceId": "de-gii-gkvbegrg-2003-20250321223508-b481b4947942",
+      "beforeMappingSha256": "659bb7c180532061276dfdb4a8dac1c726c685893edaad85acd1e22ab7417021",
+      "afterMappingSha256": "d3d00f11bf4d258969d73e614be1ff910ca450dd8a45a2e98584f9572e620e9d",
+      "allOtherFieldsAndActualTargetArraysUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-kbnanrg-20260506175122-e1f0965445ff",
+      "beforeMappingSha256": "ddf81f71dc89238e2f1c5627ca953610fb314dcb8e102577e35346324c4af9df",
+      "afterMappingSha256": "6bfa028fce8c014a11227a640d945a0fbb266d874008c5e00dcddb25e4e592e9",
+      "allOtherFieldsAndActualTargetArraysUnchanged": true
+    }
+  ],
+  "activeWrites": 0
+}

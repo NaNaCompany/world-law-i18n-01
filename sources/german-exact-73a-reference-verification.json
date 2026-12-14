@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T23:15:50.088320+00:00",
+  "stage": "actual-captured-source-additional-reference-negative-tests",
+  "sourceId": "de-gii-gkvbegrg-2003-20250321223508-b481b4947942",
+  "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+  "moduleSha256": "baeabbeaa98574921f3408a2f991b9479497db2db0158a48f29fc2875fc6d557",
+  "negativeCasesRejected": 16,
+  "negativeCases": [
+    {
+      "lang": "ko",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "ko",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "en",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "en",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "ja",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "ja",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "zh",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "zh",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "es",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "es",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "fr",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "fr",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "ru",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "ru",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "pt",
+      "wrongReference": "73b",
+      "rejected": true,
+      "sameNumericMultiset": true
+    },
+    {
+      "lang": "pt",
+      "wrongReference": "73aa",
+      "rejected": true,
+      "sameNumericMultiset": true
+    }
+  ],
+  "activeWrites": 0
+}
