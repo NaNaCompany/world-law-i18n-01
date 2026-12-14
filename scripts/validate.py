@@ -61,6 +61,7 @@ class GermanProjection(HTMLParser):
 manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
 htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={};announcement_sources_verified={};us_sources_verified={};us_amount_checks=0
+us_procedure_checks=collections.Counter()
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -167,7 +168,9 @@ for d in manifest['documents']:
   assert d['effectiveDate']==source['document']['effectiveDate'] and d['promulgationDate']==source['document']['promulgationDate']
  if us:
   from us_translation_semantics import check as check_us_semantics
+  from us_translation_semantics import check_legislative_procedure
   us_amount_checks+=check_us_semantics(source,m,d['targetLanguage'],values)
+  us_procedure_checks.update(check_legislative_procedure(source,d['targetLanguage'],values))
   from us_registered_sections import verify as verify_us,case as us_case
   from us_section_projection import Projection as USProjection,POLICY as US_POLICY
   document=source['document'];assert d['sourceLanguage']=='en' and d['targetLanguage']!='en' and d['sourceReuseReview']['policy']==US_POLICY
@@ -417,6 +420,9 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'correctedV3SourcesWithRawOfficialAnnouncementVerification':len(announcement_sources_verified),
  'USOwnCodeSectionsWithRawNamespaceProjectionVerification':len(us_sources_verified),
  'USSourceBoundAnnualAppropriationChecks':us_amount_checks,
+ 'USSourceBoundLastSixDaysProcedureChecks':us_procedure_checks['sixDayProcedure'],
+ 'USSourceBoundTwoThirdsEachHouseChecks':us_procedure_checks['twoThirdsEachHouse'],
+ 'USSourceBoundTwoDistinctSavingsExceptionChecks':us_procedure_checks['twoDistinctSavingsExceptions'],
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,

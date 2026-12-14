@@ -21,3 +21,33 @@ def check(source,mapping,language,values):
  assert sorted(int(x) for x in re.findall(r'\d+',text.replace(amount,'')))==[202,203]
  assert mapping['semanticReview']['sourceUSMonetaryAmountUSD']==6500
  return 1
+
+def check_legislative_procedure(source,language,values):
+ identifier=source['document']['sourceIdentifier'];result={'sixDayProcedure':0,'twoThirdsEachHouse':0,'twoDistinctSavingsExceptions':0}
+ if identifier not in {'/us/usc/t1/s106','/us/usc/t1/s106a','/us/usc/t1/s109'}:return result
+ assert source['sourcePublishedCommit']==PIN
+ position=next(i for i,x in enumerate(source['leaves']) if x['id']==3);original=source['leaves'][position]['text'];text=values[position]
+ if identifier=='/us/usc/t1/s106':
+  assert 'During the last six days of a session' in original and 'upon the order of Congress by concurrent resolution.' in original
+  six={'ko':'마지막 엿새','ja':'最後の六日間','zh':'最后六天','es':'últimos seis días','de':'letzten sechs Tage','fr':'six derniers jours','ru':'последние шесть дней','pt':'últimos seis dias'}[language]
+  concurrent='resolución concurrente' if language=='es' else 'concurrent resolution'
+  assert six in text and concurrent in text and 'engrossed bill or resolution' in text and 'enrolled bill or joint resolution' in text
+  result['sixDayProcedure']=1
+ if identifier=='/us/usc/t1/s106a':
+  assert 'approved by two-thirds of both Houses of Congress' in original and 'in whichsoever House it shall last have been so approved' in original
+  fraction={'ko':'양원 각각에서 삼분의 이','ja':'両院それぞれの三分の二','zh':'两院各以三分之二','es':'dos tercios de cada Cámara','de':'zwei Dritteln jeder der beiden','fr':'deux tiers de chacune des deux','ru':'двумя третями каждой','pt':'dois terços de cada uma'}[language]
+  assert fraction in text;result['twoThirdsEachHouse']=1
+ if identifier=='/us/usc/t1/s109':
+  assert original.count('unless')==2 and 'unless the repealing Act shall so expressly provide' in original and 'unless the temporary statute shall so expressly provide' in original
+  exception,negative,repeal,temporary={
+   'ko':('명시적으로 그렇게 규정한 경우를 제외하고','면제하거나 소멸시키는 효력을 갖지 않는다','폐지법이','그 한시법이'),
+   'ja':('その旨の明文の定めがある場合を除き','効力を有しない','廃止する法律','その時限法'),
+   'zh':('有明文规定','不具有免除或消灭','废止该法的法律','该临时法律'),
+   'es':('salvo que','no tendrá el efecto','ley derogatoria','propia ley temporal'),
+   'de':('sofern','bewirkt nicht','das aufhebende Gesetz','das befristete Gesetz'),
+   'fr':('sauf disposition expresse','n’a pas pour effet','loi abrogative','cette loi temporaire'),
+   'ru':('прямо не предусматривает иного','не освобождает','отменяющий закон','сам временный закон'),
+   'pt':('salvo disposição expressa','não produz o efeito','lei revogatória','própria lei temporária')}[language]
+  assert text.count(exception)==2 and text.count(negative)==2 and repeal in text and temporary in text
+  result['twoDistinctSavingsExceptions']=1
+ return result
