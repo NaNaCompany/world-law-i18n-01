@@ -1,0 +1,399 @@
+{
+  "status": "eight-exact-authority-and-raw-projection-captures-verified-not-translated",
+  "verifiedAt": "2026-12-13T23:40:29.886294+00:00",
+  "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+  "sourceDocuments": 8,
+  "newCompleteTranslations": 0,
+  "rawXMLPublished": false,
+  "documents": [
+    {
+      "sourceId": "de-gii-telekagsa-20120625152048-e637664c94f4",
+      "officialDocumentKind": "statutory-bylaw",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-telekagsa-20120625152048-e637664c94f4.json",
+      "captureSha256": "8a1f9d314efa504e3e4b24cc058c58cb5b391f96ba651514b5a5fb3777f91fdf",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-telekagsa-20120625152048-e637664c94f4.html",
+        "httpStatus": 200,
+        "entitySha256": "779856eda010cc27dbd5ae9f37d0f01c65a4d4919c3cd0416bf08770eef2f8bc",
+        "originEquivalentSha256": "e593f5fb8ae8da0443e4870296c6ab4bf60cd8d8b6d16cec757c32d3ac9d1cfd",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:02.910519+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-telekagsa-20120625152048-e637664c94f4",
+        "sourceSha256": "e637664c94f48a46c6d76be2f8328668b8fbc7cd115f8a4a7f682b5d02f7c997",
+        "officialDocumentKind": "statutory-bylaw",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact1994statutorily established founding charter annex of DeutscheTelekomAG. Parent section11 expressly reserves later private charter changes under Aktiengesetz;those are not cleared.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "postumwg",
+            "sourceSha256": "05c06ba0512a22083aba87d18e913d2d8cc4bf78067f2ab8c5c97a4d6da31d71",
+            "normIdentifier": "BJNR233900994BJNE001200000",
+            "normLabel": "§ 11",
+            "normTextSha256": "f2e7853a8438c8beb9645dab97b68f2f88f88fd7157826a70f982c4346a0b570"
+          },
+          {
+            "sourceSlug": "postumwg",
+            "sourceSha256": "05c06ba0512a22083aba87d18e913d2d8cc4bf78067f2ab8c5c97a4d6da31d71",
+            "normIdentifier": "BJNR233900994BJNE001200000",
+            "normLabel": "§ 11",
+            "normTextSha256": "f2e7853a8438c8beb9645dab97b68f2f88f88fd7157826a70f982c4346a0b570"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    },
+    {
+      "sourceId": "de-gii-tvmindestlohn-ger-stb-9-20260506175455-e7d1ba26ad89",
+      "officialDocumentKind": "ordinance-annex",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-tvmindestlohn-ger-stb-9-20260506175455-e7d1ba26ad89.json",
+      "captureSha256": "ede89b8292302353b818094e19a5c80aa3e7dc6adedb56590ed28b1507574ebe",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-tvmindestlohn-ger-stb-9-20260506175455-e7d1ba26ad89.html",
+        "httpStatus": 200,
+        "entitySha256": "6f8ba108d321f65c47ce41a8ceb4c4f3333ca8b6338e0ff0cd7295b503c21945",
+        "originEquivalentSha256": "5048306312732f7cc9cf6294266b94f430132ced296dfc8ec7c77b67696b768c",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:07.807807+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-tvmindestlohn-ger-stb-9-20260506175455-e7d1ba26ad89",
+        "sourceSha256": "e7d1ba26ad8907734aab48d4249102425b7dc37fb5bc41e23b42e7c5f35b5728",
+        "officialDocumentKind": "ordinance-annex",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact dated normative tariff provisions physically identified as this governmental ordinance annex and applied by its section1;not all private agreements or later private amendments.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "ger_stbarbbv_9",
+            "sourceSha256": "8ef2e8c435562835f0a72460da5e44006a1c50de8b8551e3f9dfe422a017753f",
+            "normIdentifier": "BJNR14C0A0025BJNE000200000",
+            "normLabel": "§ 1",
+            "normTextSha256": "d2e9855eff3ab56017d9e03c978357bb3004cd89c71b0392c20840b25018499f"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    },
+    {
+      "sourceId": "de-gii-tvmindestlohn-maler-12-20260506175305-a4ae5edb59ce",
+      "officialDocumentKind": "ordinance-annex",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-tvmindestlohn-maler-12-20260506175305-a4ae5edb59ce.json",
+      "captureSha256": "150adfdfbdc276cdddf0a3fea3765b1421748839a10fb37cf60c2a43cfadf326",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-tvmindestlohn-maler-12-20260506175305-a4ae5edb59ce.html",
+        "httpStatus": 200,
+        "entitySha256": "74310c4681895037367cd5b401498abd92122feabaa36065b52daa99c9a016ab",
+        "originEquivalentSha256": "ad9dd002b9d93669db1838d34f373d80de3a6f702e9af0d03cff0f0e0a8c1fe2",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:11.151476+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-tvmindestlohn-maler-12-20260506175305-a4ae5edb59ce",
+        "sourceSha256": "a4ae5edb59ce1c005cb53a8f571d2e1942726cc7b0802a5fdf86265d2f5f9e62",
+        "officialDocumentKind": "ordinance-annex",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact dated normative tariff provisions physically identified as this governmental ordinance annex and applied by its section1;not all private agreements or later private amendments.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "malerarbbv_12",
+            "sourceSha256": "749a7ec332692fb8f9b71b8f6457b39282c8571f64ae8dec762e4bde1047c8d0",
+            "normIdentifier": "BJNR0B30A0025BJNE000200000",
+            "normLabel": "§ 1",
+            "normTextSha256": "9a0318ea37359558a932c8e27ad8f65d6146aec28e1ef422cbbc4c14a549c8a9"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    },
+    {
+      "sourceId": "de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a",
+      "officialDocumentKind": "ordinance-annex",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a.json",
+      "captureSha256": "09cee825bb34238c79e48986909050fc4b77cbdd53137fc67b5244248bfe8e39",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a.html",
+        "httpStatus": 200,
+        "entitySha256": "9338acd6e5f85a63fda70a4d3c5477f15fd0e94842492f694cd4da283266a531",
+        "originEquivalentSha256": "e1b08f953631b3b06867768630fe06e3a568b50e6e1911dbe7c65c301f7fa2da",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:14.289442+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a",
+        "sourceSha256": "a4cd8d229c3ae784a647f1c159b4b6150da72087d70fc5e8baf6f3408d116286",
+        "officialDocumentKind": "ordinance-annex",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact dated normative tariff provisions physically identified as this governmental ordinance annex and applied by its section1;not all private agreements or later private amendments.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "vflughsikarbbv_4",
+            "sourceSha256": "025eba34f8d44f9442afde089406d82bd7440b039f5fe5b4e00dc1c2bccab94f",
+            "normIdentifier": "BJNR14E0A0025BJNE000200000",
+            "normLabel": "§ 1",
+            "normTextSha256": "876787129d4bb104ec63a6e9cc14a8e1661bcb69696b5cc44852a968e30e665a"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    },
+    {
+      "sourceId": "de-gii-tvmindestlohndachd-13-20260506175455-a933a6af44c6",
+      "officialDocumentKind": "ordinance-annex",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-tvmindestlohndachd-13-20260506175455-a933a6af44c6.json",
+      "captureSha256": "433c47be38cd6ef9353e5c1757a92f3ca95409d1dad72a9338692e1b8d484e8a",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-tvmindestlohndachd-13-20260506175455-a933a6af44c6.html",
+        "httpStatus": 200,
+        "entitySha256": "32f5d162062deec7b7df5be60bc2c5f3b56c86f6a72c4e2f67ac9abf587861b0",
+        "originEquivalentSha256": "ec0ab0cc981ddea4bd1d1e991a2b38672f36628932f17bf5cd09ede3643b9bcd",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:17.419750+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-tvmindestlohndachd-13-20260506175455-a933a6af44c6",
+        "sourceSha256": "a933a6af44c65a68a2a578eefd2132e1f9b17ad946aeb692627d9e0cf89fa7ae",
+        "officialDocumentKind": "ordinance-annex",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact dated normative tariff provisions physically identified as this governmental ordinance annex and applied by its section1;not all private agreements or later private amendments.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "dachdarbbv_13",
+            "sourceSha256": "9f8b05e0c676c3c14ec94a22ab1b4c79004b04d3aaf352015be80530634843b8",
+            "normIdentifier": "BJNR14D0A0025BJNE000200000",
+            "normLabel": "§ 1",
+            "normTextSha256": "3c4574205bd9b3ccb3fa93ec364627effe938f1cfbff5992a855192bc6846bb7"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    },
+    {
+      "sourceId": "de-gii-tvmindestlohngeb-ude-2024-20250131223033-44af2cc6d42d",
+      "officialDocumentKind": "ordinance-annex",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-tvmindestlohngeb-ude-2024-20250131223033-44af2cc6d42d.json",
+      "captureSha256": "71888b4fb246d3825af2bd775dcd778a3fc960443fc801a21b56a3462d7aa0ed",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-tvmindestlohngeb-ude-2024-20250131223033-44af2cc6d42d.html",
+        "httpStatus": 200,
+        "entitySha256": "165d7b974c1dfd48382c018daa4aaa1bbd6f667e004612484ee63f9cd26f7ef6",
+        "originEquivalentSha256": "14c732cba3ad57278d9630390084162a095a8bf5f1d5d5938a5c6f22af3dbd3a",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:22.277621+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-tvmindestlohngeb-ude-2024-20250131223033-44af2cc6d42d",
+        "sourceSha256": "44af2cc6d42d73bdccd630163eed2264ee4c34ab6fc0e3b22fccd73f82292fce",
+        "officialDocumentKind": "ordinance-annex",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact dated normative tariff provisions physically identified as this governmental ordinance annex and applied by its section1;not all private agreements or later private amendments.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "geb_udearbbv_10",
+            "sourceSha256": "da45e0cff00e62db75b485a59e8fddbb94e962968e765952f1875e733f82e1ef",
+            "normIdentifier": "BJNR0160A0025BJNE000200000",
+            "normLabel": "§ 1",
+            "normTextSha256": "da83baa87a34fc735f6f019557868f7b2f7622be590c9ae2c60a0b61528bd422"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    },
+    {
+      "sourceId": "de-gii-tvmindestlohnp-da-6-20230427213002-e3fb4b7e0592",
+      "officialDocumentKind": "ordinance-annex",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-tvmindestlohnp-da-6-20230427213002-e3fb4b7e0592.json",
+      "captureSha256": "7e8afc4089432d1407fbf9f3d3996f9baaca9a83245b7aac91c34dc07fa861ae",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-tvmindestlohnp-da-6-20230427213002-e3fb4b7e0592.html",
+        "httpStatus": 200,
+        "entitySha256": "45b8a9d49b976bef674e1ae6829cbcc5a22a23882f4770f499a257c52c1a3ff5",
+        "originEquivalentSha256": "09948b46c043a0f0a639891fd7df8d75704476c134c66d6995f0d8a95c468234",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:25.397465+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-tvmindestlohnp-da-6-20230427213002-e3fb4b7e0592",
+        "sourceSha256": "e3fb4b7e059220c95bd41b94b2c3082f40d7d3c38869fdf6188430724b26e55c",
+        "officialDocumentKind": "ordinance-annex",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact dated normative tariff provisions physically identified as this governmental ordinance annex and applied by its section1;not all private agreements or later private amendments.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "ausbdienstlarbbv_6",
+            "sourceSha256": "2700d6a2aca2184cdf56c1e37d586c80b4b1f4c606c0d22c01a68f991bb8e1b2",
+            "normIdentifier": "BJNR0160A0023BJNE000200000",
+            "normLabel": "§ 1",
+            "normTextSha256": "50f1d40fb228ff613e237b65333af25f8ea4550aaed942f2faa4fe51f89aca60"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    },
+    {
+      "sourceId": "de-gii-verdordenstat-20250305223032-27d3bbe3d850",
+      "officialDocumentKind": "official-award-statute",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "capturePath": "world-law-i18n-01/sources/de-gii-verdordenstat-20250305223032-27d3bbe3d850.json",
+      "captureSha256": "2ab669592fe3d0d781825257a36361aaf172ae4d5597678e7402afaa73be5d82",
+      "actualRawXmlStructureLeavesAndScopeVerified": true,
+      "sourceLiveVerification": {
+        "url": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-verdordenstat-20250305223032-27d3bbe3d850.html",
+        "httpStatus": 200,
+        "entitySha256": "42420896bc6acad775a109ee0c9cd6b13000b415fd35c7fae028f90e7a9131fa",
+        "originEquivalentSha256": "d9107a8d4e380d73e89b5da75b0bb55a2b389352fbc73a33c0248c875518aa60",
+        "normalization": "Only validated publisher-token edge beacon and exact Cloudflare XOR/UTF-8 email protection/decoder substitutions; no CSS/EOL/source-content normalization.",
+        "verifiedAt": "2026-12-13T23:40:29.779917+00:00",
+        "edgeTransformCounts": {
+          "publisherBeaconsRemoved": 1,
+          "emailProtectionsRestored": 0,
+          "emailDecodersRemoved": 0,
+          "restoredEmailIdentitySha256": []
+        }
+      },
+      "authorityReview": {
+        "proofPath": "sources/specialized-authority-review-de03-batch12.json",
+        "proofSha256": "781917355f682ca6c82d97b188351c61f8a909ce30df1440aa27d89add00178e",
+        "sourceId": "de-gii-verdordenstat-20250305223032-27d3bbe3d850",
+        "sourceSha256": "27d3bbe3d8500e325e0fd7be31c980766335b522c1715a0f6cb3586987785598",
+        "officialDocumentKind": "official-award-statute",
+        "officialAdoptionOrApplicationIndependentlyVerified": true,
+        "scope": "Only the exact officially promulgated presidential OrderofMeritStatute snapshot,its explicit1955recasting and1951founding decree context;not a private society statute,award art,insignia or unseen amendments.",
+        "sourceScopeNotice": "Only this exact separately officially promulgated normative charter/tariff/award annex snapshot is reproduced. Its actual governmental establishment/application/recasting clause is identified. Government publication/execution,private agreement dates,source builds and retrieval dates remain separate facts. No exact current-parent edition equivalence,current-force certification or clearance for future private amendments,unquoted private works,standards,medals or artwork.",
+        "authorityNorms": [
+          {
+            "sourceSlug": "verdordenstat",
+            "sourceSha256": "27d3bbe3d8500e325e0fd7be31c980766335b522c1715a0f6cb3586987785598",
+            "normIdentifier": "BJNR107490955BJNE000100319",
+            "normLabel": "Art 1",
+            "normTextSha256": "5f59fd207095037d052d0d3b9c38ae6e94318c98bea5a2cc4c87d51aa95b7dab"
+          },
+          {
+            "sourceSlug": "verdordenneuferl",
+            "sourceSha256": "ccf48e098e55b6ee05e523e1822ac2556ebb3522cabea4c1b38cdbf6208f9210",
+            "normIdentifier": "BJNR007490955BJNE000100319",
+            "normLabel": "(XXXX)",
+            "normTextSha256": "aa43a44899c10a0077b7ad65fa17c28850e4f0a12939513c4da3ed640e593d86"
+          },
+          {
+            "sourceSlug": "verdordenerl",
+            "sourceSha256": "df7ebafbce1560b8700feaaf470d359671754b859f3675cb24ee0f99e35bc968",
+            "normIdentifier": "BJNR008310951BJNE000100304",
+            "normLabel": "(XXXX)",
+            "normTextSha256": "a53d2e2b03d3add330af906a901820ba19359a17502c0d37f5b0b22aecaaa3b5"
+          }
+        ],
+        "currentParentEditionEquivalenceCertified": false,
+        "currentLegalForceCertified": false,
+        "privateMaterialsCleared": false,
+        "independentHumanLegalReview": false
+      },
+      "completeTranslation": false
+    }
+  ]
+}

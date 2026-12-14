@@ -80,7 +80,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   assert all(key in source_by_id and source_by_id[key]==value for key,value in markers.items())
   if german:
    by_leaf_id={str(leaf['id']):leaf for leaf in leaves}
-   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value=='-') or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-' for key,value in markers.items())
+   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value in {'-','–'}) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-' for key,value in markers.items())
   else:
    assert d.get('sourceAdapter')=='flat-source-page-v1'
    assert all(re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) for value in markers.values())
@@ -152,6 +152,12 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    provenance['sourceLiteralReferenceChecks']=m['sourceLiteralReferenceChecks']
   if m.get('sourceUnitBasisChecks'):
    provenance['sourceUnitBasisChecks']=m['sourceUnitBasisChecks']
+  if m.get('sourceDottedReferenceChecks'):
+   provenance['sourceDottedReferenceChecks']=m['sourceDottedReferenceChecks']
+  if m.get('sourceRomanReferenceChecks'):
+   provenance['sourceRomanReferenceChecks']=m['sourceRomanReferenceChecks']
+  if s.get('adapterVerification',{}).get('additionalDocumentKindAuthorityReview'):
+   provenance['sourceAdditionalKindAuthorityReview']=s['adapterVerification']['additionalDocumentKindAuthorityReview']
   if semantic_v2:
    provenance['sourceSemanticLayoutReview']=d['semanticLayoutReview']
    provenance['sourceSemanticLayoutReviewVerification']=s['adapterVerification']['semanticLayoutReview']

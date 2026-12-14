@@ -135,7 +135,7 @@ for d in manifest['documents']:
   assert set(markers).issubset(by_id)
   for key,value in markers.items():
    assert by_id[key]==value
-   if german:assert by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value=='-') or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-'
+   if german:assert by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value in {'-','–'}) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-'
    else:assert re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value)
    assert translated.leaves[key]==value
  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or german and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,source['leaves']))
@@ -185,6 +185,25 @@ for d in manifest['documents']:
   pattern=r'(?<![A-Za-z0-9])'+re.escape(token)+r'(?![A-Za-z0-9])'
   assert len(re.findall(pattern,source['leaves'][position]['text']))==reference['expectedOccurrences']
   assert len(re.findall(pattern,values[position]))==reference['expectedOccurrences'],(d['html'],reference,'statutory suffix changed')
+ assert d.get('sourceDottedReferenceChecks',[])==m.get('sourceDottedReferenceChecks',[])
+ for reference in m.get('sourceDottedReferenceChecks',[]):
+  assert german and d['sourceId']=='de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a' and d['sourcePublishedCommit']=='bc3f064ad3476eba29597fd7449e49112af6f532'
+  token=reference['sourceToken'];assert re.fullmatch(r'\d+(?:[./]\d+)+',token)
+  position=next(i for i,x in enumerate(source['leaves']) if x['id']==reference['sourceLeafId']);pattern=r'(?<![\d./])'+re.escape(token)+r'(?!\d|[./]\d)'
+  assert len(re.findall(pattern,source['leaves'][position]['text']))==reference['expectedOccurrences']
+  assert len(re.findall(pattern,values[position]))==reference['expectedOccurrences'],(d['html'],reference,'structured statutory reference changed')
+ assert d.get('sourceRomanReferenceChecks',[])==m.get('sourceRomanReferenceChecks',[])
+ for reference in m.get('sourceRomanReferenceChecks',[]):
+  assert german and d['sourceId']=='de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a' and d['sourcePublishedCommit']=='bc3f064ad3476eba29597fd7449e49112af6f532' and reference['sourceLeafId'] in {28,38,44,46,48,50,89}
+  position=next(i for i,x in enumerate(source['leaves']) if x['id']==reference['sourceLeafId']);pattern=r'(?<![A-Za-z])[IVXLCDM]+(?![A-Za-z])'
+  assert re.findall(pattern,source['leaves'][position]['text'])==reference['expectedTokens']
+  assert re.findall(pattern,values[position])==reference['expectedTokens'],(d['html'],'Roman remuneration groups or their order changed')
+ authority=source.get('adapterVerification',{}).get('additionalDocumentKindAuthorityReview')
+ assert d.get('sourceAdditionalKindAuthorityReview')==authority
+ if authority and authority.get('officialAdoptionOrApplicationIndependentlyVerified'):
+  from german_additional_authority import verify as verify_additional_authority
+  registered=next(item for item in queue['documents'] if item['sourceId']==d['sourceId'])
+  assert verify_additional_authority(ROOT,ROOT.parent,source['document'],registered,source['sourcePublishedCommit'])==authority
  for quantity in m.get('sourceQuantityChecks',[]):
   quantity_checks+=1
   leaf=next(x for x in source['leaves'] if x['id']==quantity['sourceLeafId'])
@@ -257,6 +276,19 @@ for d in manifest['documents']:
    assert int(match[1]+match[2])==basis['expectedBaseUnits']==2000 and basis['minimumInclusive'] is True and basis['expectedOccurrences']==1
    assert basis['aggregation']=='respective-abstracted-or-discharged-flow-not-combined'
    assert basis['targetTokens']==dict(zip(['ko','en','ja','zh','es','fr','ru','pt'],['연간 2000세제곱미터 이상','at least 2000 cubic metres per year','年間2000立方メートル以上','每年至少2000立方米','al menos 2000 metros cúbicos al año','au moins 2000 mètres cubes par an','не менее 2000 кубических метров в год','pelo menos 2000 metros cúbicos por ano']))
+  elif basis.get('sourceUnit') in {'months','teaching-units/year'}:
+   assert d['sourceId']=='de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a' and d['sourcePublishedCommit']=='bc3f064ad3476eba29597fd7449e49112af6f532'
+   if basis['sourceUnit']=='months':
+    assert basis['sourceLeafId'] in {57,59} and basis['sourceToken']=='sechs Monaten' and basis['expectedBaseUnits']==6
+    assert basis['sourceStartEventToken']==('nach Fälligkeit' if basis['sourceLeafId']==57 else 'nach der Ablehnung')
+    events=['이행기가 도래한 후','after they fall due','履行期の到来後','到期后','desde su vencimiento','après leur exigibilité','после наступления срока исполнения','após o vencimento'] if basis['sourceLeafId']==57 else ['거절 후','after the rejection','拒絶後','遭拒绝后','desde el rechazo','après le rejet','после отказа','após a recusa']
+    assert basis['targetStartEventTokens']==dict(zip(['ko','en','ja','zh','es','fr','ru','pt'],events))
+    leaf=next(x for x in source['leaves'] if x['id']==basis['sourceLeafId']);assert leaf['text'].count(basis['sourceStartEventToken'])==1
+    assert translated.leaves[str(basis['sourceLeafId'])].count(basis['targetStartEventTokens'][d['targetLanguage']])==1
+    assert basis['targetTokens']==dict(zip(['ko','en','ja','zh','es','fr','ru','pt'],['6개월','6 months','6か月','6个月','6 meses','6 mois','6 месяцев','6 meses']))
+   else:
+    assert basis['sourceLeafId']==49 and basis['sourceToken']=='mindestens 25 Unterrichtseinheiten (à 45 Minuten) im Jahr' and basis['expectedBaseUnits']==25 and basis['minutesPerUnit']==45 and basis['minimumInclusive'] is True
+    assert basis['targetTokens']==dict(zip(['ko','en','ja','zh','es','fr','ru','pt'],['연간 최소 25교육단위(각 45분)','at least 25 teaching units (45 minutes each) per year','年間最低25授業単位（各45分）','每年至少25教学单元（每单元45分钟）','al menos 25 unidades lectivas (de 45 minutos cada una) al año','au moins 25 unités d’enseignement (de 45 minutes chacune) par an','не менее 25 учебных единиц (по 45 минут каждая) в год','pelo menos 25 unidades letivas (de 45 minutos cada) por ano']))
   else:
    assert (basis['sourceToken'],basis['sourceUnit'],basis['expectedBaseUnits']) in {('einhundert Liter','L',100),('einhundert Kilogramm','kg',100)}
   leaf=next(x for x in source['leaves'] if x['id']==basis['sourceLeafId'])
@@ -310,6 +342,9 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'sourceMonetaryQuantityChecks':quantity_checks,
  'sourceUnitBasisChecks':unit_basis_checks,
  'sourceLiteralReferenceChecks':literal_reference_checks,
+ 'sourceDottedReferenceChecks':sum(len(x.get('sourceDottedReferenceChecks',[])) for x in manifest['documents']),
+ 'sourceRomanReferenceChecks':sum(len(x.get('sourceRomanReferenceChecks',[])) for x in manifest['documents']),
+ 'sourceAdditionalKindAuthoritySources':len({x['sourceId'] for x in manifest['documents'] if x.get('sourceAdditionalKindAuthorityReview')}),
  'correctedV2SourcesWithRawSemanticVerification':sum(proof.get('processingCorrectionOnly') is True for proof in semantic_sources_verified.values()),
  'initialV2SourcesWithRawSemanticVerification':sum(proof.get('initialPublishedSnapshot') is True for proof in semantic_sources_verified.values()),
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),

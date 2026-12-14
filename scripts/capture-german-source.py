@@ -39,18 +39,20 @@ if doc.get('sourceOnlyHeadingOrDeletionMarkers') or entry.get('sourceOnlyHeading
  raise SystemExit('pending-source-no-body: no substantive statutory body; do not create heading-only translation completions')
 additional_kind_review=None
 if doc['kind'] not in {'act','ordinance','official-notice','official-decree'}:
- if not (doc['kind']=='ordinance-annex' and ID=='de-gii-rheinlotso-20220802213018-ba7b1a71d7f7' and PIN=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'):
-  raise SystemExit('pending-source-kind-authority-review: exact official adoption and reproduced-scope proof required before capture')
- assert doc['kind']=='ordinance-annex' and ID=='de-gii-rheinlotso-20220802213018-ba7b1a71d7f7' and PIN=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'
- proof_path=(R/entry['ownedAdditionalKindAuthorityReviewPath']).resolve();assert proof_path.is_relative_to(R/'sources');proof_raw=proof_path.read_bytes();assert sha(proof_raw)==entry['ownedAdditionalKindAuthorityReviewSha256'];proof=json.loads(proof_raw)
- assert proof['sourceId']==ID and proof['sourcePublishedCommit']==PIN and proof['sourceSha256']==doc['sourceSha256'] and proof['officialDocumentKind']==doc['kind']
- assert proof['sourceReusePolicy']==doc['sourceReuseReview']['policy']=='UrhG-5-1' and proof['currentParentEditionEquivalenceCertified'] is False and proof['currentLegalForceCertified'] is False and proof['privateBylawsStandardsArtworkExternalFilesCleared'] is False
- relation=doc['parentSourceRelationship'];assert relation==doc['sourceLawTypeReview']['parentSourceRelationship'] and relation['parentSourceSha256']==proof['parentSourceSha256'] and relation['notice']==proof['scope']
- assert re.fullmatch(r'[a-z0-9_-]+',proof['parentSourceSlug'])
- authority_root=(W/entry['sourceRawXmlEvidenceRoot']).resolve();assert authority_root.is_relative_to(W/'.tools');authority_raw=(authority_root/proof['parentSourceSlug']/'source.xml').read_bytes();assert sha(authority_raw)==proof['parentSourceSha256']
- authority_tree=ET.fromstring(authority_raw);authority_nodes=[n for n in authority_tree.findall('norm') if proof['parentNormIdentifier'] in n.attrib.values()];assert len(authority_nodes)==1 and authority_nodes[0].findtext('metadaten/enbez')==proof['parentNormLabel']=='Art 1'
- authority_text=''.join(authority_nodes[0].find('textdaten/text').itertext()).strip();assert authority_text==proof['parentNormText'] and sha(authority_text)==proof['parentNormRawTextSha256'] and proof['exactAdoptionMarker'] in authority_text
- additional_kind_review={'proofPath':proof_path.relative_to(R).as_posix(),'proofSha256':sha(proof_raw),'sourceId':ID,'sourceSha256':doc['sourceSha256'],'parentSourceSha256':proof['parentSourceSha256'],'parentNormRawTextSha256':sha(authority_text),'officialAnnexAdoptionIndependentlyVerified':True,'currentParentEditionEquivalenceCertified':False,'currentLegalForceCertified':False,'privateMaterialsCleared':False}
+ if doc['kind']=='ordinance-annex' and ID=='de-gii-rheinlotso-20220802213018-ba7b1a71d7f7' and PIN=='4c0c8cc241ab31d12386f0fd852c2f922571cd06':
+  assert doc['kind']=='ordinance-annex' and ID=='de-gii-rheinlotso-20220802213018-ba7b1a71d7f7' and PIN=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'
+  proof_path=(R/entry['ownedAdditionalKindAuthorityReviewPath']).resolve();assert proof_path.is_relative_to(R/'sources');proof_raw=proof_path.read_bytes();assert sha(proof_raw)==entry['ownedAdditionalKindAuthorityReviewSha256'];proof=json.loads(proof_raw)
+  assert proof['sourceId']==ID and proof['sourcePublishedCommit']==PIN and proof['sourceSha256']==doc['sourceSha256'] and proof['officialDocumentKind']==doc['kind']
+  assert proof['sourceReusePolicy']==doc['sourceReuseReview']['policy']=='UrhG-5-1' and proof['currentParentEditionEquivalenceCertified'] is False and proof['currentLegalForceCertified'] is False and proof['privateBylawsStandardsArtworkExternalFilesCleared'] is False
+  relation=doc['parentSourceRelationship'];assert relation==doc['sourceLawTypeReview']['parentSourceRelationship'] and relation['parentSourceSha256']==proof['parentSourceSha256'] and relation['notice']==proof['scope']
+  assert re.fullmatch(r'[a-z0-9_-]+',proof['parentSourceSlug'])
+  authority_root=(W/entry['sourceRawXmlEvidenceRoot']).resolve();assert authority_root.is_relative_to(W/'.tools');authority_raw=(authority_root/proof['parentSourceSlug']/'source.xml').read_bytes();assert sha(authority_raw)==proof['parentSourceSha256']
+  authority_tree=ET.fromstring(authority_raw);authority_nodes=[n for n in authority_tree.findall('norm') if proof['parentNormIdentifier'] in n.attrib.values()];assert len(authority_nodes)==1 and authority_nodes[0].findtext('metadaten/enbez')==proof['parentNormLabel']=='Art 1'
+  authority_text=''.join(authority_nodes[0].find('textdaten/text').itertext()).strip();assert authority_text==proof['parentNormText'] and sha(authority_text)==proof['parentNormRawTextSha256'] and proof['exactAdoptionMarker'] in authority_text
+  additional_kind_review={'proofPath':proof_path.relative_to(R).as_posix(),'proofSha256':sha(proof_raw),'sourceId':ID,'sourceSha256':doc['sourceSha256'],'parentSourceSha256':proof['parentSourceSha256'],'parentNormRawTextSha256':sha(authority_text),'officialAnnexAdoptionIndependentlyVerified':True,'currentParentEditionEquivalenceCertified':False,'currentLegalForceCertified':False,'privateMaterialsCleared':False}
+ else:
+  from german_additional_authority import verify as verify_additional_authority
+  additional_kind_review=verify_additional_authority(R,W,doc,entry,PIN)
 renderer=doc['structuredRendering']['renderer'];assert renderer in {'de-xml-text-structure-v1',SEMANTIC_RENDERER}
 if len(sys.argv)>2:assert renderer==SEMANTIC_RENDERER
 initial_publication=None
