@@ -11,6 +11,9 @@ def source_nodes(source):
 def preserved_citations(source,mapping):
  requested=mapping.get('preservedSourceReferenceLeaves',{})
  if not requested:return {},None
+ if source['document']['sourceIdentifier'] in {'/us/usc/t13/s305','/us/usc/t13/s301'}:
+  from us_title13_export_penalty_trade_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier'] in {'/us/usc/t13/s91','/us/usc/t13/s24'}:
   from us_title13_financial_employment_reference import preserved
   return preserved(source,mapping)
@@ -127,6 +130,9 @@ def preserved_citations(source,mapping):
 def date_checks(source,mapping,values):
  checks=mapping.get('sourceDateTranslationChecks',[])
  if not checks:return 0
+ if source['document']['sourceIdentifier']=='/us/usc/t13/s301':
+  from us_title13_export_penalty_trade_reference import date_check
+  return date_check(source,mapping,values)
  if source['document']['sourceIdentifier']=='/us/usc/t13/s91':
   from us_title13_financial_employment_reference import date_check
   return date_check(source,mapping,values)

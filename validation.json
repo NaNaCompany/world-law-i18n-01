@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-14T20:58:40.400393+00:00",
+  "verifiedAt": "2026-12-14T21:37:03.224427+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 323,
-  "translations": 2584,
-  "retainedTranslatedLeaves": 58896,
+  "sourceDocuments": 325,
+  "translations": 2600,
+  "retainedTranslatedLeaves": 60624,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -14,13 +14,13 @@
   "correctedV2SourcesWithRawSemanticVerification": 3,
   "initialV2SourcesWithRawSemanticVerification": 4,
   "correctedV3SourcesWithRawOfficialAnnouncementVerification": 3,
-  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 206,
+  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 208,
   "USSourceBoundAnnualAppropriationChecks": 8,
   "USSourceBoundLastSixDaysProcedureChecks": 8,
   "USSourceBoundTwoThirdsEachHouseChecks": 8,
   "USSourceBoundTwoDistinctSavingsExceptionChecks": 8,
   "USSourceBoundPreservedStatutesAtLargeCitations": 8,
-  "USSourceBoundISODateTranslations": 160,
+  "USSourceBoundISODateTranslations": 168,
   "USSourceBoundCompoundReferenceChecks": 8,
   "USSourceBoundRomanArticleChecks": 8,
   "USSourceBoundPreservedCodeCitations": 32,
@@ -545,8 +545,21 @@
     "disjunctiveFinancialExclusionBranches": 8,
     "sourceBoundHistoricalDateISOLeaves": 16
   },
-  "USTitle13V12SectionsWithRawProjectionVerification": 62,
-  "USOwnSourceTitleAttributionChecks": 1648,
+  "USSourceBoundTitle13ExportPenaltyTradeChecks": {
+    "source301": 191,
+    "sourceBoundSemanticLeaves": 96,
+    "sourceBoundTitleAndOriginalDateNotices": 16,
+    "orderedConditionalEntryValuationBranches": 16,
+    "restrictedRelatedPartyFields": 40,
+    "sourceBound1981ISODate": 8,
+    "reviewedTranslatedLexicalLeafIntegrity": 488,
+    "source305": 142,
+    "twoDistinctCriminalCaps": 16,
+    "civilPenaltyCap": 8,
+    "criminalFineExemptionCitation18USC3571": 8
+  },
+  "USTitle13V12SectionsWithRawProjectionVerification": 64,
+  "USOwnSourceTitleAttributionChecks": 1664,
   "nonCanonicalUSOwnTitle13PlaceholderCandidates": 5,
   "USTitle4V2SectionsWithRawProjectionVerification": 47,
   "USSourceBoundTitle3Section5HeadingPunctuationChecks": 104,
@@ -558,9 +571,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 2595,
-  "localLinksChecked": 51812,
-  "sitemapUrls": 2595,
+  "htmlPages": 2611,
+  "localLinksChecked": 52132,
+  "sitemapUrls": 2611,
   "queueDocuments": 23164,
   "queueTranslations": 185312,
   "sourceNoBodyDocuments": 174,
@@ -571,8 +584,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 297078737,
-  "maximumFileBytes": 62195087,
+  "sourceBytes": 298650757,
+  "maximumFileBytes": 62195291,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [
@@ -599,13 +612,13 @@
     "search indexing"
   ],
   "generatedOutputCoherence": {
-    "files": 3706,
-    "rawFileSetSha256": "d711ee7db06153c48d1cb390887bec5cfe8dd216c9dcd1e643f8498547b4da68",
+    "files": 3729,
+    "rawFileSetSha256": "a0d0a5dec5ac319e966811ca4aa4238b4d61feb66ead01e07476acf16352c8b9",
     "controlRawSha256": {
-      "batch-manifest.json": "1e81ec8902e78b1e7a963e1fc7cfbb529ba4e9f1f2c999b6e58d6730f5f3ee65",
-      "translation-catalog.json": "5a58f7e5962652a6995f9ba7921e2ec268d1fb9bad6aa28dbf02d64ecddb3203",
-      "translation-queue.json": "60046d3e89bae0ee04c1b5c4e40abe446022668aa290ee61cadfb037bc1f823d",
-      "sitemap.xml": "081762e38be373c50504e942ab3ac5f88d0e9d18766daad71fad00e22c935a0a"
+      "batch-manifest.json": "1051a7a15f87247efe004c4fedb6bc67557dc79a345a934fc789642097177cab",
+      "translation-catalog.json": "8b6057153f3dda29d532f5c1782d991bfdd93c9646855fb35beacd2548f59c67",
+      "translation-queue.json": "8137e85c43f3b6d793b1664f70acb6faf98057fe6073893ac9db79cfac331ab6",
+      "sitemap.xml": "e9befaea767e7cf83751372d08a0e87eff562426f71be0c4fd035b75c031665b"
     },
     "sourceBodyHtmlAndScriptBytesUnchangedAtEnd": true
   }
