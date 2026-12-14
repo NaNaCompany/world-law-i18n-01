@@ -1,3 +1,11 @@
+## Batch 125 — eight retained Title 13 sections in eight non-English languages
+
+Added complete retained-text translations of sections 23, 401, 191, 181, 42, 21, 61 and 9 from the independently verified immutable Title 13 snapshot. The candidate contains 317 source renderings, 2,536 translations and 2,547 HTML pages. New text contributes 528 translated lexical leaf occurrences; eleven exact source punctuation leaves per language and the source-dated January 1, 2012 term-start leaf have separate source/tree-bound policies. The historical term provision is not updated to a present officeholder or commencement claim.
+
+Meaning checks preserve staffing oath conditions, conditional direct-response information exchange, geographic consent, separate annual/biennial feasibility qualifications, all thirteen cotton dates and two limited canvasses, appointment and removal timing, oilseed/product categories, and bounded confidentiality exceptions. All 1,193 semantic conditions, 1,993 semantic/source/leaf/notice corruption cases, and 121 separate punctuation/date policy cases passed on the actually captured source and target mappings. No independent human legal review is claimed.
+
+The Title 19 published catalog is appended only as an independently unadmitted review queue entry. Sixteen catalogs contain 20,760 observed source snapshots pending rights/body/adapter/language review; these are not completed translations. Original routes, old source pins, prior translation law HTML and the four admitted source adapters remain preserved. No parent originals, shared active state, workspace queue or main-site files are edited. Existing analytics, ad integrations, local-host guard, banner, small gray localized LLM/unofficial notice, discovery links and sitemap remain required on every generated HTML page. Full public release accounting follows exact Pages and whole selected HTTP entity verification.
+
 Generated-output coherence correction: preserve and exclude the premature overlapping local validation report; require exact mapping/manifest/HTML/sitemap sets and unchanged raw source, body, HTML, controls and scripts at validator start/end. No completed translation or receipt is replaced by this local correction.
 
 ## 2026-12-15 — Foreign cotton, transport contracts, agency information and census-response conditions

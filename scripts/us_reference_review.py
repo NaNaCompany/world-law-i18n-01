@@ -11,6 +11,9 @@ def source_nodes(source):
 def preserved_citations(source,mapping):
  requested=mapping.get('preservedSourceReferenceLeaves',{})
  if not requested:return {},None
+ if source['document']['sourceIdentifier'] in {'/us/usc/t13/s23','/us/usc/t13/s401','/us/usc/t13/s21'}:
+  from us_title13_workforce_exchange_confidentiality_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier']=='/us/usc/t13/s26':
   from us_title13_transport26_reference import preserved
   return preserved(source,mapping)
@@ -121,6 +124,9 @@ def preserved_citations(source,mapping):
 def date_checks(source,mapping,values):
  checks=mapping.get('sourceDateTranslationChecks',[])
  if not checks:return 0
+ if source['document']['sourceIdentifier']=='/us/usc/t13/s21':
+  from us_title13_workforce_exchange_confidentiality_reference import date_check
+  return date_check(source,mapping,values)
  if source['document']['sourceIdentifier'] in {'/us/usc/t3/s421','/us/usc/t3/s425','/us/usc/t3/s431'}:
   from us_access_safety_labor_reference import date_check
   return date_check(source,mapping,values)
