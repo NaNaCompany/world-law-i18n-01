@@ -1,0 +1,297 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T08:04:15.092509+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "sourceSectionXMLSha256": "13bb77b11092624bc116e43dd10286b561e89f042b2daa1c514d65bcf2bf85e8",
+    "retainedStatutoryBodySha256": "17266f2702a553e7ca7808bb247e40d5a8a5ddc7bf7e50146f2c0d4d9c0ff16e"
+  },
+  "positiveChecks": {
+    "ko": 8,
+    "ja": 8,
+    "zh": 8,
+    "es": 8,
+    "de": 8,
+    "fr": 8,
+    "ru": 8,
+    "pt": 8
+  },
+  "negativeCases": [
+    {
+      "case": "ko:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:5:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:17:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:41:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:41:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review. All50sourceleaves/order,13actualtitle/proseleavesperlanguage. Entire intro and all11subsections retained. Dire-distress/lifeORproperty, limited necessary respectful militaryORpatriotic-observance horizontal-carry exception, bunting color order, MAY patch/all4uniform groups, leftlapel/nearheart, dignified destruction/preferrednotmandatoryburning preserved. Apparel/advertising/temporarygoods/ceiling-cover and all other lists translated; source living-country metaphor retained as supplied wording, not new biological assertion. No omitted media reconstructed or new current-force claim.",
+  "activeWrites": 0,
+  "newPublishedCompletedTranslations": 0
+}
