@@ -194,8 +194,15 @@ for d in manifest['documents']:
   assert len(re.findall(pattern,values[position]))==reference['expectedOccurrences'],(d['html'],reference,'structured statutory reference changed')
  assert d.get('sourceRomanReferenceChecks',[])==m.get('sourceRomanReferenceChecks',[])
  for reference in m.get('sourceRomanReferenceChecks',[]):
-  assert german and d['sourceId']=='de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a' and d['sourcePublishedCommit']=='bc3f064ad3476eba29597fd7449e49112af6f532' and reference['sourceLeafId'] in {28,38,44,46,48,50,89}
+  assert german and d['sourcePublishedCommit']=='bc3f064ad3476eba29597fd7449e49112af6f532'
+  if d['sourceId']=='de-gii-tvmindestlohn-vflughsik-4-20260506175456-a4cd8d229c3a':assert reference['sourceLeafId'] in {28,38,44,46,48,50,89}
+  else:assert d['sourceId']=='de-gii-tvmindestlohn-ger-stb-9-20260506175455-e7d1ba26ad89' and reference['sourceLeafId'] in {19,24,25,26,30}
   position=next(i for i,x in enumerate(source['leaves']) if x['id']==reference['sourceLeafId']);pattern=r'(?<![A-Za-z])[IVXLCDM]+(?![A-Za-z])'
+  if d['sourceId']=='de-gii-tvmindestlohn-ger-stb-9-20260506175455-e7d1ba26ad89':
+   from scaffolding_semantic_checks import roman_tokens
+   assert roman_tokens(source['leaves'][position]['text'])==reference['expectedTokens']
+   assert roman_tokens(values[position])==reference['expectedTokens'],(d['html'],'Roman statutory section or book changed')
+   continue
   assert re.findall(pattern,source['leaves'][position]['text'])==reference['expectedTokens']
   assert re.findall(pattern,values[position])==reference['expectedTokens'],(d['html'],'Roman remuneration groups or their order changed')
  authority=source.get('adapterVerification',{}).get('additionalDocumentKindAuthorityReview')
@@ -263,6 +270,10 @@ for d in manifest['documents']:
  for basis in m.get('sourceUnitBasisChecks',[]):
   unit_basis_checks+=1
   assert german
+  if basis.get('sourceUnit','').startswith('scaffolding-'):
+   from scaffolding_semantic_checks import verify as verify_scaffolding_basis
+   verify_scaffolding_basis(source,d['targetLanguage'],translated.leaves[str(basis['sourceLeafId'])],basis)
+   continue
   if basis.get('sourceUnit')=='h':
    assert d['sourceId']=='de-gii-orheinlotsoev-20160819215647-d9919f7ad2a3' and basis['sourceLeafId']==53
    assert d['sourcePublishedCommit']=='4c0c8cc241ab31d12386f0fd852c2f922571cd06'
