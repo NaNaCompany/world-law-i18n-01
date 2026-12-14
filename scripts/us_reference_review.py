@@ -14,6 +14,9 @@ def preserved_citations(source,mapping):
  if source['document']['sourceIdentifier'] in {'/us/usc/t4/s105','/us/usc/t4/s106'}:
   from us_title4_tax_review import preserved
   return preserved(source,mapping)
+ if source['document']['sourceIdentifier']=='/us/usc/t4/s124':
+  from us_mobile_definitions_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier']=='/us/usc/t4/s116':
   from us_mobile_scope_reference import preserved
   return preserved(source,mapping)
@@ -76,6 +79,9 @@ def preserved_citations(source,mapping):
 def date_checks(source,mapping,values):
  checks=mapping.get('sourceDateTranslationChecks',[])
  if not checks:return 0
+ if source['document']['sourceIdentifier']=='/us/usc/t4/s124':
+  from us_mobile_definitions_reference import date_check
+  return date_check(source,mapping,values)
  if source['document']['sourceIdentifier']=='/us/usc/t4/s116':
   from us_mobile_scope_reference import date_check
   return date_check(source,mapping,values)

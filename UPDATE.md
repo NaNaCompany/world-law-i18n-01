@@ -1,3 +1,13 @@
+## 2026-12-14 — Mobile-service definitions and complete retained Title 4 source coverage
+
+Added eight complete retained-body translations of Title 4 section 124: 225 source snapshots/renderings, 1,800 translations and 1,811 HTML pages. All 1,792 previous law HTML pages remain unchanged. Each target translates all 39 title/prose leaves and both reference-date leaves. Twelve heading separators and the date-closing period are bound to exact immutable source nodes.
+
+The definitions preserve billing by or for the contractual provider, the limited use of a noncontracting end user, customer exclusions, the database entity's all-subdivision representation and cumulative approval/responsibility requirements, nine-or-more-digit postal codes, facilities-based or reseller status, law-or-contract authority, the residential/primary-business address alternatives plus the licensed-area condition, and every prepaid-service condition. Resellers and serving carriers retain their distinct roles and exclusions. Russian facilities-based wording was refined before publication to avoid adding an ownership requirement. Both 47 CFR 20.3 references use June 1, 1999, rendered within their original date nodes as 1999-06-01. No modernized definition, customer data or actual tax liability is asserted.
+
+Checks: 392 conditions, 16 reference-date checks, 32 dotted/title references, eight nine-or-more-digit definitions and 200 parenthetical references; 468 semantic/source-pin negatives plus 62 exact-node/date-policy negatives. The local source-coverage receipt enumerates all 47 nonempty own Title 4 sections from the separately admitted immutable snapshot and their eight target mappings. This covers that retained source set, not the entire law portal, omitted notes or a certification of legal completeness/current force. Exact Pages and full actual HTTP remain separate release gates.
+
+All source structures, attributes, omissions, editions, dates, provenance, canonical/original/official/peer links, publisher integrations, GTM noscript, local-host guards, stable shared banner and small gray localized LLM/unofficial notices remain. Originals, shared files and all active-state files receive no writes. Human legal review, browser rendering, ad delivery and search indexing remain unverified.
+
 ## 2026-12-14 — Mobile charge scope and separate general/specific exceptions
 
 Added eight complete retained-body translations of Title 4 section 116: 224 source snapshots/renderings, 1,792 translations and 1,803 HTML pages. All 1,784 previous law HTML pages remain unchanged. Each target translates all 21 title/prose/date leaves, preserves four numeric footnote markers without reconstructing notes, and has four narrowly bound nonlexical source leaves.
