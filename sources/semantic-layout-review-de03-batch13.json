@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T23:01:39.704263+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "f5efbb165445195a245f27ba4ae3fd7da5ad75a6cc7a5d44864236e05733aa34",
+  "casesReviewed": 9,
+  "decisionCounts": {
+    "retain": 6,
+    "omit-table": 3
+  },
+  "sourceRecordsReviewed": 5,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-vrv-20260506174938-879cde6d76e9",
+      "sourceSlug": "vrv",
+      "sourceSha256": "879cde6d76e93d83f9901a18b8e16546bde76128440d8d1c2edf53e164328329",
+      "sourceTreeSha256": "50357a7141d8c86c0323c8f96eeb1d3dec34cf5f7d2284e675682871042025f5",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "vrv",
+          "sourceSha256": "879cde6d76e93d83f9901a18b8e16546bde76128440d8d1c2edf53e164328329",
+          "sourceXPath": "/dokumente/norm[51]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "6063c6ae40fddb778411361aec304ea28a4b8c82b0e5c3ec10d01a230dd38381",
+          "characters": 572,
+          "id": "de-gii-vrv-20260506174938-879cde6d76e9",
+          "sourcePosition": "/dokumente/children/100/children/1/children/0/children/0/children/0/children/0",
+          "subtreeSha256": "59ea4ebe5b3c9eb7ffec0ded804870032d0b3e131c5cfc043640baab1f4cb2b4",
+          "sourceTreeSha256": "50357a7141d8c86c0323c8f96eeb1d3dec34cf5f7d2284e675682871042025f5",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-weser-jadelotsv-2003-20260506180007-1568f4de0883",
+      "sourceSlug": "weser_jadelotsv_2003",
+      "sourceSha256": "1568f4de0883d091977d7835878f7061a2cf916eb52a54c2f8c3ea69fb4272ad",
+      "sourceTreeSha256": "1ddd823020b7c7546c06bfcf02c5be4d889044bf35860edcf41f75d3932e4781",
+      "decisions": [
+        {
+          "case": 2,
+          "sourceSlug": "weser_jadelotsv_2003",
+          "sourceSha256": "1568f4de0883d091977d7835878f7061a2cf916eb52a54c2f8c3ea69fb4272ad",
+          "sourceXPath": "/dokumente/norm[24]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "02eb43790773711e563af9af7e78d2d507d39636bac61571a7e92b5792a89424",
+          "characters": 5505,
+          "id": "de-gii-weser-jadelotsv-2003-20260506180007-1568f4de0883",
+          "sourcePosition": "/dokumente/children/46/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "b58bf9af363476275a631d4826fb64714d30bd7416027596eaf727566760b2ad",
+          "sourceTreeSha256": "1ddd823020b7c7546c06bfcf02c5be4d889044bf35860edcf41f75d3932e4781",
+          "decision": "omit-table",
+          "reason": "A compound pilotage certificate with a24row matrix for dates/routes/captain and pilot names/signatures. Its top certificate prose and bottom issue/copy instructions and footnotes are internal to the same identified pre subtree. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-zo-zahn-rzte-20260506174810-5a6f70c9938a",
+      "sourceSlug": "zo-zahn_rzte",
+      "sourceSha256": "5a6f70c9938a95607b9d47132d6276d51b3b16cb977f2baf24aabd93b1463aa8",
+      "sourceTreeSha256": "4e991021c3b7100b96bcab77a34542edf1e7068c9aae8ab77656a34f9e1b2fa7",
+      "decisions": [
+        {
+          "case": 3,
+          "sourceSlug": "zo-zahn_rzte",
+          "sourceSha256": "5a6f70c9938a95607b9d47132d6276d51b3b16cb977f2baf24aabd93b1463aa8",
+          "sourceXPath": "/dokumente/norm[76]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "77c2ef57b02c804d26fc135d37153a1b769870d282da0fc1ec1d3c03e004e9c1",
+          "characters": 1999,
+          "id": "de-gii-zo-zahn-rzte-20260506174810-5a6f70c9938a",
+          "sourcePosition": "/dokumente/children/150/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "b5c2a586c410c53ff8543d9f1fba9199fcafc93cd864e882286659771418016c",
+          "sourceTreeSha256": "4e991021c3b7100b96bcab77a34542edf1e7068c9aae8ab77656a34f9e1b2fa7",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-zhg-10pro-20260506174653-727cd23462cd",
+      "sourceSlug": "zhg_10pro",
+      "sourceSha256": "727cd23462cd7e1139c6c89efc842fb0223bd3a21250f12f331a9cdd932ecf25",
+      "sourceTreeSha256": "2111e35c43f5e6ee20c29151fe074ced0f2cfed95e7d935da1589ac1aad6f9d0",
+      "decisions": [
+        {
+          "case": 4,
+          "sourceSlug": "zhg_10pro",
+          "sourceSha256": "727cd23462cd7e1139c6c89efc842fb0223bd3a21250f12f331a9cdd932ecf25",
+          "sourceXPath": "/dokumente/norm[53]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "ef64317afe5a0c29658c9e8c6f7a4d9326a08c241239aa640649f48088980fdf",
+          "characters": 1647,
+          "id": "de-gii-zhg-10pro-20260506174653-727cd23462cd",
+          "sourcePosition": "/dokumente/children/104/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "c9cd7641d5ad2072e45d7b83153fb0194da3e7bb78cd460543dd526c73b212a4",
+          "sourceTreeSha256": "2111e35c43f5e6ee20c29151fe074ced0f2cfed95e7d935da1589ac1aad6f9d0",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 5,
+          "sourceSlug": "zhg_10pro",
+          "sourceSha256": "727cd23462cd7e1139c6c89efc842fb0223bd3a21250f12f331a9cdd932ecf25",
+          "sourceXPath": "/dokumente/norm[54]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "64f82bf0caec77c7f1c004212a1e6365821024e1a6d5a2df28b3e8f85dd4ca9d",
+          "characters": 1801,
+          "id": "de-gii-zhg-10pro-20260506174653-727cd23462cd",
+          "sourcePosition": "/dokumente/children/106/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "aad4ac17c08d4958e0cc63d240eafe2d902d663d07ec5ff901d95cf1a6aa830c",
+          "sourceTreeSha256": "2111e35c43f5e6ee20c29151fe074ced0f2cfed95e7d935da1589ac1aad6f9d0",
+          "decision": "omit-table",
+          "reason": "A compound dental repeat-exam certificate containing a subject-by-two-examination-results matrix,followed by its internal overall-result/repeat-failure conditions and footnote. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 6,
+          "sourceSlug": "zhg_10pro",
+          "sourceSha256": "727cd23462cd7e1139c6c89efc842fb0223bd3a21250f12f331a9cdd932ecf25",
+          "sourceXPath": "/dokumente/norm[55]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "1bdc618450c6d0140c2f83e28285d1be893656f7903d0981ac98060815c3e3af",
+          "characters": 807,
+          "id": "de-gii-zhg-10pro-20260506174653-727cd23462cd",
+          "sourcePosition": "/dokumente/children/108/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "75769404bf48b649b2c09046d8b8d2afa44e3407e0c85b36ed56a4a6fe1ff44a",
+          "sourceTreeSha256": "2111e35c43f5e6ee20c29151fe074ced0f2cfed95e7d935da1589ac1aad6f9d0",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "zhg_10pro",
+          "sourceSha256": "727cd23462cd7e1139c6c89efc842fb0223bd3a21250f12f331a9cdd932ecf25",
+          "sourceXPath": "/dokumente/norm[56]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "6e97099b5ae3bd3751329924fca3b45007107d6d7f670f5adf5aaddc223cf6be",
+          "characters": 1138,
+          "id": "de-gii-zhg-10pro-20260506174653-727cd23462cd",
+          "sourcePosition": "/dokumente/children/110/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "1e95c59792b04d452bd66070ad138deb51147a946cc1aefa1b61334c4fabc1c3",
+          "sourceTreeSha256": "2111e35c43f5e6ee20c29151fe074ced0f2cfed95e7d935da1589ac1aad6f9d0",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-zhg-8dv-20120625150340-a1bd5082d5e4",
+      "sourceSlug": "zhg_8dv",
+      "sourceSha256": "a1bd5082d5e4e8eac50198b9ece10f27b1a64f8f38f0345d1d2facba5cd71d02",
+      "sourceTreeSha256": "7ee1e7373452b7e6e2ae2fbb0a9390fe052a2f8034c88e6465e52c51fca27e4f",
+      "decisions": [
+        {
+          "case": 8,
+          "sourceSlug": "zhg_8dv",
+          "sourceSha256": "a1bd5082d5e4e8eac50198b9ece10f27b1a64f8f38f0345d1d2facba5cd71d02",
+          "sourceXPath": "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "3b87ff8f4e0b8c264b80fa642d6f40654f1a9f10390fc7989333c7fe3c2e5cb1",
+          "characters": 1454,
+          "id": "de-gii-zhg-8dv-20120625150340-a1bd5082d5e4",
+          "sourcePosition": "/dokumente/children/26/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "cf2c32fc10c85dcb18c7d8558c6d777f07a92ca8d3e09754c29dc4fb6e858fe3",
+          "sourceTreeSha256": "7ee1e7373452b7e6e2ae2fbb0a9390fe052a2f8034c88e6465e52c51fca27e4f",
+          "decision": "omit-table",
+          "reason": "A compound dental training certificate containing a subject/date/instructor/chair confirmation matrix plus its internal signature and professional-title warning. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 9,
+          "sourceSlug": "zhg_8dv",
+          "sourceSha256": "a1bd5082d5e4e8eac50198b9ece10f27b1a64f8f38f0345d1d2facba5cd71d02",
+          "sourceXPath": "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "bcb83a09f3ff2c3f749386d3f781440037010a2ad3ef3ed5d5a307dc8b13455c",
+          "characters": 892,
+          "id": "de-gii-zhg-8dv-20120625150340-a1bd5082d5e4",
+          "sourcePosition": "/dokumente/children/28/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "3bdc7e5acd5c03d8b427343f81d727ade74c29933c633f4124e7d8fc6baa8cc5",
+          "sourceTreeSha256": "7ee1e7373452b7e6e2ae2fbb0a9390fe052a2f8034c88e6465e52c51fca27e4f",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    }
+  ],
+  "policy": "Every eligible pre explicitly bound to source/tree/XPath/subtree/text hashes.3actual table/compound-form subtrees omitted in full with internal instructions/notes;6plain register/certificate/signature fragments retained.0displayed formulas among eligible pre;262pre already inside structured exclusions remain excluded. Initial publication citation/navigation in the register heading is factual bibliographic text,not substantive editorial commentary;no copyright claim over private annotation or artwork. Old published originals and all historical rendering bytes unchanged."
+}
