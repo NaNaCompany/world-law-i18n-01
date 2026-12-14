@@ -1,0 +1,5130 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T14:45:54.501278+00:00",
+  "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+  "sourceXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+  "sourceBindings": {
+    "106": {
+      "sourceSectionXMLSha256": "e9141fdc91460f8429e54a728f495834b4dc58fdfef87b463add17375012d753",
+      "retainedStatutoryBodySha256": "5de56788c612842e5877c8fbab89f9ed06e5dc5f5e78c4e73f7e40921f99e3bc"
+    },
+    "107": {
+      "sourceSectionXMLSha256": "d50ab2ab1f522577308465376a2645546f4ed55fa87bee35b834aad57ed721d3",
+      "retainedStatutoryBodySha256": "deef96b20ca3bf54e4c33b4605abb84c8f65d45fa0b797b574e5306f41506bc8"
+    }
+  },
+  "positiveChecks": {
+    "106:ko": {
+      "source106": 30,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "106:ja": {
+      "source106": 30,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "106:zh": {
+      "source106": 31,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "106:es": {
+      "source106": 31,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "106:de": {
+      "source106": 31,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "106:fr": {
+      "source106": 31,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "106:ru": {
+      "source106": 31,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "106:pt": {
+      "source106": 31,
+      "sourceParentheticalReferences": 21,
+      "exactCitationPeriods": 1,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 2,
+      "employeeBandHeadcounts": 3,
+      "exactConsultantReferences": 3,
+      "separateExpensePurposeReferences": 4
+    },
+    "107:ko": {
+      "source107": 19,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    },
+    "107:ja": {
+      "source107": 19,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    },
+    "107:zh": {
+      "source107": 21,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    },
+    "107:es": {
+      "source107": 20,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    },
+    "107:de": {
+      "source107": 21,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    },
+    "107:fr": {
+      "source107": 20,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    },
+    "107:ru": {
+      "source107": 20,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    },
+    "107:pt": {
+      "source107": 20,
+      "sourceParentheticalReferences": 17,
+      "exactCitationPeriods": 3,
+      "RomanScheduleLabels": 3,
+      "historicalGSGradeLabels": 4,
+      "employeeBandHeadcounts": 4,
+      "exactConsultantReferences": 2,
+      "additionalEmploymentAuthorityAndLimit": 2
+    }
+  },
+  "positiveTotals": {
+    "source106": 246,
+    "sourceParentheticalReferences": 304,
+    "exactCitationPeriods": 32,
+    "RomanScheduleLabels": 48,
+    "historicalGSGradeLabels": 48,
+    "employeeBandHeadcounts": 56,
+    "exactConsultantReferences": 40,
+    "separateExpensePurposeReferences": 32,
+    "source107": 160,
+    "additionalEmploymentAuthorityAndLimit": 16
+  },
+  "totalSemanticConditions": 406,
+  "negativeCases": [
+    {
+      "case": "106:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:34:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:es:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:es:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:34:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:es:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:es:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:es:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:es:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:es:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:es:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:es:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:es:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:es:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:es:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:es:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:es:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:es:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:es:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:es:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:es:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:es:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:es:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:es:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:de:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:de:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:34:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:de:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:de:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:de:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:de:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:de:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:de:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:de:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:de:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:de:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:de:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:de:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:de:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:de:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:de:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:de:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:de:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:de:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:de:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:de:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:34:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:34:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:5:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:7:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:19:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:25:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:25:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:32:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:32:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:32:2",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:32:3",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:34:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:34:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:39:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:39:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:39:2",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:39:3",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:43:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:43:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:56:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:56:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:56:2",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:56:3",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:56:4",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:56:5",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:60:0",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:60:1",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:60:2",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:60:3",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:7:5",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:13:3",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:19:3",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:7:II",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:13:III",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:34:II",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:25:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:33:3109(b)",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:39:(2)",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:56:(3)",
+      "rejected": true
+    },
+    {
+      "case": "106:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "106:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "106:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "106:pin",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:ko:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:ja:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:28:1",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:64:1",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:zh:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:es:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:28:1",
+      "rejected": true
+    },
+    {
+      "case": "107:es:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:es:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:es:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:es:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:es:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:es:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:es:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:es:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:es:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:es:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:es:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:es:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:es:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:es:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:es:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:es:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:es:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:de:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:28:1",
+      "rejected": true
+    },
+    {
+      "case": "107:de:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:de:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:de:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:55:1",
+      "rejected": true
+    },
+    {
+      "case": "107:de:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:de:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:de:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:de:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:de:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:de:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:de:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:de:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:de:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:de:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:de:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:de:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:de:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:de:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:de:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:28:1",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:fr:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:28:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:ru:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:19:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:26:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:26:1",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:28:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:28:1",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:36:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:38:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:38:1",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:46:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:53:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:53:1",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:55:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:62:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:62:1",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:64:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:71:0",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:71:1",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:71:2",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:7:6",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:13:18",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:40:5",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:46:5",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:7:III",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:28:III",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:40:III",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:19:GS–16",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:55:GS–18",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:63:3101",
+      "rejected": true
+    },
+    {
+      "case": "107:pt:65:114",
+      "rejected": true
+    },
+    {
+      "case": "107:sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "107:retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "107:sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "107:pin",
+      "rejected": true
+    }
+  ],
+  "nonlexicalPositiveChecks": {
+    "106": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "e9141fdc91460f8429e54a728f495834b4dc58fdfef87b463add17375012d753",
+      "sourceBodySha256": "5de56788c612842e5877c8fbab89f9ed06e5dc5f5e78c4e73f7e40921f99e3bc",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 36,
+          "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+          "sourceParentNode": "content:27",
+          "sourceGrandparentNode": "paragraph:25",
+          "sourceParentAttributes": {},
+          "immediatelyPrecedingReferenceLeaf": 35,
+          "kind": "exact-citation-closing-period"
+        }
+      ],
+      "scope": "Only four exact citation-closing periods. No lexical heading, statutory prose, other source/date, generic punctuation or namespace exemption."
+    },
+    "107": {
+      "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+      "sourceSectionXMLSha256": "d50ab2ab1f522577308465376a2645546f4ed55fa87bee35b834aad57ed721d3",
+      "sourceBodySha256": "deef96b20ca3bf54e4c33b4605abb84c8f65d45fa0b797b574e5306f41506bc8",
+      "preservedLeaves": [
+        {
+          "sourceLeafId": 30,
+          "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+          "sourceParentNode": "content:23",
+          "sourceGrandparentNode": "paragraph:21",
+          "sourceParentAttributes": {},
+          "immediatelyPrecedingReferenceLeaf": 29,
+          "kind": "exact-citation-closing-period"
+        },
+        {
+          "sourceLeafId": 57,
+          "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+          "sourceParentNode": "content:44",
+          "sourceGrandparentNode": "subparagraph:42",
+          "sourceParentAttributes": {},
+          "immediatelyPrecedingReferenceLeaf": 56,
+          "kind": "exact-citation-closing-period"
+        },
+        {
+          "sourceLeafId": 66,
+          "sourceTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+          "sourceParentNode": "content:49",
+          "sourceGrandparentNode": "paragraph:47",
+          "sourceParentAttributes": {},
+          "immediatelyPrecedingReferenceLeaf": 65,
+          "kind": "exact-citation-closing-period"
+        }
+      ],
+      "scope": "Only four exact citation-closing periods. No lexical heading, statutory prose, other source/date, generic punctuation or namespace exemption."
+    }
+  },
+  "nonlexicalNegativeCases": [
+    {
+      "case": "106:36:text",
+      "rejected": true
+    },
+    {
+      "case": "106:36:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "106:36:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "106:36:mapping",
+      "rejected": true
+    },
+    {
+      "case": "106:copied-heading",
+      "rejected": true
+    },
+    {
+      "case": "107:30:text",
+      "rejected": true
+    },
+    {
+      "case": "107:30:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "107:30:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "107:30:mapping",
+      "rejected": true
+    },
+    {
+      "case": "107:57:text",
+      "rejected": true
+    },
+    {
+      "case": "107:57:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "107:57:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "107:57:mapping",
+      "rejected": true
+    },
+    {
+      "case": "107:66:text",
+      "rejected": true
+    },
+    {
+      "case": "107:66:sourceParentNode",
+      "rejected": true
+    },
+    {
+      "case": "107:66:sourceParentTag",
+      "rejected": true
+    },
+    {
+      "case": "107:66:mapping",
+      "rejected": true
+    },
+    {
+      "case": "107:copied-heading",
+      "rejected": true
+    }
+  ],
+  "combinedNegativeCases": 600,
+  "contextReviewedOwnPriorTranslationLineage": {
+    "passed": true,
+    "verifiedAt": "2026-12-14T14:42:40.574503+00:00",
+    "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+    "sourceOriginalCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+    "reusedTargetLeafOccurrences": 224,
+    "lineage": [
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "65009e9dd45b35a41760d3bb7cef7cb6ce734e93b05333dbe6752995cff9ca1d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "20a60677556d69f5764467e53a3e1d6abc7b5a8e4a6c92ba2642e67080e920ff",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "803389c5689fa56502106b2b27d662f5df2436b370e9d738be7a6e5c9b1540e3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "20a60677556d69f5764467e53a3e1d6abc7b5a8e4a6c92ba2642e67080e920ff",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c3ba2e151821bef88aba9a9133b3cce81b743d1db6fa98e43bd0c256ec2f3876",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "20a60677556d69f5764467e53a3e1d6abc7b5a8e4a6c92ba2642e67080e920ff",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c3ba2e151821bef88aba9a9133b3cce81b743d1db6fa98e43bd0c256ec2f3876",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "35af044488ff872c3c2cc96d6b72c3f90cb466c96b1cb830ce80ff0cd753f662",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "f0f9cf53726afb433448112bd2010ca83cbbea7c3aef46aee89b7dff4f556dd9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "65009e9dd45b35a41760d3bb7cef7cb6ce734e93b05333dbe6752995cff9ca1d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "a8c417a74fa39c12759c93d5c42bb9afcbed85aaf41947084196930b5051d7ed",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "8611b15ec975a98e39bdfd1e22c50411587ccb1cae62390e68c43d654f9ff6a9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "82ed04db1bdf312415a15ae88c87da5fa58e3c3998a4e03da3725140980af84d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "8611b15ec975a98e39bdfd1e22c50411587ccb1cae62390e68c43d654f9ff6a9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "acf07a1bdd00a1cff5034f81ace9becef7fa5ce7f3f3e88087026ed4f44ebca3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "8611b15ec975a98e39bdfd1e22c50411587ccb1cae62390e68c43d654f9ff6a9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "acf07a1bdd00a1cff5034f81ace9becef7fa5ce7f3f3e88087026ed4f44ebca3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "9fa64f18bc7367a4efc1dc4cc41d7466608a7c2db392a41ca92746d6872ac106",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "0bf36c083dfcf13557748ff4510eb6625a694313401a311127e118d9a647fef3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "a8c417a74fa39c12759c93d5c42bb9afcbed85aaf41947084196930b5051d7ed",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "53c92556da73737a5421d206d5d2132feff689ed298d162736d95ef1a8f83402",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "e336b6d17311cca0d45a4e98b244b20ee25ad5412e1376eed13cfdaf8340964b",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "6991d3860707e0076096ec9369016b4955674d67f77c1bf414f61dced1c687d3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "e336b6d17311cca0d45a4e98b244b20ee25ad5412e1376eed13cfdaf8340964b",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "bd04467bcebdc3a52d84cd6b29731688c1f3978b5afe3b297e32de00a23369c3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "e336b6d17311cca0d45a4e98b244b20ee25ad5412e1376eed13cfdaf8340964b",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "bd04467bcebdc3a52d84cd6b29731688c1f3978b5afe3b297e32de00a23369c3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "84d1b292135aae7a94b46850298b9fe6cb805f85aa9a861088c5368afa1b17f4",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "f7ae1c15acca9cf28cdc8b01004aaf3456fe06d2d1c30ec95f0f3eeb8b132808",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "53c92556da73737a5421d206d5d2132feff689ed298d162736d95ef1a8f83402",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "f41b947b8673926c17727d1ff044adcdd53db10412e14d5a22c4174f15ec78aa",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "7869a100c6050a443aeaa22d3beb1e0f1e0c7b187c480da8873868493a22494f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "5c97a50d114c6ac2d9850808030ac0086c5f9c2ee21efe0e370d8f8fa291c869",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "7869a100c6050a443aeaa22d3beb1e0f1e0c7b187c480da8873868493a22494f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "f4e397be3c398eaf76a0bd6c1109c14fd88bb5847379089916df06723dd798e2",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "7869a100c6050a443aeaa22d3beb1e0f1e0c7b187c480da8873868493a22494f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "f4e397be3c398eaf76a0bd6c1109c14fd88bb5847379089916df06723dd798e2",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "3ea0b902c81a17e2bc45b65a15d9f74d8db9f147715f23f45229333bc1ed5087",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "e07062aa4b67ff89e9ed9393c476358c8f868a9b57c4852fabd7f97d28d1edc1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "f41b947b8673926c17727d1ff044adcdd53db10412e14d5a22c4174f15ec78aa",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "f947541f348511d4584a9eb329753b9d8ed655ba1c07bc6974e8624559c1831e",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "81cbd006d6a967885e284af2291cef22ab9980dc4799b31f831a2fea0224032f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "4bca03c2ff3e3082a2a8a937a2ba50921093950984e22b954986731633ba7b40",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "81cbd006d6a967885e284af2291cef22ab9980dc4799b31f831a2fea0224032f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "98b53de20805d8e435ad69b4894657d2099b44644d33b5a3c1f105ee07955528",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "81cbd006d6a967885e284af2291cef22ab9980dc4799b31f831a2fea0224032f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "98b53de20805d8e435ad69b4894657d2099b44644d33b5a3c1f105ee07955528",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "4504a5817a47e242868c587452856514b13d2ccb73e59a791c46e979d36befc3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "dc8d6bb0c607c08a50d31ab76ce1ed33567e340996126abb4a1c221ce5cbedd4",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "f947541f348511d4584a9eb329753b9d8ed655ba1c07bc6974e8624559c1831e",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "f8f0a46a2fc153b7de9c7448ddc4a84bcfb1a4f3d008227678e92483b7a24c35",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "240372955918103dee330ab18ade7f02dfab02b418bea8729076b5e9066cd35a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "b0e705583c3690f6a0fbf96adb842db3d7c303434bddd9cb931faab0daf0859a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "240372955918103dee330ab18ade7f02dfab02b418bea8729076b5e9066cd35a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c4a50c8e505fcb0fcc19aac48b9212eab56b6bdb46b5c69a6ae6a44cf005eb17",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "240372955918103dee330ab18ade7f02dfab02b418bea8729076b5e9066cd35a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c4a50c8e505fcb0fcc19aac48b9212eab56b6bdb46b5c69a6ae6a44cf005eb17",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "e41145fcc1e5b6c9a98d45d53c4ef81b759360abc5568637b556a6e24f013e53",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "acec3c8e09037088fe92d36007629cfb22e6ea57a648b396fc94d4e92b74e8c6",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "f8f0a46a2fc153b7de9c7448ddc4a84bcfb1a4f3d008227678e92483b7a24c35",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "a8343ad191adc2f0b2e76c1e34bf8b1b017e4492a0743e50cb79f27ed6896a79",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "cf7119790f400fb66b30f3aff45f02e779db9268aa429627059ed119ed6ed5b1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "0d2f52c00a0affdf8887657c977bb1b171266e50793898080dec9b037f4f4cda",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "cf7119790f400fb66b30f3aff45f02e779db9268aa429627059ed119ed6ed5b1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "7a498e080cdf853374cf39d606746b5ea85af32037ae85183684e0c64a84262a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "cf7119790f400fb66b30f3aff45f02e779db9268aa429627059ed119ed6ed5b1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "7a498e080cdf853374cf39d606746b5ea85af32037ae85183684e0c64a84262a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "76f6390d8e547374ef2e064dd8b7eb953a65e5d7f8eaf7eac92f56a740608417",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "1654a3dc3dbcef8164dd70649bb91e616dbae76c97294b7fe15637b94d619486",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "a8343ad191adc2f0b2e76c1e34bf8b1b017e4492a0743e50cb79f27ed6896a79",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "db9bb937f2a6f1f151e73bb2b85bbf9d70d65e97710be9d231adf21f6347cc89",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "a37de70a359c1d749a527cbac733e7f1c91b26302d3c1ba93448a8c053415bcd",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "17d569d5ceb8f5b2d61b8342f0b6c277fbffda1d7ce62f52d1a0203517ceffa1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "a37de70a359c1d749a527cbac733e7f1c91b26302d3c1ba93448a8c053415bcd",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "a6a6441480a798df2a61a9e9409ecf3e57b65a6bc6874fcde16eb1a847a6f480",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "a37de70a359c1d749a527cbac733e7f1c91b26302d3c1ba93448a8c053415bcd",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 26,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "a6a6441480a798df2a61a9e9409ecf3e57b65a6bc6874fcde16eb1a847a6f480",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "17c63d7231cfd99734476c758c7b90a1a750c409cd72d0e14b33d8c26769a61d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 33,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "b08323edb36974adbdb47dc67cfb05a2ff9ecbf4a933a9ad074d01b79d82db72",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 35,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 15,
+        "exactEnglishTextSha256": "947cf2d1a936e57f79254f730b3402dbbe1d84074efc7a28dd73f25cf8f9d36e",
+        "reusedTargetTextSha256": "db9bb937f2a6f1f151e73bb2b85bbf9d70d65e97710be9d231adf21f6347cc89",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s106-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 36,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "803389c5689fa56502106b2b27d662f5df2436b370e9d738be7a6e5c9b1540e3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "20a60677556d69f5764467e53a3e1d6abc7b5a8e4a6c92ba2642e67080e920ff",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c3ba2e151821bef88aba9a9133b3cce81b743d1db6fa98e43bd0c256ec2f3876",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "20a60677556d69f5764467e53a3e1d6abc7b5a8e4a6c92ba2642e67080e920ff",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c3ba2e151821bef88aba9a9133b3cce81b743d1db6fa98e43bd0c256ec2f3876",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "35af044488ff872c3c2cc96d6b72c3f90cb466c96b1cb830ce80ff0cd753f662",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "f0f9cf53726afb433448112bd2010ca83cbbea7c3aef46aee89b7dff4f556dd9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "803389c5689fa56502106b2b27d662f5df2436b370e9d738be7a6e5c9b1540e3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "803389c5689fa56502106b2b27d662f5df2436b370e9d738be7a6e5c9b1540e3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "20a60677556d69f5764467e53a3e1d6abc7b5a8e4a6c92ba2642e67080e920ff",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c3ba2e151821bef88aba9a9133b3cce81b743d1db6fa98e43bd0c256ec2f3876",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "35af044488ff872c3c2cc96d6b72c3f90cb466c96b1cb830ce80ff0cd753f662",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "f0f9cf53726afb433448112bd2010ca83cbbea7c3aef46aee89b7dff4f556dd9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c3ba2e151821bef88aba9a9133b3cce81b743d1db6fa98e43bd0c256ec2f3876",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "ko",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "82ed04db1bdf312415a15ae88c87da5fa58e3c3998a4e03da3725140980af84d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "8611b15ec975a98e39bdfd1e22c50411587ccb1cae62390e68c43d654f9ff6a9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "acf07a1bdd00a1cff5034f81ace9becef7fa5ce7f3f3e88087026ed4f44ebca3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "8611b15ec975a98e39bdfd1e22c50411587ccb1cae62390e68c43d654f9ff6a9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "acf07a1bdd00a1cff5034f81ace9becef7fa5ce7f3f3e88087026ed4f44ebca3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "9fa64f18bc7367a4efc1dc4cc41d7466608a7c2db392a41ca92746d6872ac106",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "0bf36c083dfcf13557748ff4510eb6625a694313401a311127e118d9a647fef3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "82ed04db1bdf312415a15ae88c87da5fa58e3c3998a4e03da3725140980af84d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "82ed04db1bdf312415a15ae88c87da5fa58e3c3998a4e03da3725140980af84d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "8611b15ec975a98e39bdfd1e22c50411587ccb1cae62390e68c43d654f9ff6a9",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "acf07a1bdd00a1cff5034f81ace9becef7fa5ce7f3f3e88087026ed4f44ebca3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "9fa64f18bc7367a4efc1dc4cc41d7466608a7c2db392a41ca92746d6872ac106",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "0bf36c083dfcf13557748ff4510eb6625a694313401a311127e118d9a647fef3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "acf07a1bdd00a1cff5034f81ace9becef7fa5ce7f3f3e88087026ed4f44ebca3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "ja",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "6991d3860707e0076096ec9369016b4955674d67f77c1bf414f61dced1c687d3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "e336b6d17311cca0d45a4e98b244b20ee25ad5412e1376eed13cfdaf8340964b",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "bd04467bcebdc3a52d84cd6b29731688c1f3978b5afe3b297e32de00a23369c3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "e336b6d17311cca0d45a4e98b244b20ee25ad5412e1376eed13cfdaf8340964b",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "bd04467bcebdc3a52d84cd6b29731688c1f3978b5afe3b297e32de00a23369c3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "84d1b292135aae7a94b46850298b9fe6cb805f85aa9a861088c5368afa1b17f4",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "f7ae1c15acca9cf28cdc8b01004aaf3456fe06d2d1c30ec95f0f3eeb8b132808",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "6991d3860707e0076096ec9369016b4955674d67f77c1bf414f61dced1c687d3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "6991d3860707e0076096ec9369016b4955674d67f77c1bf414f61dced1c687d3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "e336b6d17311cca0d45a4e98b244b20ee25ad5412e1376eed13cfdaf8340964b",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "bd04467bcebdc3a52d84cd6b29731688c1f3978b5afe3b297e32de00a23369c3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "84d1b292135aae7a94b46850298b9fe6cb805f85aa9a861088c5368afa1b17f4",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "f7ae1c15acca9cf28cdc8b01004aaf3456fe06d2d1c30ec95f0f3eeb8b132808",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "bd04467bcebdc3a52d84cd6b29731688c1f3978b5afe3b297e32de00a23369c3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "zh",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "5c97a50d114c6ac2d9850808030ac0086c5f9c2ee21efe0e370d8f8fa291c869",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "7869a100c6050a443aeaa22d3beb1e0f1e0c7b187c480da8873868493a22494f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "f4e397be3c398eaf76a0bd6c1109c14fd88bb5847379089916df06723dd798e2",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "7869a100c6050a443aeaa22d3beb1e0f1e0c7b187c480da8873868493a22494f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "f4e397be3c398eaf76a0bd6c1109c14fd88bb5847379089916df06723dd798e2",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "3ea0b902c81a17e2bc45b65a15d9f74d8db9f147715f23f45229333bc1ed5087",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "e07062aa4b67ff89e9ed9393c476358c8f868a9b57c4852fabd7f97d28d1edc1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "5c97a50d114c6ac2d9850808030ac0086c5f9c2ee21efe0e370d8f8fa291c869",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "5c97a50d114c6ac2d9850808030ac0086c5f9c2ee21efe0e370d8f8fa291c869",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "7869a100c6050a443aeaa22d3beb1e0f1e0c7b187c480da8873868493a22494f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "f4e397be3c398eaf76a0bd6c1109c14fd88bb5847379089916df06723dd798e2",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "3ea0b902c81a17e2bc45b65a15d9f74d8db9f147715f23f45229333bc1ed5087",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "e07062aa4b67ff89e9ed9393c476358c8f868a9b57c4852fabd7f97d28d1edc1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "f4e397be3c398eaf76a0bd6c1109c14fd88bb5847379089916df06723dd798e2",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "es",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "4bca03c2ff3e3082a2a8a937a2ba50921093950984e22b954986731633ba7b40",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "81cbd006d6a967885e284af2291cef22ab9980dc4799b31f831a2fea0224032f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "98b53de20805d8e435ad69b4894657d2099b44644d33b5a3c1f105ee07955528",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "81cbd006d6a967885e284af2291cef22ab9980dc4799b31f831a2fea0224032f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "98b53de20805d8e435ad69b4894657d2099b44644d33b5a3c1f105ee07955528",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "4504a5817a47e242868c587452856514b13d2ccb73e59a791c46e979d36befc3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "dc8d6bb0c607c08a50d31ab76ce1ed33567e340996126abb4a1c221ce5cbedd4",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "4bca03c2ff3e3082a2a8a937a2ba50921093950984e22b954986731633ba7b40",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "4bca03c2ff3e3082a2a8a937a2ba50921093950984e22b954986731633ba7b40",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "81cbd006d6a967885e284af2291cef22ab9980dc4799b31f831a2fea0224032f",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "98b53de20805d8e435ad69b4894657d2099b44644d33b5a3c1f105ee07955528",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "4504a5817a47e242868c587452856514b13d2ccb73e59a791c46e979d36befc3",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "dc8d6bb0c607c08a50d31ab76ce1ed33567e340996126abb4a1c221ce5cbedd4",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "98b53de20805d8e435ad69b4894657d2099b44644d33b5a3c1f105ee07955528",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "de",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "b0e705583c3690f6a0fbf96adb842db3d7c303434bddd9cb931faab0daf0859a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "240372955918103dee330ab18ade7f02dfab02b418bea8729076b5e9066cd35a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c4a50c8e505fcb0fcc19aac48b9212eab56b6bdb46b5c69a6ae6a44cf005eb17",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "240372955918103dee330ab18ade7f02dfab02b418bea8729076b5e9066cd35a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c4a50c8e505fcb0fcc19aac48b9212eab56b6bdb46b5c69a6ae6a44cf005eb17",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "e41145fcc1e5b6c9a98d45d53c4ef81b759360abc5568637b556a6e24f013e53",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "acec3c8e09037088fe92d36007629cfb22e6ea57a648b396fc94d4e92b74e8c6",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "b0e705583c3690f6a0fbf96adb842db3d7c303434bddd9cb931faab0daf0859a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "b0e705583c3690f6a0fbf96adb842db3d7c303434bddd9cb931faab0daf0859a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "240372955918103dee330ab18ade7f02dfab02b418bea8729076b5e9066cd35a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c4a50c8e505fcb0fcc19aac48b9212eab56b6bdb46b5c69a6ae6a44cf005eb17",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "e41145fcc1e5b6c9a98d45d53c4ef81b759360abc5568637b556a6e24f013e53",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "acec3c8e09037088fe92d36007629cfb22e6ea57a648b396fc94d4e92b74e8c6",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "c4a50c8e505fcb0fcc19aac48b9212eab56b6bdb46b5c69a6ae6a44cf005eb17",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "fr",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "0d2f52c00a0affdf8887657c977bb1b171266e50793898080dec9b037f4f4cda",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "cf7119790f400fb66b30f3aff45f02e779db9268aa429627059ed119ed6ed5b1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "7a498e080cdf853374cf39d606746b5ea85af32037ae85183684e0c64a84262a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "cf7119790f400fb66b30f3aff45f02e779db9268aa429627059ed119ed6ed5b1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "7a498e080cdf853374cf39d606746b5ea85af32037ae85183684e0c64a84262a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "76f6390d8e547374ef2e064dd8b7eb953a65e5d7f8eaf7eac92f56a740608417",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "1654a3dc3dbcef8164dd70649bb91e616dbae76c97294b7fe15637b94d619486",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "0d2f52c00a0affdf8887657c977bb1b171266e50793898080dec9b037f4f4cda",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "0d2f52c00a0affdf8887657c977bb1b171266e50793898080dec9b037f4f4cda",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "cf7119790f400fb66b30f3aff45f02e779db9268aa429627059ed119ed6ed5b1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "7a498e080cdf853374cf39d606746b5ea85af32037ae85183684e0c64a84262a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "76f6390d8e547374ef2e064dd8b7eb953a65e5d7f8eaf7eac92f56a740608417",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "1654a3dc3dbcef8164dd70649bb91e616dbae76c97294b7fe15637b94d619486",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "7a498e080cdf853374cf39d606746b5ea85af32037ae85183684e0c64a84262a",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "ru",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 8,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "17d569d5ceb8f5b2d61b8342f0b6c277fbffda1d7ce62f52d1a0203517ceffa1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 9,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "a37de70a359c1d749a527cbac733e7f1c91b26302d3c1ba93448a8c053415bcd",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 14,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "a6a6441480a798df2a61a9e9409ecf3e57b65a6bc6874fcde16eb1a847a6f480",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 15,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "a37de70a359c1d749a527cbac733e7f1c91b26302d3c1ba93448a8c053415bcd",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 20,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "a6a6441480a798df2a61a9e9409ecf3e57b65a6bc6874fcde16eb1a847a6f480",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 21,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "17c63d7231cfd99734476c758c7b90a1a750c409cd72d0e14b33d8c26769a61d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 27,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "b08323edb36974adbdb47dc67cfb05a2ff9ecbf4a933a9ad074d01b79d82db72",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 29,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "17d569d5ceb8f5b2d61b8342f0b6c277fbffda1d7ce62f52d1a0203517ceffa1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 30,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 41,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 21,
+        "exactEnglishTextSha256": "6e14ce546ae5b5e82df82ceda02f3b1d8632b6b16752d1ad61f0fc9004ac48c7",
+        "reusedTargetTextSha256": "17d569d5ceb8f5b2d61b8342f0b6c277fbffda1d7ce62f52d1a0203517ceffa1",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 42,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 16,
+        "exactEnglishTextSha256": "b7c8d0032a20924da080f68f6bfabe6a7cba3dd0f34767ce77e109677b8bfaec",
+        "reusedTargetTextSha256": "a37de70a359c1d749a527cbac733e7f1c91b26302d3c1ba93448a8c053415bcd",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 47,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "a6a6441480a798df2a61a9e9409ecf3e57b65a6bc6874fcde16eb1a847a6f480",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 48,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 67,
+        "exactEnglishTextSha256": "fa8fc1769d36b0c1526c3f474aa376411db5e422f1d6c2003f2ba6505cb75c82",
+        "reusedTargetTextSha256": "17c63d7231cfd99734476c758c7b90a1a750c409cd72d0e14b33d8c26769a61d",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 54,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 62,
+        "exactEnglishTextSha256": "bf0f6e1f9c28d63da3fbae4a35f96b8ca215253fbe4773d1b18f4269a191b0cf",
+        "reusedTargetTextSha256": "b08323edb36974adbdb47dc67cfb05a2ff9ecbf4a933a9ad074d01b79d82db72",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 56,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 27,
+        "exactEnglishTextSha256": "c31e1d2ca2e0925334a86c5b32bfae41f9a243e7b30b5beaf5201fd32246dec1",
+        "reusedTargetTextSha256": "a6a6441480a798df2a61a9e9409ecf3e57b65a6bc6874fcde16eb1a847a6f480",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 57,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      },
+      {
+        "newSourceId": "us-usc-t3-s107-pl119-154-0df1529b3d38",
+        "newSourceLeafId": 66,
+        "targetLanguage": "pt",
+        "priorTranslationPublishedCommit": "6683e529e972705ead302dba2b301889c572c1c5",
+        "priorSourceId": "us-usc-t3-s105-pl119-154-0df1529b3d38",
+        "priorSourceLeafId": 34,
+        "exactEnglishTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "reusedTargetTextSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+        "contextReviewedByGeneratingLLM": true
+      }
+    ],
+    "noFuzzyChangedNumberRoleOrConditionCopy": true,
+    "contextSensitiveRolesFreshlyTranslated": true,
+    "allNewBodiesStillRequireSourceMeaningAndPublicationGates": true,
+    "activeWrites": 0
+  },
+  "semanticAssessment": "Full retained ownTitle3sections106/107 each eightnonEnglish.106VPassistPRESIDENTspeciallyassignedfunctions/executiveduties;employment/payotherlawwaiverMAYappointcaps5levelII+3levelIII+3MAXGS18+appropriateotherMINIMUMGS16. ConsultantTEMPORARYORintermittentASappropriationActs/DESCRIBEDINANDACCORDfirstTWOsentences3109(b)/individualDAILY<=THENCURRENTlevelIIequivalent;>ONEyearONLYVPnecessarydeterminationunder(a)(2). AnnualFYAPPROPRIATIONAUTHORIZATIONnotactualappropriation3purposesOfficeofficial/VPofficialentertainment/govpersonsubsistenceofficialtravelRELATEDVPtravel. DiscretionandSOLEcertificateONLY(b)(2)(3),ComptrollerMAYnecessaryrecordsSOLEverificationpurpose(b)(2)OR(3),SHALLcertifyCONGRESSANDreportotherpurposecost. SpousehelpCONNECTEDVPexecutiveduties;familydesigneeONLYNOspouse.107PresidentORdesigneeDomesticStaff6levelIII+18MAXGS18+appropriateotherMINIMUMGS16;expertTEMP/INTERMITTENTfirstTWO3109(b)daily<=levelIII. OfficeAdministration5levelIII+5MAXGS18;waiveONLYotheremploymentANDpaylawsASPRESIDENTMAYSPECIFY;consultantdaily<=MAXGS18equivalent. ADDITIONAL3101Title5authoritysubject114limit;annualFYauthorizationONLYofficialDomestic/Adminexpenses. No106oneyearexceptioninventedin107. Old105exactEnglishfragmentmatchesreviewedINCONTEXT;explicitPresidenthetranslationNOTimportedinto106VicePresidentor107designeecontexts. Fourcitationperiodsboundsource. Historicalpaygradesnotmodernized,noactualemployee/salary/appropriation/event/currentforce/humanlegalreviewclaim;allsourcehierarchy/attrs/omissions/edition/datespreserved. Generating-LLM review only; machine-unreviewed. Both new bodies are fully composed and context reviewed; exact repeated references/punctuation/connectors from the prior published own LLM translation are traced, while changed role/number/condition passages are freshly translated.",
+  "activeWrites": 0,
+  "newPublishedCompleteBodies": 0
+}

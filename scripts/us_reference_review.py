@@ -14,6 +14,9 @@ def preserved_citations(source,mapping):
  if source['document']['sourceIdentifier'] in {'/us/usc/t4/s105','/us/usc/t4/s106'}:
   from us_title4_tax_review import preserved
   return preserved(source,mapping)
+ if source['document']['sourceIdentifier'] in {'/us/usc/t3/s106','/us/usc/t3/s107'}:
+  from us_vp_domestic_admin_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier'] in {'/us/usc/t3/s435','/us/usc/t3/s454'}:
   from us_remedies_agencies_reference import preserved
   return preserved(source,mapping)
