@@ -1,0 +1,672 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T10:37:43.793285+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBinding": {
+    "sourceSectionXMLSha256": "8b72808f9f94221512de7ac70982f09367a3f0961c5db9bf537ede7cad6ac269",
+    "retainedStatutoryBodySha256": "ae5e57568cc1b5d3bc6028dbbf0e03c70d16669509c9618312361c0873a1168a"
+  },
+  "positiveChecks": {
+    "ko": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "ja": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "zh": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "es": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "de": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "fr": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "ru": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    },
+    "pt": {
+      "scopeConditions": 15,
+      "compoundCodeReferences": 17,
+      "sourceParentheticalReferences": 39,
+      "orderedAHBoundaries": 2,
+      "retainedNumericFootnoteMarkers": 1
+    }
+  },
+  "positiveTotals": {
+    "scopeConditions": 120,
+    "compoundCodeReferences": 136,
+    "sourceParentheticalReferences": 312,
+    "orderedAHBoundaries": 16,
+    "retainedNumericFootnoteMarkers": 8
+  },
+  "negativeCases": [
+    {
+      "case": "ko:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ko:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ko:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "ko:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "ko:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "ja:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ja:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ja:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "ja:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "ja:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "zh:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "zh:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "zh:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "zh:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "zh:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "es:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "es:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "es:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "es:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "es:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "de:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "de:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "de:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "de:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "de:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "fr:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "fr:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "fr:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "fr:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "fr:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "ru:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "ru:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "ru:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "ru:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "ru:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "pt:3:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:43:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:43:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:45:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:45:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:47:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:51:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:56:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:56:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:59:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:59:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:62:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:62:condition1",
+      "rejected": true
+    },
+    {
+      "case": "pt:74:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:83:condition0",
+      "rejected": true
+    },
+    {
+      "case": "pt:changed-qualified-plan-reference",
+      "rejected": true
+    },
+    {
+      "case": "pt:changed-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "pt:reversed-A-H-range",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.Whole retained title+22actualproseleaves pertarget, numeric1marker preserved without missingfootnote reconstruction. Nonresident/nondomiciliary bar, allA-Htypes/citations, Iwrittenplan/priorservice/immediatelybeforeretirement, substantiallyequalperiodic at leastannual/lifeorjointlife/at least10years ORpostemploymentsoleexcessbenefit conditions, formula/livingcostadjustment savings, current/formeruniformservice notmilitary-only, ownagreement retiredpartner, State/DC/possession definition and no-effectERISA514 clause retained. All Codecompound/parenthetical references and A-Horder verified; no actualtaxliability or presentforce declared.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
