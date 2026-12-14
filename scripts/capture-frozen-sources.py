@@ -170,12 +170,14 @@ for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
  if mapping.get('sourceAdapter')=='uslm-section-text-v1':
-  from us_section_projection import verify as verify_us, PIN as US_PIN, POLICY as US_POLICY
+  from us_registered_sections import verify as verify_us, case as us_case
+  from us_section_projection import POLICY as US_POLICY
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_bytes());d=capture['document']
+  configuration=us_case(d,capture['sourcePublishedCommit']);US_PIN=configuration['pin']
   assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-us' and mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']==US_PIN
   assert ('world-law-us',US_PIN) in registered_pins
   original_raw=subprocess.check_output([RTK,'bypass','git','show',US_PIN+':'+d['localPath']],cwd=WORKSPACE/'world-law-us');assert sha(original_raw)==capture['sourceHtmlSha256']
-  private=(WORKSPACE/capture['adapterVerification']['privateXmlEvidence']).resolve();assert private.is_relative_to(WORKSPACE/'.tools/world-law-i18n-us-title1-input')
+  private=(WORKSPACE/capture['adapterVerification']['privateXmlEvidence']).resolve();assert private==WORKSPACE/'.tools'/configuration['privateDirectory']/configuration['xmlFile']
   leaves,verification=verify_us(private.read_bytes(),d,US_PIN,capture['originalSourceProjectionHtml']);assert leaves==capture['leaves']
   assert all(capture['adapterVerification'][k]==v for k,v in verification.items())
   policy=json.loads((ROOT/capture['translationSourceReuseReview']['policyEvidence']).read_bytes());assert policy['policy']==US_POLICY and policy['retainedStatutoryBodyOnlyApproved'] and all(x['status']==200 for x in policy['references'])

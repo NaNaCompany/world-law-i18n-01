@@ -1,0 +1,88 @@
+{
+  "sourceBoundChecks": {
+    "passed": true,
+    "checkedAt": "2026-12-14T02:43:25.798871+00:00",
+    "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+    "rawXMLSha256": "0df1529b3d3819bf6f1c779572e791c313e859cebc7706314c37948070a22326",
+    "positiveOwnTitle3Bodies": 58,
+    "old39Title1SourceCapturesAndProofsByteIdentical": true,
+    "negativeCases": [
+      {
+        "case": "changed-text",
+        "rejected": true
+      },
+      {
+        "case": "changed-namespace",
+        "rejected": true
+      },
+      {
+        "case": "changed-node-identity",
+        "rejected": true
+      },
+      {
+        "case": "unapproved-Title4",
+        "rejected": true
+      },
+      {
+        "case": "Title1pin-for-Title3body",
+        "rejected": true
+      },
+      {
+        "case": "note-contained-section-as-own-Code",
+        "rejected": true
+      },
+      {
+        "case": "release-date-as-commencement",
+        "rejected": true
+      },
+      {
+        "case": "release-date-as-XML-created",
+        "rejected": true
+      },
+      {
+        "case": "blanket-private-material-rights",
+        "rejected": true
+      },
+      {
+        "case": "actual-zero-body:/us/usc/t3/s2",
+        "rejected": true
+      },
+      {
+        "case": "actual-zero-body:/us/usc/t3/s14",
+        "rejected": true
+      },
+      {
+        "case": "actual-zero-body:/us/usc/t3/s201",
+        "rejected": true
+      },
+      {
+        "case": "actual-zero-body:/us/usc/t3/s202...204",
+        "rejected": true
+      },
+      {
+        "case": "actual-zero-body:/us/usc/t3/s205",
+        "rejected": true
+      },
+      {
+        "case": "actual-zero-body:/us/usc/t3/s206...209",
+        "rejected": true
+      }
+    ],
+    "zeroBodyCandidatesRejected": 6,
+    "noGenericUnregisteredTitleOrPinAdmission": true,
+    "privateNotesAndExcludedBodiesReconstructed": false,
+    "newCompletedTranslations": 0
+  },
+  "actualStatutoryWordingCheck": {
+    "passed": true,
+    "checkedAt": "2026-12-14T02:45:20.988508+00:00",
+    "sourcePublishedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+    "actualStatutoryWordingMutationRejected": true,
+    "sourceLeafId": 3,
+    "sourceLeafTextSha256": "18a3d5aa0feb8864bd7197bc59bd6678921532b3f51c62ed010843880243c5e4",
+    "previousBoundaryEvidenceSha256": "0891f1351077112cc71d30b6d1fd11836ef8cf4d821407ac21c626b9466f6ab9",
+    "previousCaseLabelClarification": "The original case named changed-text changed data-ul identity. It is accurately a source-leaf-identity mutation. This supplementary case independently changes actual statutory wording while updating the candidate HTML hash, and must still fail the independent raw-source leaf comparison. Previous evidence bytes remain preserved.",
+    "originalSourceOrCompletedTranslationsChanged": false
+  },
+  "scope": "Exactly approved Title1andTitle3cases;other titles/pins/notes/zero-body candidates rejected. No original or previously completed translations changed."
+}

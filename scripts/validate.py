@@ -168,11 +168,13 @@ for d in manifest['documents']:
  if us:
   from us_translation_semantics import check as check_us_semantics
   us_amount_checks+=check_us_semantics(source,m,d['targetLanguage'],values)
-  from us_section_projection import verify as verify_us,Projection as USProjection,PIN as US_PIN,POLICY as US_POLICY
+  from us_registered_sections import verify as verify_us,case as us_case
+  from us_section_projection import Projection as USProjection,POLICY as US_POLICY
   document=source['document'];assert d['sourceLanguage']=='en' and d['targetLanguage']!='en' and d['sourceReuseReview']['policy']==US_POLICY
+  configuration=us_case(document,source['sourcePublishedCommit']);US_PIN=configuration['pin']
   assert d['sourcePublishedCommit']==US_PIN and source['sourceRepository']=='world-law-us'
   if d['sourceId'] not in us_sources_verified:
-   private=(ROOT.parent/source['adapterVerification']['privateXmlEvidence']).resolve();assert private.is_relative_to(ROOT.parent/'.tools/world-law-i18n-us-title1-input')
+   private=(ROOT.parent/source['adapterVerification']['privateXmlEvidence']).resolve();assert private==ROOT.parent/'.tools'/configuration['privateDirectory']/configuration['xmlFile']
    leaves,proof=verify_us(private.read_bytes(),document,US_PIN,source['originalSourceProjectionHtml']);assert leaves==source['leaves'] and all(source['adapterVerification'][k]==v for k,v in proof.items())
    us_sources_verified[d['sourceId']]=proof
   assert d['sourceSectionProjectionVerification']==source['adapterVerification']
@@ -363,6 +365,23 @@ for item in queue['documents']:
   assert not any(d['sourceId']==item['sourceId'] for d in manifest['documents'])
 no_body=[item['sourceId'] for item in queue['documents'] if (item.get('sourceOnlyHeadingOrDeletionMarkers') or item.get('sourceHasNoRetainedStatutoryBody') or item.get('retainedStatutoryBodyNonWhitespaceCharacters')==0)]
 assert queue.get('sourceNoBodyDocuments',[])==no_body and queue.get('blockedSourceNoBodyTranslations',0)==len(no_body)*8
+noncanonical_us_empty=[]
+if (ROOT/'sources/incremental-source-inventory-us-title3-pl119-154.json').exists():
+ from us_title3_projection import PIN as US3_PIN,XML_SHA as US3_XML
+ from us_section_projection import NS as US_NS,EXCLUDE as US_EXCLUDE
+ inventory=load('sources/incremental-source-inventory-us-title3-pl119-154.json');assert inventory['sourcePublishedCommit']==US3_PIN and inventory['newCanonicalRoutes']==58
+ private=ROOT.parent/'.tools/world-law-i18n-us-title3-input/title03-source.xml';raw=private.read_bytes();assert hashof(raw)==US3_XML
+ root=ET.fromstring(raw);section_lookup={n.attrib.get('identifier'):n for n in root.iter() if n.tag=='{'+US_NS+'}section'}
+ def us_retained(n):
+  if n.tag.rsplit('}',1)[-1] in US_EXCLUDE:return ''
+  return (n.text or '')+''.join(us_retained(c)+(c.tail or '') for c in n)
+ noncanonical_us_empty=inventory['excludedOwnCandidatesNotCanonicalBodyPages'];assert len(noncanonical_us_empty)==6
+ assert len({x['sourceIdentifier'] for x in noncanonical_us_empty})==6
+ for item in noncanonical_us_empty:
+  assert item['canonicalPortalURL'] is None and item['status']=='blocked-source-no-body' and item['completedLanguages']==[] and item['retainedBodyCharacters']==0
+  section=section_lookup[item['sourceIdentifier']];assert hashof(ET.tostring(section,encoding='utf-8'))==item['sourceXMLSubtreeSha256']
+  assert not ''.join(us_retained(c) for c in section if c.tag.rsplit('}',1)[-1] not in {'num','heading'}).strip()
+  assert not any(d.get('sourceOfficialIdentifier')==item['sourceIdentifier'] for d in manifest['documents'])
 review_holds=load('source-review-holds.json')
 assert hashof((ROOT/review_holds['snapshot']).read_bytes())==review_holds['snapshotSha256']
 held_ids=set(review_holds['holdSourceIds']);held_entries={item['sourceId'] for item in queue['documents'] if item.get('semanticExclusionReviewHold')}
@@ -401,6 +420,8 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
+ 'nonCanonicalUSOwnRepealedPlaceholderCandidates':len(noncanonical_us_empty),
+ 'blockedNonCanonicalUSPlaceholderTranslationCandidates':len(noncanonical_us_empty)*8,
  'semanticExclusionReviewHoldDocuments':len(held_ids),'blockedSemanticExclusionReviewTranslations':len(held_ids)*8,
  'unchangedV1SemanticSourcesCleared':len(cleared_v1),
  'queuedLegacyReview':sum(x['status']=='needs_legacy_source_review' for x in queue['documents']),

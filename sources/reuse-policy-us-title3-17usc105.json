@@ -1,0 +1,36 @@
+{
+  "policy": "US-government-legislative-text-17USC105",
+  "verifiedAt": "2026-12-14T02:40:43.963359+00:00",
+  "references": [
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "status": 200,
+      "bytes": 26149,
+      "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+      "contentType": "text/html",
+      "retrievedAt": "2026-12-14T02:17:28.783858+00:00"
+    },
+    {
+      "url": "https://uscode.house.gov/about_code.html",
+      "status": 200,
+      "bytes": 8317,
+      "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+      "contentType": "text/html",
+      "retrievedAt": "2026-12-14T02:17:28.829916+00:00"
+    },
+    {
+      "url": "https://www.govinfo.gov/about/policies",
+      "status": 200,
+      "bytes": 64169,
+      "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "contentType": "text/html",
+      "retrievedAt": "2026-12-14T02:17:29.261702+00:00"
+    }
+  ],
+  "reviewScope": "Only own enacted federal statutory wording and factual identifiers. Section105 assigned copyrights and covered-faculty-work exceptions observed. Private annotations, transferred rights, contractor/faculty works, standards, notes, media and website design are not authorized. No general government-site copyright clearance.",
+  "positiveLawTitleEnactmentCitation": "ActJune25,1948,ch644,section1,62Stat672",
+  "positiveLawTitleEnactmentTextSha256": "40ffc7dfc7862a3c6e062cbbcea00c236d8109e9d22e8bd37d16cde724e22e96",
+  "retainedStatutoryBodyOnlyApproved": true,
+  "privateAndEditorialMaterialCleared": false,
+  "currentLegalForceCertified": false
+}
