@@ -1,0 +1,733 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T09:06:02.016492+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "sourceSectionXMLSha256": "6b8494979a9ce07030716866537da765c7bb62ef196f80f446b687eb08926ffe",
+  "sourceBodySha256": "9dd3bdf25a50b64ec4ff5b36a5cf62daa92494e6186302c13817702fe853cc30",
+  "positiveChecks": {
+    "semanticConditions": 112,
+    "sourceLabelsAndReferences": 160,
+    "romanArticleI": 8,
+    "factualCodeCitations": 8,
+    "closingCitationPunctuation": 8
+  },
+  "negativeCases": [
+    {
+      "case": "ko:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "ko:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "ko:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "ko:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "ko:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "ko:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "ko:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "ko:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "ko:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "ko:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "ko:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "ko:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "ko:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "ko:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "ko:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "ja:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "ja:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "ja:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "ja:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "ja:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "ja:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "ja:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "ja:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "ja:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "ja:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "ja:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "ja:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "ja:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "ja:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "ja:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "zh:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "zh:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "zh:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "zh:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "zh:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "zh:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "zh:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "zh:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "zh:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "zh:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "zh:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "zh:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "zh:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "zh:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "zh:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "es:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "es:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "es:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "es:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "es:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "es:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "es:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "es:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "es:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "es:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "es:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "es:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "es:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "es:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "es:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "de:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "de:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "de:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "de:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "de:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "de:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "de:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "de:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "de:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "de:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "de:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "de:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "de:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "de:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "de:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "fr:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "fr:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "fr:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "fr:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "fr:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "fr:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "fr:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "fr:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "fr:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "fr:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "fr:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "fr:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "fr:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "fr:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "fr:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "ru:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "ru:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "ru:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "ru:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "ru:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "ru:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "ru:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "ru:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "ru:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "ru:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "ru:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "ru:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "ru:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "ru:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "ru:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "pt:naval-chaplains-at-sea",
+      "rejected": true
+    },
+    {
+      "case": "pt:church-pennant-MAY-above",
+      "rejected": true
+    },
+    {
+      "case": "pt:UN-headquarters-only",
+      "rejected": true
+    },
+    {
+      "case": "pt:continuation-of-prior-practice-not-unlawful",
+      "rejected": true
+    },
+    {
+      "case": "pt:flag-own-right-equals-observer-left",
+      "rejected": true
+    },
+    {
+      "case": "pt:east-west-north-and-north-south-east",
+      "rejected": true
+    },
+    {
+      "case": "pt:active-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "pt:first-responder-line-of-duty-death",
+      "rejected": true
+    },
+    {
+      "case": "pt:federal-trigger-Armed-Forces-death-proclamation",
+      "rejected": true
+    },
+    {
+      "case": "pt:until-interment",
+      "rejected": true
+    },
+    {
+      "case": "pt:retired-Chief-Justice",
+      "rejected": true
+    },
+    {
+      "case": "pt:Peace-Officers-day-unless-also-Armed-Forces-day",
+      "rejected": true
+    },
+    {
+      "case": "pt:more-than-two-entrance-directions-east",
+      "rejected": true
+    },
+    {
+      "case": "pt:thirty-ten-reversed",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-prose-cross-reference",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-roman-article",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-factual-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-closing-citation-period",
+      "rejected": true
+    },
+    {
+      "case": "pt:wrong-source-numbering-label",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "wrong-pin",
+      "rejected": true
+    }
+  ],
+  "separatelyPreservedReferencePolicy": {
+    "sha256": "c42460c8fdce07499b4e9251f80aee464937aabd474f5334a65e5fc577261ddc",
+    "receipt": {
+      "passed": true,
+      "verifiedAt": "2026-12-14T08:48:04.239105+00:00",
+      "status": "source-bound-reference-policy-not-translation-completion",
+      "positiveSourceBoundPolicy": {
+        "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+        "sourceSectionXMLSha256": "6b8494979a9ce07030716866537da765c7bb62ef196f80f446b687eb08926ffe",
+        "sourceBodySha256": "9dd3bdf25a50b64ec4ff5b36a5cf62daa92494e6186302c13817702fe853cc30",
+        "preservedLeaves": [
+          {
+            "sourceLeafId": 70,
+            "kind": "factual-Code-citation",
+            "sourceTextSha256": "1ad83c4309f97f3f694be3bde7668783d4e50fd5c2528027f40f9efd63d894bd",
+            "sourceParentNode": "ref:56",
+            "sourceParentAttributes": {
+              "href": "/us/usc/t34/s10284"
+            }
+          },
+          {
+            "sourceLeafId": 71,
+            "kind": "closing-citation-punctuation",
+            "sourceTextSha256": "c4b2896a2081395e282313d6683f07c81e3339ef8b9d2b5a299ea5b626a0998f",
+            "sourceParentNode": "content:55",
+            "immediatelyPrecedingReferenceLeaf": 70
+          }
+        ],
+        "scope": "Only exact factual citation34USC10284 leaf70 and immediately following closing parenthesis/period leaf71 bound to fixed Title4section7/sourceXML/tree/body/parent/attrs/href/leaforder. No statutory prose, general punctuation or foreign namespace waived."
+      },
+      "negativeCases": [
+        {
+          "case": "wrong-sourceSectionXMLSha256",
+          "rejected": true
+        },
+        {
+          "case": "wrong-retainedStatutoryBodySha256",
+          "rejected": true
+        },
+        {
+          "case": "wrong-sourceSha256",
+          "rejected": true
+        },
+        {
+          "case": "wrong-pin",
+          "rejected": true
+        },
+        {
+          "case": "extra-statutory-prose-copy",
+          "rejected": true
+        },
+        {
+          "case": "wrong-requested-Code-citation",
+          "rejected": true
+        },
+        {
+          "case": "wrong-requested-closing-period",
+          "rejected": true
+        },
+        {
+          "case": "wrong-reference-href",
+          "rejected": true
+        },
+        {
+          "case": "wrong-closing-parent",
+          "rejected": true
+        },
+        {
+          "case": "reordered-citation-closing-leaves",
+          "rejected": true
+        }
+      ],
+      "actualStatutoryProseLeavesRequiringTranslationPerLanguage": 23,
+      "fullyCompletedNewTranslations": 0,
+      "activeWrites": 0
+    }
+  },
+  "semanticReview": {
+    "sourceLeafCount": 85,
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceSnapshotPartial": true,
+    "reviewScope": "ALL23retainedtitle/proseleavesfullytranslatedineightnon-Englishlanguages,85sourceleavesordered;exactfactualCodecitation34USC10284leaf70andclosing71onlysource-boundpreservation,nogenericprosecopywaiver. IntroMARCHRIGHTFLAGOWNRIGHTORFRONTOFCENTEROTHERFLAGSROW. FloatSTAFFEXCEPT(i);vehicleNOdrapinghood/top/sides/back,carstaffSHALLCHASSISORRIGHTFENDER. Above/samelevelrightSHOULDNOTotherflagsEXCEPTNAVALCHAPLAINSATSEAservicesFORNAVYPERSONNELchurchpennantMAYabove;distinctSHALLNOTUN/othernational/internationalEQUAL/ABOVE/SUPERIOR/INPLACEUSanyUS/TERRITORY/POSSESSION,PROVISOONLYCONTINUATIONHERETOFOREUNHQpracticeUNSUPERIOR/othernationalEQUALhonor/prominence. NotgeneralUNlocationswaiver/noheight-onlyreinterpretation. CrossedstaffOWNRIGHT/STAFFINFRONT;State/local/societygroupCENTERHIGHEST;samehalyardPEAK/adjacentUSFIRSTUPLASTDOWN/norightabove;2+NATIONSSEPARATEEQUALHEIGHT/APPROXEQUALSIZE/PEACETIMEinternationalusage. WallOWNRIGHT=OBSERVERLEFT/windowbluefieldOBSERVERLEFT. StreetEW=UNIONNORTH,NS=UNIONEAST. SpeakerflatABOVEANDBEHIND/staffclergySPEAKERRIGHT=audienceLEFT/othersclergyLEFT=audienceRIGHT. UnveilingdistinctiveNOTSTATUECOVER. HalfstaffFIRSTPEAKINSTANTTHENLOWER/repeatPEAKBEFOREDAYLOWER/MEMORIALDAYHALFUN TILNOONTHENPEAK. PresidentORDERprincipalGovfigures/GOVERNORdeath;otherofficials/foreigndignitaryPRESINSTRORORDERORrecognizedcustomNOTINCONSISTENTLAW. State/Territory/possessionGOVERNORMAYproclaimCURRENTORFORMERStateofficialdeath/ArmedFORCESFROMstateWHILEACTIVEDUTYdeath/firstresponderWORKINGstateWHILELINEOFDUTYdeath,DCMAYORSAMEAUTHORITYforcorrespondingDCgroups. FederalfacilityMANDATORYHALFSTAFFONLYWITHprecedingGOVERNOR/MAYORproclamationBECAUSEARMEDFORCESMEMBERDEATHinthecoveredarea,notallofficial/firstresponderproclamations. Mandatory30DAYSfromPOTUS/FORMERPOTUSdeath;10DAYSfromVP/CURRENTORRETIREDChiefJustice/HouseSpeakerdeath;DEATHTOINTERMENTAssociateJustice/executiveMILdeptSecretary/FORMERVP/GOVERNOR;CONGRESSMEMBERDEATHDAYANDFOLLOWINGDAY. PEACEOFFICERSMEMORIALhalfstaffUNLESSALSOARMEDFORCESDAY,noactualdateinvented. DefinedHALFSTAFFHALFDISTANCE;EXEC/MILdeptTitle5sections101+102;CongressSenator/Representative/Delegate/PRResidentCommissioner;firstresponderPUBLICSAFETYOFFICERsection1204TitleI1968ACT(34USC10284). RomanI/(i)/30/10/101/102/5/1204/1968/34/10284preservedwithoutnumericoverride/currentpersonorcalendarinvented. CASKETUNIONHEADANDLEFTSHOULDER/NOTGRAVEORGROUNDTOUCH;LOBBYoneentranceobserverLEFT,moreoneentranceEW=>N/NS=>E,moretwoDIRECTIONS=>E. SourceSHOULD/ARETO/SHALL/MAYdistinctionsretained. Exactnamespace/attrs/numbering/order/omissions/nativeeditionnotice/modelprovenancekept,noexcludednotes/mediareconstructed. Machine-unreviewed,generatingLLMreview,nothumanlegalreview/currentforce/officialtranslation."
+  },
+  "actualStatutoryProseLeavesTranslatedPerLanguage": 23,
+  "sourceLabelsIncludedInReferenceCount": 19,
+  "proseCrossReferencesIncludedInReferenceCount": 1,
+  "referenceCountCorrectionEvidence": "initial-reference-label-count-failure-and-correction.json",
+  "generatingLLMReviewNotHumanLegalReview": true,
+  "activeWrites": 0,
+  "newPublishedCompletedTranslations": 0
+}
