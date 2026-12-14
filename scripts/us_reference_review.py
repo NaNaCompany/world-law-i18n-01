@@ -14,6 +14,9 @@ def preserved_citations(source,mapping):
  if source['document']['sourceIdentifier'] in {'/us/usc/t4/s105','/us/usc/t4/s106'}:
   from us_title4_tax_review import preserved
   return preserved(source,mapping)
+ if source['document']['sourceIdentifier'] in {'/us/usc/t3/s413','/us/usc/t3/s414'}:
+  from us_labor_polygraph_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier'] in {'/us/usc/t3/s401','/us/usc/t3/s417'}:
   from us_employment_scope_reference import preserved
   return preserved(source,mapping)
@@ -91,6 +94,9 @@ def preserved_citations(source,mapping):
 def date_checks(source,mapping,values):
  checks=mapping.get('sourceDateTranslationChecks',[])
  if not checks:return 0
+ if source['document']['sourceIdentifier'] in {'/us/usc/t3/s413','/us/usc/t3/s414'}:
+  from us_labor_polygraph_reference import date_check
+  return date_check(source,mapping,values)
  if source['document']['sourceIdentifier']=='/us/usc/t3/s471':
   from us_procedure_reference import date_check
   return date_check(source,mapping,values)
