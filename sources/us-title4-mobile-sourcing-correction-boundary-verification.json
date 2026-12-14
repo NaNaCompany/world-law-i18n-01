@@ -1,0 +1,1269 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T11:23:17.443338+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "positiveChecks": {
+    "117:ko": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "117:ja": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "117:zh": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "117:es": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "117:de": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "117:fr": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "117:ru": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "117:pt": {
+      "117": 8,
+      "sourceParentheticalReferences": 2
+    },
+    "121:ko": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    },
+    "121:ja": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    },
+    "121:zh": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    },
+    "121:es": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    },
+    "121:de": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    },
+    "121:fr": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    },
+    "121:ru": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    },
+    "121:pt": {
+      "121": 21,
+      "sourceParentheticalReferences": 8
+    }
+  },
+  "positiveTotals": {
+    "117": 64,
+    "121": 168
+  },
+  "sourceParentheticalReferenceChecks": 80,
+  "negativeCases": [
+    {
+      "case": "117:ko:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:ko:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:ja:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:zh:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:es:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:es:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:es:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:es:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:es:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:es:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:es:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:es:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:es:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:de:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:de:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:de:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:de:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:de:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:de:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:de:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:de:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:de:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:fr:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:ru:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:6:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:6:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:6:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:13:condition0",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:13:condition1",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:13:condition2",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:13:condition3",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:reversed-section-range",
+      "rejected": true
+    },
+    {
+      "case": "117:pt:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "117:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "117:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "117:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "117:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:ko:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:ja:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:zh:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:es:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:es:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:es:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:es:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:es:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:es:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:es:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:es:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:es:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:es:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:es:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:es:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:es:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:es:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:es:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:es:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:es:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:es:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:es:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:es:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:es:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:es:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:de:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:de:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:de:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:de:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:de:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:de:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:de:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:de:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:de:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:de:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:de:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:de:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:de:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:de:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:de:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:de:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:de:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:de:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:de:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:de:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:de:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:de:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:fr:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:ru:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:10:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:12:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:12:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:12:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:14:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:14:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:14:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:18:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:18:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:18:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:23:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:23:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:23:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:25:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:25:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:25:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:29:condition0",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:29:condition1",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:29:condition2",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:wrong-primary-use-reference",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:wrong-footnote-marker",
+      "rejected": true
+    },
+    {
+      "case": "121:pt:wrong-heading-separator",
+      "rejected": true
+    },
+    {
+      "case": "121:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "121:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "121:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "121:wrong-pin",
+      "rejected": true
+    }
+  ],
+  "headingPolicy": {
+    "passed": true,
+    "verifiedAt": "2026-12-14T11:20:24.712399+00:00",
+    "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+    "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+    "sourceBindings": {
+      "117": {
+        "hashes": {
+          "sourceSectionXMLSha256": "94cee00708d138ce831fac034877c17e1ff38e5b39932500b63591f3e10c99d0",
+          "retainedStatutoryBodySha256": "eaa1b0d688359152ca70091f3b1aa4d5ba0125db16e3e6e4285e7fa3cc4302c0"
+        },
+        "rows": [
+          [
+            5,
+            "heading:5",
+            "subsection:3"
+          ],
+          [
+            12,
+            "heading:10",
+            "subsection:8"
+          ]
+        ]
+      },
+      "121": {
+        "hashes": {
+          "sourceSectionXMLSha256": "4527ddb91403e43dc4166f79f4f0abadf6825f3a0422f76d055edb1e6e872f65",
+          "retainedStatutoryBodySha256": "26231f61c10095776f52e5630b2b93fbca1343e8a44de2314ea7d6b7163dba0b"
+        },
+        "rows": [
+          [
+            9,
+            "heading:5",
+            "subsection:3"
+          ]
+        ]
+      }
+    },
+    "policies": {
+      "117": {
+        "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+        "sourceSectionXMLSha256": "94cee00708d138ce831fac034877c17e1ff38e5b39932500b63591f3e10c99d0",
+        "sourceBodySha256": "eaa1b0d688359152ca70091f3b1aa4d5ba0125db16e3e6e4285e7fa3cc4302c0",
+        "preservedLeaves": [
+          {
+            "sourceLeafId": 5,
+            "kind": "exact-heading-tail-separator",
+            "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+            "sourceParentNode": "heading:5",
+            "sourceGrandparentNode": "subsection:3",
+            "sourceParentAttributes": {}
+          },
+          {
+            "sourceLeafId": 12,
+            "kind": "exact-heading-tail-separator",
+            "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+            "sourceParentNode": "heading:10",
+            "sourceGrandparentNode": "subsection:8",
+            "sourceParentAttributes": {}
+          }
+        ],
+        "scope": "Only two exact heading tails in fixed117 and one exact heading tail in fixed121. No title/heading words, statutory prose, citations, dates, general punctuation or namespaces waived."
+      },
+      "121": {
+        "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+        "sourceSectionXMLSha256": "4527ddb91403e43dc4166f79f4f0abadf6825f3a0422f76d055edb1e6e872f65",
+        "sourceBodySha256": "26231f61c10095776f52e5630b2b93fbca1343e8a44de2314ea7d6b7163dba0b",
+        "preservedLeaves": [
+          {
+            "sourceLeafId": 9,
+            "kind": "exact-heading-tail-separator",
+            "sourceTextSha256": "ce7a5787954800309289899335c8bf1afddc274b2d31b610acebb1b871c24787",
+            "sourceParentNode": "heading:5",
+            "sourceGrandparentNode": "subsection:3",
+            "sourceParentAttributes": {}
+          }
+        ],
+        "scope": "Only two exact heading tails in fixed117 and one exact heading tail in fixed121. No title/heading words, statutory prose, citations, dates, general punctuation or namespaces waived."
+      }
+    },
+    "negativeCases": [
+      {
+        "case": "117:5:wrong-text",
+        "rejected": true
+      },
+      {
+        "case": "117:5:wrong-parent",
+        "rejected": true
+      },
+      {
+        "case": "117:5:wrong-tag",
+        "rejected": true
+      },
+      {
+        "case": "117:12:wrong-text",
+        "rejected": true
+      },
+      {
+        "case": "117:12:wrong-parent",
+        "rejected": true
+      },
+      {
+        "case": "117:12:wrong-tag",
+        "rejected": true
+      },
+      {
+        "case": "117:wrong-sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "117:wrong-retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "117:wrong-sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "117:wrong-pin",
+        "rejected": true
+      },
+      {
+        "case": "117:forbidden-title-copy",
+        "rejected": true
+      },
+      {
+        "case": "121:9:wrong-text",
+        "rejected": true
+      },
+      {
+        "case": "121:9:wrong-parent",
+        "rejected": true
+      },
+      {
+        "case": "121:9:wrong-tag",
+        "rejected": true
+      },
+      {
+        "case": "121:wrong-sourceSectionXMLSha256",
+        "rejected": true
+      },
+      {
+        "case": "121:wrong-retainedStatutoryBodySha256",
+        "rejected": true
+      },
+      {
+        "case": "121:wrong-sourceSha256",
+        "rejected": true
+      },
+      {
+        "case": "121:wrong-pin",
+        "rejected": true
+      },
+      {
+        "case": "121:forbidden-title-copy",
+        "rejected": true
+      }
+    ],
+    "translatedBodiesGeneratedByThisStep": 0,
+    "newCompletedBodies": 0,
+    "activeWrites": 0
+  },
+  "combinedNegativeCases": 275,
+  "semanticAssessment": "Generating-LLM review, not human legal review.117 billing not payment prerequisite; home(contract)provider deemed supplier, permission only customerprimary-use situs regardlessorigin/end/transit and noothertaxjuris for thesecharges.121 prospective binding notice FROMNOTICEDATE, address124(8) versus assignment120; nonState ALLAFFECTEDjurisconsentBEFORE, CUSTOMERproofchanceBEFORE in first branch, PROVIDERproofchance under applicableadminprocedures in second. Source29 no separate before wording inserted. Sourcecode range, marker1 and allparentheses retained; no actualtaxliability/useraddress/action/currentforce claims.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
