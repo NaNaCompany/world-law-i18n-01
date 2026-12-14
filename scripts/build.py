@@ -71,10 +71,11 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  names={l:LANGUAGE_NAMES[l] for l in targets}
  leaves=s['leaves'];assert len(leaves)==m['semanticReview']['sourceLeafCount']
  german=d.get('sourceAdapter') in {'de-xml-text-structure-v1','de-xml-text-structure-v2','de-xml-text-structure-v3-official-announcement'}
- us=d.get('sourceAdapter')=='uslm-section-text-v1'
+ us=d.get('sourceAdapter') in {'uslm-section-text-v1','uslm-section-text-v2-omitted-xhtml'}
  structured=german or us
  preserved_us_references={};preserved_us_reference_review=None
  if us:
+  assert m['sourceAdapter']==d['sourceAdapter']
   from us_reference_review import preserved_citations
   preserved_us_references,preserved_us_reference_review=preserved_citations(s,m)
  semantic_v2=d.get('sourceAdapter')=='de-xml-text-structure-v2'
@@ -273,7 +274,8 @@ if any(p['sourceReuseReview']['policy']=='UrhG-5-1' for p in generated):
  put('license.html',(ROOT/'license.html').read_text(encoding='utf-8').replace('</main>',de_licence+'</main>',1))
 if any(p['sourceReuseReview']['policy']=='US-government-legislative-text-17USC105' for p in generated):
  us_licence='<section><h2>United States federal statutory sections</h2><p>Source: Office of the Law Revision Counsel, U.S. House of Representatives. Only own enacted positive-law Title1 Code sections from the identified official release are reproduced and translated. <a href="https://uscode.house.gov/us/usc/119-154/t17/s105/">17 U.S.C. §105</a> addresses government works while preserving assigned copyrights and specified covered faculty works. <a href="https://uscode.house.gov/about_code.html">OLRC guidance</a> identifies the official publisher; <a href="https://www.govinfo.gov/about/policies">GovInfo policy</a> cautions that government publications may contain copyrighted material.</p><p>This scope does not clear private/editorial annotations, transferred copyrighted material, contractor/faculty works, private standards, media, referenced external works or site design. Notes/source-credit containers are omitted at explicit positions; factual citations remain separately attributed. Source identifiers, raw source hashes, section structure and release/XML-created/retrieval dates are retained. These dates do not establish commencement. LLM translations are unofficial processed material and do not certify present force, authenticity, legal completeness or government endorsement. Original source XML containing excluded material remains private.</p></section>'
- if any(p.get('sourceCodeTitle')==3 for p in generated):us_licence=us_licence.replace('Title1 Code','Titles1 and3 Code')
+ if any(p.get('sourceCodeTitle')==4 for p in generated):us_licence=us_licence.replace('Title1 Code','Titles1,3 and4 Code')
+ elif any(p.get('sourceCodeTitle')==3 for p in generated):us_licence=us_licence.replace('Title1 Code','Titles1 and3 Code')
  put('license.html',(ROOT/'license.html').read_text(encoding='utf-8').replace('</main>',us_licence+'</main>',1))
 save('translation-catalog.json',{'schemaVersion':1,'generatedAt':runat,'completeCorpus':False,'totalTranslations':len(catalog),'completeSourceDocuments':len(completed),'documents':catalog})
 save('batch-manifest.json',{'schemaVersion':1,'generatedAt':runat,'sourceDocuments':len(completed),'translationCount':len(generated),'configuredModel':'gpt-6.1-sol','reviewStatus':'machine-unreviewed','documents':generated})

@@ -169,11 +169,11 @@ selected_manifest_cache={}
 for mapping_path in sorted((ROOT/'translations').glob('*.json')):
  mapping=json.loads(mapping_path.read_text(encoding='utf-8'))
  assert mapping['sourceId'] not in held_ids,'Source held pending semantic exclusion review; wait for a cleared snapshot'
- if mapping.get('sourceAdapter')=='uslm-section-text-v1':
+ if mapping.get('sourceAdapter') in {'uslm-section-text-v1','uslm-section-text-v2-omitted-xhtml'}:
   from us_registered_sections import verify as verify_us, case as us_case
   from us_section_projection import POLICY as US_POLICY
   capture=json.loads((ROOT/('sources/'+mapping['sourceId']+'.json')).read_bytes());d=capture['document']
-  configuration=us_case(d,capture['sourcePublishedCommit']);US_PIN=configuration['pin']
+  configuration=us_case(d,capture['sourcePublishedCommit']);US_PIN=configuration['pin'];assert mapping['sourceAdapter']==d['sourceAdapter']==configuration['adapter']
   assert mapping['sourceRepository']==capture['sourceRepository']=='world-law-us' and mapping['sourcePublishedCommit']==capture['sourcePublishedCommit']==US_PIN
   assert ('world-law-us',US_PIN) in registered_pins
   original_raw=subprocess.check_output([RTK,'bypass','git','show',US_PIN+':'+d['localPath']],cwd=WORKSPACE/'world-law-us');assert sha(original_raw)==capture['sourceHtmlSha256']

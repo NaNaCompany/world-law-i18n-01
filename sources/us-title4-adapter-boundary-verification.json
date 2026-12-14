@@ -1,0 +1,187 @@
+{
+  "sourceBoundChecks": {
+    "passed": true,
+    "verifiedAt": "2026-12-14T05:46:15.279135+00:00",
+    "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+    "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+    "positiveOwnTitle4Bodies": 47,
+    "boundFullSourceTrees": 47,
+    "qualifiedNodesOnlyInsideBoundOmittedNotes": 498,
+    "noteContainedCandidatesExcluded": 4,
+    "retainedForeignNodes": 0,
+    "ordinaryAndQualifiedOmissionSamplesTested": 2,
+    "negativeCases": [
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-wrong-raw-source-hash",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-wrong-section-subtree-hash",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-wrong-published-pin",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-foreign-root-tree",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-changed-source-attribute-tree",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-changed-omission-partition",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-changed-actual-retained-wording",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-note-contained-section-0",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-note-contained-section-1",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-note-contained-section-2",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s1-pl119-154-fb8bb2cac04a-note-contained-section-3",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-wrong-raw-source-hash",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-wrong-section-subtree-hash",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-wrong-published-pin",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-foreign-root-tree",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-changed-source-attribute-tree",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-changed-omission-partition",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-changed-actual-retained-wording",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-note-contained-section-0",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-note-contained-section-1",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-note-contained-section-2",
+        "rejected": true
+      },
+      {
+        "case": "us-usc-t4-s2-pl119-154-fb8bb2cac04a-note-contained-section-3",
+        "rejected": true
+      },
+      {
+        "case": "other-Code-title-1",
+        "rejected": true
+      },
+      {
+        "case": "other-Code-title-3",
+        "rejected": true
+      },
+      {
+        "case": "other-Code-title-5",
+        "rejected": true
+      },
+      {
+        "case": "other-Code-title-6",
+        "rejected": true
+      },
+      {
+        "case": "other-Code-title-7",
+        "rejected": true
+      }
+    ],
+    "actualRetainedWordingMutationsRejected": 2,
+    "Title1AndTitle3AdaptersChanged": false,
+    "generalForeignNamespacePermission": false,
+    "newCompletedTranslations": 0
+  },
+  "ordinaryAndQualifiedAdditionalSamples": {
+    "passed": true,
+    "verifiedAt": "2026-12-14T05:51:07.226984+00:00",
+    "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+    "positiveOrdinaryAndQualifiedSamples": [
+      {
+        "group": "qualified-omitted-XHTML",
+        "sourceId": "us-usc-t4-s1-pl119-154-fb8bb2cac04a",
+        "qualifiedOmittedNodes": 188,
+        "retainedForeignNodes": 0
+      },
+      {
+        "group": "ordinary-USLM",
+        "sourceId": "us-usc-t4-s2-pl119-154-fb8bb2cac04a",
+        "qualifiedOmittedNodes": 0,
+        "retainedForeignNodes": 0
+      }
+    ],
+    "negativeCases": [
+      {
+        "case": "qualified-omitted-XHTML-actual-statutory-wording",
+        "rejected": true
+      },
+      {
+        "case": "qualified-omitted-XHTML-new-retained-foreign-node",
+        "rejected": true
+      },
+      {
+        "case": "qualified-omitted-XHTML-changed-full-tree-attribute",
+        "rejected": true
+      },
+      {
+        "case": "qualified-omitted-XHTML-changed-rendered-namespace",
+        "rejected": true
+      },
+      {
+        "case": "ordinary-USLM-actual-statutory-wording",
+        "rejected": true
+      },
+      {
+        "case": "ordinary-USLM-new-retained-foreign-node",
+        "rejected": true
+      },
+      {
+        "case": "ordinary-USLM-changed-full-tree-attribute",
+        "rejected": true
+      },
+      {
+        "case": "ordinary-USLM-changed-rendered-namespace",
+        "rejected": true
+      }
+    ],
+    "primaryBoundaryReceiptPreserved": true,
+    "primaryFieldOrdinaryAndQualifiedOmissionSamplesTestedMeansSelectedSectionCount": true,
+    "fullPositiveCoverageAlreadyIncludesAll47Bodies": true,
+    "generalForeignNamespacePermission": false,
+    "newCompletedTranslations": 0
+  },
+  "scope": "Only47exact Title4trees at the approved pin;foreign XHTML is permitted only within their already omitted note subtrees. Title1/3adapters unchanged;no general foreign-namespace permission."
+}
