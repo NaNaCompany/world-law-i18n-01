@@ -7507,7 +7507,7 @@
   ],
   "totalSourceDocuments": 23164,
   "targetTranslations": 185312,
-  "completedTranslations": 2568,
+  "completedTranslations": 2584,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -1165230,9 +1165230,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-Title13-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly65 own nonempty sections at the fixed title-specific snapshot; rawXML/tree/attrs/leaves/omission partition,65official statutory containers,65credits with83bound factual reference comparisons,and65frozenGitportal actualHTTP independently verified. No foreign namespace permission. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1166145,9 +1166154,18 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-translation",
-      "sourceRightsReview": "own-Title13-federal-statutory-text-17USC105-independently-verified",
+      "completedLanguages": [
+        "ko",
+        "ja",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "own-federal-statutory-wording-17USC105-verified",
       "sourceStructureReview": "Exactly65 own nonempty sections at the fixed title-specific snapshot; rawXML/tree/attrs/leaves/omission partition,65official statutory containers,65credits with83bound factual reference comparisons,and65frozenGitportal actualHTTP independently verified. No foreign namespace permission. Actual translation remains pending.",
       "sourceReuseReview": {
         "policy": "US-government-legislative-text-17USC105",
@@ -1168855,7 +1168873,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T20:28:14.989134+00:00",
+  "updatedAt": "2026-12-14T20:57:46.807256+00:00",
   "pendingPublishedCatalogIntakes": {
     "recordedAt": "2026-12-14T11:08:12.687181+00:00",
     "purpose": "Persist newly approved published source catalog pins as intake backlog, without representing approval as independent body/rights/adapter verification.",
@@ -1169324,6 +1169342,49 @@
         "completionAccounting": "No admitted source or completed translation added.873catalogrecords remain outside independently admitted counters.",
         "catalogPinObservedAt": "2026-12-14T19:45:00.966089+00:00",
         "recordedInQueueAt": "2026-12-14T19:54:50.540162+00:00"
+      },
+      {
+        "codeTitle": 20,
+        "sourceRepository": "world-law-us-04",
+        "sourcePublishedCommit": "71220f4c690c90a9dc9fe7fce2d52c495043e83b",
+        "catalogPath": "catalog-shards/us-title20-pl119-154-20261215.json",
+        "catalogUrl": "https://nanalab.kr/world-law-us-04/catalog-shards/us-title20-pl119-154-20261215.json",
+        "catalogRawGitBlobSha256": "17afec9891bf7880a4fb9c904946872f697559dddadc3eba720de634b827459e",
+        "catalogBytes": 18947451,
+        "sourceSnapshotsObservedInCatalog": 1564,
+        "recordsField": "documents",
+        "status": "pending-independent-source-rights-projection-and-language-review",
+        "approvalEvidence": "Parent completed immutable release; read-only .tools/world-law-us-20261215-title20/completion.json. Eligibility for independent intake review only.",
+        "verifiedHere": [
+          "Exact immutable catalog Git blob SHA256/bytes",
+          "Uncollapsed1564record count and integer codeTitle20",
+          "Metadata documentLanguage family=en; not UI language"
+        ],
+        "notVerifiedHere": [
+          "All1564 actual own statutory bodies, headings and official source credits",
+          "Dedicated Title20 renderer/tree pins, namespaces and actual rights/projection boundary",
+          "Title-wide enactment or current legal force must not be inferred from publication eligibility",
+          "Four parent-reported partial pages and nine omitted normative tables must retain their actual omission boundaries",
+          "154parent-reported route aliases versus unchanged original identifiers",
+          "Section5510(c) operative proviso must remain operative, with exact source hierarchy and source-bound comparison rules",
+          "Same-prose source contexts and distinct citation/identifier records must remain separate; no invented unique-wording claims",
+          "Referenced private tests, educational materials, standards and other works are not licensed by statutory citation",
+          "Empty status and note-contained sections must not become completed translation bodies",
+          "Eight actual non-English translations"
+        ],
+        "prospectiveTargetLanguages": [
+          "ko",
+          "ja",
+          "zh",
+          "es",
+          "de",
+          "fr",
+          "ru",
+          "pt"
+        ],
+        "completionAccounting": "No admitted source or completed translation added.1564catalogrecords remain outside independently admitted counters.",
+        "catalogPinObservedAt": "2026-12-14T20:54:24.819251+00:00",
+        "recordedInQueueAt": "2026-12-14T20:57:44.840530+00:00"
       }
     ],
     "admittedSourceDocumentsAdded": 0,
