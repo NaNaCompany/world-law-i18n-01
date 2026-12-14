@@ -1,0 +1,302 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T04:09:19.360291+00:00",
+  "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+  "sourceCaptureSha256": "11ecdb6b71f1b5f0fb6494a7852b5c311507f1e1d886f696e89462046c5a7c47",
+  "translationMappingSha256": "36fa713b71e15d628b7a7cf2154aa9dd3a5c56f50876e8a81b7b2256d20f333f",
+  "sourceReferenceBinding": {
+    "sourcePublishedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+    "sourceSectionXMLSha256": "38219aab73b8367a1d79b2803585b61889c523ab7160d6d256bddc980bfde799",
+    "sourceBodySha256": "a21ace5c4fdc612386f76e9815df489c8678c1ef8aca71bc48907bfd3950d4f7",
+    "preservedLeaves": [
+      {
+        "sourceLeafId": 52,
+        "kind": "factual-Code-citation",
+        "sourceTextSha256": "5319686fe0f537c4986d914c1c8b10143bb5b8d88b98e72631b92c4549ab7703",
+        "sourceParentNode": "ref:47",
+        "sourceParentAttributes": {
+          "href": "/us/usc/t50/s3161"
+        }
+      },
+      {
+        "sourceLeafId": 62,
+        "kind": "factual-Code-citation",
+        "sourceTextSha256": "d45a2c5b9dcddddc0de7cc33d43b8457239bd2e0e6abf6513557710c6206fab3",
+        "sourceParentNode": "ref:54",
+        "sourceParentAttributes": {
+          "href": "/us/usc/t22/s2151"
+        }
+      },
+      {
+        "sourceLeafId": 64,
+        "kind": "factual-Code-citation",
+        "sourceTextSha256": "99e3e6a1ea7a7fd1d6e90aba4e2a689ec567c198f4ea3b6516ae6f5d11e0c70e",
+        "sourceParentNode": "ref:55",
+        "sourceParentAttributes": {
+          "href": "/us/usc/t7/s1691"
+        }
+      },
+      {
+        "sourceLeafId": 186,
+        "kind": "factual-Code-citation",
+        "sourceTextSha256": "fe01ecb22bc815a21ab9fa2be40b180d6da3e4e6c75ef5d2fabd11fbacd0a018",
+        "sourceParentNode": "ref:150",
+        "sourceParentAttributes": {
+          "href": "/us/usc/t50/s3003/4"
+        }
+      },
+      {
+        "sourceLeafId": 187,
+        "kind": "closing-citation-punctuation",
+        "sourceTextSha256": "c4b2896a2081395e282313d6683f07c81e3339ef8b9d2b5a299ea5b626a0998f",
+        "sourceParentNode": "content:149",
+        "immediatelyPrecedingReferenceLeaf": 186
+      }
+    ],
+    "scope": "Only four exact Code citation identifiers and their one immediately following closing-punctuation leaf in this fixed section. No statutory prose or general punctuation/foreign-namespace exemption."
+  },
+  "positiveSourceBoundChecks": {
+    "codeCitations": 32,
+    "closingPunctuation": 8,
+    "parenthesizedReferences": 856,
+    "RomanII": 16,
+    "numericLeaves": 2136
+  },
+  "negativeCases": [
+    {
+      "case": "ko-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "ko-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "ko-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "ko-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "ko-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "ko-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "ja-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "ja-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "ja-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "ja-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "ja-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "ja-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "zh-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "zh-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "zh-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "zh-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "zh-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "zh-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "es-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "es-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "es-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "es-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "es-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "es-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "de-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "de-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "de-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "de-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "de-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "de-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "fr-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "fr-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "fr-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "fr-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "fr-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "fr-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "ru-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "ru-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "ru-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "ru-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "ru-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "ru-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "pt-changed-duration-41",
+      "rejected": true
+    },
+    {
+      "case": "pt-changed-duration-79",
+      "rejected": true
+    },
+    {
+      "case": "pt-changed-duration-85",
+      "rejected": true
+    },
+    {
+      "case": "pt-changed-duration-132",
+      "rejected": true
+    },
+    {
+      "case": "pt-wrong-Constitution-article",
+      "rejected": true
+    },
+    {
+      "case": "pt-wrong-compound-reference",
+      "rejected": true
+    },
+    {
+      "case": "extra-prose-copy-waiver",
+      "rejected": true
+    },
+    {
+      "case": "wrong-Code-citation",
+      "rejected": true
+    },
+    {
+      "case": "different-closing-punctuation",
+      "rejected": true
+    },
+    {
+      "case": "wrong-section-tree-hash",
+      "rejected": true
+    },
+    {
+      "case": "wrong-source-body-hash",
+      "rejected": true
+    },
+    {
+      "case": "wrong-source-published-pin",
+      "rejected": true
+    },
+    {
+      "case": "wrong-ref-href",
+      "rejected": true
+    },
+    {
+      "case": "waiver-in-another-section",
+      "rejected": true
+    }
+  ],
+  "semanticReview": {
+    "sourceLeafCount": 267,
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceSnapshotPartial": true,
+    "reviewScope": "All 67 retained prose/title leaves are actually translated per target; 267 full source leaves retain numbering/whitespace and precisely four factual Code references plus their one closing punctuation leaf. Exact section/tree/body and ref href/parent bindings are checked; no generalized prose-copy waiver. Monthly written reports retain ALL named Senate/House leaders and appropriate committees. Prior-month signing/conclusion/finalization and entering-force/operative lists remain distinct. The Secretary view for international agreements and agency view for qualifying instruments, ALL relied authorities, precise article/section/subsection or best available specificity, and Article II explanation remain. Revised text is required only IF different; anticipated implementation authorities still concern each PROPOSED item. Unclassified reports MAY have a classified annex; public exceptions are confined to (b)(1)/(2), not congressional reporting. Public international-agreement deadline120days AFTER ENTRY INTO FORCE; qualifying-instrument publication at least once every120days for preceding120days. Security/classification/other statutory disclosure exceptions, military-operation and reciprocal-health categories, grant/in-kind foreign-assistance statutes, technical-project purpose under ANOTHER ALREADY-PUBLISHED instrument, and depositary publication with mandatory authority-info deadline are complete. Requested implementing material binding OR nonbinding is due30days AFTER RECEIPT from Chair OR Ranking Member of EITHER committee to ALL recipients. Three15day agency duties retain their DIFFERENT signing/conclusion/finalization triggers; ongoing materials receive no invented15day deadline. Officer is existing employee with concurrent duties and whole-agency responsibility subject to head; State title distinct. Oral substance written for (a)/(b), not banned. PRIOR CONSULTATION not consent, class consultation allowed. GAO audit first within3years and thereafter at least once every3 within9year period STARTING enactment THIS SECTION; no absolute enactment dates or fixed count invented. Failure/refusal/untimely-information inquiry, scope/offices/recommendations and written recipients plus respectively public GAO/State results retained. Presidential rulemaking mandatory; SENSE OF CONGRESS remains advisory should-not with authorization exception, not upgraded binding prohibition. Definitions retain both committees, agency negotiates AND enters, ArticleII treaties plus OTHER agreements without Senate advice/consent, foreign-counterparty negotiation OR signing/operative OR implementation plus (significant impact OR written committee communication), subject to explicit defense/intelligence authority EXCLUSION. Text includes all contemporaneous/conjunctive annexes/side material and implementation arrangements REGARDLESS TITLE; liberal construction may NOT require same-day/simultaneous action. Savings do NOT authorize withholding records whose disclosure OTHER LAW REQUIRES. Defense/intelligence implementing materials exception applies ONLY IF NOT REQUIRED for listed recipients BEFORE ENACTMENT of named FY2023 Authorization Act; no new enactment date or blanket defense exemption. All numbers,107 parenthesized references and2 ArticleII references per target checked. Full source structure/namespace/attrs/omission positions and localized omitted-note/source-credit notices preserved. Referenced agreements/statutes and excluded editorial notes are not reconstructed. Published pin, XML creation, release and retrieval remain distinct; no current-force/authenticity/human legal review certification."
+  },
+  "semanticAssertionsAreGeneratingLLMReviewNotHumanLegalReview": true,
+  "sourceOrPriorCompletedTranslationFilesChanged": false,
+  "newPublishedCompletedTranslations": 0
+}

@@ -64,6 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -181,7 +182,12 @@ for d in manifest['documents']:
   assert d.get('sourceDateTranslationChecks',[])==m.get('sourceDateTranslationChecks',[])
   if preserved_us_references:
    assert d['sourcePreservedReferenceLeaves']==preserved_us_references and d['sourcePreservedReferenceVerification']==preserved_us_reference_review
-   assert all(translated.leaves[key]==value for key,value in preserved_us_references.items());us_preserved_reference_checks+=len(preserved_us_references)
+   assert all(translated.leaves[key]==value for key,value in preserved_us_references.items())
+   if source['document']['sourceIdentifier']=='/us/usc/t1/s111':us_preserved_reference_checks+=len(preserved_us_references)
+   else:
+    assert source['document']['sourceIdentifier']=='/us/usc/t1/s112b';us_preserved_code_citations+=4;us_preserved_citation_punctuation+=1
+  from us_reference_review import section112b_reference_checks
+  parentheses_count,article_count=section112b_reference_checks(source,m,values);us112b_parenthesized_checks+=parentheses_count;us112b_roman_checks+=article_count
   assert d['translatableSourceLeafCount']==sum(x['role']=='translatable-text' and str(x['id']) not in preserved_us_references for x in source['leaves'])
   from us_translation_semantics import check as check_us_semantics
   from us_translation_semantics import check_legislative_procedure
@@ -443,6 +449,10 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundISODateTranslations':us_source_date_checks,
  'USSourceBoundCompoundReferenceChecks':us_compound_reference_checks,
  'USSourceBoundRomanArticleChecks':us_roman_reference_checks,
+ 'USSourceBoundPreservedCodeCitations':us_preserved_code_citations,
+ 'USSourceBoundClosingCitationPunctuationChecks':us_preserved_citation_punctuation,
+ 'US112bSourceParenthesizedReferenceChecks':us112b_parenthesized_checks,
+ 'US112bSourceRomanArticleChecks':us112b_roman_checks,
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,

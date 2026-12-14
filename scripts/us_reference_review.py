@@ -11,7 +11,20 @@ def source_nodes(source):
 def preserved_citations(source,mapping):
  requested=mapping.get('preservedSourceReferenceLeaves',{})
  if not requested:return {},None
- assert source['sourcePublishedCommit']==PIN and source['document']['sourceSha256']==XML_SHA and source['document']['sourceIdentifier']=='/us/usc/t1/s111'
+ assert source['sourcePublishedCommit']==PIN and source['document']['sourceSha256']==XML_SHA
+ if source['document']['sourceIdentifier']=='/us/usc/t1/s112b':
+  assert source['document']['sourceSectionXMLSha256']=='38219aab73b8367a1d79b2803585b61889c523ab7160d6d256bddc980bfde799'
+  assert source['document']['retainedStatutoryBodySha256']=='a21ace5c4fdc612386f76e9815df489c8678c1ef8aca71bc48907bfd3950d4f7'
+  expected={'52':'50 U.S.C. 3161','62':'22 U.S.C. 2151','64':'7 U.S.C. 1691','186':'50 U.S.C. 3003(4)','187':').'};assert requested==expected
+  nodes=source_nodes(source);leaves={str(x['id']):x for x in source['leaves']};rows=[]
+  for key,node,href in [('52','ref:47','/us/usc/t50/s3161'),('62','ref:54','/us/usc/t22/s2151'),('64','ref:55','/us/usc/t7/s1691'),('186','ref:150','/us/usc/t50/s3003/4')]:
+   leaf=leaves[key];assert leaf['text']==expected[key] and leaf['sourceParentTag']=='ref' and leaf['sourceParentNode']==node and nodes[node][2]=={'href':href}
+   rows.append({'sourceLeafId':int(key),'kind':'factual-Code-citation','sourceTextSha256':sha(leaf['text']),'sourceParentNode':node,'sourceParentAttributes':nodes[node][2]})
+  closing=leaves['187'];assert closing['text']==').' and closing['sourceParentNode']=='content:149' and nodes['ref:150'][0]=='content:149' and nodes['content:149'][2]=={}
+  position=next(i for i,x in enumerate(source['leaves']) if x['id']==187);assert source['leaves'][position-1]['id']==186
+  rows.append({'sourceLeafId':187,'kind':'closing-citation-punctuation','sourceTextSha256':sha(').'),'sourceParentNode':'content:149','immediatelyPrecedingReferenceLeaf':186})
+  return requested,{'sourcePublishedCommit':PIN,'sourceSectionXMLSha256':source['document']['sourceSectionXMLSha256'],'sourceBodySha256':source['document']['retainedStatutoryBodySha256'],'preservedLeaves':rows,'scope':'Only four exact Code citation identifiers and their one immediately following closing-punctuation leaf in this fixed section. No statutory prose or general punctuation/foreign-namespace exemption.'}
+ assert source['document']['sourceIdentifier']=='/us/usc/t1/s111'
  assert requested=={'6':'47 Stat. 1431'}
  leaf=next(x for x in source['leaves'] if x['id']==6);assert leaf['text']==requested['6'] and leaf['sourceParentTag']=='ref' and leaf['sourceParentNode']=='ref:6'
  attrs=source_nodes(source)['ref:6'][2];assert attrs=={'href':'/us/stat/47/1431'}
@@ -44,3 +57,16 @@ def compound_and_roman_checks(source,mapping,values):
   position=next(i for i,x in enumerate(source['leaves']) if x['id']==3);assert 'article V thereof' in source['leaves'][position]['text']
   pattern=r'(?<![A-Za-z])V(?![A-Za-z])';assert len(re.findall(pattern,source['leaves'][position]['text']))==len(re.findall(pattern,values[position]))==1
  return len(compound),len(roman)
+
+def section112b_reference_checks(source,mapping,values):
+ if source['document']['sourceIdentifier']!='/us/usc/t1/s112b':return 0,0
+ assert source['sourcePublishedCommit']==PIN and source['document']['sourceSectionXMLSha256']=='38219aab73b8367a1d79b2803585b61889c523ab7160d6d256bddc980bfde799'
+ pattern=r'\([A-Za-z0-9]+\)(?:\([A-Za-z0-9]+\))*';checked=0
+ for leaf,value in zip(source['leaves'],values):
+  expected=re.findall(pattern,leaf['text']);actual=re.findall(pattern,value)
+  assert sorted(expected)==sorted(actual),('Parenthesized source reference changed',leaf['id'],expected,actual)
+  checked+=len(expected)
+ for index in [15,193]:
+  position=next(i for i,x in enumerate(source['leaves']) if x['id']==index);assert 'article II of the Constitution of the United States' in source['leaves'][position]['text']
+  assert len(re.findall(r'(?<![A-Za-z])II(?![A-Za-z])',values[position]))==1
+ return checked,2
