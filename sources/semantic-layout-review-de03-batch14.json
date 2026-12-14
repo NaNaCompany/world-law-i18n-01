@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T23:50:56.015567+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "7991353695f8db067466d2e8aa362ffa464b7df02e3624ff1f001ba309ad2675",
+  "casesReviewed": 7,
+  "decisionCounts": {
+    "omit-formula": 7
+  },
+  "sourceRecordsReviewed": 1,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+      "sourceSlug": "zuv_2007",
+      "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+      "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "zuv_2007",
+          "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+          "sourceXPath": "/dokumente/norm[24]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "16aeb32713601fbc747a14024308ae3194a48537f9cade368eee8e2fa26aeea3",
+          "characters": 248,
+          "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+          "sourcePosition": "/dokumente/children/46/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "223812ca7afec311c4782a6062a2453c73aa041439d9de141e9eb228929d3fd7",
+          "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+          "decision": "omit-formula",
+          "reason": "Displayed heating-value/emission-factor fraction and internal variable/unit definitions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 2,
+          "sourceSlug": "zuv_2007",
+          "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+          "sourceXPath": "/dokumente/norm[25]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "98506462af9bc4037c38dfc76ce15b40bf8fbf41ca05aa8ea12385d3ce016ed7",
+          "characters": 1165,
+          "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+          "sourcePosition": "/dokumente/children/48/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "a9da23607441a3b417500dd434f109b8a8b3b177bfa9fdb1a2c9ea56801990ba",
+          "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+          "decision": "omit-formula",
+          "reason": "Two displayed blast-furnace emissions equations with internal variable definitions and gas-transfer adjustment. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 3,
+          "sourceSlug": "zuv_2007",
+          "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+          "sourceXPath": "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "868d3b06ef98240b4bf9f83668ed771466c3ae8a0a47dcf0d8fc6838c2321f6e",
+          "characters": 1599,
+          "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+          "sourcePosition": "/dokumente/children/50/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "64c57a12d9771e2f157c9e3c7bb25876d67cdf76e78fa3c91d333212a099f279",
+          "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+          "decision": "omit-formula",
+          "reason": "Two displayed oxygen-steelmaking carbon-balance equations with internal material/gas variables and unit definitions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 4,
+          "sourceSlug": "zuv_2007",
+          "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+          "sourceXPath": "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "7cde7fd83c8e41e24f4eab58ccc77e5dbfb5d2c7dadcd36508129f214aa34e89",
+          "characters": 1627,
+          "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+          "sourcePosition": "/dokumente/children/52/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "c2f4db7e8b2c04ebd7825fba9568b22324d8255f1c68e997928c16a674eb675d",
+          "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+          "decision": "omit-formula",
+          "reason": "A combined blast-furnace/oxygen-steelmaking transferred-gas formula with all internal variable,scope and unit definitions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 5,
+          "sourceSlug": "zuv_2007",
+          "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+          "sourceXPath": "/dokumente/norm[28]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "6f7fc99abae53c64fdaa58523d346f224c7806e64ff134526b3abf28f61a0c68",
+          "characters": 2397,
+          "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+          "sourcePosition": "/dokumente/children/54/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "a7cbef03f503450bd682c1da2e46961f0aa77e6b536bbdeebbd4d4d9e3a54705",
+          "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+          "decision": "omit-formula",
+          "reason": "Four displayed catalytic-regeneration/dry-fluegas equations with internal variable/unit definitions,carbon-monoxide conversion assumptions and inert-gas instructions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 6,
+          "sourceSlug": "zuv_2007",
+          "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+          "sourceXPath": "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "c2069ab88025043fe9a78d04198eaf860e9886678d6563b11ffb1ffaa5d8b3da",
+          "characters": 925,
+          "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+          "sourcePosition": "/dokumente/children/58/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "14bbde95ed138ff3f70264368dc6c80e2ee6f06568052cec3ac8c2927e4cd0dd",
+          "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+          "decision": "omit-formula",
+          "reason": "Two displayed hydrocarbon/hydrogen process-emissions equations and internal variable/unit definitions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "zuv_2007",
+          "sourceSha256": "c2130d564564a3ed9898dd753dad1d167c039982d6f66bb6bf1dae643bcab806",
+          "sourceXPath": "/dokumente/norm[32]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "6b7a25a79e5124436a32cc2bf7d43194346b1e0c4bfc0b22a99b46563a1feb53",
+          "characters": 3073,
+          "id": "de-gii-zuv-2007-20260506175751-c2130d564564",
+          "sourcePosition": "/dokumente/children/62/children/1/children/0/children/0/children/1/children/4",
+          "subtreeSha256": "69c5280065e9c275c8852d5fbc25e1d1e67d32149e9a98e88a14a2325c30e6a1",
+          "sourceTreeSha256": "3d676941b84694c8bb3e601e9116b6059ec129080d12d70a79ef80fb12b26731",
+          "decision": "omit-formula",
+          "reason": "Two displayed thermal/electrical CHP relative-emissions reduction equations with internal baseline,predecessor,unit and private-FW308reference definitions;no private standard is acquired or cleared. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    }
+  ],
+  "policy": "All7eligible pre are individually source/tree/XPath/subtree/text-hash bound displayed compound formula blocks. Entire blocks,including internal variable definitions,conditions,assumptions,unit explanations and private-standard references,are omitted with exact source-position notices.38pre already within structured exclusions remain excluded. No plain eligiblepre,no private standard acquired or cleared. Existing originals and historical bytes remain unchanged."
+}
