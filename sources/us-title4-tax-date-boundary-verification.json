@@ -1,0 +1,473 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T06:50:18.272394+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "105": {
+      "sourceSectionXMLSha256": "71fbc1252d1ba8f4375375562945095a4fea5b603c5138ab21017db809f5763e",
+      "retainedStatutoryBodySha256": "5a6583c65805e1150a017c3b0858ef0398e45a95ff1a0937243749969275dcdf"
+    },
+    "106": {
+      "sourceSectionXMLSha256": "9dd8730b62facac17cc63851a1bb529a02df4752c526dce065fc416b1d3c6438",
+      "retainedStatutoryBodySha256": "480c4cd152366b7289ac655a7f972d3f25f4d265272c026bee66f9b56713ddbe"
+    }
+  },
+  "positiveChecks": {
+    "105:ko": 6,
+    "105:ja": 6,
+    "105:zh": 6,
+    "105:es": 6,
+    "105:de": 6,
+    "105:fr": 6,
+    "105:ru": 6,
+    "105:pt": 6,
+    "106:ko": 6,
+    "106:ja": 6,
+    "106:zh": 6,
+    "106:es": 6,
+    "106:de": 6,
+    "106:fr": 6,
+    "106:ru": 6,
+    "106:pt": 6
+  },
+  "negativeCases": [
+    {
+      "case": "105:ko:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:ko:period",
+      "rejected": true
+    },
+    {
+      "case": "105:ko:after",
+      "rejected": true
+    },
+    {
+      "case": "105:ko:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:ko:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:ko:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:ja:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:ja:period",
+      "rejected": true
+    },
+    {
+      "case": "105:ja:after",
+      "rejected": true
+    },
+    {
+      "case": "105:ja:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:ja:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:ja:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:zh:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:zh:period",
+      "rejected": true
+    },
+    {
+      "case": "105:zh:after",
+      "rejected": true
+    },
+    {
+      "case": "105:zh:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:zh:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:zh:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:es:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:es:period",
+      "rejected": true
+    },
+    {
+      "case": "105:es:after",
+      "rejected": true
+    },
+    {
+      "case": "105:es:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:es:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:es:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:de:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:de:period",
+      "rejected": true
+    },
+    {
+      "case": "105:de:after",
+      "rejected": true
+    },
+    {
+      "case": "105:de:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:de:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:de:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:fr:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:fr:period",
+      "rejected": true
+    },
+    {
+      "case": "105:fr:after",
+      "rejected": true
+    },
+    {
+      "case": "105:fr:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:fr:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:fr:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:ru:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:ru:period",
+      "rejected": true
+    },
+    {
+      "case": "105:ru:after",
+      "rejected": true
+    },
+    {
+      "case": "105:ru:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:ru:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:ru:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:pt:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "105:pt:period",
+      "rejected": true
+    },
+    {
+      "case": "105:pt:after",
+      "rejected": true
+    },
+    {
+      "case": "105:pt:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "105:pt:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "105:pt:reference",
+      "rejected": true
+    },
+    {
+      "case": "105:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "105:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "105:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "105:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "105:extra-prose-copy",
+      "rejected": true
+    },
+    {
+      "case": "105:wrong-date-attribute",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:period",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:after",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:ko:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:period",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:after",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:ja:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:period",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:after",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:zh:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:es:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:es:period",
+      "rejected": true
+    },
+    {
+      "case": "106:es:after",
+      "rejected": true
+    },
+    {
+      "case": "106:es:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:es:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:es:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:de:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:de:period",
+      "rejected": true
+    },
+    {
+      "case": "106:de:after",
+      "rejected": true
+    },
+    {
+      "case": "106:de:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:de:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:de:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:period",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:after",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:fr:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:period",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:after",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:ru:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:wrong-date",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:period",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:after",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:no-relief",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:extent-effect",
+      "rejected": true
+    },
+    {
+      "case": "106:pt:reference",
+      "rejected": true
+    },
+    {
+      "case": "106:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "106:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "106:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "106:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "106:extra-prose-copy",
+      "rejected": true
+    },
+    {
+      "case": "106:wrong-date-attribute",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review. Complete four actual title/prose/date leaves per language, 16 exact closing periods only under fixed two-source pin/XML/tree/body/dateattribute/parent/leaforder. December31,1940 with native month names and source digit multiset31/1940 unchanged. Strict AFTER and ONLY apply; source(a) intact. No relief solely for federal location/residence/source, valid competent State taxation, same extent/effect, all payment/collection/accounting and income sources retained. Native fragment grammar preserves source order without relocating date.",
+  "numericOverrideIntroduced": false,
+  "genericPunctuationExemptionIntroduced": false,
+  "activeWrites": 0,
+  "newPublishedCompletedTranslations": 0
+}

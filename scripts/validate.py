@@ -64,7 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -185,6 +185,8 @@ for d in manifest['documents']:
    assert all(translated.leaves[key]==value for key,value in preserved_us_references.items())
    if source['document']['sourceIdentifier']=='/us/usc/t1/s111':us_preserved_reference_checks+=len(preserved_us_references)
    elif source['document']['sourceIdentifier']=='/us/usc/t3/s5':us_title3_heading_punctuation_checks+=13
+   elif source['document']['sourceIdentifier'] in {'/us/usc/t4/s105','/us/usc/t4/s106'}:
+    assert preserved_us_references=={'9':'.'};us_title4_tax_closing_checks+=1
    else:
     assert source['document']['sourceIdentifier']=='/us/usc/t1/s112b';us_preserved_code_citations+=4;us_preserved_citation_punctuation+=1
   from us_reference_review import section112b_reference_checks
@@ -213,6 +215,8 @@ for d in manifest['documents']:
   us_penalty_authority_checks.update(check_us_penalty_authority(source,d['targetLanguage'],values))
   from us_motorfuel_review import check as check_us_motorfuel
   us_motorfuel_checks+=check_us_motorfuel(source,d['targetLanguage'],values)
+  from us_title4_tax_review import check as check_us_title4_tax
+  us_title4_tax_checks+=check_us_title4_tax(source,m,d['targetLanguage'],values)
   us_distribution_checks.update(check_us_distribution(source,d['targetLanguage'],values))
   us_code_citation_template_checks+=section204_citation_checks(source,values)
   us_code_evidence_distinction_checks+=check_code_evidence_distinction(source,d['targetLanguage'],values)
@@ -491,6 +495,8 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundTitle4PublicCustomDiscretionOathChecks':dict(us_public_custom_checks),
  'USSourceBoundTitle4PenaltyScopeStateAuthorityChecks':dict(us_penalty_authority_checks),
  'USSourceBoundTitle4MotorFuelExceptionDeadlineChecks':us_motorfuel_checks,
+ 'USSourceBoundTitle4TaxDatePunctuationExemptionChecks':us_title4_tax_checks,
+ 'USSourceBoundTitle4TaxClosingPeriods':us_title4_tax_closing_checks,
  'USTitle4V2SectionsWithRawProjectionVerification':sum(p.get('sourceCodeTitle')==4 for p in manifest['documents'])//8,
  'USSourceBoundTitle3Section5HeadingPunctuationChecks':us_title3_heading_punctuation_checks,
  'USSourceBoundTitle3Section5ReferenceChecks':us_title3_section5_reference_checks,
