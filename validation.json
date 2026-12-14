@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-14T09:31:33.137714+00:00",
+  "verifiedAt": "2026-12-14T09:39:36.999423+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 192,
-  "translations": 1536,
-  "retainedTranslatedLeaves": 29152,
+  "sourceDocuments": 195,
+  "translations": 1560,
+  "retainedTranslatedLeaves": 29480,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -14,7 +14,7 @@
   "correctedV2SourcesWithRawSemanticVerification": 3,
   "initialV2SourcesWithRawSemanticVerification": 4,
   "correctedV3SourcesWithRawOfficialAnnouncementVerification": 3,
-  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 75,
+  "USOwnCodeSectionsWithRawNamespaceProjectionVerification": 78,
   "USSourceBoundAnnualAppropriationChecks": 8,
   "USSourceBoundLastSixDaysProcedureChecks": 8,
   "USSourceBoundTwoThirdsEachHouseChecks": 8,
@@ -90,7 +90,12 @@
     "113": 64,
     "115": 16
   },
-  "USTitle4V2SectionsWithRawProjectionVerification": 27,
+  "USSourceBoundTitle4ConditionalJudgmentAppropriationChecks": {
+    "118": 24,
+    "125": 48,
+    "146": 24
+  },
+  "USTitle4V2SectionsWithRawProjectionVerification": 30,
   "USSourceBoundTitle3Section5HeadingPunctuationChecks": 104,
   "USSourceBoundTitle3Section5ReferenceChecks": 248,
   "USSourceBoundTitle3CertificationRuleChecks": {
@@ -100,9 +105,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 1547,
-  "localLinksChecked": 30852,
-  "sitemapUrls": 1547,
+  "htmlPages": 1571,
+  "localLinksChecked": 31332,
+  "sitemapUrls": 1571,
   "queueDocuments": 23099,
   "queueTranslations": 184792,
   "sourceNoBodyDocuments": 174,
@@ -113,8 +118,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 240329597,
-  "maximumFileBytes": 61854962,
+  "sourceBytes": 241269181,
+  "maximumFileBytes": 61855271,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [

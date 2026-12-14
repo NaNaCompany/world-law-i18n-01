@@ -1,0 +1,531 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-14T09:38:03.438350+00:00",
+  "sourcePublishedCommit": "2f9fccd9e2b68aaad429fbd8396cbe88a48da130",
+  "sourceXMLSha256": "fb8bb2cac04aefd358c6026c3a0f369cba732a4154fae3c7e3a74491e518aec9",
+  "exactSectionBindings": {
+    "118": {
+      "sourceSectionXMLSha256": "b559b01a95056fa443bde7dd3f7a4bc948aabaa9a1dfec2680466945d003664a",
+      "retainedStatutoryBodySha256": "344e5dcfd9ae7220e0e4d6247e6d787ae050799dbfd6042e57110258ee2d88f6"
+    },
+    "125": {
+      "sourceSectionXMLSha256": "432be62fe9d6be9fdeeb4ffee4aed7ea3ebd7cba4f8ae8742cb269117ebd043f",
+      "retainedStatutoryBodySha256": "a6d29e7c367ea9b883bcdf05389d56b9e4934a31003bd06a814116ec370dd1f8"
+    },
+    "146": {
+      "sourceSectionXMLSha256": "ba4f710c3df99b79739660c9ed018b29852c264579c132237e79fb31c217b82e",
+      "retainedStatutoryBodySha256": "b0e85378be71a46e61f6c5aba044f82bcbb796120429c5931d037586b2be9dee"
+    }
+  },
+  "positiveChecks": {
+    "118:ko": {
+      "118": 3
+    },
+    "118:ja": {
+      "118": 3
+    },
+    "118:zh": {
+      "118": 3
+    },
+    "118:es": {
+      "118": 3
+    },
+    "118:de": {
+      "118": 3
+    },
+    "118:fr": {
+      "118": 3
+    },
+    "118:ru": {
+      "118": 3
+    },
+    "118:pt": {
+      "118": 3
+    },
+    "125:ko": {
+      "125": 6
+    },
+    "125:ja": {
+      "125": 6
+    },
+    "125:zh": {
+      "125": 6
+    },
+    "125:es": {
+      "125": 6
+    },
+    "125:de": {
+      "125": 6
+    },
+    "125:fr": {
+      "125": 6
+    },
+    "125:ru": {
+      "125": 6
+    },
+    "125:pt": {
+      "125": 6
+    },
+    "146:ko": {
+      "146": 3
+    },
+    "146:ja": {
+      "146": 3
+    },
+    "146:zh": {
+      "146": 3
+    },
+    "146:es": {
+      "146": 3
+    },
+    "146:de": {
+      "146": 3
+    },
+    "146:fr": {
+      "146": 3
+    },
+    "146:ru": {
+      "146": 3
+    },
+    "146:pt": {
+      "146": 3
+    }
+  },
+  "negativeCases": [
+    {
+      "case": "118:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ko:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ja:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "118:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:zh:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "118:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:es:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:de:5:1",
+      "rejected": true
+    },
+    {
+      "case": "118:de:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "118:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:fr:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:ru:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "118:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "118:pt:9:0",
+      "rejected": true
+    },
+    {
+      "case": "118:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "118:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "118:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "118:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "125:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:ko:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ko:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ko:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ko:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:ja:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ja:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ja:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ja:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:zh:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:zh:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:zh:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:zh:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:es:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:es:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:es:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:es:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:de:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:de:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:de:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:de:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:fr:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:fr:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:fr:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:fr:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:ru:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ru:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ru:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:ru:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "125:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "125:pt:5:0",
+      "rejected": true
+    },
+    {
+      "case": "125:pt:9:0",
+      "rejected": true
+    },
+    {
+      "case": "125:pt:13:0",
+      "rejected": true
+    },
+    {
+      "case": "125:pt:16:0",
+      "rejected": true
+    },
+    {
+      "case": "125:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "125:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "125:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "125:wrong-pin",
+      "rejected": true
+    },
+    {
+      "case": "146:ko:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:ko:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:ko:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:ja:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:ja:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:ja:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:zh:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:zh:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:zh:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:es:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:es:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:es:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:de:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:de:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:de:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:fr:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:fr:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:fr:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:ru:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:ru:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:ru:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:pt:3:0",
+      "rejected": true
+    },
+    {
+      "case": "146:pt:3:1",
+      "rejected": true
+    },
+    {
+      "case": "146:pt:3:2",
+      "rejected": true
+    },
+    {
+      "case": "146:wrong-sourceSectionXMLSha256",
+      "rejected": true
+    },
+    {
+      "case": "146:wrong-retainedStatutoryBodySha256",
+      "rejected": true
+    },
+    {
+      "case": "146:wrong-sourceSha256",
+      "rejected": true
+    },
+    {
+      "case": "146:wrong-pin",
+      "rejected": true
+    }
+  ],
+  "semanticAssessment": "Generating-LLM review, not human legal review.118 neither creates locally unauthorized taxing power nor overrides tax law except express116-126.125 only conditional competent-court final merits judgment AND federal-law basis AND no appeal AND substantial essential-element impairment, invalidity on ENTRY date, not oral pronouncement.146 authorization to appropriate not actual appropriation, otherwise unappropriated Treasury money, maximum $50,000 ANYONEFISCALYEAR not calendar-year/total-budget/mandatory-spending. All retained original own wording translated; no omitted notes reconstructed.",
+  "activeWrites": 0,
+  "newPublishedCompletedBodies": 0
+}
