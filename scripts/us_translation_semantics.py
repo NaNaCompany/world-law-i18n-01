@@ -51,3 +51,12 @@ def check_legislative_procedure(source,language,values):
   assert text.count(exception)==2 and text.count(negative)==2 and repeal in text and temporary in text
   result['twoDistinctSavingsExceptions']=1
  return result
+
+def check_appropriation_title_month(source,language,values):
+ if source['document']['sourceIdentifier']!='/us/usc/t1/s105':return 0
+ assert source['sourcePublishedCommit']==PIN and source['document']['sourceAdapter']=='uslm-section-text-v1'
+ position=next(i for i,x in enumerate(source['leaves']) if x['id']==3)
+ assert source['leaves'][position]['text']=='The style and title of all Acts making appropriations for the support of Government shall be as follows: “An Act making appropriations (here insert the object) for the year ending September 30 (here insert the calendar year).”'
+ month={'ko':'구월','ja':'九月','zh':'九月','es':'septiembre','de':'September','fr':'septembre','ru':'сентября','pt':'setembro'}[language]
+ assert values[position].count(month)==1 and re.findall(r'\d+',values[position])==['30']
+ return 1

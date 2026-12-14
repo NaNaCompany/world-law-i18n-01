@@ -64,7 +64,7 @@ htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
  s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
@@ -191,6 +191,8 @@ for d in manifest['documents']:
   assert d['translatableSourceLeafCount']==sum(x['role']=='translatable-text' and str(x['id']) not in preserved_us_references for x in source['leaves'])
   from us_translation_semantics import check as check_us_semantics
   from us_translation_semantics import check_legislative_procedure
+  from us_translation_semantics import check_appropriation_title_month
+  us_appropriation_month_checks+=check_appropriation_title_month(source,d['targetLanguage'],values)
   us_amount_checks+=check_us_semantics(source,m,d['targetLanguage'],values)
   us_procedure_checks.update(check_legislative_procedure(source,d['targetLanguage'],values))
   from us_registered_sections import verify as verify_us,case as us_case
@@ -453,6 +455,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundClosingCitationPunctuationChecks':us_preserved_citation_punctuation,
  'US112bSourceParenthesizedReferenceChecks':us112b_parenthesized_checks,
  'US112bSourceRomanArticleChecks':us112b_roman_checks,
+ 'USSourceBoundAppropriationTitleMonthChecks':us_appropriation_month_checks,
  'htmlPages':len(htmlfiles),'localLinksChecked':links,'sitemapUrls':len(sitemap),
  'queueDocuments':len(queue['documents']),'queueTranslations':queue['targetTranslations'],
  'sourceNoBodyDocuments':len(no_body),'blockedSourceNoBodyTranslations':len(no_body)*8,
