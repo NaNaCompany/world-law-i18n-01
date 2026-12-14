@@ -58,16 +58,21 @@ class GermanProjection(HTMLParser):
   assert self.stack and self.stack[-1][0]==tag
   if self.current is not None and tag=='span' and self.stack[-1][1] is None:self.leaves.append(tuple(self.current));self.current=None
   self.stack.pop()
-manifest=load('batch-manifest.json');catalog=load('translation-catalog.json');queue=load('translation-queue.json')
+from generated_output_coherence import CONTROL,snapshot,check_sets,snapshot_summary
+generation_start=snapshot(ROOT)
+control_raw={name:(ROOT/name).read_bytes() for name in CONTROL}
+assert all(hashof(raw)==generation_start[name] for name,raw in control_raw.items()),'Control files changed during initial snapshot'
+manifest=json.loads(control_raw['batch-manifest.json']);catalog=json.loads(control_raw['translation-catalog.json']);queue=json.loads(control_raw['translation-queue.json'])
+expected_html_paths,expected_canonical_urls=check_sets(manifest,catalog,queue,{p.stem for p in (ROOT/'translations').glob('*.json')},{p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*.html')},BASE)
 assert len(manifest['documents'])==catalog['totalTranslations']==queue['completedTranslations']
 htmlfiles=list(ROOT.rglob('*.html'));links=0;quantity_checks=0;literal_reference_checks=0;unit_basis_checks=0;semantic_sources_verified={};announcement_sources_verified={};us_sources_verified={};us_amount_checks=0
 us_procedure_checks=collections.Counter()
 us_preserved_reference_checks=0;us_source_date_checks=0
 us_compound_reference_checks=0;us_roman_reference_checks=0
-us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter();us_flag_calendar_checks=0;us_flag_respect_checks=0;us_flag_position_checks=0;us_flag_position_labels=0;us_flag_position_romanI=0;us_flag_position_code=0;us_flag_position_punctuation=0;us_compact_congress_service_tax_checks=collections.Counter();us_judgment_appropriation_checks=collections.Counter();us_territorial_archives_checks=collections.Counter();us_archival_distribution_checks=collections.Counter();us_archival_cost_periods=0;us_certificate_transmission_checks=collections.Counter();us_debate_limits_checks=collections.Counter();us_joint_session_recess_checks=0;us_acting_succession_checks=collections.Counter();us_term_compensation_travel_checks=collections.Counter();us_vp_salary_adjustment_checks=collections.Counter();us_retirement_income_checks=collections.Counter();us_electoral_count_checks=collections.Counter();us_electoral_count_heading_separators=0;us_definitions_employee_checks=collections.Counter();us_definitions_employee_punctuation=collections.Counter();us_mobile_sourcing_checks=collections.Counter();us_mobile_sourcing_heading_separators=collections.Counter();us_mobile_contract_checks=collections.Counter();us_mobile_contract_separators=collections.Counter();us_mobile_database_checks=collections.Counter();us_mobile_database_separators=collections.Counter();us_mobile_zip_checks=collections.Counter();us_mobile_zip_separators=0;us_mobile_scope_checks=collections.Counter();us_mobile_scope_nonlexical=0;us_mobile_definitions_checks=collections.Counter();us_mobile_definitions_nonlexical=0;us_election_definitions_checks=collections.Counter();us_presidential_staff_checks=collections.Counter();us_presidential_staff_nonlexical=0;us_eight_short_checks=collections.Counter();us_eight_short_periods=collections.Counter();us_t3_employment_procedure_checks=collections.Counter();us_procedure_nonlexical=0;us_employment_scope_checks=collections.Counter();us_employment_scope_nonlexical=0;us_personnel_report113_checks=collections.Counter();us_labor_polygraph_checks=collections.Counter();us_labor_polygraph_nonlexical=0;us_remedies_agencies_checks=collections.Counter();us_remedies_agencies_nonlexical=0;us_vp_domestic_admin_checks=collections.Counter();us_vp_domestic_admin_nonlexical=0;us_warn_veterans_checks=collections.Counter();us_warn_veterans_nonlexical=0;us_civil_rights411_checks=collections.Counter();us_civil_rights411_nonlexical=0;us_family_leave412_checks=collections.Counter();us_family_leave412_preserved=0;us_access_safety_labor_checks=collections.Counter();us_access_safety_labor_nonlexical=0;us_title13_eight_short_checks=collections.Counter();us_title13_contract_sampling_cotton_checks=collections.Counter();us_title13_census_timing_evidence_agency_checks=collections.Counter();us_title13_cotton_savings_delegation_penalty_checks=collections.Counter();us_title13_lease_pay_disclosure_population_checks=collections.Counter()
+us_preserved_code_citations=0;us_preserved_citation_punctuation=0;us112b_parenthesized_checks=0;us112b_roman_checks=0;us_appropriation_month_checks=0;us_code_edition_interval_checks=0;us_code_citation_template_checks=0;us_code_evidence_distinction_checks=0;us_distribution_checks=collections.Counter();us_electoral_checks=collections.Counter();us_title3_heading_punctuation_checks=0;us_title3_section5_reference_checks=0;us_certification_checks=collections.Counter();us_flag_checks=collections.Counter();us_civilian_flag_checks=collections.Counter();us_public_custom_checks=collections.Counter();us_penalty_authority_checks=collections.Counter();us_motorfuel_checks=0;us_title4_tax_checks=0;us_title4_tax_closing_checks=0;us_tax_limit_checks=collections.Counter();us_seal_seat_checks=collections.Counter();us_flag_calendar_checks=0;us_flag_respect_checks=0;us_flag_position_checks=0;us_flag_position_labels=0;us_flag_position_romanI=0;us_flag_position_code=0;us_flag_position_punctuation=0;us_compact_congress_service_tax_checks=collections.Counter();us_judgment_appropriation_checks=collections.Counter();us_territorial_archives_checks=collections.Counter();us_archival_distribution_checks=collections.Counter();us_archival_cost_periods=0;us_certificate_transmission_checks=collections.Counter();us_debate_limits_checks=collections.Counter();us_joint_session_recess_checks=0;us_acting_succession_checks=collections.Counter();us_term_compensation_travel_checks=collections.Counter();us_vp_salary_adjustment_checks=collections.Counter();us_retirement_income_checks=collections.Counter();us_electoral_count_checks=collections.Counter();us_electoral_count_heading_separators=0;us_definitions_employee_checks=collections.Counter();us_definitions_employee_punctuation=collections.Counter();us_mobile_sourcing_checks=collections.Counter();us_mobile_sourcing_heading_separators=collections.Counter();us_mobile_contract_checks=collections.Counter();us_mobile_contract_separators=collections.Counter();us_mobile_database_checks=collections.Counter();us_mobile_database_separators=collections.Counter();us_mobile_zip_checks=collections.Counter();us_mobile_zip_separators=0;us_mobile_scope_checks=collections.Counter();us_mobile_scope_nonlexical=0;us_mobile_definitions_checks=collections.Counter();us_mobile_definitions_nonlexical=0;us_election_definitions_checks=collections.Counter();us_presidential_staff_checks=collections.Counter();us_presidential_staff_nonlexical=0;us_eight_short_checks=collections.Counter();us_eight_short_periods=collections.Counter();us_t3_employment_procedure_checks=collections.Counter();us_procedure_nonlexical=0;us_employment_scope_checks=collections.Counter();us_employment_scope_nonlexical=0;us_personnel_report113_checks=collections.Counter();us_labor_polygraph_checks=collections.Counter();us_labor_polygraph_nonlexical=0;us_remedies_agencies_checks=collections.Counter();us_remedies_agencies_nonlexical=0;us_vp_domestic_admin_checks=collections.Counter();us_vp_domestic_admin_nonlexical=0;us_warn_veterans_checks=collections.Counter();us_warn_veterans_nonlexical=0;us_civil_rights411_checks=collections.Counter();us_civil_rights411_nonlexical=0;us_family_leave412_checks=collections.Counter();us_family_leave412_preserved=0;us_access_safety_labor_checks=collections.Counter();us_access_safety_labor_nonlexical=0;us_title13_eight_short_checks=collections.Counter();us_title13_contract_sampling_cotton_checks=collections.Counter();us_title13_census_timing_evidence_agency_checks=collections.Counter();us_title13_cotton_savings_delegation_penalty_checks=collections.Counter();us_title13_lease_pay_disclosure_population_checks=collections.Counter();us_title13_transport_response_mental_state_checks=collections.Counter()
 for f in htmlfiles:
  assert f.resolve().is_relative_to(ROOT) and not f.is_symlink()
- s=f.read_text(encoding='utf-8');p=Projection();p.feed(s)
+ raw=f.read_bytes();assert hashof(raw)==generation_start[f.relative_to(ROOT).as_posix()],'HTML changed after initial snapshot';s=raw.decode('utf-8');p=Projection();p.feed(s)
  path=f.relative_to(ROOT).as_posix();expected=BASE+('' if path=='index.html' else path[:-10] if path.endswith('index.html') else path)
  assert p.canonical==[expected],(path,p.canonical,expected)
  for needle in ['G-2ZYSF0173P','GTM-NV2WWQXB','ca-pub-9767176956440077','9f3423bb0d034d91bbe1a12afeff2429','https://nanalab.kr/src_cdn/banner/astra.js','data-nana-publisher="gtm-noscript"','<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV2WWQXB"']:
@@ -183,7 +188,9 @@ for d in manifest['documents']:
   if preserved_us_references:
    assert d['sourcePreservedReferenceLeaves']==preserved_us_references and d['sourcePreservedReferenceVerification']==preserved_us_reference_review
    assert all(translated.leaves[key]==value for key,value in preserved_us_references.items())
-   if source['document']['sourceIdentifier']=='/us/usc/t13/s15':
+   if source['document']['sourceIdentifier']=='/us/usc/t13/s26':
+    assert preserved_us_references=={'4':'5 U.S.C. 837'}
+   elif source['document']['sourceIdentifier']=='/us/usc/t13/s15':
     assert preserved_us_references=={'9':' (','10':'47 Stat. 412'}
    elif source['document']['sourceIdentifier']=='/us/usc/t13/s402':
     assert preserved_us_references=={'5':'.'}
@@ -349,6 +356,8 @@ for d in manifest['documents']:
   us_title13_cotton_savings_delegation_penalty_checks.update(check_us_title13_cotton_savings_delegation_penalty(source,m,d['targetLanguage'],values))
   from us_title13_lease_pay_disclosure_population_review import check as check_us_title13_lease_pay_disclosure_population
   us_title13_lease_pay_disclosure_population_checks.update(check_us_title13_lease_pay_disclosure_population(source,m,d['targetLanguage'],values))
+  from us_title13_transport_response_mental_state_review import check as check_us_title13_transport_response_mental_state
+  us_title13_transport_response_mental_state_checks.update(check_us_title13_transport_response_mental_state(source,m,d['targetLanguage'],values))
   us_distribution_checks.update(check_us_distribution(source,d['targetLanguage'],values))
   us_code_citation_template_checks+=section204_citation_checks(source,values)
   us_code_evidence_distinction_checks+=check_code_evidence_distinction(source,d['targetLanguage'],values)
@@ -536,9 +545,10 @@ for d in manifest['documents']:
  assert d['originalCanonicalUrl'] in translated.links
  assert len({u for u in translated.links if u.startswith(BASE) and d['sourceId']+'.html' in u})==8
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
-sitemap=[n.text for n in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)]
+sitemap=[n.text for n in ET.fromstring(control_raw['sitemap.xml']).findall('s:url/s:loc',ns)]
 assert len(sitemap)==len(set(sitemap))==len(htmlfiles)
-assert len(sitemap)<=50_000,'Split sitemap leaves before publication'
+assert len(sitemap)<=50_000
+assert set(sitemap)==expected_canonical_urls,'Sitemap set differs from complete manifest and auxiliary canonical set'
 inventory13=load('sources/incremental-source-inventory-us-title13-pl119-154.json');assert inventory13['sourcePublishedCommit']=='c749837c3900a582690bf55dbd5f8b10a633c630' and inventory13['newCanonicalRoutes']==65
 for candidate13 in inventory13['excludedOwnCandidatesNotCanonicalBodyPages']:
  assert candidate13['canonicalPortalURL'] is None and candidate13['retainedBodyCharacters']==0 and candidate13['completedLanguages']==[] and candidate13['exactEmptyBodyGuardRejected']
@@ -700,6 +710,7 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'USSourceBoundTitle13CensusTimingEvidenceAgencyChecks':dict(us_title13_census_timing_evidence_agency_checks),
  'USSourceBoundTitle13CottonSavingsDelegationPenaltyChecks':dict(us_title13_cotton_savings_delegation_penalty_checks),
  'USSourceBoundTitle13LeasePayDisclosurePopulationChecks':dict(us_title13_lease_pay_disclosure_population_checks),
+ 'USSourceBoundTitle13TransportResponseMentalStateChecks':dict(us_title13_transport_response_mental_state_checks),
  'USTitle13V12SectionsWithRawProjectionVerification':sum(p.get('sourceCodeTitle')==13 for p in manifest['documents'])//8,
  'USOwnSourceTitleAttributionChecks':sum('sourceCodeTitle' in p for p in manifest['documents']),
  'nonCanonicalUSOwnTitle13PlaceholderCandidates':len(load('sources/incremental-source-inventory-us-title13-pl119-154.json')['excludedOwnCandidatesNotCanonicalBodyPages']),
@@ -719,6 +730,9 @@ report={'verifiedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'o
  'writeRoot':str(ROOT),'ownedOutputPathsOnly':True,
  'checks':['source-leaf coverage','escaped translation text','exact source structure and attributes','numeric reference multiset','source metadata dates and revision','language normalization','no identical untranslated non-numeric leaves','self canonical','8 peer-language links and original','all local links','sitemap coverage','GA4/GTM/noscript/Cloudflare/AdSense','shared banner loader','local host CSP guard before external scripts','machine-unreviewed model provenance'],
  'notVerified':['independent human legal review','browser rendering','actual ad delivery','search indexing']}
+assert not list(ROOT.rglob('.i18n-*.tmp')),'Atomic output write still in progress'
+assert snapshot(ROOT)==generation_start,'Source/body/HTML/control/script bytes or file set changed during validation'
+report['generatedOutputCoherence']=snapshot_summary(generation_start)
 report_path=ROOT/'validation.json';assert report_path.resolve().is_relative_to(ROOT)
 other_files=[p for p in files if p!=report_path]
 other_bytes=sum(p.stat().st_size for p in other_files)

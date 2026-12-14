@@ -11,6 +11,9 @@ def source_nodes(source):
 def preserved_citations(source,mapping):
  requested=mapping.get('preservedSourceReferenceLeaves',{})
  if not requested:return {},None
+ if source['document']['sourceIdentifier']=='/us/usc/t13/s26':
+  from us_title13_transport26_reference import preserved
+  return preserved(source,mapping)
  if source['document']['sourceIdentifier']=='/us/usc/t13/s15':
   from us_title13_lease1980_reference import preserved
   return preserved(source,mapping)
