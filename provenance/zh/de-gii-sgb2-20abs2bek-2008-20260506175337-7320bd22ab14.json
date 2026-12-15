@@ -1,0 +1,130 @@
+{
+  "sourceId": "de-gii-sgb2-20abs2bek-2008-20260506175337-7320bd22ab14",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-sgb2-20abs2bek-2008-20260506175337-7320bd22ab14.html",
+  "sourceHtmlSha256": "94c6b58f55ec8b3ba1dc10d0327abdfc2304990aa6559fcc156e00b9f297f9ab",
+  "sourceSha256": "7320bd22ab142209d2edfd4f1f4a7959dfdc4d9de58fef6726ce66ad87936f60",
+  "sourceTextSha256": "4bad45def138783ee10932795e6ec52370bcda909d108acae54864b3f0371830",
+  "sourceLanguage": "de",
+  "targetLanguage": "zh",
+  "revisionIdentifier": "BJNR110200008_20260506175337_7320bd22ab14",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175337; retrieved 2026-12-13T19:49:48.466982+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2008-06-26",
+  "sourceXmlBuildDate": "20260506175337",
+  "sourceRetrievalAt": "2026-12-13T19:49:48.466982+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "7320bd22ab142209d2edfd4f1f4a7959dfdc4d9de58fef6726ce66ad87936f60",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-sgb2-20abs2bek-2008-20260506175337-7320bd22ab14.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "3a92bdce4287a5716a02bc1eab2f6fd5d3da10d8cc17dea7e65a61444f0a0c8d",
+  "sourceLeafCount": 15,
+  "translatedLeafCount": 15,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T08:25:03.747920+00:00",
+  "verifiedAt": "2026-12-15T09:05:45.836791+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 15,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T08:21:10.158245+00:00",
+    "reviewScope": "Complete retained own official statutory words of24 independently captured immutable German v1 snapshots only. German IT security mark notice8(2)number7/1994Act3082/1995correction156: testing AND guarantee mark excluded, exact quoted official German certificate designation plus complete translated gloss, full Federal Office issuer and caption/security of systems AND components, prior1999notice; original eagle and omitted logo blocks not reconstructed or licensed. Legal-aid2024notice:115(1)sentence6 authority/latest2020Act10number3 with2002Adjustment1(2)/2021December8organisation; amounts fromJan1,2024 DEDUCT party income under115(1)sentence3number1letterb ANDnumber2 ANDsentence5; all absent amount tables remain omitted. Argentina1961proofwaiver retains StateSecretariatIndustryMining/NationalDirectorateIndustrialProperty and549,574; SriLanka1968retains DemocraticSocialistRepublic and RegistrarPatentsANDTradeMarks; India1953basis35(1)AND35(3)sentence2, separate equal protection SAMEEXTENTdomestic plus waiver of proof of BOTH application AND grant in ESTABLISHMENT state. None is a worldwide blanket waiver.2015vocational competence is Finance Ministry under73(1)number2/2005 plus1(1)sentence1 AND3(1)2004FederalRealEstateAct, Chamber of Industry and Commerce for recognised male/female office management training at Federal Real Estate Institute, not Julius Kühn Institute or Federal Administration Office.2017/2018pension CONVERSION factors based on PROVISIONAL average earnings AND contribution rate of the SAME stated year, BookSIX187(3)sentence2 AND281a(3)sentence3, general versus miners schemes separate; no numeric table factors supplied.2007/2008pension ADJUSTMENT factors under1991Transition3(2)number1lettera sentence4/latest2006ORDINANCE246 apply decisions AFTER June30 in respective year, adjustment-dynamic rights, omitted table not supplied or treated as ordinary conversion table. INTERELEKTRO full historical international economic AND scientific-technical ELECTRICALINDUSTRY organisation: plural names/abbreviations AND singular emblem excluded under4(2)number3a,1978priornotice, no designs copied. Water-security delegation13(2)/1965amended1975Art2(1) basis, GOVERNMENT13(1)power TO LAND GOVERNMENTS; Landes governments MAY subdelegate BY ORDINANCE, not must.2023HousingUrbanDevelopmentBuilding competence73(1)/2020version plus1(3)FederalAdministrationEstablishmentActIII200-2, WITH Interior AND Community Ministry agreement for OWN portfolio. Historical Finance vocational competence84(1)/1969/1971amendment plus same1(3) but Interior Ministry WITHOUT invented Community addition, exact original split text and named Finance portfolio.1991FoodAgricultureFORESTRYMinister revocably delegates EXERCISE appoint AND dismiss ONLY federal civil servants A1THROUGHA13 higher intermediate service to PRESIDENT FederalPlantVarietyOffice for HIS portfolio; judges occur only in printed presidential1975/1978 enabling-order title, not delegated operative class. Entry follows publication, not invented effective date. Hamburg1992property division tasks IN BREMEN to HANOVER; REMAINDER to KIEL; local authority seats AND districts UNCHANGED; entryMay1,1992. Artists levy2025:26(5)WITH(1), subsection5sentence1/2006ORDINANCE240 versus subsection1/1999Act17number1lettera, LabourSocialAffairs WITH Finance agreement;2025rate5.0percent and repeal at END December31,2026 separately preserved, metadata dates not commencement. Compensation-levy noticeBookNINE77(3)/monthly77(2)rates fromJan1,2012 with omitted rate table; applies UNFILLED jobs fromsame date, FIRSTPAY March31,2013 WHEN2012levy due.54(3)WITH77(3) childcare costs MAY be covered UPTO145EUR PER CHILD PER MONTH fromJan1,2012, not mandatory/floor/peryear. Four BookTWO standard benefits monthly, SAME alternative eligibility SINGLE OR singleparent OR minorpartner,20(4)sentence3/2003Act1 and2006Act1number19letterb1706 versus20(2)sentence1 benefit:347EUR fromJuly1,2007;351EUR2008;359EUR2009 and2010 kept separate source identities and dates, not current payment advice. Nordic Council of MINISTERS emblem exclusion, NEW annex mark REPLACES1983October4notice mark, separate preceding1985August27notice, no Nordic parliamentary council substitution. Goethe2004presidentialapproval owns only official decree: registered association Presidium amended STATUTE AND IMPLEMENTING PROVISIONS onNov19,2003/inFeb17,2003version, new medal FORM defined by implementation1, approved underArticle4FOURTHdecreeJune27,1975; no underlying private statutes, design, medal art or Goethe works reproduced. Roman and section-number headings actually translated, numeric list labels preserved, exact eight non-German language families. Original dates/versions, unknown metadata commencement/currentforce, original omissions and source links remain. No missing amounts/tables/logos/private contracts/property records/training files/medical or child personal records reconstructed. HumanReviewed false; machine-unreviewed."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "11": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "9": "structural-whitespace",
+    "10": "source-identifier",
+    "14": "structural-whitespace",
+    "15": "source-identifier",
+    "18": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 6,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文省略",
+    "types": {
+      "fussnoten": "编辑注释",
+      "kommentar": "编辑注释",
+      "preformatted table": "ASCII表格或带框多单元格表单",
+      "standangabe": "版本状态信息"
+    },
+    "body": "已省略此处标明的整段原文及其内部文本；该范围外相邻的原文予以保留。本说明并非法令正文。",
+    "officialSourceLabel": "官方原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/zh/de-gii-sgb2-20abs2bek-2008-20260506175337-7320bd22ab14.html",
+  "html": "zh/de-gii-sgb2-20abs2bek-2008-20260506175337-7320bd22ab14.html",
+  "htmlSha256": "82a22317cce1d957871b7a95b2a13d21504bd3f80f3f5fe1b9136730a1958de3"
+}
