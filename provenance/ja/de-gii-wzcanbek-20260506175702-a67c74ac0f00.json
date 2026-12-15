@@ -1,0 +1,115 @@
+{
+  "sourceId": "de-gii-wzcanbek-20260506175702-a67c74ac0f00",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wzcanbek-20260506175702-a67c74ac0f00.html",
+  "sourceHtmlSha256": "5062b39e5e5742b1ef92f5c847435be511a5d738de0474183f75e4bb3efd93e4",
+  "sourceSha256": "a67c74ac0f0013a6871ff3c19ad22bf102a50a7a3889c43c9382a9934f2338c0",
+  "sourceTextSha256": "b750bac4bd69148df512841cb3cb10e3e8ff4b10415ad7ef3efef81378e1fd3b",
+  "sourceLanguage": "de",
+  "targetLanguage": "ja",
+  "revisionIdentifier": "BJNR207860922_20260506175702_a67c74ac0f00",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175702; retrieved 2026-12-13T22:57:31.873176+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1922-11-15",
+  "sourceXmlBuildDate": "20260506175702",
+  "sourceRetrievalAt": "2026-12-13T22:57:31.873176+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "a67c74ac0f0013a6871ff3c19ad22bf102a50a7a3889c43c9382a9934f2338c0",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wzcanbek-20260506175702-a67c74ac0f00.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "f41f537b718bdbc68dcb5c973c2b80ce7fdf272a042f64e649a64fcc0c9b3552",
+  "sourceLeafCount": 11,
+  "translatedLeafCount": 11,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T00:15:24.964694+00:00",
+  "verifiedAt": "2026-12-15T01:02:13.105962+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 11,
+    "actualTitleAndOperativeProseLeavesPerLanguage": 3,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T00:13:26.928782+00:00",
+    "reviewScope": "Exactly24frozenpublishedGermanownbodiesinto8non-Germanfamilies. NineGerman-trade-designationnoticesretainnational-treatmentSAMEEXTENTasdomesticmarks,printed1894versus1923/1925/1926citationsandpages441/437/445/115/181,PersianotIran,andoriginaljurisdictions/signatories. Fivehistoricaldesignationdecreesretainoriginalassignednamesandactualfulltargetmeanings,at/of/president/vice/senior/professor/executivedirector/distinctinstitutionalroles;1957version18Septemberpage1337andIABdirectorANDheadofcentralofficedepartmentconditionspreserved. THWuniformEXERCISEdelegationtoInteriorministerunder76sentence2onlyfulltimestaff,notallvolunteers. BKMagencycreated1998itemIVandrenamedSINCE22October2002;exactGermanassignednameandfulltargetmeaningretainfemininedesignation,notcurrentpersonidentification.1993BMZrenameADDSdevelopmentandkeepsBMZtwice. Annualinsuranceburdenfactors5,5accidentsversus3,6LATENCYWEIGHTEDdiseasenewpensionspreserved,notindividualcurrentbenefitrate. BASregulationwithoutBundesratconsentAFTERhearingDGUVANDwithLabourMinistryagreement;nooptionalhearingorsubstitutedconsent.2023VBGownannouncementnotunderlyinginternalorderreconstruction.1936guaranteemarknotice4historicterritoriesandspecifiedgoods;annexheadingtranslated,omittedmarksnotreproduced. MedicalearlypracticalyearNOTyetcompleteatdeterminationliftingmustfinishTHENsecondexam;10paragraph2continues. Greek1946commencementboundonlyCivilCode,notinventedforseparateintroductoryAct. Overtime1995December18lawversusratesfromMay1preserved,noomittedtableratesreconstructed. Wholepublishedretainedsourceonly,notunderlyingreferencedprivateworks/standards/marks/licensingrights. ExactrawXML/rights/tree/leaves/omission/Git/canonicalHTTPindependentlyverified;actualsemantic/mutationandwholepublicgatesstillrequired."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "11": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 4,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文の省略",
+    "types": {
+      "fussnoten": "編集注記",
+      "kommentar": "編集注記",
+      "preformatted table": "ASCII表・枠付き複数セル様式"
+    },
+    "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+    "officialSourceLabel": "公式原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ja/de-gii-wzcanbek-20260506175702-a67c74ac0f00.html",
+  "html": "ja/de-gii-wzcanbek-20260506175702-a67c74ac0f00.html",
+  "htmlSha256": "dc9fe9dba48fd7d908727dc7374c739125433cc091610213c44e251f67432011"
+}

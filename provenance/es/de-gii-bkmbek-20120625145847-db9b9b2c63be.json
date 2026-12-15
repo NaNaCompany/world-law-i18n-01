@@ -1,0 +1,105 @@
+{
+  "sourceId": "de-gii-bkmbek-20120625145847-db9b9b2c63be",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bkmbek-20120625145847-db9b9b2c63be.html",
+  "sourceHtmlSha256": "f35979d5dec7df596886e7e9b78b43c7e9c8be99ab620b53abd716530abf678e",
+  "sourceSha256": "db9b9b2c63be471c6531af9d4c0f4784eab7c1b593de18d10461939b0df1cee3",
+  "sourceTextSha256": "7a7fa66089d16a5ad27c20c6b5c52689b608b52599fddebc1161208078138c19",
+  "sourceLanguage": "de",
+  "targetLanguage": "es",
+  "revisionIdentifier": "BJNR254300003_20120625145847_db9b9b2c63be",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145847; retrieved 2026-12-13T13:06:17.003175+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2003-12-09",
+  "sourceXmlBuildDate": "20120625145847",
+  "sourceRetrievalAt": "2026-12-13T13:06:17.003175+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "db9b9b2c63be471c6531af9d4c0f4784eab7c1b593de18d10461939b0df1cee3",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bkmbek-20120625145847-db9b9b2c63be.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "fd440dde3f06a0f884834a97ab03e533eb9fef43e1d00fa8f460c77aed89fa42",
+  "sourceLeafCount": 11,
+  "translatedLeafCount": 11,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T00:15:24.917596+00:00",
+  "verifiedAt": "2026-12-15T01:02:13.105962+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 11,
+    "actualTitleAndOperativeProseLeavesPerLanguage": 3,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T00:13:26.928782+00:00",
+    "reviewScope": "Exactly24frozenpublishedGermanownbodiesinto8non-Germanfamilies. NineGerman-trade-designationnoticesretainnational-treatmentSAMEEXTENTasdomesticmarks,printed1894versus1923/1925/1926citationsandpages441/437/445/115/181,PersianotIran,andoriginaljurisdictions/signatories. Fivehistoricaldesignationdecreesretainoriginalassignednamesandactualfulltargetmeanings,at/of/president/vice/senior/professor/executivedirector/distinctinstitutionalroles;1957version18Septemberpage1337andIABdirectorANDheadofcentralofficedepartmentconditionspreserved. THWuniformEXERCISEdelegationtoInteriorministerunder76sentence2onlyfulltimestaff,notallvolunteers. BKMagencycreated1998itemIVandrenamedSINCE22October2002;exactGermanassignednameandfulltargetmeaningretainfemininedesignation,notcurrentpersonidentification.1993BMZrenameADDSdevelopmentandkeepsBMZtwice. Annualinsuranceburdenfactors5,5accidentsversus3,6LATENCYWEIGHTEDdiseasenewpensionspreserved,notindividualcurrentbenefitrate. BASregulationwithoutBundesratconsentAFTERhearingDGUVANDwithLabourMinistryagreement;nooptionalhearingorsubstitutedconsent.2023VBGownannouncementnotunderlyinginternalorderreconstruction.1936guaranteemarknotice4historicterritoriesandspecifiedgoods;annexheadingtranslated,omittedmarksnotreproduced. MedicalearlypracticalyearNOTyetcompleteatdeterminationliftingmustfinishTHENsecondexam;10paragraph2continues. Greek1946commencementboundonlyCivilCode,notinventedforseparateintroductoryAct. Overtime1995December18lawversusratesfromMay1preserved,noomittedtableratesreconstructed. Wholepublishedretainedsourceonly,notunderlyingreferencedprivateworks/standards/marks/licensingrights. ExactrawXML/rights/tree/leaves/omission/Git/canonicalHTTPindependentlyverified;actualsemantic/mutationandwholepublicgatesstillrequired."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "9": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "12": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 4,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del original",
+    "types": {
+      "fussnoten": "Notas editoriales",
+      "kommentar": "Notas editoriales",
+      "preformatted table": "Tabla ASCII o formulario multicelda enmarcado"
+    },
+    "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/de-gii-bkmbek-20120625145847-db9b9b2c63be.html",
+  "html": "es/de-gii-bkmbek-20120625145847-db9b9b2c63be.html",
+  "htmlSha256": "d17902edee4248caa853aaad5eef3d3de1d074b77047b6ad545b09733e59ddca"
+}
