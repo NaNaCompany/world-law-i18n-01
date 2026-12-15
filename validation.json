@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-15T13:50:01.804462+00:00",
+  "verifiedAt": "2026-12-15T15:36:15.273828+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 910,
-  "translations": 7280,
-  "retainedTranslatedLeaves": 133152,
+  "sourceDocuments": 958,
+  "translations": 7664,
+  "retainedTranslatedLeaves": 141840,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -852,6 +852,39 @@
     "preservedNonlexicalLabels": 168,
     "reviewedTranslatedLexicalLeafIntegrity": 1072
   },
+  "GermanSourceBoundTwentyFourFinancialTemporalScopeChecks": {
+    "independentAuthorityExceptionEligibilityTemporalConditions": 304,
+    "reviewedFullOperativeClauseChecks": 2288,
+    "sourceBoundOriginalGermanMeaningAnchors": 304,
+    "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+    "sourceBoundTranslatedStructuralLabelChecks": 448,
+    "sourceBoundProperNameExceptions": 0,
+    "sourceExecutionBuildRetrievalNoticeChecks": 576,
+    "preservedNonlexicalLabels": 376,
+    "sourceBoundMonetaryValueAndCurrencyChecks": 72,
+    "sourceBoundDecimalKilometreChecks": 16,
+    "sourceBoundCurrencyOrDistanceUnitChecks": 80,
+    "sourceBoundHousingThresholdAndCapChecks": 16,
+    "preservedStandaloneNumericAmountOccurrencesNotTranslatedWords": 64,
+    "reviewedTranslatedLexicalLeafIntegrity": 1400
+  },
+  "GermanSourceBoundTwentyFourIncomePortfolioCompensationScopeChecks": {
+    "independentAuthorityExceptionEligibilityTemporalConditions": 456,
+    "reviewedFullOperativeClauseChecks": 2400,
+    "sourceBoundOriginalGermanMeaningAnchors": 424,
+    "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 18,
+    "sourceBoundTranslatedStructuralLabelChecks": 312,
+    "sourceBoundProperNameExceptions": 0,
+    "sourceExecutionBuildRetrievalNoticeChecks": 576,
+    "preservedNonlexicalLabels": 440,
+    "sourceBoundMonetaryValueAndCurrencyChecks": 304,
+    "sourceBoundCurrencyOrDistanceUnitChecks": 304,
+    "sourceBoundHousingThresholdAndCapChecks": 72,
+    "preservedStandaloneNumericAmountOccurrencesNotTranslatedWords": 280,
+    "sourceBoundBillionEuroAnnualAndHistoricalBaseChecks": 16,
+    "sourceBoundEmigrationAuthorisationFeeChecks": 8,
+    "reviewedTranslatedLexicalLeafIntegrity": 1368
+  },
   "GermanSourceBoundTwentyFourAdministrationTransitionScopeChecks": {
     "independentAuthorityExceptionEligibilityTemporalConditions": 192,
     "reviewedFullOperativeClauseChecks": 1968,
@@ -945,9 +978,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 7291,
-  "localLinksChecked": 145764,
-  "sitemapUrls": 7291,
+  "htmlPages": 7675,
+  "localLinksChecked": 153444,
+  "sitemapUrls": 7675,
   "queueDocuments": 23164,
   "queueTranslations": 185312,
   "sourceNoBodyDocuments": 174,
@@ -958,8 +991,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 542181479,
-  "maximumFileBytes": 77959659,
+  "sourceBytes": 565973485,
+  "maximumFileBytes": 82822718,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [
@@ -986,13 +1019,13 @@
     "search indexing"
   ],
   "generatedOutputCoherence": {
-    "files": 10249,
-    "rawFileSetSha256": "06ab2926679fb075923be17a0759692e056326f681a9941276ebebcc4a3098b5",
+    "files": 10785,
+    "rawFileSetSha256": "76914af2128271d73b92df180c9a7c22cdc746200eb397b6d17ffe7d52663e7a",
     "controlRawSha256": {
-      "batch-manifest.json": "cc4dedf2a371140017a09e6b6d240f903a5f80b0efd18d0c9b81a14cd50fe905",
-      "translation-catalog.json": "4c78af7d32c39fa92f65da0032292b66a5ab7aa313c8736123cf9ccb93e4ea8a",
-      "translation-queue.json": "8e6ef9c2f044ca880aba9fa9801f15f41e8fd6d17b7f69a26d773af9eaf3ad38",
-      "sitemap.xml": "281736323bd6c563e39a684e29d667a760b34b2e5b89f9df05685936aae41f2e"
+      "batch-manifest.json": "7609fd7556b725b3444dfeccadf1d8fb0f03cf2b8d0db1dc2af18e4a40a8561f",
+      "translation-catalog.json": "ba472781b5413a57800355b1a8009bde971a1a209a57ae607f2686fe65233491",
+      "translation-queue.json": "053e45fd625ee0dbe70f4adc3167ab8a78be309bdcf6cdb0aacb452d5570042b",
+      "sitemap.xml": "646c468c97435287fd740c582ad9d9083497a29fc722d06179d30d5a43d7313e"
     },
     "sourceBodyHtmlAndScriptBytesUnchangedAtEnd": true
   }

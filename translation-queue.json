@@ -7507,7 +7507,7 @@
   ],
   "totalSourceDocuments": 23164,
   "targetTranslations": 185312,
-  "completedTranslations": 7280,
+  "completedTranslations": 7664,
   "sourceInventoryComplete": false,
   "sourceNoBodyDocuments": [
     "de-gii-baasaareinfdv-20260506180008-c2477fd3782d",
@@ -430712,10 +430712,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 3,
@@ -430724,7 +430733,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 543,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174754; retrieved 2026-12-13T12:19:16.177242+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "b7777351ac296a8b5e9f05ac4806cbb038d7824a989ffb1685320f2899ec4521"
     },
     {
       "sourceId": "de-gii-amtsscherl-20210626213001-9bfa9f1c63ae",
@@ -432228,10 +432238,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -432240,7 +432259,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 540,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20200721213006; retrieved 2026-12-13T12:19:22.856395+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "9d844603ae65ed8890397277bde278f5aad3b0570a7ecc17c8a2d31219673b35"
     },
     {
       "sourceId": "de-gii-eupatanmver-ffv-20190331212525-9d59411ca61d",
@@ -445160,10 +445180,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -445172,7 +445201,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 543,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175153; retrieved 2026-12-13T12:20:27.830949+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "da41313c9583f4963c39f71ca3a5e84a7c8d4063397ef437220c3f9d42e1fa0c"
     },
     {
       "sourceId": "de-gii-auswsg-20130405125210-99621b69d3ef",
@@ -457514,10 +457544,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -457526,7 +457565,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 545,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405125622; retrieved 2026-12-13T13:04:15.745738+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "b2f236a2200258969e9e6995c840f3f417f05d9a05ff7943c39f7b115bd76a53"
     },
     {
       "sourceId": "de-gii-bbig-84ano-12-20130405131204-2d5feb8a556b",
@@ -457608,10 +457648,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -457620,7 +457669,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 529,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405131204; retrieved 2026-12-13T13:04:15.897001+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "913bf0357ef33c62f3978cc9f1f98826f312415bb82ef07d33504b65d992222a"
     },
     {
       "sourceId": "de-gii-bbig-84ano-13-20130405124728-06033f9906ca",
@@ -457702,10 +457752,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 2,
@@ -457714,7 +457773,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 537,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405124728; retrieved 2026-12-13T13:04:16.049069+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "2287cdef1aea17b4efd78912ee503286a0be2501a15075c62c28197c1cb4369f"
     },
     {
       "sourceId": "de-gii-bbig-84ano-14-20130405125714-43ab959b5ced",
@@ -458078,10 +458138,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -458090,7 +458159,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 543,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405125411; retrieved 2026-12-13T13:04:17.442491+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "5fc4a39620263297bb9005ff24347b1689d701f17bdc77629a6c2afdc966a4e2"
     },
     {
       "sourceId": "de-gii-bbig-84ano-18-20120625151516-d8e6fae0f4a5",
@@ -458276,10 +458346,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -458288,7 +458367,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405130408; retrieved 2026-12-13T13:04:17.767187+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "caa9ac448dbaebfa146294c31380f2141fed416068faa77b9ba4df7f9e3a6358"
     },
     {
       "sourceId": "de-gii-bbig-84ano-1979-20260506174905-e7a83e2c10f2",
@@ -458672,10 +458752,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -458684,7 +458773,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 528,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405124757; retrieved 2026-12-13T13:04:19.163746+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "4cb9bb9379e07e5193e42a3b980f1a0a227ee6f243b1818fd9e4b1b27087fe17"
     },
     {
       "sourceId": "de-gii-bbig-84ano-8-20130405125112-9dbaa02c88a8",
@@ -458766,10 +458856,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -458778,7 +458877,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 540,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405125112; retrieved 2026-12-13T13:04:19.312576+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "97b246f3e8823b9c95f333b2ac9cc88549289a77a45d3741093db24be6517b08"
     },
     {
       "sourceId": "de-gii-bbig-84ano-9-20130405125740-4f78832c9ae4",
@@ -458860,10 +458960,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -458872,7 +458981,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 535,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405125740; retrieved 2026-12-13T13:04:19.486940+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "989a22d08837b609cf9cb857902e0a4bc9488d1353db6afcb039b25ab55b70b1"
     },
     {
       "sourceId": "de-gii-bbimindvergfbek-2024-20231019213538-c32f79401176",
@@ -464545,10 +464655,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 4,
@@ -464557,7 +464676,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 542,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625151735; retrieved 2026-12-13T13:04:42.822972+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "6733719a60b615986cdb355f4d7af26d5c46f931a6a8325da0b815eb169b2be3"
     },
     {
       "sourceId": "de-gii-beg-20260506174928-bda4e7ddb36d",
@@ -465370,10 +465490,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 1,
@@ -465382,7 +465511,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 496,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145755; retrieved 2026-12-13T13:04:46.943638+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "8cea5475080c1d5e6fe9c3c2ca4117334d224617347f0d07aee21283d816c999"
     },
     {
       "sourceId": "de-gii-begschlgart5v-2-20120625145749-1a978bc42f9b",
@@ -470090,10 +470220,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 5,
@@ -470102,7 +470241,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 495,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150901; retrieved 2026-12-13T13:05:08.033641+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "74bbdc757ea372c41f04e4cd75ad45b243f180087373009947f32e52ae2457c8"
     },
     {
       "sourceId": "de-gii-betonfbausbv-20260506175350-3b5fcf80a697",
@@ -477155,10 +477295,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -477167,7 +477316,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 540,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175343; retrieved 2026-12-13T13:05:36.768748+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "b7c49a0c7550ffa92010b3a5ce2451d67085332636e31b92605b006e5db18371"
     },
     {
       "sourceId": "de-gii-bgsvvermg-20200103213333-20927dbc7592",
@@ -484840,10 +484990,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 1,
@@ -484852,7 +485011,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 521,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625152012; retrieved 2026-12-13T13:06:22.157109+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "6e258ebec410bfa17a7bc7dc7242f8516ace459d4e3b77e477ade03d7791743f"
     },
     {
       "sourceId": "de-gii-bkorgerl-1993-20120625152411-e846bcd8e024",
@@ -485850,10 +486010,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 1,
@@ -485862,7 +486031,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 514,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175936; retrieved 2026-12-13T13:06:24.898811+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "bb9498e5729654c1826c1687ff149c82c07e37454d1f4f4d2098de033d54164c"
     },
     {
       "sourceId": "de-gii-bkorgerl-2013-20260506175958-c9bb5f024136",
@@ -488305,10 +488475,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Recorded official UrhG-5-1 source/type evidence; per-document wording, private material and omissions require review before translation.",
-      "sourceStructureReview": "Verify raw XML, all node/leaf/attribute/omission projections and actual substantive body before translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 3,
@@ -488317,7 +488496,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 503,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175827; retrieved 2026-12-13T13:06:33.362625+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "ed1f8b8e24236e69fbfc44e1af4f0f3abb79689a0e83b6491a9d8703d5f15ee5"
     },
     {
       "sourceId": "de-gii-blindkennzv-20260506175527-148ee7c91c41",
@@ -782019,10 +782199,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 1,
@@ -782031,7 +782220,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 496,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625145726; retrieved 2026-12-13T16:37:38.059031+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "817e585d7f813f92fa2adb23841c94277bd41507bf0245157f20b82ba7f9927c"
     },
     {
       "sourceId": "de-gii-invzulg-1991-20130405125624-8f0a84490f24",
@@ -809659,10 +809849,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 2,
@@ -809671,7 +809870,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 540,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150458; retrieved 2026-12-13T16:38:53.007789+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "660270f2ca1e4395e3047dfa47f681fac33204dbf0e437b32c3a010ecb2c126d"
     },
     {
       "sourceId": "de-gii-kraftstofflbv-20260506174801-74bd4de6fd05",
@@ -864858,10 +865058,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 3,
@@ -864870,7 +865079,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 534,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175913; retrieved 2026-12-13T17:15:59.782252+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "ee693b3a099db409210255176a90d4d3e397b832db60de390786169ff48d33cb"
     },
     {
       "sourceId": "de-gii-min-lav-20170411213525-65562166d359",
@@ -942514,10 +942724,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -942527,7 +942746,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180023; retrieved 2026-12-13T19:48:53.370156+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "31237b0c95cd5c4f548af4561c5e8da47a89ce6463966c541c1f5070b7bd63d2"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2016-20260506180023-69c6196aeb22",
@@ -942632,10 +942852,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -942645,7 +942874,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180023; retrieved 2026-12-13T19:48:53.663689+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "603970f9214ff483d4ed0a5d17d0cc24d2a178544c0bcc4c85c081cc9e8ae7c3"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2017-20260506180023-58b6db5009a2",
@@ -942750,10 +942980,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -942763,7 +943002,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180023; retrieved 2026-12-13T19:48:54.180271+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "0af1fed279978f41372f9c8262391bddc83bc7b5037c70e5d3ab1586fc9ce96d"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2018-20260506180023-9a0ed355e0d3",
@@ -942868,10 +943108,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -942881,7 +943130,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180023; retrieved 2026-12-13T19:48:54.207355+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "f84b80ea2a71db5389ecaa19376b734e98697a7a6de816e8608d8c6f9f5f51a3"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2019-20260506180023-26b7b12f73c8",
@@ -942986,10 +943236,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -942999,7 +943258,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506180023; retrieved 2026-12-13T19:48:54.506448+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "cda835077623f0c5fc76671fe2a77d021a601263b9fc6983f9c347c21aca175c"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2020-20200721213013-65994b7c738c",
@@ -943104,10 +943364,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -943117,7 +943386,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20200721213013; retrieved 2026-12-13T19:48:55.011575+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "4215e0400cddc7053cfe06a17680746ab81d22771d1b731b2d8f38af7cc8967d"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2022-20220620213003-ae1ec9ae0afc",
@@ -943222,10 +943492,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -943235,7 +943514,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20220620213003; retrieved 2026-12-13T19:48:55.039667+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "43a8063be22703f84e2c988830ead75fe7ad90818c970618da43b46b986837f4"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2023-20230629213508-775c8fe6fd3a",
@@ -943340,10 +943620,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -943353,7 +943642,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20230629213508; retrieved 2026-12-13T19:48:55.351549+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "8d06ead62892c64f22fa93408dedcf590ffa4c365dfed8183e92a08bdbb32671"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2024-20240701214509-b44c78dd111d",
@@ -943458,10 +943748,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -943471,7 +943770,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 526,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20240701214509; retrieved 2026-12-13T19:48:55.854530+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "fe0299051a78ff267d958ded0a472836d3d8382b61a65ce738225e91f7855d5d"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2025-20250624220002-66cd2fe238fe",
@@ -943576,10 +943876,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -943589,7 +943898,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 534,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20250624220002; retrieved 2026-12-13T19:48:55.876421+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "0eaf8072569d31348da560aa1a6fe1f9c5d1f96816ed1dc83451e7e1cdfe8f5e"
     },
     {
       "sourceId": "de-gii-schkg-19abs2--24bek-2026-20260630215613-5d7a6c935df2",
@@ -943694,10 +944004,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 1,
@@ -943707,7 +944026,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 534,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260630215613; retrieved 2026-12-13T19:48:56.204820+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "0642d8e8244b23aa94b221db224969c1904e9bf99f0826e9592da7e644a18660"
     },
     {
       "sourceId": "de-gii-schkispv-20260506180035-7b4d96675e39",
@@ -961416,10 +961736,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 24,
       "sourceOmissionCount": 1,
@@ -961429,7 +961758,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 513,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20171127221024; retrieved 2026-12-13T19:49:51.031517+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "e7ba5ec30abbd619cf42df85f1989fdd48611ae69bc0ab5fbf70b40829468da1"
     },
     {
       "sourceId": "de-gii-sgb5-291verlv-20260506175842-1d2f2193536a",
@@ -1047779,10 +1048109,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 5,
@@ -1047792,7 +1048131,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175851; retrieved 2026-12-13T21:11:05.948585+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "372d421092db3bbdf40a51427d04622a3d75cf8b2146ce68401483597678f711"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2013-20260506175818-bc6f016d003e",
@@ -1047897,10 +1048237,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1047910,7 +1048259,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175818; retrieved 2026-12-13T21:11:06.535455+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "548dd3fd66b56b6a40283076120a32c59018a72d708e84a100dd882bc913fcf7"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2014-20260506175959-c3c9e8a8622f",
@@ -1048015,10 +1048365,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1048028,7 +1048387,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175959; retrieved 2026-12-13T21:11:06.593239+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "d57305d310a75bf65d3c19a10950b6e943b71b18302fe06f56824414201d66da"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2015-20260506175810-e84e5132609f",
@@ -1048133,10 +1048493,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1048146,7 +1048515,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175810; retrieved 2026-12-13T21:11:06.808485+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "5444a2a35c479b795654a0914e3071460dbcdfa730aef0753b337123c941b589"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2016-20260506175732-917dbc4f78fd",
@@ -1048251,10 +1048621,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1048264,7 +1048643,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175732; retrieved 2026-12-13T21:11:07.396556+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "e50537f8af006085a7cbf3d24c8e85f512e52d2ef3389072aa24ca44168eb457"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2017-20260506175845-39b59ad3a933",
@@ -1048625,10 +1049005,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1048638,7 +1049027,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175640; retrieved 2026-12-13T21:11:08.252469+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "be50905751ae2b414c5f6fcc5b31dbdaf93bbf45ca5344d30dfaab845fb734f8"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2020-20200130213037-8b45c6b2e708",
@@ -1048743,10 +1049133,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1048756,7 +1049155,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20200130213037; retrieved 2026-12-13T21:11:08.295694+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "80071205d5d1ba5dd5b31b514aa33ffdb893e23e6ac7b915c8644c60d9f3ea35"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2021-20201204213523-0bd9257509f0",
@@ -1048861,10 +1049261,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1048874,7 +1049283,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20201204213523; retrieved 2026-12-13T21:11:08.518146+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "031913f58ab9ba506a2a5cb056324cd1172dcb3dc2c70efef869658a155017d5"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2022-20211217213003-d0d6c3c5a82c",
@@ -1048979,10 +1049389,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1048992,7 +1049411,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20211217213003; retrieved 2026-12-13T21:11:09.110639+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "b7fc22b402c7df42c85f3399766df69ade79a0b11ea76dd6b2aba19af8d3bff9"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2023-20221206213022-f9a2e4623974",
@@ -1049097,10 +1049517,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 9,
@@ -1049110,7 +1049539,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 501,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20221206213022; retrieved 2026-12-13T21:11:09.149314+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "6db92449e20eb9439ef25620b8b3fe77a90e120991c251bf90ab79f983d809dd"
     },
     {
       "sourceId": "de-gii-versorgausglumrfaktorbek-2024-20231206213502-c9b5ae16f143",
@@ -1049461,10 +1049891,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 23,
       "sourceOmissionCount": 5,
@@ -1049474,7 +1049913,8 @@
       "retainedStatutoryBodyNonWhitespaceCharacters": 541,
       "versionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175441; retrieved 2026-12-13T21:11:10.003855+00:00. Statutory wording reproduced in part; no certification of present force.",
       "authoritativePromulgatedOriginal": false,
-      "currentLegalForce": "not-independently-resolved"
+      "currentLegalForce": "not-independently-resolved",
+      "sourceCaptureSha256": "1a70d1fc22b93f1265e416df2bc0100fdbed2336bb78acec430320f549d03948"
     },
     {
       "sourceId": "de-gii-versorglerstv-20200527212510-d66170412fcd",
@@ -1057955,10 +1058395,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 3,
@@ -1057970,7 +1058419,8 @@
       "authoritativePromulgatedOriginal": false,
       "currentLegalForce": "not-independently-resolved",
       "sourcePartialHistoricalNotice": null,
-      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20260506175420; retrieved 2026-12-13T22:56:10.460419+00:00. Statutory wording reproduced in part; no certification of present force."
+      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20260506175420; retrieved 2026-12-13T22:56:10.460419+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "sourceCaptureSha256": "72c019a51b1df54f334765cb4d6c7b04057fd7302b7acdc2c0c2dbd2a6d8f272"
     },
     {
       "sourceId": "de-gii-vstd-v-20221121214006-396b571c480a",
@@ -1066135,10 +1066585,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 3,
@@ -1066150,7 +1066609,8 @@
       "authoritativePromulgatedOriginal": false,
       "currentLegalForce": "not-independently-resolved",
       "sourcePartialHistoricalNotice": null,
-      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20160819215650; retrieved 2026-12-13T22:56:31.755081+00:00. Statutory wording reproduced in part; no certification of present force."
+      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20160819215650; retrieved 2026-12-13T22:56:31.755081+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "sourceCaptureSha256": "89b8a35067bc8526e3c6e9e74c675c4126df9b0ae7c6918c5411c2ec804b04cb"
     },
     {
       "sourceId": "de-gii-wastrl-he-bgv-20160223215535-dfa8e23a8d9d",
@@ -1066498,10 +1066958,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 21,
       "sourceOmissionCount": 2,
@@ -1066513,7 +1066982,8 @@
       "authoritativePromulgatedOriginal": false,
       "currentLegalForce": "not-independently-resolved",
       "sourcePartialHistoricalNotice": null,
-      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20260506175143; retrieved 2026-12-13T22:56:32.589807+00:00. Statutory wording reproduced in part; no certification of present force."
+      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20260506175143; retrieved 2026-12-13T22:56:32.589807+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "sourceCaptureSha256": "f003144a472d6687a33730d4163d4bbcd7dfd849e0e3724af352d78054e8d588"
     },
     {
       "sourceId": "de-gii-wastrrhein-bgv-2005-20120625150714-d68fcd5076cc",
@@ -1079347,10 +1079817,19 @@
         "ru",
         "pt"
       ],
-      "completedLanguages": [],
-      "status": "pending-source-adapter-and-reuse-review",
-      "sourceRightsReview": "Source legislative/type review recorded; independently verify actual body, private additions and omissions before translation.",
-      "sourceStructureReview": "Independently verify complete raw XML/tree/leaves/attributes/omissions before actual translation.",
+      "completedLanguages": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "es",
+        "fr",
+        "ru",
+        "pt"
+      ],
+      "status": "complete-8-languages",
+      "sourceRightsReview": "official-wording-UrhG-5-1-verified",
+      "sourceStructureReview": "Independently checked exact frozen raw XML and complete source nodes, parents, attributes, retained leaves, omission positions and actual own operative body against fixed Git HTML and canonical HTTP. Official normative/promulgation evidence and scoped UrhG5(1) reuse verified; source-bound eight-language semantic/lexical/date-notice mutation tests pass. Original historical references, ministry names, non-authentic consolidation and unresolved present force retained.",
       "sourceProjection": "de-xml-text-structure-v1",
       "sourceRetainedLeafCount": 22,
       "sourceOmissionCount": 1,
@@ -1079362,7 +1079841,8 @@
       "authoritativePromulgatedOriginal": false,
       "currentLegalForce": "not-independently-resolved",
       "sourcePartialHistoricalNotice": null,
-      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20120625150542; retrieved 2026-12-13T22:57:07.727236+00:00. Statutory wording reproduced in part; no certification of present force."
+      "sourceVersionNotice": "Non-authentic consolidated portal snapshot; XML build 20120625150542; retrieved 2026-12-13T22:57:07.727236+00:00. Statutory wording reproduced in part; no certification of present force.",
+      "sourceCaptureSha256": "805d08b514b2d7d5aa2d42027c78f8be5e575c142abd9e22525b511943cc764d"
     },
     {
       "sourceId": "de-gii-wpapberbeendv-20260506175934-423d0f77611d",
@@ -1174740,7 +1175220,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T13:39:39.185576+00:00",
+  "updatedAt": "2026-12-15T15:26:02.966348+00:00",
   "pendingPublishedCatalogIntakes": {
     "recordedAt": "2026-12-14T11:08:12.687181+00:00",
     "purpose": "Persist newly approved published source catalog pins as intake backlog, without representing approval as independent body/rights/adapter verification.",

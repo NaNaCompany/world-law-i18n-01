@@ -1,0 +1,121 @@
+{
+  "sourceId": "de-gii-bbig-84ano-13-20130405124728-06033f9906ca",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bbig-84ano-13-20130405124728-06033f9906ca.html",
+  "sourceHtmlSha256": "4125e2b4db9b30fe8e471d88679e261770fc5e62bb22d6441b54ca6c9f42113f",
+  "sourceSha256": "06033f9906ca39c1ddbef0deff01898769ed157f8debbd2d3640aadb446a8ae9",
+  "sourceTextSha256": "4d8a6b109c956957daaff0ff7713f0cb7941c0e81d3164f8145114b675e2299e",
+  "sourceLanguage": "de",
+  "targetLanguage": "zh",
+  "revisionIdentifier": "BJNR003870986_20130405124728_06033f9906ca",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405124728; retrieved 2026-12-13T13:04:16.049069+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1986-04-03",
+  "sourceXmlBuildDate": "20130405124728",
+  "sourceRetrievalAt": "2026-12-13T13:04:16.049069+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "06033f9906ca39c1ddbef0deff01898769ed157f8debbd2d3640aadb446a8ae9",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bbig-84ano-13-20130405124728-06033f9906ca.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "2019421ece1c74114b92407f7692953b6d1e5d751eaab3af69d9ac02dcb9c038",
+  "sourceLeafCount": 21,
+  "translatedLeafCount": 21,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T14:23:07.236274+00:00",
+  "verifiedAt": "2026-12-15T15:26:02.966348+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 21,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 6,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 6,
+      "en": 6,
+      "ja": 6,
+      "zh": 6,
+      "es": 6,
+      "fr": 6,
+      "ru": 6,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 2,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-15T14:18:28.054978+00:00",
+    "reviewScope": "Complete retained statutory text of 24 independently recaptured immutable published German v1 sources, translated into exactly eight non-German language families. Original source identifiers, publication commits, XML/tree/leaf hashes, structure, source roles, omissions, citations and canonical links remain bound. These are unreviewed LLM translations, without official status, current-force certification or a new legal amendment. Scoped UrhG section 5(1) reuse applies only to checked own official statutory text; actual private contracts, client records, payroll records, designs, standards and other underlying works are not reproduced.\n\nSources 0 to 6, 10 and 11 are nine distinct income notices applicable from 1 July in 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2026 and 2025 respectively. There is no invented 2021 source. Income/child/accommodation-threshold-and-cap amounts are respectively 1142/270/334, 1179/279/345, 1216/288/356, 1258/298/368, 1325/314/388, 1383/328/405, 1446/343/424, 1564/371/459 and 1500/356/440 euros. Accommodation costs exceeding the stated threshold are recognised only up to that same cap. These are statutory calculation limits, not actual payments. Original normal or nonbreaking spaces in isolated amount fragments remain exact. Thirty-five source amount fragments produce 280 target occurrences, counted separately from list numbering or newly translated words. The 2026 source has only three isolated amounts: its threshold 459 is already embedded in the preceding clause and must not be duplicated into an invented fourth fragment. The 2025/2026 issuing ministry includes Education in addition to Family, Senior Citizens, Women and Youth; earlier notices retain their original portfolio.\n\nSources 7, 8, 12, 13, 14, 20 and 23 designate the Federal Office of Administration for seven distinct vocational-training portfolios: President of the Federal Court of Auditors; Head of the Federal Government Press and Information Office; Education and Science; Food/Agriculture/Forestry; Youth/Family/Health; Health; and Spatial Planning/Building/Urban Development. They remain separate source identities, not seven invented new Acts. Interior minister agreement and next-day-after-announcement commencement remain. Source 8 cites the 1981 Vocational Training Promotion Act and the printed 1959 Office-creation Act, whereas the other sources retain their 1969/1971 bases and consolidated Gazette III citation. Article 1 number 1 is printed only in sources 13 and 20. An explicit section 84 reference must not be inserted into source 13 or 20's designation clause where absent. Minister, ministry, president and head roles are not interchangeable.\n\nSource 9 publishes minimum net amounts for partial retirement in 2004; its attached table remains omitted. No missing payroll amounts are invented. Source 15 transfers motor-vehicle tax revenue to the Federation from 1 July 2009. The annual Länder entitlement is EUR 8,991,764,000 from 2010; the distinct 2009 base is EUR 4,570,882,000. The omitted allocation percentages are not reconstructed. Normal instalments are one quarter on 15 February, 15 May, 15 August and 15 November; the 2009 exception is one half on 15 August and 15 November. No derived euro instalment values are added. Source 16 excludes only the specified adjustment procedures for 2020. Other provisions and subsequent years remain unaffected; the notional assessment amount in sections 35a(2) sentence 4 and 35b(2) sentence 4 is distinct from abolishing all pension rights. No absent commencement clause is supplied.\n\nSource 17 delegates presidential appointment and dismissal powers for reserve Federal Border Guard officers through colonel inclusive to Interior. Only powers through first lieutenant may be subdelegated, permissively, to directly subordinate authorities. The historical Border Guard is not renamed as modern Federal Police. Source 18 is the separate 2026 pension-equalisation factor notice: section 187(3) sentence 2 alone, Book Six version of 19 February 2002 and the 18 December 2024 amendment, provisional earnings and contribution rates, general/miners' distinction and omitted factor tables. Earlier annual notices' additional enabling provision is not copied into it. Source 19 assigns European Communities seed-market contract-registration functions to the Federal Agriculture and Food Agency; European Communities, third countries and original 1972/1976 bases remain. Actual private multiplication contracts are not copied.\n\nSource 21 authorises official designations under salary orders A and B for the specified Saarland-version German Civil Servants Act positions. It is not a Federal Civil Servants Act authorisation. Commencement is upon promulgation, unlike the next-day provisions. Source 22 sets EUR 150 for outward-emigration counselling authorisation. Applications from welfare-association counselling centres and other recognised nonprofit institutions are free of both fees and expenses; section 15 of the Administrative Costs Act remains unaffected. This is not a universal waiver or inward-immigration advice. Original historical dates, dates of execution, source build/retrieval dates and conditional commencement rules remain distinct. All source omissions, publisher integrations, localized small gray machine/unofficial notices and provenance remain required."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "11": "structural-whitespace",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "17": "structural-whitespace",
+    "18": "source-identifier",
+    "21": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 9,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文省略",
+    "types": {
+      "fussnoten": "编辑注释",
+      "kommentar": "编辑注释",
+      "preformatted table": "ASCII表格或带框多单元格表单"
+    },
+    "body": "已省略此处标明的整段原文及其内部文本；该范围外相邻的原文予以保留。本说明并非法令正文。",
+    "officialSourceLabel": "官方原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/zh/de-gii-bbig-84ano-13-20130405124728-06033f9906ca.html",
+  "html": "zh/de-gii-bbig-84ano-13-20130405124728-06033f9906ca.html",
+  "htmlSha256": "8ba55af73ab0ecb0de6fd5be2f0b11aa1f402d5d5cc42747d0e2351ab0fed60b"
+}

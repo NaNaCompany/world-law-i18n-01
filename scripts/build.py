@@ -102,8 +102,10 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   preserved_german_roman_labels=preserved_roman_labels(s,m,lang,values)
   from german_additional_exact_roman_numbering_review import preserved_additional_roman_labels
   preserved_german_additional_roman_labels=preserved_additional_roman_labels(s,m,lang,values)
+  from german_financial_portfolio_exact_roman_review import preserved_financial_portfolio_roman_labels
+  preserved_german_financial_portfolio_roman_labels=preserved_financial_portfolio_roman_labels(s,m,lang,values)
   assert len(values)==len(leaves) and all(isinstance(v,str) and (v.strip() or structured and v==leaf['text'] and not leaf['text'].strip()) for v,leaf in zip(values,leaves))
-  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or preserved_german_names.get(str(leaf['id']))==v or preserved_german_roman_labels.get(str(leaf['id']))==v or preserved_german_additional_roman_labels.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or preserved_german_names.get(str(leaf['id']))==v or preserved_german_roman_labels.get(str(leaf['id']))==v or preserved_german_additional_roman_labels.get(str(leaf['id']))==v or preserved_german_financial_portfolio_roman_labels.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
   assert all(values[next(i for i,x in enumerate(leaves) if str(x['id'])==key)]==value for key,value in preserved_us_references.items())
   if structured:
    assert all(v==leaf['text'] for v,leaf in zip(values,leaves) if leaf['role'] in {'source-identifier','structural-whitespace'})
