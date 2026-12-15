@@ -83,13 +83,15 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  processing_correction=(semantic_v2 or announcement_v3) and bool(d.get('renderingRevision'))
  if announcement_v3:assert processing_correction and s['adapterVerification']['officialAnnouncementRecoveryReview']['reviewedOfficialAnnouncementNodes']==1
  if german:assert m['sourceAdapter']==d['sourceAdapter']==d['structuredRendering']['renderer']
+ from german_twenty_four_training_treaties_financial_scope_review import preserved_historical_ellipsis_markers
+ preserved_german_historical_ellipsis_markers=preserved_historical_ellipsis_markers(s,m)
  markers=m.get('sourceStructuralMarkers',{})
  if markers:
   source_by_id={str(leaf['id']):leaf['text'] for leaf in leaves}
   assert all(key in source_by_id and source_by_id[key]==value for key,value in markers.items())
   if german:
    by_leaf_id={str(leaf['id']):leaf for leaf in leaves}
-   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value in {'-','–'}) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-' for key,value in markers.items())
+   assert all(by_leaf_id[key]['sourceParentTag']=='DT' and (re.fullmatch(r'[a-z]\)',value) or value in {'-','–'}) or by_leaf_id[key]['sourceParentTag']=='enbez' and value=='(XXXX)' or by_leaf_id[key]['sourceParentTag']=='P' and value=='-' or preserved_german_historical_ellipsis_markers.get(key)==value for key,value in markers.items())
   else:
    assert d.get('sourceAdapter')=='flat-source-page-v1'
    assert all(re.fullmatch(r'(?:[a-z]|\([a-z]\)|\d+[A-Z])',value) for value in markers.values())
@@ -104,8 +106,12 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   preserved_german_additional_roman_labels=preserved_additional_roman_labels(s,m,lang,values)
   from german_financial_portfolio_exact_roman_review import preserved_financial_portfolio_roman_labels
   preserved_german_financial_portfolio_roman_labels=preserved_financial_portfolio_roman_labels(s,m,lang,values)
+  from german_competence_treaties_exact_roman_review import preserved_competence_treaties_roman_labels
+  preserved_german_competence_treaties_roman_labels=preserved_competence_treaties_roman_labels(s,m,lang,values)
+  from german_twenty_four_competence_reciprocity_status_scope_review import preserved_assigned_abbreviations
+  preserved_german_assigned_abbreviations=preserved_assigned_abbreviations(s,m,lang,values)
   assert len(values)==len(leaves) and all(isinstance(v,str) and (v.strip() or structured and v==leaf['text'] and not leaf['text'].strip()) for v,leaf in zip(values,leaves))
-  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or preserved_german_names.get(str(leaf['id']))==v or preserved_german_roman_labels.get(str(leaf['id']))==v or preserved_german_additional_roman_labels.get(str(leaf['id']))==v or preserved_german_financial_portfolio_roman_labels.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or preserved_german_names.get(str(leaf['id']))==v or preserved_german_roman_labels.get(str(leaf['id']))==v or preserved_german_additional_roman_labels.get(str(leaf['id']))==v or preserved_german_financial_portfolio_roman_labels.get(str(leaf['id']))==v or preserved_german_competence_treaties_roman_labels.get(str(leaf['id']))==v or preserved_german_assigned_abbreviations.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
   assert all(values[next(i for i,x in enumerate(leaves) if str(x['id'])==key)]==value for key,value in preserved_us_references.items())
   if structured:
    assert all(v==leaf['text'] for v,leaf in zip(values,leaves) if leaf['role'] in {'source-identifier','structural-whitespace'})

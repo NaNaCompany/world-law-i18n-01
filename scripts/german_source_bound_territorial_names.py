@@ -48,7 +48,10 @@ def preserved_proper_names(source,mapping,lang,values):
  import german_twenty_four_marks_delegation_scope_review as fourteenth
  import german_twenty_four_financial_temporal_scope_review as fifteenth
  import german_twenty_four_income_portfolio_compensation_scope_review as sixteenth
- return dispatch_sixteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,fifteenth,sixteenth,source,mapping,lang,values)
+ import german_twenty_four_competence_reciprocity_status_scope_review as seventeenth
+ import german_twenty_four_jurisdiction_conditions_appointments_scope_review as eighteenth
+ import german_twenty_four_training_treaties_financial_scope_review as nineteenth
+ return dispatch_nineteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,fifteenth,sixteenth,seventeenth,eighteenth,nineteenth,source,mapping,lang,values)
 
 def dispatch_ten(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,source,mapping,lang,values):
  modules=(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth)
@@ -85,3 +88,13 @@ def dispatch_sixteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,
  if ID in fifteenth.BIND:return fifteenth.preserved_proper_names(source,mapping,lang,values)
  if ID in sixteenth.BIND:return sixteenth.preserved_proper_names(source,mapping,lang,values)
  return dispatch_fourteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,source,mapping,lang,values)
+
+def dispatch_nineteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,fifteenth,sixteenth,seventeenth,eighteenth,nineteenth,source,mapping,lang,values):
+ modules=(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,fifteenth,sixteenth,seventeenth,eighteenth,nineteenth)
+ sets=[set(module.BIND) for module in modules]
+ assert all(not sets[a]&sets[b] for a in range(19) for b in range(a+1,19))
+ ID=mapping['sourceId']
+ if ID in seventeenth.BIND:return seventeenth.preserved_proper_names(source,mapping,lang,values)
+ if ID in eighteenth.BIND:return eighteenth.preserved_proper_names(source,mapping,lang,values)
+ if ID in nineteenth.BIND:return nineteenth.preserved_proper_names(source,mapping,lang,values)
+ return dispatch_sixteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,fifteenth,sixteenth,source,mapping,lang,values)

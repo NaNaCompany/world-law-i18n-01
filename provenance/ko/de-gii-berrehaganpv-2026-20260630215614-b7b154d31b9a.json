@@ -1,0 +1,122 @@
+{
+  "sourceId": "de-gii-berrehaganpv-2026-20260630215614-b7b154d31b9a",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-berrehaganpv-2026-20260630215614-b7b154d31b9a.html",
+  "sourceHtmlSha256": "fc80a30dcb7ed97fecd465971f0ad88f3e14fbc31078fda46b66f14cd9153364",
+  "sourceSha256": "b7b154d31b9a3676663edee107ad422d7afb1321276ef54ee9bf9c13fa73137a",
+  "sourceTextSha256": "39c7842701d6f0231110710a08f99400fa73fa21aab70dd6a3e38c137e8f62bf",
+  "sourceLanguage": "de",
+  "targetLanguage": "ko",
+  "revisionIdentifier": "BJNR0BC0A0026_20260630215614_b7b154d31b9a",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260630215614; retrieved 2026-12-13T13:04:59.981152+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2026-06-17",
+  "sourceXmlBuildDate": "20260630215614",
+  "sourceRetrievalAt": "2026-12-13T13:04:59.981152+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "b7b154d31b9a3676663edee107ad422d7afb1321276ef54ee9bf9c13fa73137a",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-berrehaganpv-2026-20260630215614-b7b154d31b9a.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "736e0acacab9d40b5e3e11b5dbf24e800b564272b1da511b58a1ed3e6b152167",
+  "sourceLeafCount": 21,
+  "translatedLeafCount": 21,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T15:59:00.456874+00:00",
+  "verifiedAt": "2026-12-15T16:59:49.239650+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 21,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 4,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 4,
+      "en": 4,
+      "ja": 4,
+      "zh": 4,
+      "es": 4,
+      "fr": 4,
+      "ru": 4,
+      "pt": 4
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 5,
+    "actualPrivateDraftVerificationAt": "2026-12-15T15:57:29.930149+00:00",
+    "reviewScope": "Complete retained statutory text of 24 independently captured immutable published German v1 instruments, translated into exactly eight non-German language families. Own official wording only under scoped UrhG section 5(1), with original creators, source links and modification notices. No rights are granted to underlying private standards, company constitutions, actual contracts, personal/business records, drug labels, designs, decorations, private marks or unprovided treaty wording. All raw XML/tree/leaf/attribute hashes, published commits, official type, statutory hierarchy, historical dates and omission positions remain independently bound. Machine-unreviewed translations are neither official nor legal-effect or present-force certifications.\n\nSource 0 transfers only the listed six Regional Finance Directorate presidents' competences, Berlin/Chemnitz/Cottbus/Erfurt/Magdeburg/Rostock, to the Federal Office for Unresolved Property Issues with effect from 1 January 2004. This effective transfer and the ordinance's separate next-day commencement remain distinct. Source 1 announces the historical Czechoslovak Socialist Republic's inspection/guarantee marks and precious-metal hallmarks; it does not modernise the state or insert the UPOV notice's registration prohibition. Its enabling number is 3 and its 1970 Gazette page is 821, not the separate UPOV number 3a/page805. Missing annex images remain omitted. Source 2 assigns only consumer distance-insurance disputes, private health/long-term care to its named ombudsman and other cases to the registered Insurance Ombudsman association. Their referenced private procedural rules/statutes are not copied.\n\nSource 3 fixes farmers' monthly contributions for 2004 at EUR201 generally and EUR169 in the accession territory. Omitted subsidy tables supply no additional invented amounts. Source 4 transmits only the specified establishment data upon request of the supreme Land occupational-safety authorities, annually at a uniform reference date, by either stated machine-readable medium or transmission; administrative agreement controls details and commencement is July2018. Source 5 distinguishes the issuing Foreign Office from the receiving Federal Agency for Foreign Affairs president, whose own portfolio powers extend only through A15 inclusive, with special cases reserved and March2024 commencement.\n\nSource 6 recognises the omitted list of decorations without reconstructing awards, designs or conditions. Interior announces conditions/images/descriptions in the Bundesanzeiger; every subsequent conditions/form/name change must be notified to the President before implementation, which does not assert an approval requirement or supply an absent commencement clause. Source 7 uses both printed enabling pension references for the 2024 conversion factors; eastern earnings-point/contribution conversions alone stop after 30June2024. Tables are omitted, not reconstructed from other years. Source 8 commissions only the stated Air Traffic Act task to the exactly named DFS company with its Offenbach Amtsgericht commercial-register B34977 identity. Management appointments require agreement with the historical Transport/Building/Housing ministry; January1993 is retained. The Korean court-level wording was clarified before admission without changing its registration facts.\n\nSources 9 and 10 are distinct 2018 and 2014 air-transport-tax regulations. The former reduces the stated tax rates; the latter leaves them unchanged. Their 2015/2012 enabling amendments, different historical ministries and own January commencements are preserved. No omitted destination tax rate is invented. Source 11 permits year-round wild boar, wild rabbits and foxes subject to section22(4); other seasons only encompass times, including time of day, without local risk of species confusion. The omitted hunting-season table is not restored. Source 12 transfers only the listed former-GDR records commissioner and SED dictatorship foundation institutional competences from Interior to the Culture/Media commissioner from January2005. Details are communicated, not submitted for approval, to the Chancellery head. No actual records are copied.\n\nSource 13 delegates only section7(2) sentence1 regulation-making power to the Federal Office for Social Security, after the stated inter-ministerial agreement and hearing. Source 14 distinguishes the October1956 maintenance convention from Germany's August1959 signature, preserves German-children and conventionArticle2 conditions, conditional Berlin application and separately announced treaty commencement. No treaty words or present jurisdiction decisions are invented. Source 15 preserves the drug-warning stock transition: products labelled on June1,2022 under the previous-day version may be marketed by the pharmaceutical undertaking through June30,2025 inclusive; wholesalers/pharmacies may continue thereafter. The separate July2023 section2 expiry does not erase that transition. This does not add clinical advice.\n\nSource 16 makes Federal Police Headquarters, not BDBOS itself or all Länder, the competent federal BOS digital-radio body. All 2006/2022/2002/2015/2021/2025 enabling references remain. Source 17 transfers the stated A13 upper-intermediate-service appointment/dismissal powers to presidents AND heads of research institutes AND the agricultural-documentation head, each for their own portfolio. Ministerial special cases and next-day-after-publication commencement remain; the parenthesised original service designation is retained with a translation. Source 18 establishes the exactly named Order of Merit on the second anniversary without inventing a date, preserving recognition of domestic and foreign men/women, the stated historical purpose and separate statute governing design/classification/award. No order image or absent statute is reproduced.\n\nSource 19 revocably transfers three distinct powers: higher-service Anstellung, appointment in A14/A15 and dismissal in A13 through A15. No unprinted permanent-employment condition is invented. The reserved special cases and June1,2004 commencement remain; Portuguese month spelling was corrected before admission. Source 20 separately delegates revocable assignment of A15 posts with office allowance for specified group heads/classification-documentation officers in main departments1/I and1/II, not promotion to a different grade; June2010 is retained. Source 21 changes monthly occupational-rehabilitation compensation to EUR303, distinguishing operative sentence1 from enabling sentence4 and the 2025 amendments from July2026 commencement. Korean terminology identifies legal occupational rehabilitation rather than medical treatment. Source 22 compulsorily covers Saarstahl workers insured in either workers' or salaried pension insurance, including trainees, but excludes only persons exempt from this supplementary scheme. The nested 1975 Article2, section6, number1 reference and effective July1989 date remain. Source 23 gives only fully released staff-council members EUR26 monthly, retaining the four council types, Berlin transition-law reference and April1974 effect.\n\nNo unprovided images, tables, private rules, actual personal records or missing law text is reconstructed. Actual translated prose, translated structural labels, unchanged numbering and source markers are counted separately. All dates and numbers, authority scope, exclusions, permissions, obligations, procedural consent/hearing/notification and commencement conditions require actual semantic and mutation checks before any admission/public completion. Original/peer links, exact provenance, all publisher integrations, early local-host guard, central banner and localized small gray LLM/unofficial footer remain mandatory."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "8": "structural-whitespace",
+    "9": "source-identifier",
+    "12": "structural-whitespace",
+    "13": "source-identifier",
+    "17": "structural-whitespace",
+    "18": "source-identifier",
+    "22": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 9,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "원문 생략",
+    "types": {
+      "fussnoten": "편집 주석",
+      "kommentar": "편집 주석",
+      "preformatted table": "ASCII 표·상자형 다중 셀 서식"
+    },
+    "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+    "officialSourceLabel": "공식 원문"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ko/de-gii-berrehaganpv-2026-20260630215614-b7b154d31b9a.html",
+  "html": "ko/de-gii-berrehaganpv-2026-20260630215614-b7b154d31b9a.html",
+  "htmlSha256": "b45224eed8e3617f8b347f695d87bca27635d6933e1be895f24d0e992b9eae7b"
+}

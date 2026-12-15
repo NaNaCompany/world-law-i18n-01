@@ -1,0 +1,122 @@
+{
+  "sourceId": "de-gii-bbig-84ano-1979-20260506174905-e7a83e2c10f2",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bbig-84ano-1979-20260506174905-e7a83e2c10f2.html",
+  "sourceHtmlSha256": "4c238b425150c1616756fab22bbafaad49dc4400c9ff4f0680cb402b0521db6f",
+  "sourceSha256": "e7a83e2c10f2e94e683576bfd0605084df9caef31155a2210c65dac54f31f7a7",
+  "sourceTextSha256": "e79fc17cbd93fbab5b7ba544ac6e8d2f5af3ccead22421b0775a49c41a0ad23d",
+  "sourceLanguage": "de",
+  "targetLanguage": "es",
+  "revisionIdentifier": "BJNR010560979_20260506174905_e7a83e2c10f2",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174905; retrieved 2026-12-13T13:04:18.288584+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1979-07-16",
+  "sourceXmlBuildDate": "20260506174905",
+  "sourceRetrievalAt": "2026-12-13T13:04:18.288584+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "e7a83e2c10f2e94e683576bfd0605084df9caef31155a2210c65dac54f31f7a7",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bbig-84ano-1979-20260506174905-e7a83e2c10f2.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "a0b3b1023585def46ebfde2429f7b0b2226ed208752ac1f25a7dab087e90d85d",
+  "sourceLeafCount": 21,
+  "translatedLeafCount": 21,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T14:57:33.016075+00:00",
+  "verifiedAt": "2026-12-15T16:59:49.239650+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 21,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 6,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 6,
+      "en": 6,
+      "ja": 6,
+      "zh": 6,
+      "es": 6,
+      "fr": 6,
+      "ru": 6,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 2,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-15T14:56:35.469593+00:00",
+    "reviewScope": "Complete retained statutory text of 24 independently captured immutable published German v1 instruments, translated into exactly eight non-German language families. Source identities, official types, fixed publication commits, raw XML/tree/leaf/attribute hashes, canonical URLs, source roles, omission positions and all historical dates remain independently bound. Scoped UrhG section 5(1) reuse covers only the own official wording; it does not license underlying private standards, contracts, records, images, coin designs or third-party works. These are machine translations without human legal review, official status, authenticity or present-force certification.\n\nSources 0, 5, 11 and 23 are four separate vocational-training competent-body orders for Economic Affairs, Research/Technology, Economic Cooperation and Environment/Nature Conservation/Nuclear Safety. Source 0 alone additionally prints the 1959 creation-Act date and Gazette I citation alongside the consolidated Gazette III citation. Each retains Article 1 number 1 of the 1971 amendment, the original ministerial agreement, individual portfolio, Federal Office of Administration, and next-day-after-announcement commencement. These separate portfolios are not collapsed by common clauses or described as different newly enacted Acts. Source 1 transfers service-anniversary decisions, including refusals, only through grade A16 downwards to the President of the Federal Equalisation Office for his portfolio. Finance minister agreement, the Bad Homburg location and same-day promulgation in the Bundesanzeiger remain distinct from the Federal Law Gazette. Source 2 gives revocable recruitment powers for the higher natural-science service at the Patent and Trade Mark Office, reserves special cases to the minister and commences on 1 June 2010. It is not the earlier technical-service order.\n\nSource 3 transfers Whistleblower Protection Act section 40 administrative-offence powers only where Justice or its portfolio authorities implement that Act. Source 16 separately transfers Federal Data Protection Act section 43 powers for the Bundeswehr but expressly retains the Defence Ministry's competence for itself. Neither jurisdiction is universal or a new rule on actual personal records. Source 6 transfers disciplinary powers only for retired postal civil servants to the head of their responsible support branch; former Deutsche Bundespost POSTDIENST pensioners are also covered. The repeated subsection 2 in the printed Postal Personnel Act reference is retained rather than silently corrected. Historical company names remain, with translated explanations rather than invented renaming. Commencement is 1 January 1996.\n\nSource 4 increases the first Olympic coin motif by ten million coins, two and a half million from each of four mints. The two January 1970 publication references, the 1970 original issue, exact German inscription, face value of ten Deutsche Mark and first issue on 5 July 1972 remain distinct. Actual translated inscription glosses accompany the original letters. The year appears once in its printed inscription and is not duplicated to fabricate numeric references; the missing image remains omitted. Source 7 empowers federal and directly federal public-law bodies to certify under Book Ten sections 29/30, with effect from 1 February 2003; the entry/expiry heading does not supply an absent repeal clause. Source 8 grants the Common Wadden Sea Secretariat the stated legal capacity in Germany to contract, acquire/dispose of property and be a party to proceedings, represented by its Secretary. The 1987 establishment and 2010 continuation agreements remain separate; no immunity, actual contract or omitted agreement is invented.\n\nSource 9 consents to the specified IBRD Article III addition of Section 6, preserves deleted Articles 2/3, next-day domestic commencement and separately announced IBRD Article VIII(c)/IFC Article VII(c) commencement for Germany. Absent agreement wording is not restored. Source 10 is the September 1987 service-mark priority reciprocity list: German Democratic Republic, Yugoslavia, Portugal and Romania, with both earlier May/July notices. Historical states are not modernised. Three exact Portugal-name occurrences remain unchanged only at the bound source leaf/languages and are not claimed as translated wording. Source 19 excludes only the printed French-name abbreviation UPOV from trade-mark registration. Its eight exact standalone acronym occurrences are separately counted, not lexical translation, territorial names, list numbering or source-role changes; the actual surrounding statute and abbreviation explanation are translated. No logo or mark image is copied.\n\nSources 12, 14 and 21 transfer only their identified Trave, Obereidersee and Ginsheimer Altrhein segments, not entire rivers or all navigation rights. The Lachswehr/Stadttrave limits and two Teerhofinsel former channels pass to Lübeck; cadastral parcels in Rendsburg/Schacht-Audorf pass to Rendsburg while Büdelsdorf parcels pass to Büdelsdorf. The Rhine segment starts at decimal km1.50, not km150. Their former federal general-traffic inland-waterway status, receiving municipalities, empty section2 and original 2007 versus 1998/2001 bases are preserved. Housing in the earlier ministry name is not replaced by Urban Development. Source 13 preserves only remaining sections6/7 of the music-specialist-retailer trial examination regulation. Deleted subsection6(1), continued application to relationships begun by the end of 31 July2015, and the exception for section6(2) from general expiry on that date remain. Source 15 assigns a uniform organisation account jointly to Bavaria and Bremen for the stated enterprise/authority identification functions; it does not reproduce user information or delegate the task to only one state.\n\nSource 17 consents to the Toronto2002 supplement to the 1985 Canada social-security agreement, assigns the specified Foreign Pensions Act benefit costs to accession-territory pension insurance, commences on promulgation day and preserves separate treaty-commencement announcement. Source 18 applies the identified banking provisions correspondingly to branches and undertakings in Iceland/Norway; European Community is not rewritten as European Union. Source 20 delegates only the printed Air Traffic Act section32 powers to the Federal Aviation Office, with the 2026 amendment reference intact. Source 22 extends only budgeted ERP2024 support to nonprofit small/medium enterprises without corporation-tax liability. Finance agreement and Bundestag consent are retained. Expiry is the promulgation day of ERP2025, but no earlier than 31 December2024; no unsupported actual expiry or benefit award is asserted.\n\nThe preliminary numeric-failure/HTTP503 records and fresh successful retry remain separate evidence. Only one English profession-title refinement adds the source's specialist qualification before admission; all other target leaves and original sources remain fixed. Full lexical, structural, proper-name, exact-acronym, omission, date, quantity, legal-condition and corruption checks remain required before body admission or public completion. All publisher tags, the local-host guard, banner, provenance, original/peer links and localized small gray LLM/unofficial notice remain mandatory."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "11": "structural-whitespace",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "17": "structural-whitespace",
+    "18": "source-identifier",
+    "21": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 9,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del original",
+    "types": {
+      "fussnoten": "Notas editoriales",
+      "kommentar": "Notas editoriales",
+      "preformatted table": "Tabla ASCII o formulario multicelda enmarcado"
+    },
+    "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/de-gii-bbig-84ano-1979-20260506174905-e7a83e2c10f2.html",
+  "html": "es/de-gii-bbig-84ano-1979-20260506174905-e7a83e2c10f2.html",
+  "htmlSha256": "fc2c3594dfda10c0b5d7beccac1a52c01795029a87be460ade09f53098143219"
+}

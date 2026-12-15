@@ -1,0 +1,134 @@
+{
+  "sourceId": "de-gii-kathilabklitg-20140130222009-f0d85f155dc2",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "a22354d4d4dee206ec5ae4cb7592da95f920f6d3",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-kathilabklitg-20140130222009-f0d85f155dc2.html",
+  "sourceHtmlSha256": "72d816e5fdb4023ae339f0fe49a2d587d367545a299f3b79c5fdf15c9ea729a2",
+  "sourceSha256": "f0d85f155dc27cd11094157f0ac59711a6e3249169a3dd894c1f22c682ec413f",
+  "sourceTextSha256": "943c93fb2b7ccb92e83810b5d3c1b1c2287f96e2a77666d2cf6aed751a9aff7a",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR002720996_20140130222009_f0d85f155dc2",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20140130222009; retrieved 2026-12-13T16:38:08.568036+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1996-01-12",
+  "sourceXmlBuildDate": "20140130222009",
+  "sourceRetrievalAt": "2026-12-13T16:38:08.568036+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "f0d85f155dc27cd11094157f0ac59711a6e3249169a3dd894c1f22c682ec413f",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version notes, images, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic portal consolidation; source execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T16:51:17.679925+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T16:51:18.532935+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-kathilabklitg-20140130222009-f0d85f155dc2.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "a865977f32f4dea41bc212ee82c869c987baf58aedb1aa2f063fc0d8301cd1f6",
+  "sourceLeafCount": 24,
+  "translatedLeafCount": 24,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T16:32:08.636614+00:00",
+  "verifiedAt": "2026-12-15T16:59:49.239650+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 24,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 6,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 6,
+      "en": 6,
+      "ja": 6,
+      "zh": 6,
+      "es": 6,
+      "fr": 6,
+      "ru": 6,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "preservedStandaloneNumericAmountFragmentsNotLexicalTranslation": 0,
+    "preservedOfficialAbbreviationFragmentsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 4,
+    "actualPrivateDraftVerificationAt": "2026-12-15T16:30:43.489184+00:00",
+    "reviewScope": "Complete retained statutory text of 24 independently captured immutable published German v1 instruments, in exactly eight non-German language families. All raw XML/tree/node/leaf/attribute hashes, statutory roles, omission positions, original identities, fixed publication commits, official links, canonical routes and original execution/build/retrieval dates are independently bound. Scoped UrhG5(1) covers only official normative wording, not underlying agreements, designs, data, individual records, private works or actual certificates. Machine-unreviewed translations are unofficial and do not certify authenticity, current force, human review or legal advice.\n\nSource0 consents to the Austria Roßfeld transit treaty signed in Vienna in1966, denies turnover-tax refunds for the stated road-maintenance and traffic-safety exports, preserves conditional Berlin application and separates next-day Act commencement from the treaty Article27(2) announcement. Source2 separately consents to the2014 Israel double-tax agreement and preserves the conditional non-exercise of Germany's Article17(2) taxing right for taxes for periods through December31,2040; no present tax benefit or actual treaty text is invented. Source8 consents to the1995 Jerusalem supplement to the1973 Israel social-security agreement; the1986 amendment concerns the earlier agreement, not the1995 supplement. Foreign Pensions Act benefit costs are accession-territory pension-insurance costs. Its Act commences on promulgation day and treaty Article3(2) commencement is separately announced. Sources18/23 are separate Lithuania1994 and government-to-government Russia1992 disaster-assistance agreements. Lithuania's reimbursement condition differs from Russian-side expenses, while both federal/Land competence-dependent cost rules remain. Lithuania's treaty commencement cites Article15(2), Russia's Article15 only. Missing agreement wording and actual records remain absent.\n\nSources1/10 empower the Employment Agency headquarters and Federal Office for Social Security respectively to make examination rules only within their own remit, after Labour/Social Ministry approval. The2025 versus2020 enabling versions, repeated section47 references, enabling sentence2 versus operative sentence1, and BAS's additional section73(1) initial/further training role remain. Source3 places only the precisely cited posting-law notification/registration functions in the General Customs Directorate. The new next-day commencement and simultaneous cessation of the2009 ordinance, amended in2015, remain distinct. Its cited German posting statute is identified in Korean/Japanese to avoid confusion with temporary-agency worker-leasing legislation; original statute ID and section references remain unchanged. Source4 changes monthly criminal-rehabilitation special benefits to EUR417 from July2026; enabling sentence5 and operative sentence2, original1999 consolidation and2025 amendments remain separate.\n\nSource5 delegates replacement-decoration-certificate issuance only for persons whose residence/habitual abode is outside the identified1959 ordinance's territorial scope, retains enabling section9(2) sentence2 versus operative9(1), the empty II marker and next-day Bundesanzeiger commencement. Source7 is the1975 Deutsche Bundesbahn order, not a present Deutsche Bahn AG instruction: A1 through A13 upper-intermediate service, corresponding persons before Anstellung, respective portfolios, reserved individual cases and September1975 effect are retained. The recipient table is omitted, with no invented recipients. Original German service terms and institutional name retain translated surrounding wording/glosses.\n\nSources6/21 announce one official inspection/guarantee mark for the historical Soviet Union and the Netherlands' Utrecht State Mint respectively; they do not add the separate UPOV registration prohibition or modernise countries/institutions. Both repeated annex paragraphs remain, with their different earlier-notice dates and own Bonn dates. Mark images remain omitted. Source9 preserves the retained1934 copyright-term law, including Reich Government attribution, thirty-to-fifty written-year extension, the already-created/still-protected condition, the in-case-of-doubt limitation on prior dispositions, and continuing use against appropriate remuneration. It does not assert today's copyright duration or license creative works. The exact numbered '(2) ...' fragment is an original ellipsis/omission marker, not translated prose or list numbering; no missing subsection is reconstructed.\n\nSources11–17 are seven distinct2012–2018 agricultural contribution/subsidy notices. Annual general/accession monthly EUR pairs are224/191,222/189,227/192,232/199,236/206,241/216 and246/219 respectively. Original33/68/114/120 and repeated2007 amendment references remain. Subsidy tables are omitted rather than derived from the contribution values. Source19 covers only Deutsche Post AG civil servants with service remuneration: monthly four-percent payment through December2026 inclusive and additional EUR10.42 for gradesA2–A8, with the two corresponding statutory references and deleted section2 preserved. Hearing the company board differs from Interior ministry agreement. No salary, payroll or medical information is copied.\n\nSource20 sets the2022 supplementary health federal grant at fourteen billion euros and the transfer to agricultural health insurance at eighty-four million euros, separately derogating from sentence1 and sentence2. The enabling sentences3/4, Finance agreement and consideration of the November2021 Bundestag resolution are retained; no unprinted second consent requirement or actual payment is claimed. East Asian target magnitude units explicitly retain billion/million scalar meaning. Source22 grants five named Länder an annual total EUR38346000 for the stated seaport investments, with ninety-percent eligible-expenditure support and permissive later-year drawdown as needed. The omitted Land distribution is not reconstructed. Article104a(4), port and transport examples and administrative agreement remain, without modernising the historical Basic Law reference.\n\nFull target-leaf coverage and translated structural labels remain separate from unchanged original markers/numbers. All money magnitudes, currency/decimal/grouping conventions, monthly/annual distinctions, historical jurisdictions, consent/hearing/approval/request conditions, exclusions, temporal limits and notices require independent meaning/negative checks before admission. Initial drafts and later precise Russian captions and posting-law identification remain preserved; no prior published translation is altered. Publisher integrations, early local-host guard, central banner, exact source/peer links and localized small gray LLM/unofficial notices remain mandatory."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "14": "structural-whitespace",
+    "15": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "23": "structural-whitespace",
+    "24": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 10,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/pt/de-gii-kathilabklitg-20140130222009-f0d85f155dc2.html",
+  "html": "pt/de-gii-kathilabklitg-20140130222009-f0d85f155dc2.html",
+  "htmlSha256": "b19e3eefd3ac1fcd76a716ed43740e1436c0c4024c874c1727854a718c185fc4"
+}
