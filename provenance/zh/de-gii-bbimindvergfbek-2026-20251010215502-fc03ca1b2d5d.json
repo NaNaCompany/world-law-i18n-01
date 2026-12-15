@@ -1,0 +1,120 @@
+{
+  "sourceId": "de-gii-bbimindvergfbek-2026-20251010215502-fc03ca1b2d5d",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bbimindvergfbek-2026-20251010215502-fc03ca1b2d5d.html",
+  "sourceHtmlSha256": "95207fbe9aac4e9236598ef3e827ce9e8ef2c77b6d9245eb845cf651aedbd0b2",
+  "sourceSha256": "fc03ca1b2d5d28973edb73ff7e47577cdba808928b429e73b6f0d21cf98a4e2f",
+  "sourceTextSha256": "e228753a3ca46ed0a1788ee29a5ad7f40342ceb093cebc16e105ff24c8a717bf",
+  "sourceLanguage": "de",
+  "targetLanguage": "zh",
+  "revisionIdentifier": "BJNR0EB0A0025_20251010215502_fc03ca1b2d5d",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20251010215502; retrieved 2026-12-13T13:04:20.643668+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2025-10-07",
+  "sourceXmlBuildDate": "20251010215502",
+  "sourceRetrievalAt": "2026-12-13T13:04:20.643668+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "fc03ca1b2d5d28973edb73ff7e47577cdba808928b429e73b6f0d21cf98a4e2f",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bbimindvergfbek-2026-20251010215502-fc03ca1b2d5d.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "4a22c9db8a332e48680f6d679d32b5d314d7318f635a2b2317e6f376988f49b7",
+  "sourceLeafCount": 15,
+  "translatedLeafCount": 15,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T09:42:20.181273+00:00",
+  "verifiedAt": "2026-12-15T10:58:16.426050+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 15,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T09:40:31.213711+00:00",
+    "reviewScope": "Complete retained own normative wording of 24 immutable published German snapshots. Six exact trademark notices retain actual issuer and historical territory: Republic Guyana Registrar Patents/Designs/Trade Marks; UKTradeIndustry/BritishChannelIslands; BritishVirginIslandsChiefMinisterOffice; StVincentGrenadines ForeignMinistry AND TradeMarkRegistrar; RepublicChina EconomicAffairs, not PRC; ElSalvadorForeignMinistry. Marks versus goodsdesignations and both application/grant proof waiver in establishment-state preserved. Channel paragraphs1/2 only; 1968NOTICE versus China1961plainversion/latest1965 and Salvadorlatest1970 retained. Bills-of-lading1968Protocol amending1924Convention DENOUNCED Egypt1993Feb12/Lebanon1994April11 but CEASED for BOTH1997Nov1; not new treaty commencement. Railway policing DeutscheBahnAG OBLIGED ANNUALLY20.83PERCENTTOTALSPENTCOST from2000Jan1; Interior WITH TransportBuildingHousing. MunichOlympic1972MenVillage unsubsidised housing: parcel404/23 area116169squaremetres, price13319300DM, notwithstanding47RHO, survey-change proportion adjustment and contract-bound additionalpay IFfloor-area-ratio0.64INCREASED; effective DAYOFpromulgation. USreciprocity15Indiananew plus Virginia spousalONLYIFjointCHILDclaim, no longerchildonly;16Kansas/Missouri/Utahnew plusIowachildUNRESTRICTED/spousalONLYIFjointCHILDclaim; sourceLA names exact18occurrences not translated wording. New-pension factors source181(3)sentence2 ONLY enabling,178(1)operative EACHinstitution ANNUALLY5.8TIMESworkaccident versus3.4TIMESLATENCY-WEIGHTEDoccupationaldisease;2021Jan1.2026trainingMINIMUMMONTHLY remuneration applies training BEGINSJan1TODec31,2026;missingtable not reconstructed, ResearchTechnologySpaceMinister and actual2025version/notices. MarineInsuranceEvidenceAct4/5/7(1)no2,12ONLYINSOFAR4/5,regs9no1 apply Nairobi2007ENTRYfrom2015April14; not other wreck-powers subsets. Railwayrollingstock publicpassengersORgoods immuneATTACHMENT firstserviceTOpermanentwithdrawal BUT NOTEXCLUDEDFROMINSOLVENCYESTATE;foreignonlyreciprocity,1886June1, Weellipsis no inventedEmperor. Farmers2024MONTHLYgeneral301EUR, accessionJan1TOJune30 297 andJuly1TODec31 301; basis68sentences1TO3/latest2007 and114/latest2020. DeutscheWelledeletedArt1 plus originaldash, transitionalFIRSTtaskplan2006TO2009, financialplanincludingreconciliation/staffing/managementFIRST2006, annualaccountsFIRST2004, CultureMediaCommissionerMAYpublishapplicablewording; no actual programmes/accounts copied. Presidentownapproval firefightercross1974delegatesresolution under1958decree6(1); foundation/award/form/wearing and newfoundationrules ANDstatutes, InteriorMINISTERpublishes, private designs/statutes not copied. BGSforeignmissionuniform navyblazer/graytrousers/whiteshirt/plainnavytie/eaglepinRIGHTlapel, tropicalLIGHTERCOLOURSANDlighterFABRICS; ForeignMinisterauthorized, SIGNATUREDAY, no underlying design image or private/securityrecords copied. WaterwaysShippingDirectorate Eden/Diemel authority1(1)2/4/5 and3(1)1TO6/(6)also(7), RhineUPSTREAMMannheimLudwigshafen pilotfees3b INCONSULTATIONLander ANDAFTERHEARINGshippingassociations ANDpilotsrepresentatives. Islamism(notIslam)prevention BAMFfirstcontactrelatives/socialcircle ofpersonsUNDERGOINGradicalisation; IFNEEDEDreferscompetentcooperatingLandercentres; InteriorCommunityANDBAMF nationwideSCIENCE/civilsocietyPRACTICE/authorities exchange, no personalcasecontent copied. Historicalvaluation1993Jan1NOTWITHSTANDING21(1)/wealthtax15(1)sentence1; IFNO1992assessmentnotice,1992taxDEEMED1991annualamount, payableWITHOUTSPECIALREQUESTunderIV,16/18/19unaffected; no currenttaxcertification. IndustrialELECTRICALtrial training28(3)/1969/latest2001ORD212no2, Adjustment1ONLY and2002org, EconomyLabour AFTERHEARINGStandingCommitteeBIBB WITHAGREEMENTEducationResearch; deleted(1),continueonlytrainingBEGUNBY2007July31. Own1988RomeConvention/continental-shelfFixedPlatformsProtocolACCESSIONconsent, NOTRATIFICATION, officialGERMANtranslation refers treaty publication below in ORIGINAL, not theseLLMtargets; treaties absent not reconstructed; ActNEXTDAYpromulgation versus distinctConvention18/Protocol6 datesTOANNOUNCE. Original statutory identifiers/version/execution/build/retrieval dates/omissionpositions preserved. Exactly8nonGermanfamilies; humanReviewedfalse; no currentforce/officialtranslation/privateworkslicence certification."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "9": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "21": "structural-whitespace",
+    "22": "source-identifier",
+    "25": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 6,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文省略",
+    "types": {
+      "fussnoten": "编辑注释",
+      "kommentar": "编辑注释",
+      "preformatted table": "ASCII表格或带框多单元格表单",
+      "table": "表格"
+    },
+    "body": "已省略此处标明的整段原文及其内部文本；该范围外相邻的原文予以保留。本说明并非法令正文。",
+    "officialSourceLabel": "官方原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/zh/de-gii-bbimindvergfbek-2026-20251010215502-fc03ca1b2d5d.html",
+  "html": "zh/de-gii-bbimindvergfbek-2026-20251010215502-fc03ca1b2d5d.html",
+  "htmlSha256": "d325d64d7a59dea2e825cf2dcc4f5967d5f59595bc4f7ec18db60d38d840fe82"
+}

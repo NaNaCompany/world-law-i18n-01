@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T10:54:34.640682+00:00",
+  "stage": "registered-forty-eight-source-full-semantic-replay-not-public-complete",
+  "repositoryPolicyRegistered": true,
+  "priorCompleteRelease": "48f7b256758c5875b5d372474f8cd624f8a73a35",
+  "sourceCases": 48,
+  "actualDraftMappings": 384,
+  "semanticConditions": 440,
+  "combinedNegativeCases": 9008,
+  "numericPreservingMeaningInversions": 440,
+  "actualTranslatedLexicalLeafOccurrences": 2350,
+  "preservedNonlexicalOccurrences": 280,
+  "translatedStructuralLabelOccurrences": 296,
+  "totalNonlexicalOccurrences": 576,
+  "preservedNumericListLabelOccurrences": 16,
+  "newGeneralLiteralDateCurrencyNamespaceExceptions": 0,
+  "newSourceBoundProperNameOccurrences": 18,
+  "preservedGermanConstitutiveTitlesWithActualTranslatedGlosses": 32,
+  "groups": [
+    {
+      "privateGroup": 150,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 224,
+      "negativeCases": 4496,
+      "numericPreservingMeaningInversions": 224,
+      "publicProofPath": "sources/german-twenty-four-reciprocity-scope-verification.json",
+      "publicProofSha256": "076b6243fc08743436b257dad3639f5a4b6e0fc041a9d3fb051f740f74382337",
+      "positiveTotals": {
+        "independentAuthorityExceptionEligibilityTemporalConditions": 224,
+        "reviewedFullOperativeClauseChecks": 1504,
+        "sourceBoundOriginalGermanMeaningAnchors": 1256,
+        "sourceBoundOriginalAreaPriceAndFloorRatioChecks": 24,
+        "sourceBoundTranslatedStructuralLabelChecks": 176,
+        "sourceBoundProperNameExceptions": 18,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 144
+      }
+    },
+    {
+      "privateGroup": 151,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 216,
+      "negativeCases": 4512,
+      "numericPreservingMeaningInversions": 216,
+      "publicProofPath": "sources/german-twenty-four-publication-designation-scope-verification.json",
+      "publicProofSha256": "b6507c2e86b572999709ba1eb0c83b7ad1db226fd9195cb1357989f0747a6ed7",
+      "positiveTotals": {
+        "independentAuthorityExceptionEligibilityTemporalConditions": 216,
+        "reviewedFullOperativeClauseChecks": 1440,
+        "sourceBoundOriginalGermanMeaningAnchors": 1576,
+        "sourceBoundConstitutiveOfficialTitlesAndCompleteGlossChecks": 32,
+        "sourceBoundLiteralPortalAndMaritimeReferences": 48,
+        "sourceBoundContinuedRatesAndFirstReadingBillChecks": 24,
+        "sourceBoundTranslatedStructuralLabelChecks": 120,
+        "sourceBoundProperNameExceptions": 0,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 136
+      }
+    }
+  ],
+  "sourceOrParentOrMainWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

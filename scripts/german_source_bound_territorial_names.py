@@ -40,4 +40,15 @@ def preserved_proper_names(source,mapping,lang,values):
  import german_twenty_four_approval_transition_review as sixth
  import german_twenty_four_maintenance_transition_review as seventh
  import german_twenty_four_historical_approval_review as eighth
+ import german_twenty_four_reciprocity_scope_review as ninth
+ import german_twenty_four_publication_designation_scope_review as tenth
+ return dispatch_ten(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,source,mapping,lang,values)
+
+def dispatch_ten(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,source,mapping,lang,values):
+ modules=(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth)
+ sets=[set(module.BIND) for module in modules]
+ assert all(not sets[a]&sets[b] for a in range(10) for b in range(a+1,10))
+ ID=mapping['sourceId']
+ if ID in ninth.BIND:return ninth.preserved_proper_names(source,mapping,lang,values)
+ if ID in tenth.BIND:return tenth.preserved_proper_names(source,mapping,lang,values)
  return dispatch_eight(first,second,third,fourth,fifth,sixth,seventh,eighth,source,mapping,lang,values)
