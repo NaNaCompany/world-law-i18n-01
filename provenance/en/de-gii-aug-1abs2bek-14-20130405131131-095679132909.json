@@ -1,0 +1,120 @@
+{
+  "sourceId": "de-gii-aug-1abs2bek-14-20130405131131-095679132909",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-aug-1abs2bek-14-20130405131131-095679132909.html",
+  "sourceHtmlSha256": "6ff853512090e1ecc8c2b7433b164713983795b7aea6020d3218e7af736eb513",
+  "sourceSha256": "0956791329097992674786bc446c415cf7c2cdcc1891d98f3e8244edbceaa4ee",
+  "sourceTextSha256": "8d0e86abad1811272e9fe4f4ba6ae5770c155c4180e6df3fed03545331625d4c",
+  "sourceLanguage": "de",
+  "targetLanguage": "en",
+  "revisionIdentifier": "BJNR115850992_20130405131131_095679132909",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405131131; retrieved 2026-12-13T12:19:59.364648+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1992-08-14",
+  "sourceXmlBuildDate": "20130405131131",
+  "sourceRetrievalAt": "2026-12-13T12:19:59.364648+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "0956791329097992674786bc446c415cf7c2cdcc1891d98f3e8244edbceaa4ee",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-aug-1abs2bek-14-20130405131131-095679132909.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "b28ff586eb40b44f1a14e62a92b4aacd319617947baeb6f3f278756d78b9ce76",
+  "sourceLeafCount": 19,
+  "translatedLeafCount": 19,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T07:14:06.583258+00:00",
+  "verifiedAt": "2026-12-15T07:58:57.011147+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 19,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 9,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 9,
+      "en": 8,
+      "ja": 9,
+      "zh": 9,
+      "es": 8,
+      "fr": 9,
+      "ru": 9,
+      "pt": 9
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 2,
+    "translatedStructuralLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T07:10:51.379411+00:00",
+    "reviewScope": "Complete retained own statutory words of24 independently captured immutable German snapshots. Eleven proof-waiver notices distinguish35(3)sentence2 from South-African-UNION35(3)withoutinventedsentence2;US1936ActMay5/ReichGazetteII134/PatentOfficePresidentCOMMUNICATION versus1953/1961/1968versions and declarations,exactIndonesia/DominicanRepublic/Venezuela/UnionSouthAfrica/Liechtenstein/US/Brazil/Colombia/PRChina/Thailand/MexicanUnitedStates authorities and countries. ALLwaivers cover proof of BOTHapplicationANDobtainingprotectioninESTABLISHMENTstate,notautomaticwaiverworldwide. Separate1975China35(1)equalprotectionunderbilateralnotes/1974Act amendment is not1979China35(3)proofwaiver. Danishmarksnotice under4(2)no3a/1974Dec9Act announcesmarksANDSTAMPS,KingdomDenmark/1975Apr14notice/asteriskretained;Ramsar4(2)no3a excludesNAME+ABBREVIATION+EMBLEM,fullwetlandsinternationalimportance/waterbirdsANDwadingbirdshabitat1971title,1992UNNUMBEREDprecedingnotice,notreconstructedconventionorlogo. Fourteenthforeign-maintenance notice bindsUSColoradoANDVirginiaLIMITEDTOCHILDSUPPORT,CanadaseparateNovaScotiawithoutaddingUSlimitation,1986Act/prior1992May11notice. GermanI/IIandsection-numberheadingsactuallylocalized,onlyfixedVirginia semicolonEN/ES2nameoccurrencespreserved/notnewlexicalwording.2024monthlyminimumvocationalremuneration appliesonlytrainingSTARTJan1toDec31,2024;17(2)sentence5authority/Art10a2023Act versus17(2)sentence1amounts;missingtableamountsnotinvented. WorldReformedChurchesownapprovalActkeepspublic-lawcorporationandHanover+Berlin11AND14April2014signatureversustitle14April;ActdayafterpromulgationdistinctfromTreatyArt8(2)dateTOBEANNOUNCED,notinventeddate. Johanniterapprovalownspecificdecreewords/SecondDecree1959Art4/newstatutesversion/InteriorMINISTERpublication,notprivateunderlyingcharter/insignia. MuseumPostTelecomdelegationappointANDdismissONLYfoundationcivilservantsUPTOsalaryA13HIGHERINTERMEDIATEservice,toCURATOR,notallfederaljudgesmentionedin1975/1996basis;entryJan1,1998. Healthordinanceenabling370a(4)sentence4/2021Art1no65butdelegatedpower370a(4)sentences2AND3toNationalStatutoryHealthInsurancePhysiciansAssociation;BookFIVEnotBookTWO,nextdaypromulgation.1950LoanActisdatedMarch29,1951andextendedBerlinONLYIFputintoforcethere,regulationsunderThirdTransitionAct14,GovernmentWITHCONSENTBUNDESRATunder15(2)/1952,notBundestag.2021epidemicresolutionnotpresentforcecertificate:Bundestag215sessionMarch4,2021/record19-215/p27052C,initialMarch25,2020determinationEFFECTMarch28,2020andpriorcontinuationNov18,2020;SARS-CoV-2notaddedCOVID19identifier. SugarordinancerepealsTWOdefined1978/1975instrumentsandlatest1994Art49/2006Art40,while1978storagecostordinanceCONTINUESforcircumstancesBEFOREDec27,2010ANDtheirsettlement;norepealdateinferred.2006monthlystandardbenefit345EURfromJuly1forSINGLEORsingleparentORminorpartner;20(4)sentence3authorityversus20(2)benefit/2003ActArt1and2006ActArt1,notcurrentpaymentadvice. Execution/build/retrievaldatesandunknowncommencement/currentforcepreserved,alloriginalomissionsandversionlinkspreserved,8actualnon-GermanLLMtargets,humanReviewedfalse."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "19": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 12,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Source omission",
+    "types": {
+      "fussnoten": "Editorial notes",
+      "kommentar": "Editorial notes",
+      "preformatted table": "ASCII table or boxed multi-cell form"
+    },
+    "body": "The entire source portion identified here, including its text, is omitted. Adjacent source wording outside that portion is retained. This notice is not statutory text.",
+    "officialSourceLabel": "Official original"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/en/de-gii-aug-1abs2bek-14-20130405131131-095679132909.html",
+  "html": "en/de-gii-aug-1abs2bek-14-20130405131131-095679132909.html",
+  "sourceBoundTerritorialProperNames": {
+    "13": "Virginia;"
+  },
+  "htmlSha256": "b9a06ce2f11f57ea6b37a57de45de456ad61795a2b4b944c7a1320fa31819f44"
+}

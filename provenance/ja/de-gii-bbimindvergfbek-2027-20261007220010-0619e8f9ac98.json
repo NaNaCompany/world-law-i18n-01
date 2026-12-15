@@ -1,0 +1,120 @@
+{
+  "sourceId": "de-gii-bbimindvergfbek-2027-20261007220010-0619e8f9ac98",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bbimindvergfbek-2027-20261007220010-0619e8f9ac98.html",
+  "sourceHtmlSha256": "7d74f5f4b95638ffe01ba08bccb6efae42d6020971943fa6ff383ab2b126c970",
+  "sourceSha256": "0619e8f9ac9825d85010c3a7d91db54e0e6df70649fd4da67ba456bb33e34743",
+  "sourceTextSha256": "82b0dfa04e21c5fb095a3d2cb19c9ea93e7b722741482b4d10578c5059d87b9b",
+  "sourceLanguage": "de",
+  "targetLanguage": "ja",
+  "revisionIdentifier": "BJNR11F0A0026_20261007220010_0619e8f9ac98",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20261007220010; retrieved 2026-12-13T13:04:21.502834+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2026-09-30",
+  "sourceXmlBuildDate": "20261007220010",
+  "sourceRetrievalAt": "2026-12-13T13:04:21.502834+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "0619e8f9ac9825d85010c3a7d91db54e0e6df70649fd4da67ba456bb33e34743",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bbimindvergfbek-2027-20261007220010-0619e8f9ac98.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "43c58dabf95e16f7453fe4f550b639fcdb25ff979f2b57bac90757a858f3d329",
+  "sourceLeafCount": 15,
+  "translatedLeafCount": 15,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T07:53:26.890838+00:00",
+  "verifiedAt": "2026-12-15T07:58:57.011147+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 15,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T07:48:58.389714+00:00",
+    "reviewScope": "Complete retained own statutory text of24 independently captured immutable German snapshots. Financial-assets approval Act: Federation/new Länder/Berlin, Unification Treaty Article22, State Treaty14December2012; Act day following promulgation differs from Treaty Article9 commencement to be announced by Federal FINANCE MINISTRY. Bundesbank delegation:36a sentence4 is the enabling basis inserted by2011Act Article9 number3; delegated power covers sentences1TO3, to EXECUTIVE BOARD, corresponding ordinances require Finance Ministry AGREEMENT. Vocational competent-body order73(1)number2 with Plant Protection57(1), Food AND Agriculture Ministry, Julius Kühn Institute only, male/female office-management recognised occupation, Chamber of Industry and Commerce; entry follows NOTICE publication rather than silently rewriting to promulgation.2027 monthly vocational minimum notice uses2025April16 version/correction117and129/latest2025October28Act9/259; applies training BEGINS Jan1toDec31,2027, not present2026 payments, amount table remains omitted; Education FAMILY SENIORS WOMEN YOUTH Ministry preserved. Order Pour le Merite Sciences AND Arts own presidential approval only, chapter adopted amendments June27,1963 AND June4,1969; Article6(1)1958July4 decree, Interior MINISTER publishes new statutes; no private underlying statutes or insignia copied. Historical marine-protest ordinance522(2) refers to its printed historical Commercial Code classification4100-1/1972Act1number12/2001ORDINANCE91number5, not current reused522; Foreign Office/OUTSIDE Basic Law territory, omitted mission table not reconstructed, no oath invented. Bills-of-lading Protocol1968February23 amends1924August25 Convention, Article13(2) entry for omitted country/date table; retained stem/tail and prior2001notice/2002citation translated without supplying missing states/dates. Chancellor decree moves maternity protection from Labour/Social Order and equality measures INCLUDING women in federal administration from Interior to Youth/Family/Women/Health MINISTER; details between ministers communicated to HEAD Chancellery, no modern ministry replacement. Industrial-metal training authority28(3)/1969Act/2003ORDINANCE184number1, Economics AND Labour Ministry AFTER HEARING Standing Committee Federal Vocational Institute WITH AGREEMENT Education/Research Ministry; continues relationships BEGUN BY July31,2007, empty(1) retained, no invented paragraph. Own Jewish-Central-Council treaty approval Acts2011/2018/2023 keep public-law corporation status for both named parties occurrences, prior2003Treaty and distinct latest2008/2011/2018amending Treaty/Gazette pages2398/1222/2235, signatures in Berlin versus Act entry after promulgation; split2018corporation phrase keeps source leaf numbers/date roles, no underlying treaties or community records. Wreck-removal notice5(2)/2013Act1471and1478 plus1(2)/2002AdjustmentAct3165/2013organisation4310, sections1TO4 applicable fromApril14,2015 WITH entry2007NairobiConvention/2014II1113; Transport AND Digital Infrastructure historical ministry, no private wreck cost records. Annulment Act concerns orders commanding sterilisation AND STILL FINAL under1933Act last1936Act, ARE ANNULLED; annulment CANNOT be invoked to third-party detriment; separate1947BritishZone reopening ordinance ceases effect, not medical instructions or personal case reproduction. Four proof-waiver notices distinguish British CROWN COLONY Hong Kong/Sweden/RepublicIceland/NewZealand and exact registrar/government/IndustryMinistry/PatentOffice,1953 versus1968version and20May1968amendment/no29versus1,29/current1974citation; proof waiver covers BOTH application AND obtaining mark protection in ESTABLISHMENT state, Swedish17collective marks EXPRESSLY excluded. Marks notices0/4/10/11/16/22 preserve exact4(2)number3versus3a,1968amendment versus latest1970/1974PlantVarietyAct, JointAfricanMalagasy DESIGNATIONS/AlgerianONEviticultureguaranteemark/CommonwealthSECRETARIATemblem/CEPTannexlistedemblem/UNEnvironmentCONFERENCEsign(notUNEP)/preciousmetalCOMMONASSAYmark nowALSO DENMARK with1974notice supplemented1975and1986NOTICES/1988unnumberedprior. French source-provided CEPT proper-name caption preserved only at one exactFrench leaf; not counted as newly translated words and not a generic unchanged-body exception. All images/tables/editorial/noindex/status omissions remain, no missing logos/charters/treaties/assets/amounts/clinical files/mission lists reconstructed. Eight actual non-German LLM targets; all source execution/build/retrieval roles unchanged; humanReviewed false, no present force certification."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "9": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "21": "structural-whitespace",
+    "22": "source-identifier",
+    "25": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 6,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文の省略",
+    "types": {
+      "fussnoten": "編集注記",
+      "kommentar": "編集注記",
+      "preformatted table": "ASCII表・枠付き複数セル様式",
+      "table": "表"
+    },
+    "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+    "officialSourceLabel": "公式原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ja/de-gii-bbimindvergfbek-2027-20261007220010-0619e8f9ac98.html",
+  "html": "ja/de-gii-bbimindvergfbek-2027-20261007220010-0619e8f9ac98.html",
+  "htmlSha256": "ea20e95816df9e254b20798ca811fa3910854861212e62c2f08eecc72ddc4dfa"
+}

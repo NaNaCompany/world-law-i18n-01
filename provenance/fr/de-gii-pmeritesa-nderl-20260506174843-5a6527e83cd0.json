@@ -1,0 +1,130 @@
+{
+  "sourceId": "de-gii-pmeritesa-nderl-20260506174843-5a6527e83cd0",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-pmeritesa-nderl-20260506174843-5a6527e83cd0.html",
+  "sourceHtmlSha256": "bbf25e73ad0ad0b0b52854498c73a062532da8c369b20f6108159fb842736b5e",
+  "sourceSha256": "5a6527e83cd0d812b766c8dd97f686a68c901b0463b745927ddf36bfbdf29b7a",
+  "sourceTextSha256": "8711dd54252748f99ef9482f7cb32e85c1c4d68104fb078607f986a783602ddf",
+  "sourceLanguage": "de",
+  "targetLanguage": "fr",
+  "revisionIdentifier": "BJNR008140969_20260506174843_5a6527e83cd0",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174843; retrieved 2026-12-13T18:24:35.652353+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1969-06-30",
+  "sourceXmlBuildDate": "20260506174843",
+  "sourceRetrievalAt": "2026-12-13T18:24:35.652353+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "5a6527e83cd0d812b766c8dd97f686a68c901b0463b745927ddf36bfbdf29b7a",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force. Exact presidential approval/amendment decree itself, including any quoted wording incorporated into that published decree. Not a blanket licence for an underlying private society constitution, subsequent amendments, medals or artwork.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-pmeritesa-nderl-20260506174843-5a6527e83cd0.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "2fc9cba9f02b1a2985b274ee2743259f7c3b37e5b927f19905d850b0f17cd79a",
+  "sourceLeafCount": 18,
+  "translatedLeafCount": 18,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T07:53:26.911379+00:00",
+  "verifiedAt": "2026-12-15T07:58:57.011147+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 18,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 7,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 7,
+      "en": 7,
+      "ja": 7,
+      "zh": 7,
+      "es": 7,
+      "fr": 7,
+      "ru": 7,
+      "pt": 7
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T07:48:58.389714+00:00",
+    "reviewScope": "Complete retained own statutory text of24 independently captured immutable German snapshots. Financial-assets approval Act: Federation/new Länder/Berlin, Unification Treaty Article22, State Treaty14December2012; Act day following promulgation differs from Treaty Article9 commencement to be announced by Federal FINANCE MINISTRY. Bundesbank delegation:36a sentence4 is the enabling basis inserted by2011Act Article9 number3; delegated power covers sentences1TO3, to EXECUTIVE BOARD, corresponding ordinances require Finance Ministry AGREEMENT. Vocational competent-body order73(1)number2 with Plant Protection57(1), Food AND Agriculture Ministry, Julius Kühn Institute only, male/female office-management recognised occupation, Chamber of Industry and Commerce; entry follows NOTICE publication rather than silently rewriting to promulgation.2027 monthly vocational minimum notice uses2025April16 version/correction117and129/latest2025October28Act9/259; applies training BEGINS Jan1toDec31,2027, not present2026 payments, amount table remains omitted; Education FAMILY SENIORS WOMEN YOUTH Ministry preserved. Order Pour le Merite Sciences AND Arts own presidential approval only, chapter adopted amendments June27,1963 AND June4,1969; Article6(1)1958July4 decree, Interior MINISTER publishes new statutes; no private underlying statutes or insignia copied. Historical marine-protest ordinance522(2) refers to its printed historical Commercial Code classification4100-1/1972Act1number12/2001ORDINANCE91number5, not current reused522; Foreign Office/OUTSIDE Basic Law territory, omitted mission table not reconstructed, no oath invented. Bills-of-lading Protocol1968February23 amends1924August25 Convention, Article13(2) entry for omitted country/date table; retained stem/tail and prior2001notice/2002citation translated without supplying missing states/dates. Chancellor decree moves maternity protection from Labour/Social Order and equality measures INCLUDING women in federal administration from Interior to Youth/Family/Women/Health MINISTER; details between ministers communicated to HEAD Chancellery, no modern ministry replacement. Industrial-metal training authority28(3)/1969Act/2003ORDINANCE184number1, Economics AND Labour Ministry AFTER HEARING Standing Committee Federal Vocational Institute WITH AGREEMENT Education/Research Ministry; continues relationships BEGUN BY July31,2007, empty(1) retained, no invented paragraph. Own Jewish-Central-Council treaty approval Acts2011/2018/2023 keep public-law corporation status for both named parties occurrences, prior2003Treaty and distinct latest2008/2011/2018amending Treaty/Gazette pages2398/1222/2235, signatures in Berlin versus Act entry after promulgation; split2018corporation phrase keeps source leaf numbers/date roles, no underlying treaties or community records. Wreck-removal notice5(2)/2013Act1471and1478 plus1(2)/2002AdjustmentAct3165/2013organisation4310, sections1TO4 applicable fromApril14,2015 WITH entry2007NairobiConvention/2014II1113; Transport AND Digital Infrastructure historical ministry, no private wreck cost records. Annulment Act concerns orders commanding sterilisation AND STILL FINAL under1933Act last1936Act, ARE ANNULLED; annulment CANNOT be invoked to third-party detriment; separate1947BritishZone reopening ordinance ceases effect, not medical instructions or personal case reproduction. Four proof-waiver notices distinguish British CROWN COLONY Hong Kong/Sweden/RepublicIceland/NewZealand and exact registrar/government/IndustryMinistry/PatentOffice,1953 versus1968version and20May1968amendment/no29versus1,29/current1974citation; proof waiver covers BOTH application AND obtaining mark protection in ESTABLISHMENT state, Swedish17collective marks EXPRESSLY excluded. Marks notices0/4/10/11/16/22 preserve exact4(2)number3versus3a,1968amendment versus latest1970/1974PlantVarietyAct, JointAfricanMalagasy DESIGNATIONS/AlgerianONEviticultureguaranteemark/CommonwealthSECRETARIATemblem/CEPTannexlistedemblem/UNEnvironmentCONFERENCEsign(notUNEP)/preciousmetalCOMMONASSAYmark nowALSO DENMARK with1974notice supplemented1975and1986NOTICES/1988unnumberedprior. French source-provided CEPT proper-name caption preserved only at one exactFrench leaf; not counted as newly translated words and not a generic unchanged-body exception. All images/tables/editorial/noindex/status omissions remain, no missing logos/charters/treaties/assets/amounts/clinical files/mission lists reconstructed. Eight actual non-German LLM targets; all source execution/build/retrieval roles unchanged; humanReviewed false, no present force certification."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "12": "structural-whitespace",
+    "13": "source-identifier",
+    "16": "structural-whitespace",
+    "18": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 8,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omission de l’original",
+    "types": {
+      "fussnoten": "Notes éditoriales",
+      "kommentar": "Notes éditoriales",
+      "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules"
+    },
+    "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+    "officialSourceLabel": "Original officiel"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/fr/de-gii-pmeritesa-nderl-20260506174843-5a6527e83cd0.html",
+  "html": "fr/de-gii-pmeritesa-nderl-20260506174843-5a6527e83cd0.html",
+  "htmlSha256": "dc59a47a69232344e07038bae559bf38980a90f820700c44eb910320654cb000"
+}

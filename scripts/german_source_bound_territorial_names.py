@@ -1,4 +1,4 @@
-"""Dispatch six explicitly reviewed immutable German source sets; original two-set and four-set dispatch functions are unchanged. No general name/text exception."""
+"""Dispatch eight explicitly reviewed immutable German source sets; original two-set, four-set and six-set dispatch functions are unchanged. No general name/text exception."""
 def dispatch(first,second,source,mapping,lang,values):
  assert not set(first.BIND)&set(second.BIND)
  ID=mapping['sourceId']
@@ -23,6 +23,14 @@ def dispatch_six(first,second,third,fourth,fifth,sixth,source,mapping,lang,value
  if ID in sixth.BIND:return sixth.preserved_proper_names(source,mapping,lang,values)
  return dispatch_four(first,second,third,fourth,source,mapping,lang,values)
 
+def dispatch_eight(first,second,third,fourth,fifth,sixth,seventh,eighth,source,mapping,lang,values):
+ sets=[set(module.BIND) for module in (first,second,third,fourth,fifth,sixth,seventh,eighth)]
+ assert all(not sets[a]&sets[b] for a in range(8) for b in range(a+1,8))
+ ID=mapping['sourceId']
+ if ID in seventh.BIND:return seventh.preserved_proper_names(source,mapping,lang,values)
+ if ID in eighth.BIND:return eighth.preserved_proper_names(source,mapping,lang,values)
+ return dispatch_six(first,second,third,fourth,fifth,sixth,source,mapping,lang,values)
+
 def preserved_proper_names(source,mapping,lang,values):
  import german_twenty_four_maintenance_liability_review as first
  import german_twenty_four_trade_authority_review as second
@@ -30,4 +38,6 @@ def preserved_proper_names(source,mapping,lang,values):
  import german_twenty_four_rates_reciprocity_review as fourth
  import german_twenty_four_proof_authority_review as fifth
  import german_twenty_four_approval_transition_review as sixth
- return dispatch_six(first,second,third,fourth,fifth,sixth,source,mapping,lang,values)
+ import german_twenty_four_maintenance_transition_review as seventh
+ import german_twenty_four_historical_approval_review as eighth
+ return dispatch_eight(first,second,third,fourth,fifth,sixth,seventh,eighth,source,mapping,lang,values)
