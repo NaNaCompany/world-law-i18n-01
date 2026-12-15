@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T04:36:48.358101+00:00",
+  "stage": "actual-registered-forty-eight-source-full-semantic-replay-not-public-complete",
+  "repositoryPolicyRegistered": true,
+  "priorCompleteRelease": "a9e4dfcdc270e0221c9d9bc6183166500a23c0fb",
+  "sourceCases": 48,
+  "actualDraftMappings": 384,
+  "semanticConditions": 1456,
+  "combinedNegativeCases": 5352,
+  "numericPreservingMeaningInversions": 496,
+  "actualTranslatedLexicalLeafOccurrences": 1928,
+  "preservedNonlexicalOccurrences": 360,
+  "preservedNumericListLabelOccurrences": 32,
+  "newGeneralLiteralDateCurrencyNamespaceOrProperNameExceptions": 0,
+  "allActualSourcesAndMappingsMatchPrivateHashBindingsBeforeAndAfter": true,
+  "builderAndSourceRoleCountDefinitionUnchanged": true,
+  "priorTerritorialDispatcherUnchanged": true,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "groups": [
+    {
+      "privateGroup": 140,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 792,
+      "negativeCases": 2432,
+      "numericPreservingMeaningInversions": 304,
+      "publicProofPath": "sources/german-twenty-four-fiscal-boundary-verification.json",
+      "publicProofSha256": "3c021281d142a7c6f513385f31a2c4aef5438f12ba25b17aa0806eb57e167234",
+      "positiveTotals": {
+        "reviewedFullOperativeClauseChecks": 296,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 192,
+        "sourceBoundDateRoleChecks": 272,
+        "exactStatutoryFundReferencesWithTranslatedMeaning": 32,
+        "sourceBoundOriginalGermanMeaningAnchors": 1440,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 192,
+        "reviewedTranslatedLexicalLeafIntegrity": 752
+      }
+    },
+    {
+      "privateGroup": 141,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 664,
+      "negativeCases": 2920,
+      "numericPreservingMeaningInversions": 192,
+      "publicProofPath": "sources/german-twenty-four-pension-conventions-verification.json",
+      "publicProofSha256": "883bb43439c3ac1379519d3bbe71bef1b431b316a7787ab5383ed274b0a9610f",
+      "positiveTotals": {
+        "reviewedFullOperativeClauseChecks": 440,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 176,
+        "sourceBoundPercentageAndGeneralMinerRoleChecks": 32,
+        "constitutiveOriginalOfficialTitlesWithCompleteTranslatedGloss": 16,
+        "sourceBoundOriginalGermanMeaningAnchors": 1104,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 168,
+        "reviewedTranslatedLexicalLeafIntegrity": 1176
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "sourceId": "de-gii-mindlohn-bkg-20260506175643-320ee6b0d838",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "417c59ff7a6fc7c728f0239a88d236b80537b232",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-mindlohn-bkg-20260506175643-320ee6b0d838.html",
+  "sourceHtmlSha256": "1292f0e98756b0767f8d51a3be72de0a27751387ed1e3707cd49717090617cf5",
+  "sourceSha256": "320ee6b0d838da8896ab8e832ea3f0b6b0c5f09f5bc5014d01a60252dd5fae71",
+  "sourceTextSha256": "c9088e60d2d730462a2fe68dcfb49396b6d9f3cd365b4e4c46f06a52571a449a",
+  "sourceLanguage": "de",
+  "targetLanguage": "fr",
+  "revisionIdentifier": "BJNR203750929_20260506175643_320ee6b0d838",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175643; retrieved 2026-12-13T17:15:58.155447+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1929-05-10",
+  "sourceXmlBuildDate": "20260506175643",
+  "sourceRetrievalAt": "2026-12-13T17:15:58.155447+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "320ee6b0d838da8896ab8e832ea3f0b6b0c5f09f5bc5014d01a60252dd5fae71",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-mindlohn-bkg-20260506175643-320ee6b0d838.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "4a74349281dde8b98b8a3ce3f7b63f1e087037380c6680cf042b477c25733935",
+  "sourceLeafCount": 20,
+  "translatedLeafCount": 20,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T04:32:15.693050+00:00",
+  "verifiedAt": "2026-12-15T04:38:22.949760+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 20,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 7,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 7,
+      "en": 7,
+      "ja": 7,
+      "zh": 7,
+      "es": 7,
+      "fr": 7,
+      "ru": 7,
+      "pt": 7
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 2,
+    "actualPrivateDraftVerificationAt": "2026-12-15T04:30:48.363139+00:00",
+    "reviewScope": "Complete retained published wording only. Historical dissolution20thBundestag by President on Chancellor proposal underBasicLaw68 is not a present parliament claim. Pension2013and2014 distinguish general18.9percent from miners25.1percent and respective January1entry wording, no current-rate/employer-share inference. Minimum-wage and seafarer conventions notices retain only original own law,HomeWorkAct1923June27/Gazette472and730,and two separateJune2,1902instruments/Gazette175versus212,original ellipses and empty paragraph labels; missing convention words not invented. EUROCONTROLuserchargesArticle20 MUSTbe published by FederalMINISTERTransport in FederalLawGazette,not discretionary/private charges or convention reconstruction. PharmaceuticaltrainingbegunBYJuly31,2009continues under ordinance; expiryJuly31,2009EXCEPTsection5 versus commencementAugust1,2002. Hagueindustrial-property1925Act assigns domestic functions toGermanPatentANDTradeMarkOffice with MAYissueprocedure,not underlying designs/files. Slave-trade offence covers trading OR intentional participation in transport for thattrade; atLEASTone-year imprisonment versus lessseriousthree-monthsTOfive-years,words retained and deleted markers not invented repeal instruments. Patentfeestransition extendsdealerinformationdutyArticle2no1/Copyright54g(1) togoodsSINCEJanuary1,1993;Article1commencesOctober1,1994versus remainderAugust1,1994. Italytesting/guaranteemarksannounced inannex only; excluded actual mark images not reproduced/licensed. Dentalinsurance MAYterminate withimmediateeffectASOFENDofmonth whennoticereachesinsurer,not postingdate/immediateprematuretermination. Two constitutive German officialtitles retained with fulltranslatedgloss:FirstDirectorATFederalInstituteVOCATIONALeducation as researchheadANDpermanentdeputyPresident versusDirectorATinstitute asmain-departmenthead,not institutePresident/directorOF. BundeswehrblackcrossWHITEborder refers tooriginalomitted picturedspecimen only;DefenceMinister authorisedimplementingrules,not originalartwork or unknown graphic reconstruction. ElectiontitleFebruary23,2025 preserved;Act16/1993notice and repealAugust23,2024order/Gazette271 preserved; originalbodydateinsideomittedtable remains omitted,not filledfromtitle;21stBundestag bodyfragments and femaleInteriorCommunityMinister retained. SixWZG35(1) notices grant GermantradeDESIGNATIONS equal domesticprotectioninJamaica/RepublicKorea/Nicaragua/Bermuda/Barbados/RepublicParaguay with distinct declarationauthorities/1953,1961,1968versions;not35(3)certificateexemptions or foreigncitizens. WerraSaltActrepeal leaves preexistingrightsUNTouched,includingmineownership/concessions/admissions/permits,not actualprivateconcessions/maps. Securitiesrecordsoffices/checkingoffices/depositorybanksMUSTretainownrecordsUNTILDecember31,2005; historicalexpiry not instructiontodestroyrecordsnow. MaintenanceSecurityAct9(1)sentence3daily-ratenotice preserves2015basis/2017Art4amendment/FROMMay1,2017Annex1table: missingrateamounts not invented. OriginalFootnotes/fussnoten/noindex/standangabe/kommentar/tablewhole-omissionboundaries remain,including internaltext. Sourceexecution/build/retrieval distinct;no currentforce/humanreview certification. Underlyingprivatecopyrightworks,marks/designs/contracts/data/files/conventionsnotcopiedorlicensed."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "13": "structural-whitespace",
+    "15": "structural-whitespace",
+    "16": "source-identifier",
+    "20": "structural-whitespace",
+    "21": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 9,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omission de l’original",
+    "types": {
+      "fussnoten": "Notes éditoriales",
+      "kommentar": "Notes éditoriales",
+      "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules"
+    },
+    "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+    "officialSourceLabel": "Original officiel"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/fr/de-gii-mindlohn-bkg-20260506175643-320ee6b0d838.html",
+  "html": "fr/de-gii-mindlohn-bkg-20260506175643-320ee6b0d838.html",
+  "htmlSha256": "cc5b12507863b4f8ac5014cf3c7538eff0d7aa6595c3c56ac4f7e8d78ef47df8"
+}

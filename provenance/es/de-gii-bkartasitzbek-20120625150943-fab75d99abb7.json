@@ -1,0 +1,117 @@
+{
+  "sourceId": "de-gii-bkartasitzbek-20120625150943-fab75d99abb7",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bkartasitzbek-20120625150943-fab75d99abb7.html",
+  "sourceHtmlSha256": "8404c5d8151c24a08a96dfdd77ca9e4ff8c0769f47b335e289c500a54956a334",
+  "sourceSha256": "fab75d99abb7ea20442e3b4cc1d508785ce4135f8ef0e98852f6c094e27424ec",
+  "sourceTextSha256": "cd93bf159e55ccf26bc3df988483c79c74e2baac5aa4c31a37f0b13064724269",
+  "sourceLanguage": "de",
+  "targetLanguage": "es",
+  "revisionIdentifier": "BJNR191700999_20120625150943_fab75d99abb7",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625150943; retrieved 2026-12-13T13:06:15.273701+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1999-09-10",
+  "sourceXmlBuildDate": "20120625150943",
+  "sourceRetrievalAt": "2026-12-13T13:06:15.273701+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "fab75d99abb7ea20442e3b4cc1d508785ce4135f8ef0e98852f6c094e27424ec",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bkartasitzbek-20120625150943-fab75d99abb7.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "97da247bb25c6f5da66366c70dd7a20eb8377868ed7dc2c3241bd1b62d734594",
+  "sourceLeafCount": 13,
+  "translatedLeafCount": 13,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T04:06:30.022497+00:00",
+  "verifiedAt": "2026-12-15T04:38:22.949760+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 13,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T04:01:54.618407+00:00",
+    "reviewScope": "Complete retained wording of twenty-four independently recaptured fixed German source snapshots. Seven energy/excise application-year notices retain MAY grant, not mandatory or already granted relief, the government determination date and separate application year2016/2017/2021/2018/2019/2020/2022, and letterb announcement versus lettera substantive determination references. The2015precedent lacks MAY and is not silently treated as identical. Three immunity-principle adoption notices retain legislative terms12/14/13, second-sitting number only where present, decision dates,1980rules and distinct amendment-notice/Gazette years,107(2),StPO50(3),ZPO382(3),StGB90b(2)/194(4),Annex6 and Director-at-Bundestag signature; absent principles or case records not reconstructed. Five internal German interstate-boundary notices retain exact named Länder/free-state labels, third/second treaty where stated, signature/parliamentary assent/entry dates, Bavarian resolution versus other Acts, direct versus analogous federal publication procedure, and theBW/Hesseannex1(2)reference. Only own notice wording is translated, not missing treaty/annex/map content. Patent16a notice preserves1993insertion,RegulationEC1610/96creation of plant-protection supplementary certificates,1996adoption/publication versus1997entry; no actual formulas/certificates/private data. Sea-rescue medal presidential approval retains1987board decision,1958basis and InteriorMinister publication only; underlying private awarding rules, medals and artwork not reproduced. Air-tax2020notice retains Commission approvals,exemption5no4/reduction11(3),and NONAPPLICATION of19(3)sentence1/19(5)sentence1 FROM April1,2020,not wholesaleActrepeal. Treasury-notes notice preserves two statutory classifications650-1/651-1,21(2)authority versus21(1)bonds,exact fund name and full translated meaning,and MAY enter debt register,not actual debt records. Cartel/BankingSupervision planned seat moves retain future-form wording, original economic/technology versus Finance ministries,BerlinTOBonn,October1999 versusDecember2000,source1998/1999law references; contact tables omitted. ElectricityPriceBrake notice applies FROM December24,2022 EXCEPT railway relief4(2)sentence3/6no3/10,after Commission letter21December/C2022/9995; separate railway notice follows AFTER approval,not blanket contemporaneousrailwayapplication. GDRcoin withdrawal applies July1,1991,face-valueexchangecontinuesUNTILSeptember30,1991atnamedbanks/postal/federalbankcashoffices,andotherinstitutionsWERE REQUESTED,not compelled,tofollow; no Euroconversion/currentvalidityclaim. Saarlandcivilservice-pension powers transfer by Finance WITH Interioragreement to SaarbrueckenCustomsExcise for formerstateMiningAdministrationofficialsANDsurvivors,not ownership/mineral-rights/private pensionrecords. All original source omissions, unresolved legal force,execution/build/retrieval facts and citations remain. Generating LLM review only, no independent human/legal certification."
+  },
+  "sourceOmissionCount": 2,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "18": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 6,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del original",
+    "types": {
+      "fussnoten": "Notas editoriales",
+      "kommentar": "Notas editoriales",
+      "preformatted table": "Tabla ASCII o formulario multicelda enmarcado",
+      "table": "Tabla"
+    },
+    "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/de-gii-bkartasitzbek-20120625150943-fab75d99abb7.html",
+  "html": "es/de-gii-bkartasitzbek-20120625150943-fab75d99abb7.html",
+  "htmlSha256": "d4d34ab976986036d87abbafdb4047f933d9de96c36cc20576e6a2f5355ed9a6"
+}

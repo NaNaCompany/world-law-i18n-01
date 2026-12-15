@@ -1,0 +1,127 @@
+{
+  "sourceId": "de-gii-schlheim-bkg-20260506175623-dfe140f5d48f",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-schlheim-bkg-20260506175623-dfe140f5d48f.html",
+  "sourceHtmlSha256": "eb5dc224e7c1dc1e586dcb117f2ff5808e024cc29b7051d4c91fb695f59d7fa0",
+  "sourceSha256": "dfe140f5d48f824fb7610037b754c872131138eaaf7b10b62b0df2d4812d6e78",
+  "sourceTextSha256": "94cac50f38456999caf1f1605e7547ebcf847d85118aaf97a07c14828c921eef",
+  "sourceLanguage": "de",
+  "targetLanguage": "ja",
+  "revisionIdentifier": "BJNR200120930_20260506175623_dfe140f5d48f",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175623; retrieved 2026-12-13T19:48:57.566849+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1930-01-14",
+  "sourceXmlBuildDate": "20260506175623",
+  "sourceRetrievalAt": "2026-12-13T19:48:57.566849+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "dfe140f5d48f824fb7610037b754c872131138eaaf7b10b62b0df2d4812d6e78",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated legislative/ordinance/governmental order/decision/notice wording under UrhG section5(1) and factual identifiers. Official non-authentic portal XML snapshot; editorial prose, external documents, referenced private standards and all figures/tables/formulas excluded. Individual pre layouts source-bound separately. Execution/build/retrieval dates do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T19:56:21.554921+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T19:56:22.398956+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-schlheim-bkg-20260506175623-dfe140f5d48f.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "96779d3aaf65cd9c342bbe144e76fe0c0ef86adf9fb78d36c80d60fe245f41a0",
+  "sourceLeafCount": 18,
+  "translatedLeafCount": 18,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T04:32:15.797699+00:00",
+  "verifiedAt": "2026-12-15T04:38:22.949760+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 18,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 7,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 7,
+      "en": 7,
+      "ja": 7,
+      "zh": 7,
+      "es": 7,
+      "fr": 7,
+      "ru": 7,
+      "pt": 7
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 1,
+    "actualPrivateDraftVerificationAt": "2026-12-15T04:30:48.363139+00:00",
+    "reviewScope": "Complete retained published wording only. Historical dissolution20thBundestag by President on Chancellor proposal underBasicLaw68 is not a present parliament claim. Pension2013and2014 distinguish general18.9percent from miners25.1percent and respective January1entry wording, no current-rate/employer-share inference. Minimum-wage and seafarer conventions notices retain only original own law,HomeWorkAct1923June27/Gazette472and730,and two separateJune2,1902instruments/Gazette175versus212,original ellipses and empty paragraph labels; missing convention words not invented. EUROCONTROLuserchargesArticle20 MUSTbe published by FederalMINISTERTransport in FederalLawGazette,not discretionary/private charges or convention reconstruction. PharmaceuticaltrainingbegunBYJuly31,2009continues under ordinance; expiryJuly31,2009EXCEPTsection5 versus commencementAugust1,2002. Hagueindustrial-property1925Act assigns domestic functions toGermanPatentANDTradeMarkOffice with MAYissueprocedure,not underlying designs/files. Slave-trade offence covers trading OR intentional participation in transport for thattrade; atLEASTone-year imprisonment versus lessseriousthree-monthsTOfive-years,words retained and deleted markers not invented repeal instruments. Patentfeestransition extendsdealerinformationdutyArticle2no1/Copyright54g(1) togoodsSINCEJanuary1,1993;Article1commencesOctober1,1994versus remainderAugust1,1994. Italytesting/guaranteemarksannounced inannex only; excluded actual mark images not reproduced/licensed. Dentalinsurance MAYterminate withimmediateeffectASOFENDofmonth whennoticereachesinsurer,not postingdate/immediateprematuretermination. Two constitutive German officialtitles retained with fulltranslatedgloss:FirstDirectorATFederalInstituteVOCATIONALeducation as researchheadANDpermanentdeputyPresident versusDirectorATinstitute asmain-departmenthead,not institutePresident/directorOF. BundeswehrblackcrossWHITEborder refers tooriginalomitted picturedspecimen only;DefenceMinister authorisedimplementingrules,not originalartwork or unknown graphic reconstruction. ElectiontitleFebruary23,2025 preserved;Act16/1993notice and repealAugust23,2024order/Gazette271 preserved; originalbodydateinsideomittedtable remains omitted,not filledfromtitle;21stBundestag bodyfragments and femaleInteriorCommunityMinister retained. SixWZG35(1) notices grant GermantradeDESIGNATIONS equal domesticprotectioninJamaica/RepublicKorea/Nicaragua/Bermuda/Barbados/RepublicParaguay with distinct declarationauthorities/1953,1961,1968versions;not35(3)certificateexemptions or foreigncitizens. WerraSaltActrepeal leaves preexistingrightsUNTouched,includingmineownership/concessions/admissions/permits,not actualprivateconcessions/maps. Securitiesrecordsoffices/checkingoffices/depositorybanksMUSTretainownrecordsUNTILDecember31,2005; historicalexpiry not instructiontodestroyrecordsnow. MaintenanceSecurityAct9(1)sentence3daily-ratenotice preserves2015basis/2017Art4amendment/FROMMay1,2017Annex1table: missingrateamounts not invented. OriginalFootnotes/fussnoten/noindex/standangabe/kommentar/tablewhole-omissionboundaries remain,including internaltext. Sourceexecution/build/retrieval distinct;no currentforce/humanreview certification. Underlyingprivatecopyrightworks,marks/designs/contracts/data/files/conventionsnotcopiedorlicensed."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 8,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文の省略",
+    "types": {
+      "fussnoten": "編集注記",
+      "kommentar": "編集注記",
+      "preformatted table": "ASCII表・枠付き複数セル様式"
+    },
+    "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+    "officialSourceLabel": "公式原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ja/de-gii-schlheim-bkg-20260506175623-dfe140f5d48f.html",
+  "html": "ja/de-gii-schlheim-bkg-20260506175623-dfe140f5d48f.html",
+  "htmlSha256": "0504fe62c30fa1d8243dd6141eb62b0f26fe0e051ea57239f57d52cdf6fad1a2"
+}
