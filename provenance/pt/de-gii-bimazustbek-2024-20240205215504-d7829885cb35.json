@@ -1,0 +1,118 @@
+{
+  "sourceId": "de-gii-bimazustbek-2024-20240205215504-d7829885cb35",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bimazustbek-2024-20240205215504-d7829885cb35.html",
+  "sourceHtmlSha256": "3474360c2cfcae749bb5915aad02f062656f4d587ff5c81081c7608f9d9154bf",
+  "sourceSha256": "d7829885cb35b4cc2f2d6ab8e37530f8a8b13541502581922f08a9c018cabb92",
+  "sourceTextSha256": "af308972f9c99bca9a9790f34c0ea485e2ff2b50bad556902a53d3bc1ab814f3",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR01F0A0024_20240205215504_d7829885cb35",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20240205215504; retrieved 2026-12-13T13:05:42.756660+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2024-01-23",
+  "sourceXmlBuildDate": "20240205215504",
+  "sourceRetrievalAt": "2026-12-13T13:05:42.756660+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "d7829885cb35b4cc2f2d6ab8e37530f8a8b13541502581922f08a9c018cabb92",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bimazustbek-2024-20240205215504-d7829885cb35.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "252c630be85fc5cdbb4f075d33d3a4bb1877408034533ed5b63c99132e712195",
+  "sourceLeafCount": 14,
+  "translatedLeafCount": 14,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T03:16:05.975897+00:00",
+  "verifiedAt": "2026-12-15T03:26:27.584380+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 14,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 4,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 4,
+      "en": 4,
+      "ja": 4,
+      "zh": 4,
+      "es": 4,
+      "fr": 4,
+      "ru": 4,
+      "pt": 4
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T03:13:55.308300+00:00",
+    "reviewScope": "Complete retained wording of exactly twenty-four independently captured German official source snapshots. Three office relocations retain the named historical agencies/ministries, Frankfurt-to-Bonn versus Berlin-to-Bonn and October1 versus September1,1999; omitted postal/phone/fax tables are not reconstructed. Canal1970notice retains Hausen32,00 to downstreamKriegenbrunn48,00 and October30,1970. Electricity2026notice is State-aid APPROVAL without further conditions, not exemption notification/current aid guarantee; precise decision SA.106805/2026/N/2031/C2026/6039 and Act date distinct. EnergyIndustry2024approval applies each bounded28r/28s provision AFTER END of publication day under the approval, not immediate/before-publication effect. Railwayborder discipline applies OUTSIDE BasicLaw territory/nearest chamber, with pending proceedings retaining prior jurisdiction. Historical trade-designation country list is fully retained including Austria-Hungary and Sweden-and-Norway, equal extent of statutory protection, not actual marks/private data. Argentina correction says NOT a party to1968Protocol; Luxembourg1991entry versus1990precedingnotice distinct. Pension adjustment decisions AFTER June30,2002 refer to originally omitted factor table; no factor invented. Realestate2004transfer to ChemnitzSouth-East includes remedies/salary/medical-expense aid/travel/removal/separation/personal-data automation with Finance CONSENT, while2024transfer to BVA is medical-expense matters including objections/court proceedings and associated automation only; no actual private medical/payroll/personal records copied. Historical coin notice preserves denominations1/5/10/50,1950year, literal original inscriptions with full translated meaning, replacement direction/BOTH series valid at source historical context/no modern legal-tender certification. Goethe presidential approval only, not underlying private statutes or medal artwork. Vocational competent body covers Interior sphere and supervised public-law corporations/institutions/foundations. SeaPilot material/premises readinessDecember1,2022 distinctfrom next-monthJanuary1,2023 applicability; two numeric list labels are preserved structural content, not new lexical translation. Insurance2018minimums have correct currency/no conversion:1276000EUR per occurrence,1919000EUR annual aggregate,19200EUR payment security; source digit groups retained and citation page1967 not mislabelled as year.1999radiologyradiationprotection responsibility FROM Labour/SocialOrder TO Environment/Nature/ReactorSafety, details agreed by involved government members and notified Chancelleryhead. Utility-model priorityTaiwan is distinct from Colombia patent priority COMPARABLE in conditions/content to Paris priority, not identical/new geopolitical recognition. Land legislation MAY provide ancillary mortgage-security extinction upon union with ownership, MAY enact later and MAY deem already united mortgages extinguished AT merger; no automatic nationwide rule.1998tonnage tax/40percent NONREMITTANCE of seafarer wage tax by shipowners held ECcompatible, not40percentremittance/actualrecords.2015Government determination under lettera supports relief for applicationyear2015, separate letterb announcement basis. Original source omissions/version dates/creator/license/current-force limits remain. Generating LLM review; no independent human/legal certification."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "9": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "7": "structural-whitespace",
+    "8": "source-identifier",
+    "11": "structural-whitespace",
+    "12": "source-identifier",
+    "15": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 5,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/pt/de-gii-bimazustbek-2024-20240205215504-d7829885cb35.html",
+  "html": "pt/de-gii-bimazustbek-2024-20240205215504-d7829885cb35.html",
+  "htmlSha256": "2d6c672297acb6267511d15048f746988875f222aeb1ef2f2d66799a4d5fcac3"
+}

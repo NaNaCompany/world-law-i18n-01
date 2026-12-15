@@ -1,0 +1,126 @@
+{
+  "sourceId": "de-gii-wsvzustrven-ndg-20260506175402-850917c953ad",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wsvzustrven-ndg-20260506175402-850917c953ad.html",
+  "sourceHtmlSha256": "292adf7df8bfb5c5fa4edbd5519de298bf2a714d07576ae60cb850472590b027",
+  "sourceSha256": "850917c953adb4af77e24cdd75b93fb6967faad8bd84e093b010838b265ac86c",
+  "sourceTextSha256": "4f219c22cb31ad1613ada1bbbba98d37a3edf4df10e38668e5ffeaf2e8fa811e",
+  "sourceLanguage": "de",
+  "targetLanguage": "es",
+  "revisionIdentifier": "BJNR122300016_20260506175402_850917c953ad",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175402; retrieved 2026-12-13T22:57:26.967027+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2016-05-24",
+  "sourceXmlBuildDate": "20260506175402",
+  "sourceRetrievalAt": "2026-12-13T22:57:26.967027+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "850917c953adb4af77e24cdd75b93fb6967faad8bd84e093b010838b265ac86c",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wsvzustrven-ndg-20260506175402-850917c953ad.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "55f5be1dcd1a050c49236c8ad16f3253de4c22f24db2a02ce1c331aa505d337e",
+  "sourceLeafCount": 10,
+  "translatedLeafCount": 10,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T02:50:41.440881+00:00",
+  "verifiedAt": "2026-12-15T03:26:27.584380+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 10,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 2,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 2,
+      "en": 2,
+      "ja": 2,
+      "zh": 2,
+      "es": 2,
+      "fr": 2,
+      "ru": 2,
+      "pt": 2
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T02:49:23.985004+00:00",
+    "reviewScope": "Complete retained wording of exactly twenty-four independently captured German official instruments. Historical uniform authority delegation excludes form/colour/equipment from Railway-board subdelegation. Tax data technical readiness first from December2023, not actual data. WSV regulation authority is without Bundesrat consent and limited to Articles1–24 competence reorganisation. Two presidential decrees approve amendments/recast constitutions and order official publication; underlying private constitutions/insignia/artwork not reproduced or licensed. Three canal notices retain distinct endpoints, including Fürth landing where specified, decimal-comma kilometre positions and March1968/June1972/September1972 opening dates. Energy/excise exemption NOTIFICATIONS expire at END December31,2023; tax relief53a(6) and remission/reimbursement/rebate of electricity tax10 remain distinct. Historic 50pfennig1950 coin notice retains literal inscription twice with complete translated meaning, other features unchanged, and unrestricted circulation of1949coins. 2pfennig notice retains ordered paragraphs, smooth rim, steel core/copper BOTH sides, diameter19,25mm versus mass2,9g, existing coins valid, government representative issuance; no modern currency conversion/image. EGBGB Protocol notices have Georgia/1996 versus RussianFederation/1999; no missing country list added. Patent priority is for Germans based on first GermanPatentOffice invention filing and local filing in effective-control area of Taiwan authorities, without new geopolitical/status assertion. Bundestag rules adoption includes only annexes requiring Bundestag decision and adaptation BY July31,2010 in light of recent case-law. Chemicals notices preserve Norway/Sweden/Liechtenstein distinct effective national-transposition dates, seventh amendment92/32 to67/548. Austrian plant protection covers German nationals OR domestic domicile/seat and only eligible species. Insurance office moved FROM Berlin TO Bonn effective October1999; omitted contact table not reconstructed. Bundestag decisionJuly1999 versus operationalSeptember1999 distinct. Dental maximums are reduced BY5percent, not TO5percent, with ZERO2003 change rate instead of ministerial rate. Railway relief starts February25,2023 AFTER Commission compatibility finding. Original figures/tables/editorial notes remain omitted with localized notices; publication/build/retrieval never treated as present force or new enactment. Generating LLM review, no human/legal certification."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "11": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "9": "structural-whitespace",
+    "10": "source-identifier",
+    "13": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 3,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del original",
+    "types": {
+      "fussnoten": "Notas editoriales",
+      "kommentar": "Notas editoriales",
+      "preformatted table": "Tabla ASCII o formulario multicelda enmarcado"
+    },
+    "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/de-gii-wsvzustrven-ndg-20260506175402-850917c953ad.html",
+  "html": "es/de-gii-wsvzustrven-ndg-20260506175402-850917c953ad.html",
+  "htmlSha256": "20e360ff5edb19f7969de94a928263e2556c029a4eefde9816bee891eaa054dd"
+}

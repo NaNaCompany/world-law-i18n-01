@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-15T02:26:32.963549+00:00",
+  "verifiedAt": "2026-12-15T03:28:15.414429+00:00",
   "ok": true,
   "capacityAccounting": "self-inclusive-final-UTF8-bytes",
-  "sourceDocuments": 478,
-  "translations": 3824,
-  "retainedTranslatedLeaves": 75544,
+  "sourceDocuments": 526,
+  "translations": 4208,
+  "retainedTranslatedLeaves": 80328,
   "sourceMonetaryQuantityChecks": 200,
   "sourceUnitBasisChecks": 88,
   "sourceLiteralReferenceChecks": 232,
@@ -678,6 +678,26 @@
     "sourceBoundProperNameExceptions": 2,
     "reviewedTranslatedLexicalLeafIntegrity": 718
   },
+  "GermanSourceBoundTwentyFourAuthorityCoinsChecks": {
+    "reviewedFullOperativeClauseChecks": 344,
+    "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 136,
+    "sourceBoundPhysicalQuantityUnitChecks": 16,
+    "exactInscriptionReferencesWithTranslatedMeaning": 16,
+    "sourceBoundOriginalGermanMeaningAnchors": 928,
+    "sourceExecutionBuildRetrievalNoticeChecks": 576,
+    "preservedNonlexicalLabels": 192,
+    "reviewedTranslatedLexicalLeafIntegrity": 744
+  },
+  "GermanSourceBoundTwentyFourRelocationInsuranceChecks": {
+    "reviewedFullOperativeClauseChecks": 440,
+    "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 184,
+    "sourceBoundMonetaryAmountBasisChecks": 24,
+    "exactInscriptionReferencesWithTranslatedMeaning": 56,
+    "sourceBoundOriginalGermanMeaningAnchors": 1160,
+    "sourceExecutionBuildRetrievalNoticeChecks": 576,
+    "preservedNonlexicalLabels": 208,
+    "reviewedTranslatedLexicalLeafIntegrity": 808
+  },
   "USTitle13V12SectionsWithRawProjectionVerification": 65,
   "USOwnSourceTitleAttributionChecks": 1672,
   "nonCanonicalUSOwnTitle13PlaceholderCandidates": 5,
@@ -691,9 +711,9 @@
     "nonapplication2284b2": 8,
     "SupremeCourtReviewMay": 8
   },
-  "htmlPages": 3835,
-  "localLinksChecked": 76612,
-  "sitemapUrls": 3835,
+  "htmlPages": 4219,
+  "localLinksChecked": 84292,
+  "sitemapUrls": 4219,
   "queueDocuments": 23164,
   "queueTranslations": 185312,
   "sourceNoBodyDocuments": 174,
@@ -704,8 +724,8 @@
   "blockedSemanticExclusionReviewTranslations": 96,
   "unchangedV1SemanticSourcesCleared": 6,
   "queuedLegacyReview": 400,
-  "sourceBytes": 353726172,
-  "maximumFileBytes": 62281611,
+  "sourceBytes": 372414221,
+  "maximumFileBytes": 62306848,
   "writeRoot": "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01",
   "ownedOutputPathsOnly": true,
   "checks": [
@@ -732,13 +752,13 @@
     "search indexing"
   ],
   "generatedOutputCoherence": {
-    "files": 5437,
-    "rawFileSetSha256": "85f45a00c2a913a45a01ccc9f5c31e34784b2224884ba5769e150281e398626b",
+    "files": 5970,
+    "rawFileSetSha256": "58072991ff4f5182093e77022fb0516e61e51f8008f8a8067559320573fc80fe",
     "controlRawSha256": {
-      "batch-manifest.json": "61573f3e9f23c3fd1afdc53912d3e99ad7b50bc8748d556f15a8007c8ebcb5b0",
-      "translation-catalog.json": "f1cb577718539855fa9c09dc35005a31e8bd55d2441a579a767bd91ce6d58a16",
-      "translation-queue.json": "a9bae927724c7615d727f2c29cbc5c4649082acd3883dea5b390581a7cd6c554",
-      "sitemap.xml": "be6773ed300b7ab7b7fde7f4fa68048dc6c8cd2a2fca7c0f24288158c61d6e18"
+      "batch-manifest.json": "035b2717a48d1e0818472627cb3eddb4ec001d5517e81f750f878fdf5aad18dd",
+      "translation-catalog.json": "6c0b00afed0a4bbe2d230b3605e5a7d617c3a78e710b4223d1eb3c32b1a49ecf",
+      "translation-queue.json": "714e4cacdea8209102f48dd81f31f0fbd58a0ba7b1afcadc16aaca3febabc1de",
+      "sitemap.xml": "3c56289a356f35dba946c6930c4d25e7b604f0965e3c52cb965eadb46c62bbd3"
     },
     "sourceBodyHtmlAndScriptBytesUnchangedAtEnd": true
   }

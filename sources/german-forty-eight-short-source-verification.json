@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T03:23:33.549445+00:00",
+  "stage": "actual-registered-forty-eight-source-full-semantic-replay-not-public-complete",
+  "priorCompleteRelease": "ce6e9c5eb768ccab9c02c5c7c2acb157ca2b5a84",
+  "sourceCases": 48,
+  "actualDraftMappings": 384,
+  "semanticConditions": 1216,
+  "combinedNegativeCases": 4832,
+  "numericPreservingMeaningInversions": 336,
+  "actualTranslatedLexicalLeafOccurrences": 1552,
+  "preservedNonlexicalOccurrences": 400,
+  "preservedNumericListLabelOccurrences": 16,
+  "newGeneralLiteralDateCurrencyNamespaceOrProperNameExceptions": 0,
+  "allActualSourcesAndMappingsMatchPrivateHashBindingsBeforeAndAfter": true,
+  "builderAndSourceRoleCountDefinitionUnchanged": true,
+  "priorTerritorialDispatcherUnchanged": true,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "groups": [
+    {
+      "privateGroup": 138,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 512,
+      "negativeCases": 2304,
+      "numericPreservingMeaningInversions": 136,
+      "publicProofPath": "sources/german-twenty-four-authority-coins-verification.json",
+      "publicProofSha256": "9325978c6ef7274940764fc7926649cd90bef60507165e2317fd2568aa0fae3d",
+      "positiveTotals": {
+        "reviewedFullOperativeClauseChecks": 344,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 136,
+        "sourceBoundPhysicalQuantityUnitChecks": 16,
+        "exactInscriptionReferencesWithTranslatedMeaning": 16,
+        "sourceBoundOriginalGermanMeaningAnchors": 928,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 192,
+        "reviewedTranslatedLexicalLeafIntegrity": 744
+      }
+    },
+    {
+      "privateGroup": 139,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 704,
+      "negativeCases": 2528,
+      "numericPreservingMeaningInversions": 200,
+      "publicProofPath": "sources/german-twenty-four-relocation-insurance-verification.json",
+      "publicProofSha256": "87d35e0afa8fb6302bf20c629dcc8fb6eaecc6fabd0a34073931e91c53fd0254",
+      "positiveTotals": {
+        "reviewedFullOperativeClauseChecks": 440,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 184,
+        "sourceBoundMonetaryAmountBasisChecks": 24,
+        "exactInscriptionReferencesWithTranslatedMeaning": 56,
+        "sourceBoundOriginalGermanMeaningAnchors": 1160,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 208,
+        "reviewedTranslatedLexicalLeafIntegrity": 808
+      }
+    }
+  ]
+}
