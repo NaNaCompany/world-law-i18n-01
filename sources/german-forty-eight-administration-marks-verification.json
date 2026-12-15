@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T13:38:08.057697+00:00",
+  "stage": "registered-forty-eight-source-full-semantic-replay-not-public-complete",
+  "repositoryPolicyRegistered": true,
+  "priorCompleteRelease": "9920b5ed98f1009b436b0238c831b61c078204cf",
+  "sourceCases": 48,
+  "actualDraftMappings": 384,
+  "semanticConditions": 384,
+  "combinedNegativeCases": 11810,
+  "numericPreservingMeaningInversions": 384,
+  "actualTranslatedLexicalLeafOccurrences": 2154,
+  "preservedNonlexicalOccurrences": 376,
+  "translatedStructuralLabelOccurrences": 1416,
+  "totalNonlexicalOccurrences": 1792,
+  "preservedNumericListLabelOccurrences": 208,
+  "newGeneralLiteralDateCurrencyNamespaceExceptions": 0,
+  "newSourceBoundProperNameOccurrences": 38,
+  "preservedGermanConstitutiveTitlesWithActualTranslatedGlosses": 0,
+  "embeddedNamedEntityBindingsWithActualTranslatedWording": 16,
+  "groups": [
+    {
+      "privateGroup": 154,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 192,
+      "negativeCases": 5712,
+      "numericPreservingMeaningInversions": 192,
+      "publicProofPath": "sources/german-twenty-four-administration-transition-scope-verification.json",
+      "publicProofSha256": "86417f4bb34c5d7f172e1c9f0d1012c5d83cd555fd9d244275c026df18711d3d",
+      "positiveTotals": {
+        "independentAuthorityExceptionEligibilityTemporalConditions": 192,
+        "reviewedFullOperativeClauseChecks": 1968,
+        "sourceBoundOriginalGermanMeaningAnchors": 192,
+        "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+        "sourceBoundTranslatedStructuralLabelChecks": 784,
+        "sourceBoundProperNameExceptions": 16,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 176
+      }
+    },
+    {
+      "privateGroup": 155,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 192,
+      "negativeCases": 6098,
+      "numericPreservingMeaningInversions": 192,
+      "publicProofPath": "sources/german-twenty-four-marks-delegation-scope-verification.json",
+      "publicProofSha256": "98f4e1485b4efd6ed35617b15f179523cdaf8353ef9cf991b2cc914f5b1d3a27",
+      "positiveTotals": {
+        "independentAuthorityExceptionEligibilityTemporalConditions": 192,
+        "reviewedFullOperativeClauseChecks": 2016,
+        "sourceBoundOriginalGermanMeaningAnchors": 192,
+        "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 16,
+        "sourceBoundTranslatedStructuralLabelChecks": 632,
+        "sourceBoundProperNameExceptions": 22,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 200
+      }
+    }
+  ],
+  "sourceOrParentOrMainWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

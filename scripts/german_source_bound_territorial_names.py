@@ -44,7 +44,9 @@ def preserved_proper_names(source,mapping,lang,values):
  import german_twenty_four_publication_designation_scope_review as tenth
  import german_twenty_four_conditions_continuity_scope_review as eleventh
  import german_twenty_four_treasury_procedure_scope_review as twelfth
- return dispatch_twelve(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,source,mapping,lang,values)
+ import german_twenty_four_administration_transition_scope_review as thirteenth
+ import german_twenty_four_marks_delegation_scope_review as fourteenth
+ return dispatch_fourteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,source,mapping,lang,values)
 
 def dispatch_ten(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,source,mapping,lang,values):
  modules=(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth)
@@ -63,3 +65,12 @@ def dispatch_twelve(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,t
  if ID in eleventh.BIND:return eleventh.preserved_proper_names(source,mapping,lang,values)
  if ID in twelfth.BIND:return twelfth.preserved_proper_names(source,mapping,lang,values)
  return dispatch_ten(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,source,mapping,lang,values)
+
+def dispatch_fourteen(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,source,mapping,lang,values):
+ modules=(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth)
+ sets=[set(module.BIND) for module in modules]
+ assert all(not sets[a]&sets[b] for a in range(14) for b in range(a+1,14))
+ ID=mapping['sourceId']
+ if ID in thirteenth.BIND:return thirteenth.preserved_proper_names(source,mapping,lang,values)
+ if ID in fourteenth.BIND:return fourteenth.preserved_proper_names(source,mapping,lang,values)
+ return dispatch_twelve(first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,source,mapping,lang,values)

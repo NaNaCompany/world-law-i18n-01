@@ -1,0 +1,4657 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T13:38:00.781612+00:00",
+  "stage": "actual-registered-source-and-mapping-full-replay",
+  "repositoryPolicyRegistered": true,
+  "actualSourceCapsulesAndMappingsReadFromRepository": true,
+  "sourceCases": 24,
+  "actualTargetDraftMappings": 192,
+  "sourceModuleSha256": "c0826b8b44394f91e99f950feb26fdb212dd22231d0c074cbb5484bf8b4feab4",
+  "mappingAssemblySha256": "ad94786d9d57c7b61339e64428754cb9740e76910c7b4892b60c71e2bdce46b7",
+  "independentMeaningConditions": 192,
+  "semanticCheckCounters": {
+    "independentAuthorityExceptionEligibilityTemporalConditions": 192,
+    "reviewedFullOperativeClauseChecks": 1968,
+    "sourceBoundOriginalGermanMeaningAnchors": 192,
+    "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+    "sourceBoundTranslatedStructuralLabelChecks": 784,
+    "sourceBoundProperNameExceptions": 16,
+    "sourceExecutionBuildRetrievalNoticeChecks": 576,
+    "preservedNonlexicalLabels": 176
+  },
+  "numericPreservingMeaningInversionsRejected": 192,
+  "negativeChecksRejected": 5712,
+  "negativeCountsByKind": {
+    "whole-reviewed-leaf-hash": 1008,
+    "whole-operative-leaf-content": 1008,
+    "raw-German-copy-instead-of-translation": 992,
+    "numeric-preserving-meaning-inversion": 192,
+    "source-binding-sourcePublishedCommit": 192,
+    "source-binding-sourceRepository": 192,
+    "source-binding-sourceSha256": 192,
+    "source-binding-sourceHtmlSha256": 192,
+    "source-language-added-as-target": 192,
+    "invented-human-review": 192,
+    "injected-proper-name-exception": 192,
+    "edition-notice-alteration": 192,
+    "omission-notice-alteration": 192,
+    "untranslated-structural-caption": 784
+  },
+  "actualTranslatedLexicalLeafOccurrences": 992,
+  "preservedProperNameOccurrencesNotTranslatedWording": 16,
+  "repositoryWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "documents": [
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "mappingSha256": "a593701990944baf5006087145a24f80263b5230172c2fa01a9f74b4cc03490a",
+      "sourceCaptureSha256": "4caca4f535436dab80e1a66ca5e712a2fee39079aab3bcc0d1cec8368055b251",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 3,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "mappingSha256": "80fd7f0ee8e3275c907589730f1fc71c211a778c79108d28075fe916cdafd858",
+      "sourceCaptureSha256": "6cf08b4467443c0ece2c205171f7f73ed124be5f3df8f5cb48272bfa9698f1bb",
+      "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "mappingSha256": "f2b5126c70f023d89ceb4273f02b5720d43b54f7fd80fe4fd37972caca15b264",
+      "sourceCaptureSha256": "c68f0d9f072d68719df171d0eaab484ff4dcb71fd3592861a3e9fe967b36cb2c",
+      "sourcePublishedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "mappingSha256": "d8f1727f7ced0b49509d764703490b838f255a1abff8d15d7431e8539752a513",
+      "sourceCaptureSha256": "d0540e62da29a8ebee84dfe21289c9752521df2aa92924336d5af23fcb78f250",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "mappingSha256": "b919dc92aa3ca156094701cc57091a58f59ba3db9cd04248a4a4a5a803757c05",
+      "sourceCaptureSha256": "bb7bff48e111f626e707bf24ee8c00359fa62ced41b47ff51f0320188ec2833b",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "mappingSha256": "b18ce2c59a145aa7805e01428747b4148fe3b59f11febb0a47574abebf54de48",
+      "sourceCaptureSha256": "432350fea9e92d58a9a325820a47a3387c62a41d879710b1576b01b641fb6620",
+      "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "mappingSha256": "f3c994e7b14148ec3eb59478bca79a91677d42d8bc2659d7fd8d102a8a1617ed",
+      "sourceCaptureSha256": "af6e45c1047d2328132dba092090512b0491bfac08e8969beadb7430d655c1ec",
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 12,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 6,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 6
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 12,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 12,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 3,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 9,
+          "properNamesNotTranslatedWords": 3
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 4,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 4
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 12,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 3,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 3
+          },
+          "actualTranslatedLexicalLeaves": 9,
+          "properNamesNotTranslatedWords": 3
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "mappingSha256": "ea86b97493b108126bbf18805f4586edfa3c8e3dcd0a6cd8c97bda68400888ae",
+      "sourceCaptureSha256": "624086836d7613aa9f5d41ed02ea98c741f12190fc36c903f9440330f51ce399",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "mappingSha256": "5b8d61d4d5ebc5627eba0b36bda13765d192d690ea07e46471b62493362ea449",
+      "sourceCaptureSha256": "0c2b2625283287c268043465fe9c1ac8cbee3799802153b46f072b33abc54294",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "mappingSha256": "8939d4a29774eb862affd7d3ef587066104c15a5b436d32998d2619f3cadff46",
+      "sourceCaptureSha256": "fc2265aa714e457095bb60f91472f9b07a2e01df2d5c46cae077e9fcfa633ba4",
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "mappingSha256": "84c39f5269303a1c583d927b5e6c1e2c8959222b0214f0e7b31ac57a8d0a803a",
+      "sourceCaptureSha256": "6703aa1bbcbb03ca9c7ccd88168812644817a576518a2f0a841868996e0f14e6",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 15,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 0,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 7
+          },
+          "actualTranslatedLexicalLeaves": 8,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "mappingSha256": "683a127aa620941469f80fef8ba99f0930229b7fb34096546be88098fd6548b8",
+      "sourceCaptureSha256": "fa6ee99f21bdbd00c0a23e9888129be2a1de1b3dc9ccb3470502f7f8e24eb239",
+      "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "mappingSha256": "dec6cfd3622c3ba970e507600a70ca85f1f4e0f4bc6fa6df293708743faa2891",
+      "sourceCaptureSha256": "98809b8719feeaf518c52f1a9df7d4a67956f0ccabdcac559c3779f67556c82e",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "mappingSha256": "0ac49f5967dc5ea3cc7915022fbd24c528e4bf69d1ce699ae54b9fdf5278b6b7",
+      "sourceCaptureSha256": "cdd77d251423553c7902a8a07ff3012402039692bd0303053302c15c7c735aa5",
+      "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "mappingSha256": "ede86e9a2b037dfd6651630b993c775c1b00832d313c65b8786213461d3a91ea",
+      "sourceCaptureSha256": "672c881d8194db9cabb901cb82315e5367bde1290d2067acb27262d47829bca3",
+      "sourcePublishedCommit": "faf96211d2b03d11e633f31cb628fa3a5b34d9c7",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 12,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 7,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "mappingSha256": "f9c807120c57d1e234346b2a33fe19a7a57ea2c6a7158b302736ed023fbe6302",
+      "sourceCaptureSha256": "c88f0e45ca6daebba0b45a78e30b1a940ec7cd6fb66bfe5d138d284273f204bf",
+      "sourcePublishedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 11,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 6,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "mappingSha256": "090e4600b21da6f94df91614c646d09f5680eb0491a371bf2621d177ed97a9bb",
+      "sourceCaptureSha256": "7846d91b1a8706c8e6bd7359994038950de6d77422069a554f7a07f7f29a566c",
+      "sourcePublishedCommit": "bf725a810ee9653674461b31edce763728c63e5c",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "mappingSha256": "87549e141eff3798c9d9e0480c24c1baa07184a8a1e54b64d50706dfa0fa65c6",
+      "sourceCaptureSha256": "b25cb60aa84f6f4f6dcd0153267a045cfb3facac0718a74d54ec883da53415a8",
+      "sourcePublishedCommit": "bc0a837f58ba03a2bdae9111a3abcee389f7fb33",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "mappingSha256": "ae6cc0e8da4cfead28830571635be56a918005ed4bff74c7949b0f4c3e59f45d",
+      "sourceCaptureSha256": "bc6960971b555f585b0f8f2abb2b82ecc24fa70b5237922435560e30e71e704e",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "mappingSha256": "bb03522a54c57b946f3eed12d8d6bc6480a915d0279d8a82f813b58b44a7bf64",
+      "sourceCaptureSha256": "2aaa68fd1938111339ca8c1e3200cfbbf3f08c4d3f949971e7c46fa82d921e7a",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 0
+          },
+          "actualTranslatedLexicalLeaves": 5,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "mappingSha256": "16b4b895ab1c1cc8d56e46ce1f9ec262a46809fd652ba26b8f3bd7c0053d87b5",
+      "sourceCaptureSha256": "6ea9beb4ac19a17587ebf6d664eec150e376331b7d9f49491ad70d88265251ef",
+      "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 1,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 2
+          },
+          "actualTranslatedLexicalLeaves": 6,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "mappingSha256": "8d472498c57fbaa6ccc06bee8e1097c89c9839fffd3cad19bc44a0e8d3628e95",
+      "sourceCaptureSha256": "39ca02e062d1e6ac2c8a844c4b21b23ba154c635c239ecd1893e20c5aa3f0065",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 9,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 4,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "mappingSha256": "df0b43c9adaf8714ed261bc22fd51d3890c07749d07ca40acd2cf8441289086b",
+      "sourceCaptureSha256": "778bd7c669a04424117a4735acaa89f9458b7ef70fa926c5371cdcd91772ed00",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 5,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 4,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "mappingSha256": "ac6f9456e1468c889845be7d25fac8ef3dfc64c6108b9546de169942c1242148",
+      "sourceCaptureSha256": "0be19cfe10945ee88b00c7262f0e3df07b33189e50a4fd9a832785efd98cc302",
+      "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "targets": [
+        {
+          "language": "ko",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "en",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ja",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "zh",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "es",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "fr",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "ru",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        },
+        {
+          "language": "pt",
+          "semanticCheckCounters": {
+            "independentAuthorityExceptionEligibilityTemporalConditions": 1,
+            "reviewedFullOperativeClauseChecks": 10,
+            "sourceBoundOriginalGermanMeaningAnchors": 1,
+            "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 0,
+            "sourceBoundTranslatedStructuralLabelChecks": 2,
+            "sourceBoundProperNameExceptions": 0,
+            "sourceExecutionBuildRetrievalNoticeChecks": 3,
+            "preservedNonlexicalLabels": 1
+          },
+          "actualTranslatedLexicalLeaves": 7,
+          "properNamesNotTranslatedWords": 0
+        }
+      ]
+    }
+  ],
+  "actualMeaningInversionTests": [
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "ko",
+      "leafId": 15,
+      "originalPhrase": "임의보험료",
+      "rejectedMeaningInversion": "강제보험료",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "en",
+      "leafId": 15,
+      "originalPhrase": "voluntary contributions",
+      "rejectedMeaningInversion": "compulsory contributions",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "ja",
+      "leafId": 15,
+      "originalPhrase": "任意保険料",
+      "rejectedMeaningInversion": "強制保険料",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "zh",
+      "leafId": 15,
+      "originalPhrase": "自愿缴费",
+      "rejectedMeaningInversion": "强制缴费",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "es",
+      "leafId": 15,
+      "originalPhrase": "cotizaciones voluntarias",
+      "rejectedMeaningInversion": "cotizaciones obligatorias",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "fr",
+      "leafId": 15,
+      "originalPhrase": "cotisations volontaires",
+      "rejectedMeaningInversion": "cotisations obligatoires",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "ru",
+      "leafId": 15,
+      "originalPhrase": "добровольных взносов",
+      "rejectedMeaningInversion": "обязательных взносов",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-beitrsrv-ba-ndg-20120625150736-bb5aa1697c32",
+      "language": "pt",
+      "leafId": 15,
+      "originalPhrase": "contribuições voluntárias",
+      "rejectedMeaningInversion": "contribuições obrigatórias",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "ko",
+      "leafId": 29,
+      "originalPhrase": "공포한 달의 다음 달 첫날",
+      "rejectedMeaningInversion": "공포 다음 날",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "en",
+      "leafId": 29,
+      "originalPhrase": "the first day of the month following promulgation",
+      "rejectedMeaningInversion": "the day following promulgation",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "ja",
+      "leafId": 29,
+      "originalPhrase": "公布の翌月の初日",
+      "rejectedMeaningInversion": "公布の翌日",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "zh",
+      "leafId": 29,
+      "originalPhrase": "公布后的下一个月首日",
+      "rejectedMeaningInversion": "公布后的次日",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "es",
+      "leafId": 29,
+      "originalPhrase": "el primer día del mes siguiente al de su promulgación",
+      "rejectedMeaningInversion": "el día siguiente al de su promulgación",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "fr",
+      "leafId": 29,
+      "originalPhrase": "le premier jour du mois suivant sa promulgation",
+      "rejectedMeaningInversion": "le lendemain de sa promulgation",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "ru",
+      "leafId": 29,
+      "originalPhrase": "в первый день месяца, следующего за обнародованием",
+      "rejectedMeaningInversion": "на следующий день после обнародования",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-gewebeg-20190903212006-69f9309d6619",
+      "language": "pt",
+      "leafId": 29,
+      "originalPhrase": "no primeiro dia do mês seguinte ao da sua promulgação",
+      "rejectedMeaningInversion": "no dia seguinte ao da sua promulgação",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "ko",
+      "leafId": 17,
+      "originalPhrase": "첨부된 정관",
+      "rejectedMeaningInversion": "첨부되지 않은 정관",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "en",
+      "leafId": 17,
+      "originalPhrase": "the annexed statutes",
+      "rejectedMeaningInversion": "statutes not annexed",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "ja",
+      "leafId": 17,
+      "originalPhrase": "添付の定款",
+      "rejectedMeaningInversion": "添付されていない定款",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "zh",
+      "leafId": 17,
+      "originalPhrase": "所附章程",
+      "rejectedMeaningInversion": "未附章程",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "es",
+      "leafId": 17,
+      "originalPhrase": "los estatutos adjuntos",
+      "rejectedMeaningInversion": "los estatutos no adjuntos",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "fr",
+      "leafId": 17,
+      "originalPhrase": "les statuts ci-joints",
+      "rejectedMeaningInversion": "les statuts non joints",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "ru",
+      "leafId": 17,
+      "originalPhrase": "прилагаемый устав",
+      "rejectedMeaningInversion": "неприлагаемый устав",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-findasav-20261012215505-956efead0ba7",
+      "language": "pt",
+      "leafId": 17,
+      "originalPhrase": "os estatutos anexos",
+      "rejectedMeaningInversion": "os estatutos não anexos",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "ko",
+      "leafId": 17,
+      "originalPhrase": "적용을 확정하는 경우",
+      "rejectedMeaningInversion": "적용을 확정하지 않아도",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "en",
+      "leafId": 17,
+      "originalPhrase": "if the Land of Berlin determines",
+      "rejectedMeaningInversion": "even if the Land of Berlin does not determine",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "ja",
+      "leafId": 17,
+      "originalPhrase": "適用を確定した場合",
+      "rejectedMeaningInversion": "適用を確定しない場合でも",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "zh",
+      "leafId": 17,
+      "originalPhrase": "柏林州确定本法适用的",
+      "rejectedMeaningInversion": "即使柏林州未确定本法适用",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "es",
+      "leafId": 17,
+      "originalPhrase": "siempre que dicho Land determine",
+      "rejectedMeaningInversion": "aunque dicho Land no determine",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "fr",
+      "leafId": 17,
+      "originalPhrase": "si celui-ci constate",
+      "rejectedMeaningInversion": "même si celui-ci ne constate pas",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "ru",
+      "leafId": 17,
+      "originalPhrase": "если земля Берлин установит",
+      "rejectedMeaningInversion": "даже если земля Берлин не установит",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sv-bkitag-20120625151345-d898a33bb4b0",
+      "language": "pt",
+      "leafId": 17,
+      "originalPhrase": "se este determinar",
+      "rejectedMeaningInversion": "mesmo que este não determine",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "ko",
+      "leafId": 14,
+      "originalPhrase": "실시를 중단한다",
+      "rejectedMeaningInversion": "실시를 계속한다",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "en",
+      "leafId": 14,
+      "originalPhrase": "is discontinued",
+      "rejectedMeaningInversion": "is continued",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "ja",
+      "leafId": 14,
+      "originalPhrase": "実施を中止する",
+      "rejectedMeaningInversion": "実施を継続する",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "zh",
+      "leafId": 14,
+      "originalPhrase": "停止实施",
+      "rejectedMeaningInversion": "继续实施",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "es",
+      "leafId": 14,
+      "originalPhrase": "Se suspende",
+      "rejectedMeaningInversion": "Se continúa",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "fr",
+      "leafId": 14,
+      "originalPhrase": "est arrêtée",
+      "rejectedMeaningInversion": "est poursuivie",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "ru",
+      "leafId": 14,
+      "originalPhrase": "прекращается",
+      "rejectedMeaningInversion": "продолжается",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-ststatg1995-3v-20260506175139-b1cc18376b2f",
+      "language": "pt",
+      "leafId": 14,
+      "originalPhrase": "Cessa",
+      "rejectedMeaningInversion": "Prossegue",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "ko",
+      "leafId": 17,
+      "originalPhrase": "쾰른에서 본으로",
+      "rejectedMeaningInversion": "본에서 쾰른으로",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "en",
+      "leafId": 17,
+      "originalPhrase": "from Cologne to Bonn",
+      "rejectedMeaningInversion": "from Bonn to Cologne",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "ja",
+      "leafId": 17,
+      "originalPhrase": "ケルンからボンへ",
+      "rejectedMeaningInversion": "ボンからケルンへ",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "zh",
+      "leafId": 17,
+      "originalPhrase": "由科隆迁往波恩",
+      "rejectedMeaningInversion": "由波恩迁往科隆",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "es",
+      "leafId": 17,
+      "originalPhrase": "de Colonia a Bonn",
+      "rejectedMeaningInversion": "de Bonn a Colonia",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "fr",
+      "leafId": 17,
+      "originalPhrase": "de Cologne à Bonn",
+      "rejectedMeaningInversion": "de Bonn à Cologne",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "ru",
+      "leafId": 17,
+      "originalPhrase": "из Кёльна в Бонн",
+      "rejectedMeaningInversion": "из Бонна в Кёльн",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-dw-svv-20260506175144-648363e8c24b",
+      "language": "pt",
+      "leafId": 17,
+      "originalPhrase": "de Colónia para Bona",
+      "rejectedMeaningInversion": "de Bona para Colónia",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "ko",
+      "leafId": 9,
+      "originalPhrase": "상호주의가 보장됨",
+      "rejectedMeaningInversion": "상호주의가 보장되지 않음",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "en",
+      "leafId": 9,
+      "originalPhrase": "reciprocity within the meaning of that Act is guaranteed",
+      "rejectedMeaningInversion": "reciprocity within the meaning of that Act is not guaranteed",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "ja",
+      "leafId": 9,
+      "originalPhrase": "相互主義が保証されている",
+      "rejectedMeaningInversion": "相互主義が保証されていない",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "zh",
+      "leafId": 9,
+      "originalPhrase": "互惠关系得到保证",
+      "rejectedMeaningInversion": "互惠关系未得到保证",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "es",
+      "leafId": 9,
+      "originalPhrase": "está garantizada",
+      "rejectedMeaningInversion": "no está garantizada",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "fr",
+      "leafId": 9,
+      "originalPhrase": "est garantie",
+      "rejectedMeaningInversion": "n’est pas garantie",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "ru",
+      "leafId": 9,
+      "originalPhrase": "гарантируется",
+      "rejectedMeaningInversion": "не гарантируется",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-aug-1abs2bek-07-1987-20260506175646-64840ea6884b",
+      "language": "pt",
+      "leafId": 9,
+      "originalPhrase": "está garantida",
+      "rejectedMeaningInversion": "não está garantida",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "ko",
+      "leafId": 15,
+      "originalPhrase": "자료전송을 정지한다",
+      "rejectedMeaningInversion": "자료전송을 계속한다",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "en",
+      "leafId": 15,
+      "originalPhrase": "are suspended",
+      "rejectedMeaningInversion": "are continued",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "ja",
+      "leafId": 15,
+      "originalPhrase": "データ送信を停止する",
+      "rejectedMeaningInversion": "データ送信を継続する",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "zh",
+      "leafId": 15,
+      "originalPhrase": "暂停",
+      "rejectedMeaningInversion": "继续",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "es",
+      "leafId": 15,
+      "originalPhrase": "Se suspenden",
+      "rejectedMeaningInversion": "Se continúan",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "fr",
+      "leafId": 15,
+      "originalPhrase": "sont suspendues",
+      "rejectedMeaningInversion": "sont poursuivies",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "ru",
+      "leafId": 15,
+      "originalPhrase": "приостанавливается",
+      "rejectedMeaningInversion": "продолжается",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-zensg2021aussv-20201207213011-e9a6bebf3d22",
+      "language": "pt",
+      "leafId": 15,
+      "originalPhrase": "São suspensas",
+      "rejectedMeaningInversion": "São continuadas",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "ko",
+      "leafId": 27,
+      "originalPhrase": "새 선거 때부터만",
+      "rejectedMeaningInversion": "새 선거 전부터",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "en",
+      "leafId": 27,
+      "originalPhrase": "only upon their new election",
+      "rejectedMeaningInversion": "before their new election",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "ja",
+      "leafId": 27,
+      "originalPhrase": "その新たな選挙の時から初めて",
+      "rejectedMeaningInversion": "その新たな選挙より前から",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "zh",
+      "leafId": 27,
+      "originalPhrase": "仅在其重新选举时开始",
+      "rejectedMeaningInversion": "在其重新选举之前已经",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "es",
+      "leafId": 27,
+      "originalPhrase": "solo será aplicable cuando sean elegidos de nuevo",
+      "rejectedMeaningInversion": "será aplicable antes de que sean elegidos de nuevo",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "fr",
+      "leafId": 27,
+      "originalPhrase": "ne s’applique que lors de leur nouvelle élection",
+      "rejectedMeaningInversion": "s’applique avant leur nouvelle élection",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "ru",
+      "leafId": 27,
+      "originalPhrase": "только при их новых выборах",
+      "rejectedMeaningInversion": "ещё до их новых выборов",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-betrvrg-20260506175548-20045ba1f11d",
+      "language": "pt",
+      "leafId": 27,
+      "originalPhrase": "só se aplica na sua nova eleição",
+      "rejectedMeaningInversion": "aplica-se antes da sua nova eleição",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "ko",
+      "leafId": 13,
+      "originalPhrase": "시행 전에 이미",
+      "rejectedMeaningInversion": "시행 후에만",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "en",
+      "leafId": 13,
+      "originalPhrase": "has already decided the compensation claim before that date",
+      "rejectedMeaningInversion": "has decided the compensation claim only after that date",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "ja",
+      "leafId": 13,
+      "originalPhrase": "施行前に既に",
+      "rejectedMeaningInversion": "施行後に初めて",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "zh",
+      "leafId": 13,
+      "originalPhrase": "生效前已",
+      "rejectedMeaningInversion": "生效后才",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "es",
+      "leafId": 13,
+      "originalPhrase": "ya había resuelto",
+      "rejectedMeaningInversion": "solo después había resuelto",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "fr",
+      "leafId": 13,
+      "originalPhrase": "avant cette date",
+      "rejectedMeaningInversion": "après cette date",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "ru",
+      "leafId": 13,
+      "originalPhrase": "уже до этого момента",
+      "rejectedMeaningInversion": "только после этого момента",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-auslschuldabkagerg-3-20120625151440-c1995e2388e6",
+      "language": "pt",
+      "leafId": 13,
+      "originalPhrase": "antes dessa data",
+      "rejectedMeaningInversion": "depois dessa data",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "ko",
+      "leafId": 16,
+      "originalPhrase": "중간급 기관",
+      "rejectedMeaningInversion": "최상급 기관",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "en",
+      "leafId": 16,
+      "originalPhrase": "intermediate-level authorities",
+      "rejectedMeaningInversion": "highest-level authorities",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "ja",
+      "leafId": 16,
+      "originalPhrase": "中級行政機関",
+      "rejectedMeaningInversion": "最上級行政機関",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "zh",
+      "leafId": 16,
+      "originalPhrase": "中级机关",
+      "rejectedMeaningInversion": "最高级机关",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "es",
+      "leafId": 16,
+      "originalPhrase": "nivel intermedio",
+      "rejectedMeaningInversion": "nivel superior máximo",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "fr",
+      "leafId": 16,
+      "originalPhrase": "niveau intermédiaire",
+      "rejectedMeaningInversion": "niveau le plus élevé",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "ru",
+      "leafId": 16,
+      "originalPhrase": "органам среднего уровня",
+      "rejectedMeaningInversion": "органам высшего уровня",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-skbprv-2017-20250930215501-95826794c095",
+      "language": "pt",
+      "leafId": 16,
+      "originalPhrase": "nível intermédio",
+      "rejectedMeaningInversion": "nível máximo",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "ko",
+      "leafId": 19,
+      "originalPhrase": "이관한다",
+      "rejectedMeaningInversion": "이관하지 않는다",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "en",
+      "leafId": 19,
+      "originalPhrase": "is transferred",
+      "rejectedMeaningInversion": "is not transferred",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "ja",
+      "leafId": 19,
+      "originalPhrase": "移管する",
+      "rejectedMeaningInversion": "移管しない",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "zh",
+      "leafId": 19,
+      "originalPhrase": "移交",
+      "rejectedMeaningInversion": "不移交",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "es",
+      "leafId": 19,
+      "originalPhrase": "se transfiere",
+      "rejectedMeaningInversion": "no se transfiere",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "fr",
+      "leafId": 19,
+      "originalPhrase": "est transférée",
+      "rejectedMeaningInversion": "n’est pas transférée",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "ru",
+      "leafId": 19,
+      "originalPhrase": "передаётся",
+      "rejectedMeaningInversion": "не передаётся",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-postg--bertrv-20260506175233-631dd0c65390",
+      "language": "pt",
+      "leafId": 19,
+      "originalPhrase": "é transferida",
+      "rejectedMeaningInversion": "não é transferida",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "ko",
+      "leafId": 12,
+      "originalPhrase": "그 기관 자체",
+      "rejectedMeaningInversion": "소관 모든 기관",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "en",
+      "leafId": 12,
+      "originalPhrase": "that authority itself",
+      "rejectedMeaningInversion": "all authorities within its portfolio",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "ja",
+      "leafId": 12,
+      "originalPhrase": "当該機関自身",
+      "rejectedMeaningInversion": "所管の全ての機関",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "zh",
+      "leafId": 12,
+      "originalPhrase": "该机关自身",
+      "rejectedMeaningInversion": "该机关所辖所有机构",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "es",
+      "leafId": 12,
+      "originalPhrase": "esa misma autoridad",
+      "rejectedMeaningInversion": "todas las autoridades de su ámbito",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "fr",
+      "leafId": 12,
+      "originalPhrase": "cette autorité elle-même",
+      "rejectedMeaningInversion": "toutes les autorités de son ressort",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "ru",
+      "leafId": 12,
+      "originalPhrase": "самого этого ведомства",
+      "rejectedMeaningInversion": "всех учреждений его сферы ведения",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c",
+      "language": "pt",
+      "leafId": 12,
+      "originalPhrase": "a própria autoridade",
+      "rejectedMeaningInversion": "todos os serviços do seu âmbito",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "ko",
+      "leafId": 18,
+      "originalPhrase": "관세총국",
+      "rejectedMeaningInversion": "연방노동청",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "en",
+      "leafId": 18,
+      "originalPhrase": "General Customs Directorate",
+      "rejectedMeaningInversion": "Federal Employment Office",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "ja",
+      "leafId": 18,
+      "originalPhrase": "税関総局",
+      "rejectedMeaningInversion": "連邦労働庁",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "zh",
+      "leafId": 18,
+      "originalPhrase": "海关总局",
+      "rejectedMeaningInversion": "联邦劳动局",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "es",
+      "leafId": 18,
+      "originalPhrase": "Dirección General de Aduanas",
+      "rejectedMeaningInversion": "Oficina Federal de Empleo",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "fr",
+      "leafId": 18,
+      "originalPhrase": "direction générale des douanes",
+      "rejectedMeaningInversion": "Office fédéral du travail",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "ru",
+      "leafId": 18,
+      "originalPhrase": "Генеральная таможенная дирекция",
+      "rejectedMeaningInversion": "Федеральное ведомство труда",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-a-gmeldstellv-20160101220509-fdb7bcbe5c1b",
+      "language": "pt",
+      "leafId": 18,
+      "originalPhrase": "Direção-Geral das Alfândegas",
+      "rejectedMeaningInversion": "Serviço Federal do Trabalho",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "ko",
+      "leafId": 20,
+      "originalPhrase": "별도로 징수한다",
+      "rejectedMeaningInversion": "별도로 징수하지 않는다",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "en",
+      "leafId": 20,
+      "originalPhrase": "charged separately",
+      "rejectedMeaningInversion": "not charged separately",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "ja",
+      "leafId": 20,
+      "originalPhrase": "別途徴収する",
+      "rejectedMeaningInversion": "別途徴収しない",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "zh",
+      "leafId": 20,
+      "originalPhrase": "另行征收",
+      "rejectedMeaningInversion": "不另行征收",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "es",
+      "leafId": 20,
+      "originalPhrase": "se cobran por separado",
+      "rejectedMeaningInversion": "no se cobran por separado",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "fr",
+      "leafId": 20,
+      "originalPhrase": "sont perçus séparément",
+      "rejectedMeaningInversion": "ne sont pas perçus séparément",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "ru",
+      "leafId": 20,
+      "originalPhrase": "взимаются отдельно",
+      "rejectedMeaningInversion": "не взимаются отдельно",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-eu-fahrgrbusbgebv-20260506175133-bfee9860e008",
+      "language": "pt",
+      "leafId": 20,
+      "originalPhrase": "são cobradas separadamente",
+      "rejectedMeaningInversion": "não são cobradas separadamente",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "ko",
+      "leafId": 15,
+      "originalPhrase": "등기신청 및 현물출자계약 체결",
+      "rejectedMeaningInversion": "현물출자계약 체결을 제외한 등기신청",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "en",
+      "leafId": 15,
+      "originalPhrase": "applications for registration and conclusions of contribution agreements",
+      "rejectedMeaningInversion": "applications for registration excluding conclusions of contribution agreements",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "ja",
+      "leafId": 15,
+      "originalPhrase": "登記申請及び出資契約の締結",
+      "rejectedMeaningInversion": "出資契約の締結を除く登記申請",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "zh",
+      "leafId": 15,
+      "originalPhrase": "登记申请及出资合同的订立",
+      "rejectedMeaningInversion": "不包括出资合同订立的登记申请",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "es",
+      "leafId": 15,
+      "originalPhrase": "solicitudes de inscripción y a las celebraciones de contratos de aportación",
+      "rejectedMeaningInversion": "solicitudes de inscripción excluyendo las celebraciones de contratos de aportación",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "fr",
+      "leafId": 15,
+      "originalPhrase": "demandes d’inscription et aux conclusions de contrats d’apport",
+      "rejectedMeaningInversion": "demandes d’inscription à l’exclusion des conclusions de contrats d’apport",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "ru",
+      "leafId": 15,
+      "originalPhrase": "заявлениям о регистрации и заключению договоров о внесении имущества",
+      "rejectedMeaningInversion": "заявлениям о регистрации без заключения договоров о внесении имущества",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-umwstg2006-27abs15v-20260506175910-0ab8e2814fce",
+      "language": "pt",
+      "leafId": 15,
+      "originalPhrase": "pedidos de registo e às celebrações de contratos de entrada de bens",
+      "rejectedMeaningInversion": "pedidos de registo excluindo as celebrações de contratos de entrada de bens",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "ko",
+      "leafId": 13,
+      "originalPhrase": "그대로 속한다",
+      "rejectedMeaningInversion": "더 이상 속하지 않는다",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "en",
+      "leafId": 13,
+      "originalPhrase": "remain part",
+      "rejectedMeaningInversion": "cease to be part",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "ja",
+      "leafId": 13,
+      "originalPhrase": "引き続き属する",
+      "rejectedMeaningInversion": "もはや属さない",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "zh",
+      "leafId": 13,
+      "originalPhrase": "继续归属",
+      "rejectedMeaningInversion": "不再归属",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "es",
+      "leafId": 13,
+      "originalPhrase": "permanecen",
+      "rejectedMeaningInversion": "dejan de permanecer",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "fr",
+      "leafId": 13,
+      "originalPhrase": "demeurent rattachés",
+      "rejectedMeaningInversion": "ne demeurent plus rattachés",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "ru",
+      "leafId": 13,
+      "originalPhrase": "остаются в составе",
+      "rejectedMeaningInversion": "выходят из состава",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-oldenbg-20260506174703-eec0e562c89b",
+      "language": "pt",
+      "leafId": 13,
+      "originalPhrase": "permanecem",
+      "rejectedMeaningInversion": "deixam de permanecer",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "ko",
+      "leafId": 17,
+      "originalPhrase": "연장한다",
+      "rejectedMeaningInversion": "단축한다",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "en",
+      "leafId": 17,
+      "originalPhrase": "is extended",
+      "rejectedMeaningInversion": "is shortened",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "ja",
+      "leafId": 17,
+      "originalPhrase": "延長する",
+      "rejectedMeaningInversion": "短縮する",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "zh",
+      "leafId": 17,
+      "originalPhrase": "延长",
+      "rejectedMeaningInversion": "缩短",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "es",
+      "leafId": 17,
+      "originalPhrase": "se prorroga",
+      "rejectedMeaningInversion": "se acorta",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "fr",
+      "leafId": 17,
+      "originalPhrase": "est prolongée",
+      "rejectedMeaningInversion": "est raccourcie",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "ru",
+      "leafId": 17,
+      "originalPhrase": "продлевается",
+      "rejectedMeaningInversion": "сокращается",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-sodegverlv-20260506175621-6467dfd73ee4",
+      "language": "pt",
+      "leafId": 17,
+      "originalPhrase": "é prorrogado",
+      "rejectedMeaningInversion": "é encurtado",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "ko",
+      "leafId": 12,
+      "originalPhrase": "등록에서 제외됨",
+      "rejectedMeaningInversion": "등록이 허용됨",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "en",
+      "leafId": 12,
+      "originalPhrase": "are excluded from registration",
+      "rejectedMeaningInversion": "are permitted for registration",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "ja",
+      "leafId": 12,
+      "originalPhrase": "商標登録から除外される",
+      "rejectedMeaningInversion": "商標登録を認められる",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "zh",
+      "leafId": 12,
+      "originalPhrase": "不得注册",
+      "rejectedMeaningInversion": "允许注册",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "es",
+      "leafId": 12,
+      "originalPhrase": "quedan excluidos del registro",
+      "rejectedMeaningInversion": "quedan admitidos al registro",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "fr",
+      "leafId": 12,
+      "originalPhrase": "sont exclus de l’enregistrement",
+      "rejectedMeaningInversion": "sont admis à l’enregistrement",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "ru",
+      "leafId": 12,
+      "originalPhrase": "исключены из регистрации",
+      "rejectedMeaningInversion": "допускаются к регистрации",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4appabek-20160624220002-49bd05ae0d35",
+      "language": "pt",
+      "leafId": 12,
+      "originalPhrase": "ficam excluídos do registo",
+      "rejectedMeaningInversion": "ficam admitidos ao registo",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "ko",
+      "leafId": 19,
+      "originalPhrase": "공표하여야 한다",
+      "rejectedMeaningInversion": "공표할 필요가 없다",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "en",
+      "leafId": 19,
+      "originalPhrase": "must be published",
+      "rejectedMeaningInversion": "need not be published",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "ja",
+      "leafId": 19,
+      "originalPhrase": "公表しなければならない",
+      "rejectedMeaningInversion": "公表する必要はない",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "zh",
+      "leafId": 19,
+      "originalPhrase": "应当",
+      "rejectedMeaningInversion": "无需",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "es",
+      "leafId": 19,
+      "originalPhrase": "se publicará",
+      "rejectedMeaningInversion": "no será necesario publicar",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "fr",
+      "leafId": 19,
+      "originalPhrase": "doit être publiée",
+      "rejectedMeaningInversion": "ne doit pas être publiée",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "ru",
+      "leafId": 19,
+      "originalPhrase": "подлежит опубликованию",
+      "rejectedMeaningInversion": "не подлежит опубликованию",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wasta-stvtrg-20181218212012-6e4e452ddaa9",
+      "language": "pt",
+      "leafId": 19,
+      "originalPhrase": "deve ser publicada",
+      "rejectedMeaningInversion": "não precisa de ser publicada",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "ko",
+      "leafId": 12,
+      "originalPhrase": "소관의 모든 관서",
+      "rejectedMeaningInversion": "본부 자체",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "en",
+      "leafId": 12,
+      "originalPhrase": "all offices within the portfolio of the Federal Employment Office",
+      "rejectedMeaningInversion": "the head office itself",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "ja",
+      "leafId": 12,
+      "originalPhrase": "所管に属する全ての官署",
+      "rejectedMeaningInversion": "本部自身",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "zh",
+      "leafId": 12,
+      "originalPhrase": "职掌范围内所有机构",
+      "rejectedMeaningInversion": "总部自身",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "es",
+      "leafId": 12,
+      "originalPhrase": "todas las dependencias comprendidas en el ámbito de la Oficina Federal de Empleo",
+      "rejectedMeaningInversion": "la propia oficina central",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "fr",
+      "leafId": 12,
+      "originalPhrase": "tous les services relevant de l’Office fédéral du travail",
+      "rejectedMeaningInversion": "le seul service central lui-même",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "ru",
+      "leafId": 12,
+      "originalPhrase": "всех учреждений, относящихся к сфере ведения Федерального ведомства труда",
+      "rejectedMeaningInversion": "самого главного учреждения",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1",
+      "language": "pt",
+      "leafId": 12,
+      "originalPhrase": "todos os serviços abrangidos pelo âmbito do Serviço Federal do Trabalho",
+      "rejectedMeaningInversion": "a própria sede",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "ko",
+      "leafId": 9,
+      "originalPhrase": "상표 등록에서 제외됨",
+      "rejectedMeaningInversion": "상표 등록이 허용됨",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "en",
+      "leafId": 9,
+      "originalPhrase": "are excluded from registration",
+      "rejectedMeaningInversion": "are permitted for registration",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "ja",
+      "leafId": 9,
+      "originalPhrase": "商標登録から除外される",
+      "rejectedMeaningInversion": "商標登録を認められる",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "zh",
+      "leafId": 9,
+      "originalPhrase": "不得注册",
+      "rejectedMeaningInversion": "允许注册",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "es",
+      "leafId": 9,
+      "originalPhrase": "quedan excluidos del registro",
+      "rejectedMeaningInversion": "quedan admitidos al registro",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "fr",
+      "leafId": 9,
+      "originalPhrase": "sont exclus de l’enregistrement",
+      "rejectedMeaningInversion": "sont admis à l’enregistrement",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "ru",
+      "leafId": 9,
+      "originalPhrase": "исключены из регистрации",
+      "rejectedMeaningInversion": "допускаются к регистрации",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4comeconbek-1980-20160623215502-26c0c0af27b4",
+      "language": "pt",
+      "leafId": 9,
+      "originalPhrase": "ficam excluídos do registo",
+      "rejectedMeaningInversion": "ficam admitidos ao registo",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "ko",
+      "leafId": 20,
+      "originalPhrase": "시행 전의 규정",
+      "rejectedMeaningInversion": "시행 후의 규정",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "en",
+      "leafId": 20,
+      "originalPhrase": "provisions applicable before this Act entered into force",
+      "rejectedMeaningInversion": "provisions applicable only after this Act entered into force",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "ja",
+      "leafId": 20,
+      "originalPhrase": "施行前に適用されていた規定",
+      "rejectedMeaningInversion": "施行後にのみ適用される規定",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "zh",
+      "leafId": 20,
+      "originalPhrase": "本法生效前适用的规定",
+      "rejectedMeaningInversion": "仅在本法生效后适用的规定",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "es",
+      "leafId": 20,
+      "originalPhrase": "disposiciones vigentes antes de su entrada en vigor",
+      "rejectedMeaningInversion": "disposiciones vigentes solo después de su entrada en vigor",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "fr",
+      "leafId": 20,
+      "originalPhrase": "dispositions applicables avant l’entrée en vigueur de cette loi",
+      "rejectedMeaningInversion": "dispositions applicables seulement après l’entrée en vigueur de cette loi",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "ru",
+      "leafId": 20,
+      "originalPhrase": "положениями, действовавшими до его вступления в силу",
+      "rejectedMeaningInversion": "положениями, действующими только после его вступления в силу",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-vwvfr-ndg-20120625150929-e8feb2de20fc",
+      "language": "pt",
+      "leafId": 20,
+      "originalPhrase": "disposições aplicáveis antes da sua entrada em vigor",
+      "rejectedMeaningInversion": "disposições aplicáveis apenas depois da sua entrada em vigor",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "ko",
+      "leafId": 12,
+      "originalPhrase": "등록에서 제외됨",
+      "rejectedMeaningInversion": "등록이 허용됨",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "en",
+      "leafId": 12,
+      "originalPhrase": "are excluded from registration",
+      "rejectedMeaningInversion": "are permitted for registration",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "ja",
+      "leafId": 12,
+      "originalPhrase": "商標登録から除外される",
+      "rejectedMeaningInversion": "商標登録を認められる",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "zh",
+      "leafId": 12,
+      "originalPhrase": "不得注册",
+      "rejectedMeaningInversion": "允许注册",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "es",
+      "leafId": 12,
+      "originalPhrase": "quedan excluidos del registro",
+      "rejectedMeaningInversion": "quedan admitidos al registro",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "fr",
+      "leafId": 12,
+      "originalPhrase": "sont exclus de l’enregistrement",
+      "rejectedMeaningInversion": "sont admis à l’enregistrement",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "ru",
+      "leafId": 12,
+      "originalPhrase": "исключены из регистрации",
+      "rejectedMeaningInversion": "допускаются к регистрации",
+      "allNumericTokensUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-4upaepbek-20260506175353-925edf237acb",
+      "language": "pt",
+      "leafId": 12,
+      "originalPhrase": "ficam excluídos do registo",
+      "rejectedMeaningInversion": "ficam admitidos ao registo",
+      "allNumericTokensUnchanged": true
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "sourceId": "de-gii-bgl-2007-20260506175919-2e7508b26a88",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-bgl-2007-20260506175919-2e7508b26a88.html",
+  "sourceHtmlSha256": "8d04824c208574b494f4f125a4f03189782b3fcabc0c5e134d284a54c2477387",
+  "sourceSha256": "2e7508b26a88aaa3ead1b7a668857aff8890288fd682d1791b417ab270bc7861",
+  "sourceTextSha256": "b198ae058947a40dffa09bb9b1ac4e9f39bcc3cbd7019348a8c71bd11b6c5c1b",
+  "sourceLanguage": "de",
+  "targetLanguage": "ja",
+  "revisionIdentifier": "BJNR328630006_20260506175919_2e7508b26a88",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175919; retrieved 2026-12-13T13:05:32.483973+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2006-12-21",
+  "sourceXmlBuildDate": "20260506175919",
+  "sourceRetrievalAt": "2026-12-13T13:05:32.483973+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "2e7508b26a88aaa3ead1b7a668857aff8890288fd682d1791b417ab270bc7861",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-bgl-2007-20260506175919-2e7508b26a88.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "114cb18b7e02758643b07b46453dde5f9925f2f0943f8379b4d618e6f7bbcb2d",
+  "sourceLeafCount": 21,
+  "translatedLeafCount": 21,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T13:16:30.998554+00:00",
+  "verifiedAt": "2026-12-15T13:39:39.185576+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 21,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 6,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 6,
+      "en": 6,
+      "ja": 6,
+      "zh": 6,
+      "es": 6,
+      "fr": 6,
+      "ru": 6,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 4,
+    "actualPrivateDraftVerificationAt": "2026-12-15T13:15:25.265646+00:00",
+    "reviewScope": "Complete retained own public statutory wording of24 independently raw/XML/rights/tree/HTTP-captured published German v1 snapshots. Exactly8non-German language families. Source0 original1994-10-05printedMarkengesetzdate preserved, unlike sources1/12printed1994-10-25; Estonianofficial inspectionmarks PRECIOUSMETAL and electricalSAFETY, blueORblackcaption. Source1 own notice excludes WorldCulturalNaturalHeritageConvention NAMEANDEMBLEM from trademarkregistration, not licence to reproduce emblem or treaty. Source5 historicalInternationalWineOffice name/ABBREVIATION/emblem excluded; sourceANNEXprintsOFFICE INTERNATIONALE DE LA VIGNE ET DU VIN andO.I.V., actualstrings preserved plus full translatedgloss/labels, originalFrenchgrammar not silently rewritten. Source8 historicalEuropeanCOMMUNITIES names/abbreviationsannex1 ANDCommission-usedemblemannex2, not modernEUinstitution substitution. Source9 NetherlandsBUTTERANDMILKPOWDERofficialinspectionguaranteemarks announcedannex1;annex2deletedmarker retained. Source12 Moroccoinspection/guaranteemarks ANDCubaforRUM, registrationEXCLUDED; not allCubanproducts. All absentannexartwork remains omitted, no markrights/licence implied. Source2 September1988ForeignMaintenanceActreciprocity: USArizona/Arkansas/Hawaii/Louisiana/Michigan/Oklahoma/Texas plusCanadianNewBrunswick; no child/spousal restriction from other notices imported. Exact22territorialnames boundID/SHA/LAleaf/lang and not newtranslatedwording;July1988priornoticedate1/1041 distinct from December1986Act19/2563. Source3 Finance disciplinarypower overBImAcivilservants to BOARD SPOKESPERSON, not entireboard; Finance WITHAGREEMENTInterior under83(1)sentence2; nextday. Source6 WaterwaysShippingDirectorate authorised ONLY46no1FACILITIESOPERATION ordinances; source14 separate24(1)DANGERPREVENTIONriverpolicepower, different27(2)basis versus46; neitheruniversalnavigationpower. Source7 telecom157(3)ORDINANCEPOWERAND157(4)DUTIES to fullnamedNetworkAgency, enabling157(5)sentence1 not operativeparagraphnumberreplacement. Source10SeaFisheries18(6)sentence1 authority to AgricultureFoodAgency, enabling2016Act1no8b with2021Act1considered; no actualfineamount or fishinginstructions. Source4 improveoutpatient/PARTIALinpatient mentalhealthcare,1-3deleted; Berlin13(1)FORACT versus14FORORDINANCES; retrospective1986-01-01, firstcontracts368n(6)sentences2TO9 effect1986-01-01 MUSTconcludeBY1987-01-01, not1987effective noractualcontracts/data copied. Source11 WehrsoldBASIC/CHILDSUPPLEMENT/OVERSEASamounts FROM2024-03-01, own2019Act/latest2023Article20; absentamounttable not restored,2025buildnot2025rates. Source13 food/agriculture/forestry minister transfersexerciseAPPOINTANDDISMISS A1TOA13(upperintermediateservice), originalparenthesisattachedafterA13 TOFoodForestryOfficePRESIDENT FORHISportfolio, no generalagency/statewidepower, original1975PresidentOrderbasis. Source22 DPMApresident recruitHIGHERTECHNICALcivilserviceREVOCABLY, JusticeMinisterRESERVESspecialcases,2007-01-01; no generalallcivilservice permanentdelegation. Source17CustomsDirectorateuniformrules WITHFINANCEMINISTRYCONSENT, not merehearing;2016-01-01with1957PresidentOrderSIMULTANEOUSREPEAL; no actualuniformdesign copied. Source15 existingLOCALITYCENTRESdeterminedLandtransportauthorities DEEMEDundernew2(3), MUSTREDETERMINEIFINCOMPATIBLEwith2(2)sentences4TO6; Berlin1952rule,nextday,not automaticinvalidity. Source16PENSIONEQUALISATION2025 factors calculatedPROVISIONALAVERAGEearningsANDcontributionrate FOR2025, generalversusMINERSscheme,a/bsubstructure. Originalamounttablesomitted, not amounts/capitalvalues inferred. Sources19/20/21 farmers2007/2002/2003 SEPARATEannualActs: GENERALMONTHLY204/187/198euros; ACCESSIONterritoryMONTHLY176/157/166euros. Subsidyamountsannex1fortherespectivecalendarYEAR/territory remain omitted, no inventedsubsidyvalues or commencement. Source18Valuation1964-01-01basis; DEVELOPEDpropertyBERLINWESTonly, assessmentdatesBEFORE1994-01-01 REDUCE20percent, not1994after orallGermany;78TO94basis,122(3)/123(1)1965version/Bundesratconsent/deleted2/nextday. Source23 ownAustria1995-10-04Viennaconsent;ActnextdayEXCEPTArt2sameASAGREEMENT; agreement13(2)entrydatetobepublished, neitherCanada21(2)norPoland28(1), notinferreddate. RomanI/II/IIIboundnumbering only; sourceordinals/monthnames renderedwords whereoriginalspelled, allnumericmultisetsstrict. All complete retainedroles/leaves/omissions/IDs/canonical/pins/printedsourcecitations/execution/build/retrieval/statedhistoricalentrydistinct. UrhG5(1) own normativewords only; underlyingprivateart/images/trademarks/medicalrecords/contracts/treatyannexes/uniformdesignsnotcopied. Machine-unreviewed/humanReviewedfalse/no currentforce,officialtranslation,authenticitycertificate."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "4": "source-identifier",
+    "12": "structural-whitespace",
+    "13": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "structural-whitespace",
+    "20": "source-identifier",
+    "89": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 10,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文の省略",
+    "types": {
+      "fussnoten": "編集注記",
+      "kommentar": "編集注記",
+      "preformatted table": "ASCII表・枠付き複数セル様式",
+      "table": "表"
+    },
+    "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+    "officialSourceLabel": "公式原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ja/de-gii-bgl-2007-20260506175919-2e7508b26a88.html",
+  "html": "ja/de-gii-bgl-2007-20260506175919-2e7508b26a88.html",
+  "htmlSha256": "db1f1b9f5014ea53ecf5c6d69a91965aa7417ec4494cf1b3b67f0614a84f59ea"
+}

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T13:39:09.390532+00:00",
+  "stage": "source-bound-numbering-adapter-not-built-or-public-complete",
+  "sourceCases": 4,
+  "originalRomanNumberLeaves": 9,
+  "exactPreservedTargetOccurrences": 72,
+  "negativeChecksRejected": 128,
+  "negativeCountsByKind": {
+    "changed-original-commit": 32,
+    "injected-Roman-label": 32,
+    "changed-actual-number": 32,
+    "source-language-added": 32
+  },
+  "onlyExactSourceMappingCanonicalHashesPermitted": true,
+  "generalRomanRegexExceptionAdded": false,
+  "sourceRoleDefinitionUnchanged": true,
+  "allPrivateSourceAndTargetArraysUnchanged": true,
+  "moduleSha256": "7e9e6ec9171512e8e3654e7f4f737de6f9330224bb11f1e968cf076b9bb65c44",
+  "builderSha256": "756571ce2ded1a4851d713330f4a1c5797c56647f7b135ea9dd60290d0ffb5c2",
+  "validatorSha256": "a17491cb036bd1c511b2ccd8a6183113d1911055882a458431e768d28b88e742",
+  "activeWrites": 0
+}

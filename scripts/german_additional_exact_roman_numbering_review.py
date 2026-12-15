@@ -1,0 +1,13 @@
+"""Exactly nine Roman section-number leaves in four further frozen German sources; no generic unchanged-text or proper-name exception."""
+import hashlib,json
+BIND={'de-gii-bbig-84ano-2-20130405124339-1ffe6e64a17c': {'sourceCanonicalSha256': 'aaf3e15271456575c0c3286cc1d60270317bafbe1bc7a1cfc66ddd83c02a12ff', 'mappingCanonicalSha256': '020b7746c3d6f8e19e3d61dd552700a618415a1e9cc81e616dd25df7aa0ff036', 'labels': {'8': 'I.', '15': 'II.'}, 'sourcePublishedCommit': '7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d'}, 'de-gii-bbig-84ano-3-20130405130919-94a2516ca2f1': {'sourceCanonicalSha256': '2047398f61475ce54a7704310569b7c84d428c5b35f8b24e7488fc693a672e83', 'mappingCanonicalSha256': 'c2de6f765a46b0eb546071109efa5c13bf4d5a2da61276e073a75f6b844d042c', 'labels': {'8': 'I.', '15': 'II.'}, 'sourcePublishedCommit': '7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d'}, 'de-gii-bmlernano-1975-20130405130104-c3a8d547e8f4': {'sourceCanonicalSha256': '6e91034833d9e4d9b2cf43b6ae927181f375996786991d78a80261b029615966', 'mappingCanonicalSha256': '998c3a7acde1afc3b159e378d1e78a77477135abcdbc5032e7f8aa0300b34c10', 'labels': {'8': 'I.', '17': 'II.'}, 'sourcePublishedCommit': 'b9974edccd706e093effda0f9c98e960c4ee6b4e'}, 'de-gii-dpmahtdano-20260506175842-6acf3fada9cb': {'sourceCanonicalSha256': 'a6aad8fe47ffbe9e018a5d3f8da5f16b972679c3270d558284efb1917188060c', 'mappingCanonicalSha256': 'b8d043580a20a18bb09aaa9f6fd6d01c7ae3686d538aa7b11e355fd9f9820d14', 'labels': {'13': 'I.', '17': 'II.', '21': 'III.'}, 'sourcePublishedCommit': 'faf96211d2b03d11e633f31cb628fa3a5b34d9c7'}}
+def canonical(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+def sha(raw):return hashlib.sha256(raw).hexdigest()
+def preserved_additional_roman_labels(source,mapping,lang,values):
+ ID=mapping['sourceId']
+ if ID not in BIND:return {}
+ b=BIND[ID];assert sha(canonical(source))==b['sourceCanonicalSha256'] and sha(canonical(mapping))==b['mappingCanonicalSha256'] and source['sourcePublishedCommit']==mapping['sourcePublishedCommit']==b['sourcePublishedCommit']
+ assert source['document']['documentLanguage']=='de' and mapping['sourceAdapter']==source['document']['sourceAdapter']=='de-xml-text-structure-v1' and set(mapping['translations'])=={'ko','en','ja','zh','es','fr','ru','pt'} and lang in mapping['translations'] and values==mapping['translations'][lang]
+ assert mapping['preservedNumericListLabels']==b['labels'];pos={str(x['id']):j for j,x in enumerate(source['leaves'])}
+ for k,v in b['labels'].items():assert source['leaves'][pos[k]]['text']==values[pos[k]]==v and source['leaves'][pos[k]]['sourceParentTag']=='enbez'
+ return dict(b['labels'])
