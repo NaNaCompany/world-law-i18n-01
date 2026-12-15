@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T12:17:12.617278+00:00",
+  "stage": "actual-source-and-mapping-relationship-render-functions-not-built-html-or-public-complete",
+  "exactSourceCount": 2,
+  "actualTargetNotices": 16,
+  "positiveCounters": {
+    "twoFixedCoinPublicationNotices": 16,
+    "reciprocalOriginalAndSameLanguageTranslationLinks": 32,
+    "identicalExecutionDateAndDistinctPublicationCitations": 64,
+    "notNewAmendmentOrNewWordingQualifications": 32
+  },
+  "negativeChecksRejected": 193,
+  "negativeCountsByKind": {
+    "invalid-sourcePublishedCommit": 16,
+    "invalid-sourceHtmlSha256": 16,
+    "invented-human-review": 16,
+    "changed-actual-target-array": 16,
+    "removed-relationship-marker": 16,
+    "removed-relationship-provenance": 16,
+    "invented-new-amendment": 16,
+    "invented-peer-execution-date": 16,
+    "changed-reciprocal-link": 48,
+    "removed-qualified-notice": 16,
+    "injected-relationship-on-other-source": 1
+  },
+  "bothActualExecutionDates": "1948-11-04",
+  "differentOfficialPublicationCitations": [
+    "Öff Anz 1948, 15",
+    "BAGVBl 1949, 12"
+  ],
+  "sameRetainedWordsNotNewAmendment": true,
+  "old1987RelationshipModuleGitBytesUnchanged": true,
+  "all48PrivateMappingsUnchanged": true,
+  "sourceModuleSha256": "89edd23aa3750e68dc2678c2a03adc5682d8558f441a1daecef789e50b2f5e74",
+  "activeWrites": 0,
+  "originalOrParentOrMainWrites": 0
+}

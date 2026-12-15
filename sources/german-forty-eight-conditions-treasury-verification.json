@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T12:13:26.189038+00:00",
+  "stage": "registered-forty-eight-source-full-semantic-replay-not-public-complete",
+  "repositoryPolicyRegistered": true,
+  "priorCompleteRelease": "f772c6970a7e7dacb8c0954f61720b09bd7707fb",
+  "sourceCases": 48,
+  "actualDraftMappings": 384,
+  "semanticConditions": 424,
+  "combinedNegativeCases": 10256,
+  "numericPreservingMeaningInversions": 424,
+  "actualTranslatedLexicalLeafOccurrences": 1944,
+  "preservedNonlexicalOccurrences": 480,
+  "translatedStructuralLabelOccurrences": 416,
+  "totalNonlexicalOccurrences": 896,
+  "preservedNumericListLabelOccurrences": 168,
+  "newGeneralLiteralDateCurrencyNamespaceExceptions": 0,
+  "newSourceBoundProperNameOccurrences": 0,
+  "preservedGermanConstitutiveTitlesWithActualTranslatedGlosses": 0,
+  "embeddedNamedEntityBindingsWithActualTranslatedWording": 128,
+  "groups": [
+    {
+      "privateGroup": 152,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 232,
+      "negativeCases": 4912,
+      "numericPreservingMeaningInversions": 232,
+      "publicProofPath": "sources/german-twenty-four-conditions-continuity-scope-verification.json",
+      "publicProofSha256": "cf058651fcf109d5b575048001ca5981423620f3d92b6c7920c6b63f8aff0f07",
+      "positiveTotals": {
+        "independentAuthorityExceptionEligibilityTemporalConditions": 232,
+        "reviewedFullOperativeClauseChecks": 1344,
+        "sourceBoundOriginalGermanMeaningAnchors": 280,
+        "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 56,
+        "sourceBoundTranslatedStructuralLabelChecks": 184,
+        "sourceBoundProperNameExceptions": 0,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 256
+      }
+    },
+    {
+      "privateGroup": 153,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 192,
+      "negativeCases": 5344,
+      "numericPreservingMeaningInversions": 192,
+      "publicProofPath": "sources/german-twenty-four-treasury-procedure-scope-verification.json",
+      "publicProofSha256": "b1175301d8df3c80c41d0966ae87999423a5dae652454f23ca6e89afaa1b277a",
+      "positiveTotals": {
+        "independentAuthorityExceptionEligibilityTemporalConditions": 192,
+        "reviewedFullOperativeClauseChecks": 1496,
+        "sourceBoundOriginalGermanMeaningAnchors": 376,
+        "sourceBoundEmbeddedInstitutionNamesWithTranslatedWording": 72,
+        "sourceBoundTranslatedStructuralLabelChecks": 232,
+        "sourceBoundProperNameExceptions": 0,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 224
+      }
+    }
+  ],
+  "sourceOrParentOrMainWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0
+}

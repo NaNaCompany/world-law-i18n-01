@@ -98,8 +98,10 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  for lang,values in m['translations'].items():
   from german_source_bound_territorial_names import preserved_proper_names
   preserved_german_names=preserved_proper_names(s,m,lang,values)
+  from german_exact_roman_numbering_review import preserved_roman_labels
+  preserved_german_roman_labels=preserved_roman_labels(s,m,lang,values)
   assert len(values)==len(leaves) and all(isinstance(v,str) and (v.strip() or structured and v==leaf['text'] and not leaf['text'].strip()) for v,leaf in zip(values,leaves))
-  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or preserved_german_names.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or preserved_german_names.get(str(leaf['id']))==v or preserved_german_roman_labels.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
   assert all(values[next(i for i,x in enumerate(leaves) if str(x['id'])==key)]==value for key,value in preserved_us_references.items())
   if structured:
    assert all(v==leaf['text'] for v,leaf in zip(values,leaves) if leaf['role'] in {'source-identifier','structural-whitespace'})
@@ -212,6 +214,10 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
   from german_1987_distinct_publications_review import render as render_1987_publication_relationship
   source_relationship,relationship_provenance=render_1987_publication_relationship(s,m,lang,values)
   if relationship_provenance is not None:provenance['sourcePublicationRelationship']=relationship_provenance
+  from german_coin_distinct_publications_review import render as render_coin_publication_relationship
+  coin_relationship,coin_provenance=render_coin_publication_relationship(s,m,lang,values)
+  if coin_provenance is not None:
+   assert relationship_provenance is None;source_relationship+=coin_relationship;provenance['sourceHistoricalCoinNoticeRelationship']=coin_provenance
   other=' · '.join(f'<a lang="{l}" href="{u}">{names[l]}</a>' for l,u in links.items())
   fields={'Law ID':d['lawIdentifier'],'Revision ID':d['revisionIdentifier'],
    'Revision amendment effective date':d['effectiveDate'],'Original promulgation date':d['promulgationDate'],

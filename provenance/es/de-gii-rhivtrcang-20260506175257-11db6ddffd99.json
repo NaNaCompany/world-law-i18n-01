@@ -1,0 +1,131 @@
+{
+  "sourceId": "de-gii-rhivtrcang-20260506175257-11db6ddffd99",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "4c0c8cc241ab31d12386f0fd852c2f922571cd06",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-rhivtrcang-20260506175257-11db6ddffd99.html",
+  "sourceHtmlSha256": "d7334b8c34cd704874903493f37a238c9cd58e27877418d49931330d8e87eb9d",
+  "sourceSha256": "11db6ddffd99b2935ca69210df8a072392a3510f44959891a3a19bf72fba0751",
+  "sourceTextSha256": "5fa79e42c20f00fdfd9dc6172c3379a372fb841bcdb71ad091ad2a5c7de5ac3d",
+  "sourceLanguage": "de",
+  "targetLanguage": "es",
+  "revisionIdentifier": "BJNR096220004_20260506175257_11db6ddffd99",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175257; retrieved 2026-12-13T18:29:12.004534+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "2004-07-05",
+  "sourceXmlBuildDate": "20260506175257",
+  "sourceRetrievalAt": "2026-12-13T18:29:12.004534+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "11db6ddffd99b2935ca69210df8a072392a3510f44959891a3a19bf72fba0751",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Exact officially promulgated law, ordinance, governmental decree/decision or notice wording and factual identifiers only under UrhG section5(1). Editorial/version annotations, all structured figures/tables/formulas, reviewed pre layouts, external files and referenced private standards excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify commencement or present force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T18:24:54.921870+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T18:24:55.764004+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-rhivtrcang-20260506175257-11db6ddffd99.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "8f4d42df8b3f19c2d3ee156d6c0809629056aeee4863ff3b7c85bb50ab174168",
+  "sourceLeafCount": 20,
+  "translatedLeafCount": 20,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T11:39:53.781529+00:00",
+  "verifiedAt": "2026-12-15T12:21:48.989694+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 20,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 5,
+      "ja": 5,
+      "zh": 5,
+      "es": 5,
+      "fr": 5,
+      "ru": 5,
+      "pt": 5
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 0,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "translatedStructuralLabelsNotLexicalTranslation": 3,
+    "actualPrivateDraftVerificationAt": "2026-12-15T11:37:34.494907+00:00",
+    "reviewScope": "Complete retained own legal words of 24 independently captured, published German v1 snapshots. Sources 0/1/2: three distinct interstate boundary treaties, distinct signature/approval/entry dates and original state names. Bavaria/Baden-Wuerttemberg SECOND treaty signed 1987-10-22, future entry 1989-01-01; North Rhine-Westphalia/Rhineland-Palatinate entry 1991-08-01; Brandenburg/Mecklenburg-Western Pomerania entry 1992-08-01 uses ANALOGOUS application of the federal publication provision, unlike the other two. No missing boundary text/maps reconstructed. Source3: own presidential approval quoting the road-safety association resolution changes Bundesverkehrswacht to Deutsche Verkehrswacht in ALL ARTICLES of the 1957 founding charter AND on the MEDAL REVERSE; German constitutive names retained with complete translated glosses. No underlying private statutes, artwork or medal reconstructed. Source4: interest-bearing German Unity fund Treasury notes equated to Reich debt securities under Article31 section5(7) WITH ReichDebtOrdinance21(2), 21(1) AND DebtRegisterAct; MAY enter register, not compulsory. Source5: recognised male/female office-management vocational training at the Reconstruction Loan Corporation, Chamber of Industry and Commerce designated competent body AFTER CONSULTATION with Economy/Energy Ministry, not a general practice licence or a requirement for that ministry's consent; next day after announcement. Source6: Agriculture/Food Agency WILL move Frankfurt am Main to Bonn on 2005-05-09. Source18: historical Insurance Supervision Office HAS moved Berlin to Bonn on 2000-10-30; no modern BaFin substitution. Original address/telephone/fax tables remain omitted, not reconstructed. Source7: Defence Minister recast 2022 decree on 2025-06-05, President approves under Titles/Orders/Decorations Act3(1) sentence2; new text promulgated in annex, absent annex/image not reconstructed. Source8: domestic construction employee domiciled abroad normally uses VAT-ordinance tax office for STATE OF DOMICILE. Exception requires BOTH employer established in Poland AND worker domiciled in Poland, then EMPLOYER's competent tax office notwithstanding sentence1; not all foreign employees. Source9: BND president objection-decision power ONLY INSOFAR AS formerly competent for contested decision, salary reduction up to legal maximum, DISCIPLINARY action, and disciplinary powers for retired female/male civil servants; no general intelligence operational authority. Source10: Book NINE levy new rates for jobs unfilled from 2016-01-01, first payment 2017-03-31 for 2016; omitted rate table not restored. Free transport personal contribution 80 euros/year OR40/half-year; childcare MAY cover UP TO160 euros PER CHILD PER MONTH from 2016-01-01, no unconditional payment claim. Source11: Deutsche Post AG initiating-authority powers delegated only for subordinate A1 through A13 upper intermediate civil servants to independent branch/division heads; powers may be resumed in INDIVIDUAL CASES, entry1999-07-01. Company proper name retained with translation, no private personnel records copied. Sources12/13/15: Bundestag terms15/16/17 distinct first sittings 2002-10-17/2005-10-18/2009-10-27 and committee meetings 2002-11-14/2005-12-15/2009-12-03; source15 notice route2010 does not change actual2009 dates. General immunity resolution and committee principles/authorisations under107(2), StPO50(3), ZPO382(3), StGB90b(2)/194(4), original Annex6/2002 publication, no absent annex or actual individual immunity decision invented. Source14: own consent to Canada criminal mutual assistance treaty signed Tremblant2002-05-13. Canadian requests for a violation that would be an ADMINISTRATIVE OFFENCE in Germany treated FOR THE REQUEST as criminally punishable, authorising body MAY delegate assistance act to competent administrative body. Act next day EXCEPT Article2 simultaneous WITH TREATY; treaty21(2) entry date separately announced, not inferred from signature or promulgation. Source16: Clean Vehicles Procurement Act2 sentence1 no5 WITH sentences2-6 applies ONLY from first amendment entering AFTER2024-05-28 that permits pure DIN EN15940 July2023 fuel; notice identifies2024-05-29. Standard only referenced, no private technical standard copied. Source17: historical French-British New Hebrides condominium, British Resident Commissioner, equal goods-mark protection and establishment-state proof waiver BUT PRIOR UK REGISTRATION REQUIRED; no modern Vanuatu substitution. Source19: Network Agency national authority facilitates/coordinates common-interest energy-project permits, WITHOUT PREJUDICE other authorities' national administrative competence, Article8(3) sentence2(c), not sole universal permitting authority. Source20: time-limited construction-backlog support for efficiency house55/building55 may be granted under budget6093/item89372 notwithstanding Budget2026 rule ONLY IF application after execution supply/service contract AND site work NOT YET begun AND documented financing consultation BEFORE contract, evidenced AT APPLICATION. Expiry END OF2026-12-31, no invented commencement or actual private financial documents. Source21: chemical Directive implementation entered Finland1993-08-01, German second section/16a/16b/22 treatment applies to Finland1994-08-01, different dates preserved. Source22: section1 deleted dash retained; earlier entail-law rights/duties, pre-existing facts/relationships and pending proceedings continue UNTIL Land legislation; no revival of former legal states, reopening/withdrawal/revocation grounds, references unaffected. Source23: historical German REICH/Iceland exchange effective1923-02-15 until SIX MONTHS AFTER either party denounces, reciprocal nationals' factory/trade marks ONLY IF domestic formalities met; domicile OR industrial OR commercial establishment assimilated to nationals ONLY FOR AGREEMENT, not citizenship grant. Exactly eight non-German language families. All printed numbers, order, source identifiers/canonical/revision/date/omission boundaries retained. Source execution, build, retrieval and any expressly stated commencement remain distinct. Machine-unreviewed, humanReviewed=false; no current-force, official-translation, missing-media or underlying private-work rights certification."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {},
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "10": "structural-whitespace",
+    "11": "source-identifier",
+    "14": "structural-whitespace",
+    "15": "source-identifier",
+    "18": "structural-whitespace",
+    "19": "source-identifier",
+    "23": "structural-whitespace",
+    "24": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 8,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omisión del original",
+    "types": {
+      "fussnoten": "Notas editoriales",
+      "kommentar": "Notas editoriales",
+      "preformatted table": "Tabla ASCII o formulario multicelda enmarcado",
+      "standangabe": "Información sobre el estado de la versión"
+    },
+    "body": "Se omite íntegramente la parte original identificada aquí, incluido su texto. Se conserva el texto original adyacente fuera de ese ámbito. Este aviso no forma parte del texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/es/de-gii-rhivtrcang-20260506175257-11db6ddffd99.html",
+  "html": "es/de-gii-rhivtrcang-20260506175257-11db6ddffd99.html",
+  "htmlSha256": "8e9eb28e69b913b4034a98aad4dbbda5fff9adee0f6e6e3adfb37f8080a965fa"
+}
