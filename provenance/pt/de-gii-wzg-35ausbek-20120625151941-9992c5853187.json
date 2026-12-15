@@ -1,0 +1,126 @@
+{
+  "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wzg-35ausbek-20120625151941-9992c5853187.html",
+  "sourceHtmlSha256": "f91f36f18050a55cf2ec16dc8ed8f1167ddc6f27252cbd896f0ebe83a2a4be0a",
+  "sourceSha256": "9992c5853187b00e84dcedc23f7b589b4669cdeae8e5c6ed93face422b0bba04",
+  "sourceTextSha256": "85d0be89c06a6a212132635c87d62837442d24c179573e3d9efb29e0db557f32",
+  "sourceLanguage": "de",
+  "targetLanguage": "pt",
+  "revisionIdentifier": "BJNR300450938_20120625151941_9992c5853187",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20120625151941; retrieved 2026-12-13T22:57:37.762711+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1938-02-10",
+  "sourceXmlBuildDate": "20120625151941",
+  "sourceRetrievalAt": "2026-12-13T22:57:37.762711+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "9992c5853187b00e84dcedc23f7b589b4669cdeae8e5c6ed93face422b0bba04",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wzg-35ausbek-20120625151941-9992c5853187.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "65cf67f3fc4f8ad6c6eda15895a79d885fcd56d1430cc943988de6b42feb5f3c",
+  "sourceLeafCount": 11,
+  "translatedLeafCount": 11,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T02:01:28.558295+00:00",
+  "verifiedAt": "2026-12-15T02:25:17.543589+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 11,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 3,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 3,
+      "en": 3,
+      "ja": 3,
+      "zh": 3,
+      "es": 3,
+      "fr": 3,
+      "ru": 3,
+      "pt": 3
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T02:00:35.800171+00:00",
+    "reviewScope": "Twenty-fourindependentlycapturedfixedGermanretainedbodiesintoexactly8nonGermanlanguages. SevenTradeMarksAct35noticesretainproofburdenexemptionsnotwaiverofactualprotection,actualGerman-nationalversusReichestablishmentcohorts,appliedANDobtainedprotectioninstateofestablishment,Swiss/Canadiandomestic-compliancerequirements,sourceReich...ellipsisandSwissasterisk;noactualmarksorfilingscopied. Andorrans34prioritybasedfirstGermanPatentOfficeMunichfilingisCOMPARABLEnotidenticaltoParisConvention;Denmarkcollectivemarkreciprocity24h/ArticleIII/1894Act/1911Convention/1913implementationremainseparate. TwoforeignmaintenancereciprocitynoticesretainNewHampshireCHILDMAINTENANCEONLY,andMassachusettsANDMinnesota;1994noticeversus1995Gazetteyearnotcollapsed. Sourcegovernments/ministries/historicaljurisdictionsareunchanged:1989marinedumpingpollutionresponsibilityFROMTransportTOEnvironment/Nature/ReactorSafetywithdetailsbetweenministersnotifiedtoChancelleryhead,1995SchengenFROMChancelleryTOInteriorwith18Julyannouncement/19Julyeffectandquotedimmediateeffectbothretained,1958Defenceofficepresident/vice/directorAT/InnerLeadershipSchoolAToriginalGermanassignednameswithfullmeanings. UniformdelegationtoInteriorministerunder76retainsall8institutionalexceptions/previousregulation.1990mediationcommitteeONLYadvisoryvoicesWHILEfiveLändermembersonBundesratonlyadvisory;newBundestagdelegatesnotallmembers/currentvotingrule.1997associationdissolutiontransfersassetsINCLUDINGliabilitiestotheFederalRepublic,civilservantsBYLAWintofederalserviceandfederalpensionresponsibility.1951ECSCHighAuthorityORCourtdecisionsenforcementclauseauthorityFederalMINISTERJusticeunder92(2)sentence2;2007Protocol2nationalauthoritytasks3(1)sentence4byFederalMINISTRYJusticeANDConsumerProtectionnotmodernsuccessor. GDRplantvarietyprotectionALSOdomicileORseatinActterritory,notactualgenomes/privatecultivardata. Twoenergy2023expirieskeepaidAPPROVALversusexemptionNOTIFICATIONandendofdaySeptember30versusDecember31,notunderlyingtaxActrepealorcurrentrenewal.18thConventionallocationnoticeandbills-of-ladingProtocolcountrydatesareonlyretainedfragmentsaroundoriginalomittedtables;nocountries,counts,datesorallocationreconstructed. Originalsourceeditorialstatusannotationsomittedanddisclosed;lawdates/build/retrievalnotinterchanged. Actualsemantic/mutation/fullmappingandpublicgatesstillrequired."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "11": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 4,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omissão do original",
+    "types": {
+      "fussnoten": "Notas editoriais",
+      "kommentar": "Notas editoriais",
+      "preformatted table": "Tabela ASCII ou formulário em caixa com várias células"
+    },
+    "body": "A parte original aqui identificada é omitida na íntegra, incluindo o seu texto. O texto original adjacente fora dessa parte é conservado. Este aviso não faz parte do texto normativo.",
+    "officialSourceLabel": "Original oficial"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/pt/de-gii-wzg-35ausbek-20120625151941-9992c5853187.html",
+  "html": "pt/de-gii-wzg-35ausbek-20120625151941-9992c5853187.html",
+  "htmlSha256": "b61b9d24bfcec571d8feadd35466466daa56deb7fdee6cd1e5423b8ad981f3d0"
+}

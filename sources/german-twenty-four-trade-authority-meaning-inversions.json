@@ -1,0 +1,1684 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T02:25:01.283125+00:00",
+  "sourceCases": 24,
+  "numericPreservingMeaningInversionsRejected": 176,
+  "allNumericTokensAndOrderUnchanged": true,
+  "sourceAndTargetBytesUnmodified": true,
+  "sourceRawXMLAndCapturedBodyMappingCodeProofHashesIdenticalAtStartAndEnd": true,
+  "moduleDraftSha256": "5b226242078beae3557823b0d16a1b2405159d85e446a016bb2cc76665122e7d",
+  "inputRawSha256": {
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\scripts\\german_twenty_four_trade_authority_review.py": "5b226242078beae3557823b0d16a1b2405159d85e446a016bb2cc76665122e7d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-local\\twenty-four-source-scope-safeguards.json": "ecfbfd19c1baeac6b00912d21cd2c3c87155b2f2b3c74adb7e77cbf9f1601098",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-local\\private-twenty-four-source-actual-drafts.json": "3edb567ea840058940f85b96c898b589432a9616152343e47f59fc19fd7ec078",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-bootstrap\\batch137_meaning_inversion_pairs.py": "e5239e842cb02f4e6b9936e28d3655bf51a090ac23114de6a373cb2884428857",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-bootstrap\\verify-batch136-release24.py": "bc549aadeb952a3233eb33f3d62eaeb1b76b63e0897708cd685b1f4104e772bb",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bvers18zbek-20260921215505-4fb314651491.json": "fa531272109564e644bbb43045e3f38db2ad8eb0e09c870f0f95b203e0251b56",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bvers18zbek-20260921215505-4fb314651491.json": "9d4e9756db076818f008e38b5776c6dcf119c2975f9dfd97a6f4b7d2ec2ead15",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-bvers18zbek-20260921215505-4fb314651491\\source.xml": "4fb3146514914650a6f6766ac2ca769964517efaede1dd9950b9e4cf6bb93e8d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612.json": "e825532f037024c040de8d9d1d345549c0e7c0c3f0f16e083dfe9b3158b2785e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612.json": "a3e3fddf6a90f5b10039f3813c10a39b9cbacbe22ba9d1dd645fc404ec955100",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612\\source.xml": "3b7bd281b612f0dcde6bd9dd44173d7822a5de7677d00e64a5cd52ca34d77f3d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4.json": "de4ddff34c7108e54acdf3b5af75b3b32ece569c89e52c694dd413f644f8862e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4.json": "d05b756078fcc153c471c37c1a700ab4376d379aad550946abfaf3421933e3cf",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4\\source.xml": "b89ae2980fe4b0ff6e9edc7cb53f817b89045d1fec66b93d586e7221a0e41b24",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-vollstrklzustegksbek-20260506175720-f22b3ba75167.json": "2f6211a86665c4d54644c2accd15ff6b965741a2c17f21d9ab81c95d7ec52d06",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-vollstrklzustegksbek-20260506175720-f22b3ba75167.json": "899a712ce994c66380d09e364dc268e565b7af65674dbf60829ba31753f1e61b",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-vollstrklzustegksbek-20260506175720-f22b3ba75167\\source.xml": "f22b3ba7516742ed00314bb4f502ebfce8435b631da0d2b630b58524261ea0fe",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35irlbek-20260506175622-49221135507c.json": "d00b5c0f608f495ce556bc373c1d118eaf6b51140b46538fc4f5e5fd6a1901c2",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35irlbek-20260506175622-49221135507c.json": "5f85e9dd1ec03b5559185a3ce963523b82cc4f4f9943be05b7661d366213c3a3",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzg-35irlbek-20260506175622-49221135507c\\source.xml": "49221135507ccdd098552b9a8000253bf95fe9c5531b720c670dc9404c56275a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-12-20130405125951-0659343517bc.json": "63e1de65480e81722084feb91948254e5479c6d8fd2deca48b9ed0f9275b9582",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-12-20130405125951-0659343517bc.json": "389e61c1c381cac63ca77afbd6d5caf7e140db57c014c2b27be5898f66c6f5c8",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-aug-1abs2bek-12-20130405125951-0659343517bc\\source.xml": "0659343517bc52228cc9e527ee27727d6c00ff67d67fba54a0d5baacb3ab9989",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc.json": "2bee567aacca4b0219ac05149318753795e03f07b621fba82a225e323f3c25a9",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc.json": "668aa9e3b799e7f406703757b3e082acc4a9e39b48cfe6cf860cfe3b82b7bb14",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc\\source.xml": "124d25380ffc462506fd55b81a0a3ba422dc5c230141f514e8b59a40bc883a4f",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35ausbek-20120625151941-9992c5853187.json": "6b7e2308013a266c5797a28dec8c658d969888b2cdb8bbb67b7ca6d5da64b2f6",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35ausbek-20120625151941-9992c5853187.json": "7203f46b562adfb6121c0a046bb333ef0823fe272b9746fda27c682a8190d947",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzg-35ausbek-20120625151941-9992c5853187\\source.xml": "9992c5853187b00e84dcedc23f7b589b4669cdeae8e5c6ed93face422b0bba04",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb.json": "6b25e5ce38400501619f6721f9ad2f8b11c7ad2a65782e6a10e183985ae4a1f3",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb.json": "e858b66c40b4e310cb66cc4acb10bd4883be0b69ffe56f1ce07f63797be10177",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb\\source.xml": "31c57b215ecbedf3e645829740c98007fb279922298be267ff575b5ff6c87646",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21.json": "a456990426a6e0b9098c951a9ddf9896ebbfa3862c13e98cd8b822f5b0fd6900",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21.json": "1647ef93ab0136c9f61e46c4d1d87b2fb655908f6eba7ca9bdb903322e93f9a6",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21\\source.xml": "5c5712ca0b218dc390f30b264228a1f68a925cee4c7d54912f9c5af3009ad509",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bvsauflg-20260506175218-22983d40f314.json": "ef36751e91434912d335fceb62ee7ca083b801f7cbc0cf9b2d7f023224cff9f0",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bvsauflg-20260506175218-22983d40f314.json": "a5dad2965362e6530c2d7b5776e4b67a891ec34281c219fb1c506a36109585e4",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-bvsauflg-20260506175218-22983d40f314\\source.xml": "22983d40f314442f171b834d2eea5e5eab298dc91ad390ab63a41a7c6e52f37a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-vollstrzust-bk2007prot2-g-20260506175810-40defe0680d4.json": "9d65f52445bb115355bc99e4af64715b3ad66a8c2ab08e0aff37da4fa44afb60",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-vollstrzust-bk2007prot2-g-20260506175810-40defe0680d4.json": "ea1a20d1d32fe3e3342f58d2fb0e63cb6e742e13a98e321d2271e92fc167a698",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-vollstrzust-bk2007prot2-g-20260506175810-40defe0680d4\\source.xml": "40defe0680d424f673a3d86cf99ac42794e8a60bd8ac57fbe3619de4aaf9bcd7",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64.json": "0b2a1efee583dd2625541f21b6e4d05c1474f59d4ab8afacb6f70db3b2335d4e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64.json": "276db443270bfec131a4da2badbbb557d9b50cce4f977088a289e4e8dbaa9cbb",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64\\source.xml": "8a1c8a0e3b645309ddba071ae383eb46939387d1b2ae58ae5094b23b224e8c46",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-sortschbek-1990-20260506175018-9b069476e187.json": "bfa480a6809b939fdba596d63ce5ca38d0ab9a98c666987c86d9a94104fe1786",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-sortschbek-1990-20260506175018-9b069476e187.json": "05496bbbc997ccd18c588038dd45274914687ef9851015f72647160740ede97a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-sortschbek-1990-20260506175018-9b069476e187\\source.xml": "9b069476e187772ba2a3a34d31685325c7204f9f80de3d1a1eb09e13889e9987",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzdnkbek-20260506174828-03d1731f515d.json": "1d651dece2a065e83c0e6452d64411a375631f411b8099a6dd514ed98896c32f",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzdnkbek-20260506174828-03d1731f515d.json": "a293b70213cf00041431c913409c2312483e2f0133cd9d8a3b3f15f498ee1b02",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzdnkbek-20260506174828-03d1731f515d\\source.xml": "03d1731f515d650395a57f658cb4cdc614821b254887cc74f70f7ca01317e6c2",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bpr-samtsbezano-1958-10-06-20260506174830-67cbb9a992c3.json": "37bf69b3d9aff32a63777f6298aad3ef0d590b5b7f21513f526ea71862ebd81f",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bpr-samtsbezano-1958-10-06-20260506174830-67cbb9a992c3.json": "172eab33fdc9dbe3423c03ffb0a6bfa61b986911f6e8c4609c571936ba22ab0a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-bpr-samtsbezano-1958-10-06-20260506174830-67cbb9a992c3\\source.xml": "67cbb9a992c38bd30b6513d05e679cd3ee833e3adf321c677485ff658ee75557",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35chebek-20120625150803-a4867ed2d73f.json": "9eac6c1c433ef11dda0f032449bec2dada072a17c1e23a6ca3dbbb7b80596122",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35chebek-20120625150803-a4867ed2d73f.json": "0d31804c6cbb338c74d79f8e02393af529f7ac5d90db31acf9cdce2b4f150bee",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzg-35chebek-20120625150803-a4867ed2d73f\\source.xml": "a4867ed2d73f4e354db76066a7ffbe2b79291e0b56611c0d3951da1cdc1fcf42",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837.json": "eb593b2fec5ea19c8897f57dc8cb0e2acab201c570bde72a4fefb4f0a13f0fd2",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837.json": "5cfa5ead2947c2e74b7869e55daa7c5c70d5222a242270b7351a86a4fc541d30",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837\\source.xml": "2ca61b79a837fb7e94d4c4c20708d0803aae0b2e4ce070cf88100fc40f545cee",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9.json": "f8b12213b14f81d9e9c54057065ddd62745957d0a6850dec84d866c268624b8a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9.json": "690b5601a1eb15dcbedc3d77bce73e8f4d15f40147bde7903014aad56c7aeb51",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9\\source.xml": "ca3800165de94b164f89cd6aa260bc5bb737f424b8c819033bed024a385263a3",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4.json": "d9a1226ca57c16bd87936da9e1154505da3ff4925412002aef25c5455b8a2c33",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4.json": "b9eb0f96bcb890143456b5676878e7d088d5d2fa949cb4b0ef863b97e4a7327e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4\\source.xml": "c32443ce78a49bbe2ce8a3fa8576146237a70feb5e74c5f94f52b2ce03eb20ca",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf.json": "e8d17cf0e10cc48d5f2809935083d63c7f39d12566832f07a2133ab8a81548fe",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf.json": "06acbe789290a33933d8e6a011854e12c13878cff1db703ade5cf1b229855da8",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf\\source.xml": "6c8ef3c9edaf4a9e477bea9e2544183bc07411ee122b9b7effa915eb3d2477ca",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82.json": "c369f2ce49e0c190a4ba303dc9216e08c6716054473631b1ea52326ef27c45eb",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82.json": "e7651b96e0b535548913e6d000ce99e6c94f1145ec4618132bf1dc974e54fb7a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82\\source.xml": "a096ec8c3b824bccd7b9c1da86cf268bcdc5631a272726b4fce8c859316c4aac",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-intkonnbek-1994-20260506175916-ab8ff08ba460.json": "b4bff94b2bf109d270bcf04cf936396a61ad85f325e84aa17a5c42997c6ac808",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-intkonnbek-1994-20260506175916-ab8ff08ba460.json": "eaf03526564ff96f81b55aadb7ea64547e6bfbc4e44e34b2fa9403fec1934a73",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-intkonnbek-1994-20260506175916-ab8ff08ba460\\source.xml": "ab8ff08ba4606b444dbea4d175f648f5fbd387fb0380234b0a8bc0e67ff4f246",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7.json": "7223735d829132fbc0c3a4c448fba50dc49cd5e544d623534fcc58d533d52227",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7.json": "2379fc34b87b75698e5010a4a9c2a54ad424926f526193d67449fd13744f37d2",
+    "C:\\Users\\needl\\Desktop\\게임공장\\.tools\\world-law-i18n-batch137-private-de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7\\source.xml": "629d2c75f4d72686a11dca1c2ef657fe03ae03fd3ad2c5745b98f1dbfb0507c5"
+  },
+  "rejectionScope": "Source-bound reviewed full operative-clause checks plus explicit eligibility, negation, compliance, advisory, reference and original-source meaning anchors; no claim of independent human legal review.",
+  "repositoryWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "cases": [
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35irlbek-20260506175622-49221135507c",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "reversed-marine-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35ausbek-20120625151941-9992c5853187",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "Andorra-comparable-not-identical",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "only-advisory-not-deliberative",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "ko",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "en",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "ja",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "zh",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "es",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "fr",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "ru",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bvsauflg-20260506175218-22983d40f314",
+      "targetLanguage": "pt",
+      "sourceLeafId": 14,
+      "case": "assets-INCLUDING-liabilities",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-sortschbek-1990-20260506175018-9b069476e187",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "GDR-domicile-OR-seat",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "Roman-ArticleIII-not-II",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzdnkbek-20260506174828-03d1731f515d",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "section24h-not24j",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "no-proof-Reich-establishment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "Swiss-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "ko",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "en",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "ja",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "zh",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "es",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "fr",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "ru",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837",
+      "targetLanguage": "pt",
+      "sourceLeafId": 11,
+      "case": "reversed-Schengen-transfer",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "energy-approval-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "no-proof-generic",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "Canada-required-domestic-compliance",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "uniform-exceptions-retain-prior-rules",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "end-of-day-not-start",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    },
+    {
+      "sourceId": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "energy-exemption-notification-object",
+      "allNumericTokensAndOrderUnchanged": true,
+      "sourceBoundReviewedOperativeClauseAndMeaningRuleRejected": true,
+      "sourceTextAndActualTranslationUnmodified": true
+    }
+  ],
+  "stage": "actual-captured-source-mapping-meaning-inversion-replay",
+  "repositoryPolicyRegistered": true,
+  "actualSourceCapsulesAndMappingsReadFromRepository": true,
+  "originalPrivateMutationToolSha256": "8c917b87a2fe190e0a1f5b25ed3d3f548520d923afc292d2b97d9ba6ec1fd768",
+  "adaptedActualMutationCodeSha256": "b6aab90266c09ac549f79ab064527275dbda0fbdf7b9e1facd3a919ad272cb2a"
+}

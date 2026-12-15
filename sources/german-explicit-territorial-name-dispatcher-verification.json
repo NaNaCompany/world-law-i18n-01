@@ -1,0 +1,661 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T02:25:01.757551+00:00",
+  "stage": "actual-explicit-two-module-dispatch-registered",
+  "priorFrozenTranslationCommit": "ade89055052b0527e3e739cffa3f428f7b2a7964",
+  "priorPublishedReviewModuleSha256": "2c2e2c6bbc075622f9a858e53233f01359d8ba1531e483dbca7473eef39db10a",
+  "newReviewModuleSha256": "5b226242078beae3557823b0d16a1b2405159d85e446a016bb2cc76665122e7d",
+  "dispatcherDraftSha256": "42a558c73b6dd15648c3ccb2dbd75d2033e9217c08f9c950343790ffd2aeb9b8",
+  "counts": {
+    "oldMappings": 192,
+    "newMappings": 192,
+    "oldNames": 19,
+    "newNames": 2
+  },
+  "prior19NameResultsUnchanged": true,
+  "onlyNew2ExactNewHampshireCasesAdded": true,
+  "negativeCasesRejected": 132,
+  "negativeCases": [
+    {
+      "case": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzgbek-1937-06-03-20260506175633-d84ef3f0bc2e:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug2011uhbek-20250214223521-4c3f8af38ff9:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:en:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:en:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:en:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:en:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:es:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:es:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:es:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:es:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:fr:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:fr:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:fr:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:fr:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:pt:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:pt:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:pt:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:pt:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bvers18ano-20260506175106-b17ee76511f1:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:en:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:en:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:en:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:en:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:es:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:es:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:es:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:es:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:fr:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:fr:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:fr:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:fr:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:pt:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:pt:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:pt:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:pt:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-20-20130405131737-698da77acf57:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-17-20130405132019-9618dc830641:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:en:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:en:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:en:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:en:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:es:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:es:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:es:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:es:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:fr:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:fr:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:fr:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:fr:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:pt:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:pt:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:pt:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:pt:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-10-20130405125312-b444fd70bc88:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzzafbek-20180306214005-7657c5538c07:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-beamthaftnldbek-20120625150949-5d248570703a:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:en:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:en:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:en:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:en:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:fr:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:fr:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:fr:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:fr:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzgtmbek-20180306214003-453d64a25539:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:en:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:en:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:en:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:en:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:es:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:es:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:es:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:es:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:fr:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:fr:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:fr:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:fr:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:pt:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:pt:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:pt:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:pt:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-sfestaktano-20130405130202-f83b237bff37:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzmexbek-20260506174735-be615d1f73cb:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-22-20130405130402-3ad37ca9f3a0:en:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-22-20130405130402-3ad37ca9f3a0:en:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-22-20130405130402-3ad37ca9f3a0:en:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-22-20130405130402-3ad37ca9f3a0:en:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-22-20130405130402-3ad37ca9f3a0:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bvers18zbek-20260921215505-4fb314651491:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:en:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:en:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:en:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:en:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:fr:borrow-known-ID-with-other-source-capsule",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:fr:tampered-name:sourceText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:fr:tampered-name:targetText",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:fr:tampered-name:sourceLeafId",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-vollstrklzustegksbek-20260506175720-f22b3ba75167:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-35irlbek-20260506175622-49221135507c:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-12-20130405125951-0659343517bc:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-35ausbek-20120625151941-9992c5853187:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bvsauflg-20260506175218-22983d40f314:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-vollstrzust-bk2007prot2-g-20260506175810-40defe0680d4:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-sortschbek-1990-20260506175018-9b069476e187:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzdnkbek-20260506174828-03d1731f515d:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-samtsbezano-1958-10-06-20260506174830-67cbb9a992c3:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-35chebek-20120625150803-a4867ed2d73f:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-intkonnbek-1994-20260506175916-ab8ff08ba460:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7:unknown-source-cannot-request-name-exception",
+      "rejected": true
+    }
+  ],
+  "startEndInputHashesIdentical": true,
+  "rawInputSha256": {
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\scripts\\german_twenty_four_maintenance_liability_review.py": "2c2e2c6bbc075622f9a858e53233f01359d8ba1531e483dbca7473eef39db10a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\scripts\\german_twenty_four_trade_authority_review.py": "5b226242078beae3557823b0d16a1b2405159d85e446a016bb2cc76665122e7d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\scripts\\german_source_bound_territorial_names.py": "42a558c73b6dd15648c3ccb2dbd75d2033e9217c08f9c950343790ffd2aeb9b8",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9.json": "f3ea49dcaff8d14a8fee58cc80171900dff752704cd4196ab0875add60b64dd0",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9.json": "2118924e4ff5e592e36a9c7ffeab73201ef87a7f363b520e255bff1900835db1",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzgbek-1937-06-03-20260506175633-d84ef3f0bc2e.json": "49de5c6a349a713918fcc0b69ad28d5c415b5f902f79629faf31421fe872d46d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzgbek-1937-06-03-20260506175633-d84ef3f0bc2e.json": "73838096a7a5ba321b6e304aebbf0f658fa200734daef7291b5372eb27abce2e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug2011uhbek-20250214223521-4c3f8af38ff9.json": "0ed78fd408a3e4819709236a2bafa282c2c08d9f53e10e1b0d367e8aec89726b",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug2011uhbek-20250214223521-4c3f8af38ff9.json": "1c98cf6e715836ec1b6e9462f8f647833fa4f72ae63b3ab98a1c966b7a66c77b",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de.json": "f056f42140a0d423d515f27dc97fa58cf1794f18fed38e0c24ec8e5e71e4a872",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-21-20130405125740-997e7a0885de.json": "1d803390fc5807bf3e7bc3ad5277c2123497252d49679564a253cd5ea545835e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bvers18ano-20260506175106-b17ee76511f1.json": "51b99939b57e989d013308f327d0ad340f7f3307ce4caab42977bfb473229a39",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bvers18ano-20260506175106-b17ee76511f1.json": "71d59c7ae23c11d673ea492a171b523a2f23c95a62aa175f2b00a66c74c75d08",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-20-20130405131737-698da77acf57.json": "a3bc6d69cdeeeba618be9967fb251aa9cfc564df2e1114fb5f529b3a8a524e5a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-20-20130405131737-698da77acf57.json": "be68cc476937bb083471812655ac3fa8f793cbfb856988fb0312e150fd90eafb",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wschzinsbek-38-20120625150509-b1abb3db91db.json": "b2f2781052dbbecd395e87ed7f673f49363c682195a0dbc1b4290e0e3645a5ce",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wschzinsbek-38-20120625150509-b1abb3db91db.json": "d4bf51a75fa637b42dfff65d6bb4d819815ea7e97dfafbf875cfe60a02cf03fe",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-17-20130405132019-9618dc830641.json": "b1eb4c2879195b860f396be985c24c76ded069791aa0edcf79e41fe89080ba7e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-17-20130405132019-9618dc830641.json": "ad1689f26e66a9877b95dbce34a4dec19f83739e4ac9369da26ba12c2f715575",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234.json": "6757c63d320bd75386791ba220698de3739200cd382e258a57a7cf77a2251a12",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-18-20130405124641-649b26dd6234.json": "2a434c15afc0bafec2ccd73df522a6aca418b16bd4d245d1884a1e070077db75",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-10-20130405125312-b444fd70bc88.json": "42af394947979e8060641608c0e6032ef4b9fa004231569b3e1becab70315a74",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-10-20130405125312-b444fd70bc88.json": "72c50d3e6295de2ddc986a0d432769363ad2fad4c99ba2a2d363ec519bf9d7dc",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzzafbek-20180306214005-7657c5538c07.json": "7b4f43dee5453400f4d1ca2bb2767938cc5d9592defdb7932a4d5e6abde57754",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzzafbek-20180306214005-7657c5538c07.json": "d234980612aba9ceda46974a02e28978a72da93fca4b26ade4f50e819435ea46",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzcribek-20180306214002-4ccb0c92fcb5.json": "c90f1188a633f3fc871f4d9bdcccbda0b897ecdc6554539fa1285b39af142fa1",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzcribek-20180306214002-4ccb0c92fcb5.json": "62b58da9dbdcf724ee9eec8c661f9e98047ddd9666750b32de2fa81ec4426a39",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-lmg1974-25anwg-20120625152322-008a622d92ef.json": "a2a4c5fa86201e7bda13255cc0b78d6b4084275d3b94bf29a6ae69bedd038a25",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-lmg1974-25anwg-20120625152322-008a622d92ef.json": "8c81287eb5b16d99ff61dc3c00340510049c245aca1a892ab1e3b00c3be03833",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae.json": "df3829392e323c0bfdc618b33d05bef086fb5032fa4658b77b530507f7fe0ac2",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae.json": "911c000744ae0911cb46f2e3bbfa8bd08bb43debbf44d938e8b72393a09462dc",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-beamthaftnldbek-20120625150949-5d248570703a.json": "5a8ac491a50086542775ed70133e164c3cde92f12c3bc305d2d47f46849d2836",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-beamthaftnldbek-20120625150949-5d248570703a.json": "6389845fcfd60f972770c7dc4217ffb711a375f28889eb36e5833cd74a6b1d90",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf.json": "f172e0bdc779854e5a9e0ce104011958dfa5b2e0d451d5e0341adb148cb8075d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-9-20130405124655-345a7ce59adf.json": "c0c84e5e4b34c81d9c918b383d0d45d3e86b499f9fdd29c787d16e60a2c17509",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzgtmbek-20180306214003-453d64a25539.json": "2faa71316753a2f042b62a365c5dbdb81454916024c56cbb818217a1ab498960",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzgtmbek-20180306214003-453d64a25539.json": "7ce36b521c179b6dbd3a44a69322d11262f317346f6183974447c57ca4f5c2ae",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6.json": "1a83670bb93cad498f9a290f8c82ba21b352f6ad75a13e7225a98c75a63931e9",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6.json": "2248e9e434f32d7e52a1287319e5aec82c01dbe7f991da3632f17beca01ed88d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-beamthaftchebek-20121214215008-68c97340b7e3.json": "b39eb7175ff9d6582df07be89f47b2293a995e32aee873002e0f05dbacc0673a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-beamthaftchebek-20121214215008-68c97340b7e3.json": "19836cbcb274abeec6c872eab7185378072f61363b819a4e877baeb2a823251f",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d.json": "d42f7eb3716c5550c1969be953a903b54cfcaa5fdcea3a5b136c71a1f37ca801",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d.json": "9f2b48b48f76b1522e60441b3845063f84cb29ca8264d55f50a065b7b0ba9ce0",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bpr-sfestaktano-20130405130202-f83b237bff37.json": "25e4ace56674901170ba4ef62a72e0bae07c61271f8a534397f53b9c5a2d6d01",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bpr-sfestaktano-20130405130202-f83b237bff37.json": "eeb427248876918abb61ea2018e6428356e51bf55f42d74adee49b1f7e27114c",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1.json": "16c0595f33a5f16494b54e92390bfed74c4f661588bf99cd904cacc90e2a4d9c",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1.json": "fea659a2a5fa36f4a09ad7cd6cc788701f839cdd0b918ac1805d21836d702aa3",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzmexbek-20260506174735-be615d1f73cb.json": "9a18c5d768633d8e4abdb0fdefd626b07f7e8634bda9d43baaa12df136aea615",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzmexbek-20260506174735-be615d1f73cb.json": "48617aa0b07f6115beb94477fcbefa5efc33e512959ef32ef8ada0ec1d580460",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-22-20130405130402-3ad37ca9f3a0.json": "81ebf93d08e7d2fd5f97f865f134ccd536b342e9e338055c2beb67e2f500fc9a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-22-20130405130402-3ad37ca9f3a0.json": "a46bad528ece55c3bd81dfa96f864e71d2878d5927908494aaf27bd025a6866d",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bvers18zbek-20260921215505-4fb314651491.json": "fa531272109564e644bbb43045e3f38db2ad8eb0e09c870f0f95b203e0251b56",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bvers18zbek-20260921215505-4fb314651491.json": "9d4e9756db076818f008e38b5776c6dcf119c2975f9dfd97a6f4b7d2ec2ead15",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612.json": "e825532f037024c040de8d9d1d345549c0e7c0c3f0f16e083dfe9b3158b2785e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-19-20130405130450-3b7bd281b612.json": "a3e3fddf6a90f5b10039f3813c10a39b9cbacbe22ba9d1dd645fc404ec955100",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4.json": "de4ddff34c7108e54acdf3b5af75b3b32ece569c89e52c694dd413f644f8862e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35nfkbek-20260506175637-b89ae2980fe4.json": "d05b756078fcc153c471c37c1a700ab4376d379aad550946abfaf3421933e3cf",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-vollstrklzustegksbek-20260506175720-f22b3ba75167.json": "2f6211a86665c4d54644c2accd15ff6b965741a2c17f21d9ab81c95d7ec52d06",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-vollstrklzustegksbek-20260506175720-f22b3ba75167.json": "899a712ce994c66380d09e364dc268e565b7af65674dbf60829ba31753f1e61b",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35irlbek-20260506175622-49221135507c.json": "d00b5c0f608f495ce556bc373c1d118eaf6b51140b46538fc4f5e5fd6a1901c2",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35irlbek-20260506175622-49221135507c.json": "5f85e9dd1ec03b5559185a3ce963523b82cc4f4f9943be05b7661d366213c3a3",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-aug-1abs2bek-12-20130405125951-0659343517bc.json": "63e1de65480e81722084feb91948254e5479c6d8fd2deca48b9ed0f9275b9582",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-aug-1abs2bek-12-20130405125951-0659343517bc.json": "389e61c1c381cac63ca77afbd6d5caf7e140db57c014c2b27be5898f66c6f5c8",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc.json": "2bee567aacca4b0219ac05149318753795e03f07b621fba82a225e323f3c25a9",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bkorgerl-1989-10-20260506180031-124d25380ffc.json": "668aa9e3b799e7f406703757b3e082acc4a9e39b48cfe6cf860cfe3b82b7bb14",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35ausbek-20120625151941-9992c5853187.json": "6b7e2308013a266c5797a28dec8c658d969888b2cdb8bbb67b7ca6d5da64b2f6",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35ausbek-20120625151941-9992c5853187.json": "7203f46b562adfb6121c0a046bb333ef0823fe272b9746fda27c682a8190d947",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb.json": "6b25e5ce38400501619f6721f9ad2f8b11c7ad2a65782e6a10e183985ae4a1f3",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-markeng-34abs2bek97-20260506175232-31c57b215ecb.json": "e858b66c40b4e310cb66cc4acb10bd4883be0b69ffe56f1ce07f63797be10177",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21.json": "a456990426a6e0b9098c951a9ddf9896ebbfa3862c13e98cd8b822f5b0fd6900",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-btbrggo-ndergbek-1990-20260506175414-5c5712ca0b21.json": "1647ef93ab0136c9f61e46c4d1d87b2fb655908f6eba7ca9bdb903322e93f9a6",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bvsauflg-20260506175218-22983d40f314.json": "ef36751e91434912d335fceb62ee7ca083b801f7cbc0cf9b2d7f023224cff9f0",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bvsauflg-20260506175218-22983d40f314.json": "a5dad2965362e6530c2d7b5776e4b67a891ec34281c219fb1c506a36109585e4",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-vollstrzust-bk2007prot2-g-20260506175810-40defe0680d4.json": "9d65f52445bb115355bc99e4af64715b3ad66a8c2ab08e0aff37da4fa44afb60",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-vollstrzust-bk2007prot2-g-20260506175810-40defe0680d4.json": "ea1a20d1d32fe3e3342f58d2fb0e63cb6e742e13a98e321d2271e92fc167a698",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64.json": "0b2a1efee583dd2625541f21b6e4d05c1474f59d4ab8afacb6f70db3b2335d4e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35nldbek-20260506175626-8a1c8a0e3b64.json": "276db443270bfec131a4da2badbbb557d9b50cce4f977088a289e4e8dbaa9cbb",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-sortschbek-1990-20260506175018-9b069476e187.json": "bfa480a6809b939fdba596d63ce5ca38d0ab9a98c666987c86d9a94104fe1786",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-sortschbek-1990-20260506175018-9b069476e187.json": "05496bbbc997ccd18c588038dd45274914687ef9851015f72647160740ede97a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzdnkbek-20260506174828-03d1731f515d.json": "1d651dece2a065e83c0e6452d64411a375631f411b8099a6dd514ed98896c32f",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzdnkbek-20260506174828-03d1731f515d.json": "a293b70213cf00041431c913409c2312483e2f0133cd9d8a3b3f15f498ee1b02",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bpr-samtsbezano-1958-10-06-20260506174830-67cbb9a992c3.json": "37bf69b3d9aff32a63777f6298aad3ef0d590b5b7f21513f526ea71862ebd81f",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bpr-samtsbezano-1958-10-06-20260506174830-67cbb9a992c3.json": "172eab33fdc9dbe3423c03ffb0a6bfa61b986911f6e8c4609c571936ba22ab0a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35chebek-20120625150803-a4867ed2d73f.json": "9eac6c1c433ef11dda0f032449bec2dada072a17c1e23a6ca3dbbb7b80596122",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35chebek-20120625150803-a4867ed2d73f.json": "0d31804c6cbb338c74d79f8e02393af529f7ac5d90db31acf9cdce2b4f150bee",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837.json": "eb593b2fec5ea19c8897f57dc8cb0e2acab201c570bde72a4fefb4f0a13f0fd2",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bkorgerl1995-07bek-20260506175332-2ca61b79a837.json": "5cfa5ead2947c2e74b7869e55daa7c5c70d5222a242270b7351a86a4fc541d30",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9.json": "f8b12213b14f81d9e9c54057065ddd62745957d0a6850dec84d866c268624b8a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-energiestg-28abs2bek-20260506175328-ca3800165de9.json": "690b5601a1eb15dcbedc3d77bce73e8f4d15f40147bde7903014aad56c7aeb51",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4.json": "d9a1226ca57c16bd87936da9e1154505da3ff4925412002aef25c5455b8a2c33",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35gbrbek-20120625151559-c32443ce78a4.json": "b9eb0f96bcb890143456b5676878e7d088d5d2fa949cb4b0ef863b97e4a7327e",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf.json": "e8d17cf0e10cc48d5f2809935083d63c7f39d12566832f07a2133ab8a81548fe",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-wzg-35canbek-20260506175626-6c8ef3c9edaf.json": "06acbe789290a33933d8e6a011854e12c13878cff1db703ade5cf1b229855da8",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82.json": "c369f2ce49e0c190a4ba303dc9216e08c6716054473631b1ea52326ef27c45eb",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-bpr-skldgamtsgehano-20260506174823-a096ec8c3b82.json": "e7651b96e0b535548913e6d000ce99e6c94f1145ec4618132bf1dc974e54fb7a",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-intkonnbek-1994-20260506175916-ab8ff08ba460.json": "b4bff94b2bf109d270bcf04cf936396a61ad85f325e84aa17a5c42997c6ac808",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-intkonnbek-1994-20260506175916-ab8ff08ba460.json": "eaf03526564ff96f81b55aadb7ea64547e6bfbc4e44e34b2fa9403fec1934a73",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\sources\\de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7.json": "7223735d829132fbc0c3a4c448fba50dc49cd5e544d623534fcc58d533d52227",
+    "C:\\Users\\needl\\Desktop\\게임공장\\world-law-i18n-01\\translations\\de-gii-energiestg-55abs9bek-20260506175528-629d2c75f4d7.json": "2379fc34b87b75698e5010a4a9c2a54ad424926f526193d67449fd13744f37d2"
+  },
+  "unreviewedSourcesCannotBorrowKnownIDsOrRequestNamePermissions": true,
+  "generalNameOrProsePermission": false,
+  "oldReviewModuleUnmodified": true,
+  "repositoryWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "repositoryPolicyRegistered": true,
+  "actualSourceCapsulesAndMappingsReadFromRepository": true,
+  "actualPublicDispatcherFunctionExercised": true,
+  "originalPrivateDispatcherToolSha256": "baa20aea4dd4b505a2d1c17b16806f9006a77e8e8a8c1059fa7276a05e77ca4a",
+  "adaptedActualDispatcherCodeSha256": "d96a874d5c70bc9ca956d6b9ded99c3a5398a71e4da4e6a8eba046e98c520788"
+}
