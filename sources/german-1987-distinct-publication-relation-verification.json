@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T05:35:24.191442+00:00",
+  "stage": "registered-two-source-metadata-extension-before-build",
+  "sourceCases": 2,
+  "targetMetadataNotices": 16,
+  "newTranslationBodiesAddedAtThisStep": 0,
+  "initialQueueReviewGuardRequiredAdditionalDistinctPublicationQualification": true,
+  "queueReviewFailureDidNotWritePartialSourceReviews": true,
+  "originalRegistrationAssemblySha256": "e70d0a2f5ef8ef44cd0cf13a36de793d69f784a161747b3eda90c2a4fa1926e2",
+  "finalAssemblySha256": "08978f8dc27bf07bb482dce18edf1c4df9b83d5ea153a1021f68b3ecceeb24df",
+  "privateMetadataVerificationSha256": "d66a2112a43e251b927cf046961de87b1c9c6065a125d42977ff901bbea9cf3d",
+  "metadataModuleSha256": "a9562ad6c95498ad3fe069068bb750a8e889ad1863d250d3b1c30104601eb663",
+  "beforeBuilderSha256": "1e025fd7368fb64a035e255141860c10b319120d4fd266084445fdce858602f4",
+  "afterBuilderSha256": "b02476a6cda92f00e5fe8533c72c0ff16c809aa1cf2f7f6da0b9c39c8708185e",
+  "beforeValidatorSha256": "475432a3adf746cdb0ad1c81ae754fab8238c9e924c66c4b814798980a2b427a",
+  "afterValidatorSha256": "6637cca45a28eae3498c8d146de28fe42c2783dc7da586b70fec62064f519311",
+  "originalSourceRoleCountDefinitionUnchanged": true,
+  "allOriginalPrivateMappingFieldsAndEightTargetArraysUnchanged": true,
+  "allSourceCapsulesUnchanged": true,
+  "old4592HTMLStillRequireExactByteRebuildCheck": true,
+  "nativeNoNewAmendmentAndDifferentOmittedCountryScopePreserved": true,
+  "dateRolesExecutionNotPromulgationOrCommencement": true,
+  "onlyTwoWhitelistedIdsReceiveMetadataHTML": true,
+  "privateNegativeCases": 288,
+  "activeWrites": 0,
+  "mappings": [
+    {
+      "sourceId": "de-gii-wzg-35abs4bek-1987-05-21-20120625145817-da9d32996ce5",
+      "originalPrivateMappingPath": ".tools/world-law-i18n-batch142-local/private-mappings/de-gii-wzg-35abs4bek-1987-05-21-20120625145817-da9d32996ce5.json",
+      "finalPrivateMappingPath": ".tools/world-law-i18n-batch142-local/relationship-mappings/de-gii-wzg-35abs4bek-1987-05-21-20120625145817-da9d32996ce5.json",
+      "beforeMappingSha256": "ad32968fed212bdb468841bb5579516a0c7e7178bdd80da447d84789579b1a86",
+      "afterMappingSha256": "3feec89f4e7f8e6949242a5dc5192d641a88336e2b6aae24e7c23df80e91c04e",
+      "onlyAddedField": "sourcePublicationRelationshipTranslations",
+      "allOriginalMappingFieldsAndEightTargetArraysUnchanged": true,
+      "sourceCaptureUnchanged": true
+    },
+    {
+      "sourceId": "de-gii-wzg-35abs4bek-1987-07-28-20120625150359-83bb06626e91",
+      "originalPrivateMappingPath": ".tools/world-law-i18n-batch142-local/private-mappings/de-gii-wzg-35abs4bek-1987-07-28-20120625150359-83bb06626e91.json",
+      "finalPrivateMappingPath": ".tools/world-law-i18n-batch142-local/relationship-mappings/de-gii-wzg-35abs4bek-1987-07-28-20120625150359-83bb06626e91.json",
+      "beforeMappingSha256": "2ece8e7a198f53b860b997310b970115f538b04105fdd45017ee2af6a53bf733",
+      "afterMappingSha256": "080ae54435914e6533c8f333e054fe839f9e50ca7dde2b7361356bbddd441883",
+      "onlyAddedField": "sourcePublicationRelationshipTranslations",
+      "allOriginalMappingFieldsAndEightTargetArraysUnchanged": true,
+      "sourceCaptureUnchanged": true
+    }
+  ]
+}

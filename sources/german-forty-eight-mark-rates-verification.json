@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T05:26:32.991480+00:00",
+  "stage": "actual-registered-forty-eight-source-full-semantic-replay-not-public-complete",
+  "repositoryPolicyRegistered": true,
+  "priorCompleteRelease": "a1db235f865b0a8d52837bcbe6270b42043601a0",
+  "sourceCases": 48,
+  "actualDraftMappings": 384,
+  "semanticConditions": 1528,
+  "combinedNegativeCases": 6148,
+  "numericPreservingMeaningInversions": 432,
+  "actualTranslatedLexicalLeafOccurrences": 2372,
+  "preservedNonlexicalOccurrences": 392,
+  "preservedNumericListLabelOccurrences": 40,
+  "newGeneralLiteralDateCurrencyNamespaceExceptions": 0,
+  "newSourceBoundProperNameOccurrences": 44,
+  "allActualSourcesAndMappingsMatchPrivateHashBindingsBeforeAndAfter": true,
+  "builderAndSourceRoleCountDefinitionUnchanged": true,
+  "priorTwoSetDispatcherASTAndResultsUnchanged": true,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "groups": [
+    {
+      "privateGroup": 142,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 728,
+      "negativeCases": 3018,
+      "numericPreservingMeaningInversions": 208,
+      "publicProofPath": "sources/german-twenty-four-marks-social-verification.json",
+      "publicProofSha256": "ae1b821a1e365b7ab30d03e3958bd2e5909fcf7abef3bc1a8e1589f61595ae4e",
+      "positiveTotals": {
+        "reviewedFullOperativeClauseChecks": 488,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 176,
+        "sourceBoundPercentageAndGeneralMinerRoleChecks": 32,
+        "groupedEuroMagnitudeAndMonthlyContributionChecks": 32,
+        "sourceBoundProperNameExceptions": 10,
+        "sourceBoundOriginalGermanMeaningAnchors": 1216,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 176,
+        "reviewedTranslatedLexicalLeafIntegrity": 1206
+      }
+    },
+    {
+      "privateGroup": 143,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 800,
+      "negativeCases": 3130,
+      "numericPreservingMeaningInversions": 224,
+      "publicProofPath": "sources/german-twenty-four-rates-reciprocity-verification.json",
+      "publicProofSha256": "e10174f54932d4e7ad22b5657d9387e1f2abe376aced6f8138c1d4db7a59816b",
+      "positiveTotals": {
+        "reviewedFullOperativeClauseChecks": 528,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 152,
+        "sourceBoundPercentageAndGeneralMinerRoleChecks": 80,
+        "historicalRateContinuityPresenceOrAbsenceChecks": 40,
+        "sourceBoundProperNameExceptions": 34,
+        "sourceBoundOriginalGermanMeaningAnchors": 1520,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 216,
+        "reviewedTranslatedLexicalLeafIntegrity": 1166
+      }
+    }
+  ]
+}

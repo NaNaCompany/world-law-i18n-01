@@ -1,0 +1,602 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T05:26:39.414741+00:00",
+  "stage": "actual-registered-four-fixed-source-set-name-policy-replay",
+  "priorFullyCompletedPublicCommit": "a1db235f865b0a8d52837bcbe6270b42043601a0",
+  "priorFullHTTPReceiptSha256": "187d210dc15ce84d8eb70135ec00d1df346e8381f262f6d326cf2d0d70c3ab03",
+  "priorFullHTTPFiles": 9351,
+  "privateProposalSha256": "f6e57475122867b971f8418e9522fc47349b5cfd42af0f020e523e85a045d6e3",
+  "privateBaselineStatusClarificationSha256": "e2834616edfe5d44e1e5f5bb9e8781bd059045e8a9d6e491539d7376e168a9d0",
+  "originalDispatcherSha256": "42a558c73b6dd15648c3ccb2dbd75d2033e9217c08f9c950343790ffd2aeb9b8",
+  "newDispatcherSha256": "ecec48d9ac10ab624b4cc4795dd097644f132eee6268a302d14bdd52db5545db",
+  "originalTwoSetDispatchASTUnchanged": true,
+  "original48SourcesEightLanguageDispatchResultsUnchanged": 384,
+  "actualNew48SourcesEightLanguageDispatchResultsChecked": 384,
+  "exactFixedSourceNameOccurrencesNotClaimedAsNewTranslations": 44,
+  "negativeBoundaryCases": 144,
+  "unknownSourceWithoutNamesRetainsOriginalEmptyResult": true,
+  "unknownSourceWithNamesRejected": true,
+  "sourceRoleCountDefinitionChanges": 0,
+  "generalLiteralOrNamespaceExceptions": 0,
+  "allSourceMappingHashesUnchangedBeforeAndAfter": true,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "negativeCases": [
+    {
+      "case": "de-gii-markeng-8bek-98-09-20260506175915-e43f39a89fe5:en:wrong-literal:18",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-markeng-8bek-98-09-20260506175915-e43f39a89fe5:en:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-markeng-8bek-98-09-20260506175915-e43f39a89fe5:en:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-markeng-8bek-98-09-20260506175915-e43f39a89fe5:en:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-markeng-8bek-98-09-20260506175915-e43f39a89fe5:en:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:en:wrong-literal:11",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:en:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:en:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:en:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:en:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:en:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:en:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:es:wrong-literal:11",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:es:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:es:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:es:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:es:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:es:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:es:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:fr:wrong-literal:11",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:fr:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:fr:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:fr:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:fr:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:fr:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:pt:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:pt:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:pt:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:pt:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-07-1988-20260506174904-51edce17dc06:pt:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:en:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:en:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:en:wrong-literal:16",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:en:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:en:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:en:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:en:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:es:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:es:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:es:wrong-literal:16",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:es:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:es:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:es:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:es:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:fr:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:fr:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:fr:wrong-literal:16",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:fr:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:fr:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:fr:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:fr:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:pt:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:pt:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:pt:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:pt:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:pt:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-7-20130405125937-c0544fd0f132:pt:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:en:wrong-literal:11",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:en:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:en:wrong-literal:13",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:en:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:en:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:en:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:en:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:es:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:es:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:es:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:es:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:es:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:fr:wrong-literal:11",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:fr:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:fr:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:fr:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:fr:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:fr:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:pt:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:pt:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:pt:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:pt:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-03-1988-20260506175321-0a6e7c10fa00:pt:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:en:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:en:wrong-literal:15",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:en:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:en:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:en:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:en:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:es:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:es:wrong-literal:15",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:es:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:es:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:es:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:es:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:fr:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:fr:wrong-literal:15",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:fr:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:fr:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:fr:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:fr:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:pt:wrong-literal:12",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:pt:wrong-literal:15",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:pt:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:pt:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:pt:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2:pt:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ko:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ko:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ko:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ko:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ko:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:en:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:en:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:en:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:en:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:en:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ja:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ja:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ja:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ja:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ja:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:zh:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:zh:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:zh:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:zh:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:zh:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:es:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:es:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:es:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:es:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:es:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:fr:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:fr:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:fr:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:fr:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:fr:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ru:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ru:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ru:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ru:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:ru:unknown-source-with-name",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:pt:wrong-literal:10",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:pt:missing-whitelist-row",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:pt:wrong-source-commit",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:pt:wrong-source-parent",
+      "rejected": true
+    },
+    {
+      "case": "de-gii-wzg-4esaripobek-20260506175328-9d59591c4af0:pt:unknown-source-with-name",
+      "rejected": true
+    }
+  ]
+}

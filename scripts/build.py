@@ -209,6 +209,9 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
     assert not m.get('processingCorrectionTranslations')
     provenance['sourceSemanticRenderingMode']='initial-published-snapshot'
     provenance['sourceSemanticLayoutReviewPublication']=s['sourceSemanticLayoutReviewPublication']
+  from german_1987_distinct_publications_review import render as render_1987_publication_relationship
+  source_relationship,relationship_provenance=render_1987_publication_relationship(s,m,lang,values)
+  if relationship_provenance is not None:provenance['sourcePublicationRelationship']=relationship_provenance
   other=' · '.join(f'<a lang="{l}" href="{u}">{names[l]}</a>' for l,u in links.items())
   fields={'Law ID':d['lawIdentifier'],'Revision ID':d['revisionIdentifier'],
    'Revision amendment effective date':d['effectiveDate'],'Original promulgation date':d['promulgationDate'],
@@ -243,7 +246,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    if processing_correction:
     notice=m['processingCorrectionTranslations'][lang]
     processing='<p class="processing-correction">'+esc(notice['notice'])+' <a href="'+esc(d['renderingRevision']['previousCanonicalUrl'])+'">'+esc(notice['previousLinkLabel'])+'</a></p>'
-   body=f'<h1>{esc(values[title_index])}</h1><p class="scope">{SCOPE[lang]}</p><p class="edition">{esc(m["editionNoticeTranslations"][lang])}</p>{processing}{metadata}<p><a lang="de" href="{d["canonicalUrl"]}">Deutsch · Original published source</a> · <a href="{d["sourcePage"]}">Official portal source</a> · <a href="{d["sourceData"]}">Official XML archive</a>{official_extra}</p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
+   body=f'<h1>{esc(values[title_index])}</h1><p class="scope">{SCOPE[lang]}</p><p class="edition">{esc(m["editionNoticeTranslations"][lang])}</p>{processing}{source_relationship}{metadata}<p><a lang="de" href="{d["canonicalUrl"]}">Deutsch · Original published source</a> · <a href="{d["sourcePage"]}">Official portal source</a> · <a href="{d["sourceData"]}">Official XML archive</a>{official_extra}</p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
   else:
    body=f'<h1>{esc(values[1])}</h1><p class="scope">{SCOPE[lang]}</p>{metadata}<p><a lang="ja" href="{d["canonicalUrl"]}">日本語 · Original published source</a> · <a href="{d["sourcePage"]}">Official e-Gov source</a> · <a href="{esc(d["sourceDataUrl"] if "sourceDataUrl" in d else "https://laws.e-gov.go.jp/api/2/law_data/"+d["revisionIdentifier"])}">Exact official revision</a></p><nav>{other}</nav>{rendered}{credit}<p><a href="{BASE}provenance/{lang}/{id}.json">Translation provenance (JSON)</a></p>'
   extra_head=f'<link rel="stylesheet" href="{BASE}de-structured.css"><style>.de-source-annotation{{display:none}}</style>' if german else ''

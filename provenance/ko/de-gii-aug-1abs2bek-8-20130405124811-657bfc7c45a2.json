@@ -1,0 +1,116 @@
+{
+  "sourceId": "de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2.html",
+  "sourceHtmlSha256": "69895f3e19a4c61797b733ff8f27962f1d653ddf6ab88bf782f29fa49e7c5f53",
+  "sourceSha256": "657bfc7c45a2dd90c6c34fa2cbbf71959f49a7ad2f4c71ef7c53cef65edad342",
+  "sourceTextSha256": "57ddc1599d7522c7df1bab7d87009d54a9349c51389e62ec88225a5bb20eace9",
+  "sourceLanguage": "de",
+  "targetLanguage": "ko",
+  "revisionIdentifier": "BJNR004720990_20130405124811_657bfc7c45a2",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405124811; retrieved 2026-12-13T12:20:03.660435+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1990-03-07",
+  "sourceXmlBuildDate": "20130405124811",
+  "sourceRetrievalAt": "2026-12-13T12:20:03.660435+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "657bfc7c45a2dd90c6c34fa2cbbf71959f49a7ad2f4c71ef7c53cef65edad342",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "96b82c42e37a72e911e404d55dc8705f8e70797a6ae339dce0f6bbc952d83700",
+  "sourceLeafCount": 18,
+  "translatedLeafCount": 18,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T05:11:55.822652+00:00",
+  "verifiedAt": "2026-12-15T05:37:36.369118+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 18,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 8,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 8,
+      "en": 6,
+      "ja": 8,
+      "zh": 8,
+      "es": 6,
+      "fr": 6,
+      "ru": 8,
+      "pt": 6
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 2,
+    "actualPrivateDraftVerificationAt": "2026-12-15T05:10:35.462842+00:00",
+    "reviewScope": "Complete retained words of twenty-four independently captured immutable German sources. Threelegal-aidnotices distinguish115(1)sentence6authority/2020Art10no3fromdeductionsunder115(1)sentence3no1bANDno2ANDsentence5,fromJanuary1,2021/2022/2023; omittedactualamounttablesremainmissingand2021femaleJusticeANDConsumerProtectionMinisterdifferslaterJusticeMinistry. Fivepensionnoticeskeepgeneral/miners18.6/24.7percentfor2022/2023/2025/2026withCONTINUEDratewordingversus2011rates19.9/26.4withoutthatword;BookSIXstatutorypensionlabelonlywhereoriginal,158(4)basis/259no1ORDINANCEOctober31,2006notAct. HistoricalYugoslaviaSocialistFEDERALRepublicmarksnoticeversionJanuary2,1968doesNOTsaynoticeversion;TunisiaAGRICULTURALproductsversusCyprusFRESHagriculturalproduceFOR EXPORT/SINGULARmark;precedingdatesandfigure/noindexomissionsremain. GermanGreek1939agreementnoticepreservesonlyownnotice,originalemptyparagraph1andellipses,entryJuly17under29(3),implementationOrdinanceMay31/GazetteII847andoriginalReichForeign/JusticeMinisters;underlyingagreement/casefilesnotreconstructed/currentforceuncertified. ProMusicaawardforlong-servingmusic-loverassociationscultivatingINSTRUMENTALmusicandculturallifeversusZelterawardforCHOIRS/Germanfolksongandculturallife;separateguidelinesnotreproduced,andZelterDeputy-to-ChancellorversusProMusicaChancellorsignaturepreserved;nomusic/score/recording/plaqueartworklicense. Threecrossbordermaintenance-reciprocitynoticespreserveSeventh/EighthwordordinalsandUS-state/Canadian-provincehierarchy:Ohio/Nevada/Ontario;NewJersey/WashingtonSTATE/WestVirginia;RhodeIsland/Saskatchewan,withseparate1987/1989precedingnotices,notwholeUS/CanadaorWashingtonDC. Trade-designationequalprotectionPanama35(1)1961basisfromTrademarkDivisionHEADinAgriculture/Commerce/IndustryMinistryversusStateKuwait1968versionASAMENDEDMAY20,1968andForeignMinistrydeclaration;not35(3)proofexemption. Healthcaredeadlinein291(2b)SENTENCE6extendedUNTILJune30,2017whileauthoritySENTENCE9and2015Art1no10e-aa;notcurrentdeadlineorpatientdata. PostbankordertransfersAPPOINTANDDISMISSfemale/malecivilservantsinsalaryscaleAtoMANAGEMENTBOARD,notprivateemployeesorBscale;effectiveMay1,2006andoldJuly3,2003orderloseseffectSIMULTANEOUSLY. UNandESARIPOname-exclusionnoticesretain4(2)no3a/1961versus1968versions,subordinatebodies/specialisedagencies/UN-auspicesorganisationsandESARIPOEnglish-speakingAfricaabbreviation,notmodernARIPOnameretrofit/permissiontoreproduceprivateworks. Missingannexorganisationlistsremainmissing. Patent/UtilityModelordinanceheader56/9differshistoricalenabling30g/3a(2);competentsupremeFEDERALauthorityfor31(5),50TO55/74(2),Utility9(1)isDEFENCEMinistry;commencesJuly1,1961. Originalscope/numbers/crossrefsnotmodernised. Thirty-fourunchangedpropername/constitutiveacronymoccurrencesareexcludedfromnewlytranslatedwordcountsandboundtoexactsource/hash/tree/leaf/parent/language;40numeric-onlystructurallabelsareseparate. Wholeomissionboundariesincludinginternaltextremain. Sourceexecution/build/retrieval/currentforceunresolvedfactsareseparate;nohuman/legalcertification."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "18": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 11,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "원문 생략",
+    "types": {
+      "fussnoten": "편집 주석",
+      "kommentar": "편집 주석",
+      "preformatted table": "ASCII 표·상자형 다중 셀 서식"
+    },
+    "body": "이 위치에 명시된 원문 부분 전체와 그 안의 텍스트를 생략했습니다. 범위 밖의 인접 원문은 유지했습니다. 이 안내는 법령 본문이 아닙니다.",
+    "officialSourceLabel": "공식 원문"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ko/de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2.html",
+  "html": "ko/de-gii-aug-1abs2bek-8-20130405124811-657bfc7c45a2.html",
+  "htmlSha256": "4abdffc82150f893d5aadfa9dc09757a0e9c4ab19bf6e6fb0de7a220a3e693b8"
+}

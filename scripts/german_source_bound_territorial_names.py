@@ -1,4 +1,4 @@
-"""Dispatch only two explicitly reviewed immutable German source sets. No general name/text exception."""
+"""Dispatch four explicitly reviewed immutable German source sets; original two-set dispatch is unchanged. No general name/text exception."""
 def dispatch(first,second,source,mapping,lang,values):
  assert not set(first.BIND)&set(second.BIND)
  ID=mapping['sourceId']
@@ -7,7 +7,17 @@ def dispatch(first,second,source,mapping,lang,values):
  assert not any(mapping.get('preservedTerritorialProperNameChecks',{}).values())
  return {}
 
+def dispatch_four(first,second,third,fourth,source,mapping,lang,values):
+ sets=[set(module.BIND) for module in (first,second,third,fourth)]
+ assert all(not sets[a]&sets[b] for a in range(4) for b in range(a+1,4))
+ ID=mapping['sourceId']
+ if ID in third.BIND:return third.preserved_proper_names(source,mapping,lang,values)
+ if ID in fourth.BIND:return fourth.preserved_proper_names(source,mapping,lang,values)
+ return dispatch(first,second,source,mapping,lang,values)
+
 def preserved_proper_names(source,mapping,lang,values):
  import german_twenty_four_maintenance_liability_review as first
  import german_twenty_four_trade_authority_review as second
- return dispatch(first,second,source,mapping,lang,values)
+ import german_twenty_four_marks_social_review as third
+ import german_twenty_four_rates_reciprocity_review as fourth
+ return dispatch_four(first,second,third,fourth,source,mapping,lang,values)
