@@ -1,0 +1,116 @@
+{
+  "sourceId": "de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6",
+  "sourceRepository": "world-law-de",
+  "sourcePublishedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de/world-laws/de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6.html",
+  "sourceHtmlSha256": "83a1cf9db85832b4017882dce0e06e1f2b76a6e6985f68756146c0f23b3afa54",
+  "sourceSha256": "05f6bcf06ae6dafeca0d1563257db97725d95c97f19e1107671d86081cbf0d11",
+  "sourceTextSha256": "da90f29db2648cae7f5b26f2b49cbbdbd038351ea7b5aebb645f4c832bc40ea3",
+  "sourceLanguage": "de",
+  "targetLanguage": "ru",
+  "revisionIdentifier": "BJNR117890991_20130405131146_05f6bcf06ae6",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20130405131146; retrieved 2026-12-13T12:19:57.522125+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1991-07-23",
+  "sourceXmlBuildDate": "20130405131146",
+  "sourceRetrievalAt": "2026-12-13T12:19:57.522125+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "05f6bcf06ae6dafeca0d1563257db97725d95c97f19e1107671d86081cbf0d11",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only government legislative wording and factual identifiers. The official portal explicitly supplies XML for automated processing; its consolidation is non-authentic. Editorial annotations/version prose, private linked standards, all figures/tables/formulas and external files excluded with exact source-position notices. No blanket copyright claim over website design, DTD, logos, media, database compilation or commentary.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "ed7059bec2e5a928dabfbb7bc8aeb1a058d934be04910d0cd6e35158f5b3dfc1",
+  "sourceLeafCount": 13,
+  "translatedLeafCount": 13,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T01:16:58.154392+00:00",
+  "verifiedAt": "2026-12-15T01:45:18.057869+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 13,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 5,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 5,
+      "en": 4,
+      "ja": 5,
+      "zh": 5,
+      "es": 4,
+      "fr": 4,
+      "ru": 5,
+      "pt": 4
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T01:15:23.129122+00:00",
+    "reviewScope": "Twenty-four fixed independently recaptured German retained bodies into exactly eight non-German language families. Eight historic maintenance-reciprocity notices preserve each separate territory, enabling1986Act, earlier-announcementdate/citation and signatory. Only the SouthCarolinanotice restricts reciprocity to childmaintenance. The modern2011notice ownpreambleonly does not reconstruct its omitted jurisdictiontable. Japanliabilityreciprocity applies only after this noticespromulgation;Swissreciprocity only breaches after31December1958 AND NOT bysoldiers;Netherlandsreciprocity is withoutthe1928restriction. Historictrade-designation notices preservegovernmentagreements/sameextentnationaltreatment andUnionSouthAfrica/SouthWestAfrica,notmodernsuccessors.1951extension beyond1August andits owncommencement preserve1949Act/1950territorialextension,notcurrentforce.2004continuedsection25 applies solelyrepeal ofregulationsissuedonitsbasis andspecific19Mayversion.1984discountfourandhalfpercent isspelledoutasinsource,notcurrentrate.2003to2005unattachableamounts unchanged;noamountsinvented.1995stateceremonypreserve50thSecondWorldWaranniversary/place/date andagreementofallfourconstitutionalofficeholders. Navyflagdescriptionpreservessideawayfromstaff/rightangle/redband/strictslightlyshorterdistance;noflagimagecreated.18thFederalConvention retainedpreambleonly,omittedoperativeblocknotreconstructed. Actualsemantic/mutationchecks,scopedproper-nameinterface andwholepublicgatesstillrequired."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "13": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 6,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Исключено из оригинала",
+    "types": {
+      "fussnoten": "Редакционные примечания",
+      "kommentar": "Редакционные примечания",
+      "preformatted table": "ASCII-таблица или рамочная многоячеечная форма"
+    },
+    "body": "Указанная здесь часть оригинала опущена полностью, включая её текст. Прилегающий текст оригинала за пределами этой части сохранён. Это уведомление не является нормативным текстом.",
+    "officialSourceLabel": "Официальный оригинал"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ru/de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6.html",
+  "html": "ru/de-gii-aug-1abs2bek-11-20130405131146-05f6bcf06ae6.html",
+  "htmlSha256": "2507511f525c21b6553f5457a16a012f9213eab8c670fda01545ccf298ba2c99"
+}

@@ -1,0 +1,126 @@
+{
+  "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+  "sourceRepository": "world-law-de-03",
+  "sourcePublishedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-03/world-laws/de-gii-wzmexbek-20260506174735-be615d1f73cb.html",
+  "sourceHtmlSha256": "0659dac83f183c8feb73dfcfa62843da54d03d106779cf3c0d8de7f2378c7548",
+  "sourceSha256": "be615d1f73cb1022e5b902e73ba8cee5c326ad395177379df5d56c3c51490b25",
+  "sourceTextSha256": "9de82734d63c897c71a2c234db05f6702773004c309231d59d559c77b5d725a0",
+  "sourceLanguage": "de",
+  "targetLanguage": "ja",
+  "revisionIdentifier": "BJNR002840899_20260506174735_be615d1f73cb",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506174735; retrieved 2026-12-13T22:59:09.410041+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1899-05-16",
+  "sourceXmlBuildDate": "20260506174735",
+  "sourceRetrievalAt": "2026-12-13T22:59:09.410041+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "be615d1f73cb1022e5b902e73ba8cee5c326ad395177379df5d56c3c51490b25",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only own officially promulgated governmental law,ordinance,decree,decision/notice and factual identifiers under UrhG section5(1). Non-authentic official-portal consolidation. Execution,signature,governmental consent,source XML build/retrieval and commencement are distinct facts;present force not certified. Editorial annotations,external files,referenced private standards,figures,tables,formulas and reviewed compound pre layouts excluded at their source positions.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T22:57:43.157342+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T22:57:43.993160+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-wzmexbek-20260506174735-be615d1f73cb.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "5a74cad2633c44dafba63201741cd5e4373eddc99e55fc142214d0b868e02c3c",
+  "sourceLeafCount": 11,
+  "translatedLeafCount": 11,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T01:16:58.199539+00:00",
+  "verifiedAt": "2026-12-15T01:45:18.057869+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 11,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 3,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 3,
+      "en": 3,
+      "ja": 3,
+      "zh": 3,
+      "es": 3,
+      "fr": 3,
+      "ru": 3,
+      "pt": 3
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T01:15:23.129122+00:00",
+    "reviewScope": "Twenty-four fixed independently recaptured German retained bodies into exactly eight non-German language families. Eight historic maintenance-reciprocity notices preserve each separate territory, enabling1986Act, earlier-announcementdate/citation and signatory. Only the SouthCarolinanotice restricts reciprocity to childmaintenance. The modern2011notice ownpreambleonly does not reconstruct its omitted jurisdictiontable. Japanliabilityreciprocity applies only after this noticespromulgation;Swissreciprocity only breaches after31December1958 AND NOT bysoldiers;Netherlandsreciprocity is withoutthe1928restriction. Historictrade-designation notices preservegovernmentagreements/sameextentnationaltreatment andUnionSouthAfrica/SouthWestAfrica,notmodernsuccessors.1951extension beyond1August andits owncommencement preserve1949Act/1950territorialextension,notcurrentforce.2004continuedsection25 applies solelyrepeal ofregulationsissuedonitsbasis andspecific19Mayversion.1984discountfourandhalfpercent isspelledoutasinsource,notcurrentrate.2003to2005unattachableamounts unchanged;noamountsinvented.1995stateceremonypreserve50thSecondWorldWaranniversary/place/date andagreementofallfourconstitutionalofficeholders. Navyflagdescriptionpreservessideawayfromstaff/rightangle/redband/strictslightlyshorterdistance;noflagimagecreated.18thFederalConvention retainedpreambleonly,omittedoperativeblocknotreconstructed. Actualsemantic/mutationchecks,scopedproper-nameinterface andwholepublicgatesstillrequired."
+  },
+  "sourceOmissionCount": 1,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "11": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 4,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "原文の省略",
+    "types": {
+      "fussnoten": "編集注記",
+      "kommentar": "編集注記",
+      "preformatted table": "ASCII表・枠付き複数セル様式"
+    },
+    "body": "この位置で示された原文部分全体と、その中の文章を省略しています。範囲外の隣接する原文は保持しています。この告知は法令本文ではありません。",
+    "officialSourceLabel": "公式原文"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/ja/de-gii-wzmexbek-20260506174735-be615d1f73cb.html",
+  "html": "ja/de-gii-wzmexbek-20260506174735-be615d1f73cb.html",
+  "htmlSha256": "d010ec53f073c37b5fadcfa91117398daae7f57d43a53fcd580d6cc6d2c23c5f"
+}

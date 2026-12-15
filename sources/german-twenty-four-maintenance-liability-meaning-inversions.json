@@ -1,0 +1,1074 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T01:39:54.872831+00:00",
+  "sourceCases": 24,
+  "numericPreservingMeaningInversionsRejected": 96,
+  "allNumericTokensAndOrderUnchanged": true,
+  "requiredMeaningConditionsIndependentlyObserveEachInversionBeforeFrozenTargetHashGate": true,
+  "moduleDraftSha256": "2c2e2c6bbc075622f9a858e53233f01359d8ba1531e483dbca7473eef39db10a",
+  "sourceAndTargetBytesUnmodified": true,
+  "repositoryWrites": 0,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "cases": [
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "이 공고가 공포된 후"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "after the promulgation of this notice"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "この公告の公布後"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "本公告公布之后"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "después de la promulgación de este anuncio"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "après la promulgation du présent avis"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "после опубликования настоящего извещения"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftjpnbek-20120625150605-e503d70f7fb9",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "Japan-post-promulgation",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "após a promulgação do presente aviso"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "ko",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "사점오 퍼센트"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "en",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "four and a half per cent"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "ja",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "四・五パーセント"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "zh",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "百分之四点五"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "es",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "cuatro y medio por ciento"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "fr",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "quatre et demi pour cent"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "ru",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "четырёх с половиной процентов"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wschzinsbek-38-20120625150509-b1abb3db91db",
+      "targetLanguage": "pt",
+      "sourceLeafId": 11,
+      "case": "four-and-half-rate-not-five-and-half",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "quatro e meio por cento"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "국내 상품표지와 동일한 범위"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "to the same extent as domestic trade designations"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "国内の商品表示と同じ範囲"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "与本国商品标识相同范围"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "en la misma medida que las designaciones comerciales nacionales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "dans la même mesure que les désignations commerciales nationales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "в том же объёме, что и отечественные товарные обозначения"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzzafbek-20180306214005-7657c5538c07",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "na mesma medida que as designações comerciais nacionais"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "국내 상품표지와 동일한 범위"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "to the same extent as domestic trade designations"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "国内の商品表示と同じ範囲"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "与本国商品标识相同范围"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "en la misma medida que las designaciones comerciales nacionales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "dans la même mesure que les désignations commerciales nationales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "в том же объёме, что и отечественные товарные обозначения"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzcribek-20180306214002-4ccb0c92fcb5",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "na mesma medida que as designações comerciais nacionais"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "ko",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "규정의 폐지에 관하여"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "en",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "with regard to the repeal"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "ja",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "その条項に基づいて制定された規定の廃止に関して"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "zh",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "对于废除依据该条制定的规定"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "es",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "derogación de disposiciones dictadas sobre su base"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "fr",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "l’abrogation de dispositions édictées sur son fondement"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "ru",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "отмены положений, принятых на его основании"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-lmg1974-25anwg-20120625152322-008a622d92ef",
+      "targetLanguage": "pt",
+      "sourceLeafId": 12,
+      "case": "continued-authority-repeal-not-enactment",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "revogação de disposições adotadas com base nesse artigo"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "ko",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "변경되지 않는다"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "en",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "remain unchanged"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "ja",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "変更しない"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "zh",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "保持不变"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "es",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "permanecen inalteradas"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "fr",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "restent inchangés"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "ru",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "остаются неизменными"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-pf-ndfreigrbek-2003-20260506175051-c69dbb4438ae",
+      "targetLanguage": "pt",
+      "sourceLeafId": 12,
+      "case": "unchanged-attachment-amounts",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "mantêm-se inalterados"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "명시된 제한 없이"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "without the restriction mentioned"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "記載された制限なしに"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "不受"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "sin la limitación mencionada"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "sans la restriction mentionnée"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "без ограничения, указанного"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftnldbek-20120625150949-5d248570703a",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "Netherlands-without-restriction",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "sem a limitação mencionada"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "국내 상품표지와 동일한 범위"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "to the same extent as domestic trade designations"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "国内の商品表示と同じ範囲"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "与本国商品标识相同范围"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "en la misma medida que las designaciones comerciales nacionales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "dans la même mesure que les désignations commerciales nationales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "в том же объёме, что и отечественные товарные обозначения"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzgtmbek-20180306214003-453d64a25539",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "na mesma medida que as designações comerciais nacionais"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "군인이 행한 것이 아닌 경우에 한하여"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "was not committed by a soldier"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "かつ軍人によるものではない場合に限り"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "并非由军人实施"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "no haya sido cometida por un soldado"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "n’a pas été commis par un soldat"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "и не военнослужащим"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-beamthaftchebek-20121214215008-68c97340b7e3",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "Swiss-NOT-soldier",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "não tenha sido cometida por um militar"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "ko",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "1951년 팔월 1일을 넘어 연장"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "en",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "extended beyond 1 August 1951"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "ja",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "1951年八月1日を超えて延長"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "zh",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "延长至1951年八月1日之后"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "es",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "se prorroga más allá del 1 de agosto de 1951"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "fr",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "prolongée au-delà du 1 août 1951"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "ru",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "продлевается за пределы 1 августа 1951 года"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-d-ngmsaatgverlg-20120625150913-9c892e45f28d",
+      "targetLanguage": "pt",
+      "sourceLeafId": 11,
+      "case": "extension-beyond-not-until",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "prorrogada para além de 1 de agosto de 1951"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "ko",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "보다 약간 짧다"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "en",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "slightly less"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "ja",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "よりやや短い"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "zh",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "略小于"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "es",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "ligeramente inferior"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "fr",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "légèrement inférieure"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "ru",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "несколько меньше"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-bpr-sflaggenano-20120625150716-d7bf21b8ceb1",
+      "targetLanguage": "pt",
+      "sourceLeafId": 10,
+      "case": "flag-vertex-distance-less-not-greater",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "ligeiramente inferior"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "ko",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "국내 상품표지와 동일한 범위"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "en",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "to the same extent as domestic trade designations"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "ja",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "国内の商品表示と同じ範囲"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "zh",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "与本国商品标识相同范围"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "es",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "en la misma medida que las designaciones comerciales nacionales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "fr",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "dans la même mesure que les désignations commerciales nationales"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "ru",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "в том же объёме, что и отечественные товарные обозначения"
+      ],
+      "rejected": true
+    },
+    {
+      "sourceId": "de-gii-wzmexbek-20260506174735-be615d1f73cb",
+      "targetLanguage": "pt",
+      "sourceLeafId": 9,
+      "case": "national-treatment-not-unlimited",
+      "allNumericTokensAndOrderUnchanged": true,
+      "independentRequiredMeaningTermsLost": [
+        "na mesma medida que as designações comerciais nacionais"
+      ],
+      "rejected": true
+    }
+  ],
+  "stage": "actual-captured-source-mapping-meaning-inversion-replay",
+  "repositoryPolicyRegistered": true,
+  "actualSourceCapsulesAndMappingsReadFromRepository": true
+}

@@ -96,8 +96,10 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
  article=s['originalArticleHtml']
  links={lang:BASE+f'{lang}/{id}.html' for lang in targets}
  for lang,values in m['translations'].items():
+  from german_twenty_four_maintenance_liability_review import preserved_proper_names
+  preserved_german_names=preserved_proper_names(s,m,lang,values)
   assert len(values)==len(leaves) and all(isinstance(v,str) and (v.strip() or structured and v==leaf['text'] and not leaf['text'].strip()) for v,leaf in zip(values,leaves))
-  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
+  assert all(v!=leaf['text'] or re.fullmatch(r'(?=[\s\S]*[\d０-９])[\d\s０-９().]+',v) or markers.get(str(leaf['id']))==v or preserved_us_references.get(str(leaf['id']))==v or preserved_german_names.get(str(leaf['id']))==v or structured and leaf['role'] in {'source-identifier','structural-whitespace'} for v,leaf in zip(values,leaves)), (id,lang,'untranslated leaf')
   assert all(values[next(i for i,x in enumerate(leaves) if str(x['id'])==key)]==value for key,value in preserved_us_references.items())
   if structured:
    assert all(v==leaf['text'] for v,leaf in zip(values,leaves) if leaf['role'] in {'source-identifier','structural-whitespace'})
@@ -162,6 +164,7 @@ for mp in sorted((ROOT/'translations').glob('*.json')):
    'sourceSnapshotPartial':bool(d['omissions']),'translationCompleteForPublishedSourceSnapshot':True,
    'omissionNoticeTranslations':m.get('omissionTranslations',{}).get(lang),
    'canonicalUrl':links[lang], 'html':f'{lang}/{id}.html'}
+  if preserved_german_names:provenance['sourceBoundTerritorialProperNames']=preserved_german_names
   if source_entries[id].get('semanticExclusionV1Clearance'):
    assert s['semanticExclusionV1Clearance']==source_entries[id]['semanticExclusionV1Clearance']
    provenance['sourceSemanticExclusionV1Clearance']=s['semanticExclusionV1Clearance']
