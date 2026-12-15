@@ -1,4 +1,4 @@
-"""Dispatch four explicitly reviewed immutable German source sets; original two-set dispatch is unchanged. No general name/text exception."""
+"""Dispatch six explicitly reviewed immutable German source sets; original two-set and four-set dispatch functions are unchanged. No general name/text exception."""
 def dispatch(first,second,source,mapping,lang,values):
  assert not set(first.BIND)&set(second.BIND)
  ID=mapping['sourceId']
@@ -15,9 +15,19 @@ def dispatch_four(first,second,third,fourth,source,mapping,lang,values):
  if ID in fourth.BIND:return fourth.preserved_proper_names(source,mapping,lang,values)
  return dispatch(first,second,source,mapping,lang,values)
 
+def dispatch_six(first,second,third,fourth,fifth,sixth,source,mapping,lang,values):
+ sets=[set(module.BIND) for module in (first,second,third,fourth,fifth,sixth)]
+ assert all(not sets[a]&sets[b] for a in range(6) for b in range(a+1,6))
+ ID=mapping['sourceId']
+ if ID in fifth.BIND:return fifth.preserved_proper_names(source,mapping,lang,values)
+ if ID in sixth.BIND:return sixth.preserved_proper_names(source,mapping,lang,values)
+ return dispatch_four(first,second,third,fourth,source,mapping,lang,values)
+
 def preserved_proper_names(source,mapping,lang,values):
  import german_twenty_four_maintenance_liability_review as first
  import german_twenty_four_trade_authority_review as second
  import german_twenty_four_marks_social_review as third
  import german_twenty_four_rates_reciprocity_review as fourth
- return dispatch_four(first,second,third,fourth,source,mapping,lang,values)
+ import german_twenty_four_proof_authority_review as fifth
+ import german_twenty_four_approval_transition_review as sixth
+ return dispatch_six(first,second,third,fourth,fifth,sixth,source,mapping,lang,values)

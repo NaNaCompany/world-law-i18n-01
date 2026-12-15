@@ -1,0 +1,130 @@
+{
+  "sourceId": "de-gii-markeng-8bek-99-20260506175223-6840a3269e41",
+  "sourceRepository": "world-law-de-02",
+  "sourcePublishedCommit": "417c59ff7a6fc7c728f0239a88d236b80537b232",
+  "originalCanonicalUrl": "https://nanalab.kr/world-law-de-02/world-laws/de-gii-markeng-8bek-99-20260506175223-6840a3269e41.html",
+  "sourceHtmlSha256": "2995ad73e5ee96b7dbd33634427d04c8974bbb0de34c1c58165a914f802ff1e9",
+  "sourceSha256": "6840a3269e41b48437845a1dcefd109aca58953de892dec86922befd31002ea1",
+  "sourceTextSha256": "0d77440a090719050a79cd252cb6a1d4a6876cb11025e6be37b59b01787a107d",
+  "sourceLanguage": "de",
+  "targetLanguage": "fr",
+  "revisionIdentifier": "BJNR076700999_20260506175223_6840a3269e41",
+  "sourceOfficialLawType": null,
+  "sourceDocumentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+  "sourceVersionLabel": "Non-authentic consolidated portal snapshot; XML build 20260506175223; retrieved 2026-12-13T17:15:25.207690+00:00. Statutory wording reproduced in part; no certification of present force.",
+  "sourceAdapter": "de-xml-text-structure-v1",
+  "effectiveDateMeaning": "Not independently resolved; no inference from execution, amendment note, XML build date or retrieval date.",
+  "effectiveDate": null,
+  "promulgationDate": null,
+  "originalExecutionDate": "1999-04-14",
+  "sourceXmlBuildDate": "20260506175223",
+  "sourceRetrievalAt": "2026-12-13T17:15:25.207690+00:00",
+  "configuredModel": "gpt-6.1-sol",
+  "configuredReasoningEffort": "high",
+  "sourceReuseReview": {
+    "policy": "UrhG-5-1",
+    "policyUrl": "https://www.gesetze-im-internet.de/urhg/__5.html",
+    "sourceSha256": "6840a3269e41b48437845a1dcefd109aca58953de892dec86922befd31002ea1",
+    "documentNature": "German-official-portal-non-authentic-consolidated-legislative-wording",
+    "basis": "Only exact official promulgated normative wording and factual identifiers under UrhG §5(1). Source editorial/version annotations, figures, tables, formulas, external files and merely referenced private standards are excluded. Non-authentic official portal consolidation; execution/build/retrieval facts do not certify present legal force.",
+    "officialGuidanceUrl": "https://www.gesetze-im-internet.de/hinweise.html",
+    "referenceEvidence": [
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T09:42:36.544280+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T09:42:38.402611+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/impressum.html",
+        "sha256": "16dd0cdec505cae0947db912571c601f97ef6eac4818fe423a2b2d71b78716af",
+        "retrievedAt": "2026-12-13T09:42:40.277802+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/__5.html",
+        "sha256": "0d1230ebb389ebdfdd0cb265ac74ee91345d19787520507c4db51cf85e375524",
+        "retrievedAt": "2026-12-13T17:19:44.882623+00:00"
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/hinweise.html",
+        "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+        "retrievedAt": "2026-12-13T17:19:45.730672+00:00"
+      }
+    ],
+    "policyEvidence": "sources/reuse-policy-de-urhg5-de-gii-markeng-8bek-99-20260506175223-6840a3269e41.json",
+    "independentSourceProjectionReview": "Raw private XML hash and complete tree/leaf/attribute/omission projection independently checked against immutable published source."
+  },
+  "modelEvidence": "parent collaboration.spawn_agent explicit override accepted",
+  "resolvedProviderModelId": null,
+  "translationMethod": "Actual generating LLM source-leaf text mapping; no external paid LLM API.",
+  "translatedBodySha256": "19c60ec45c101b1cdbd246cff64a992948d1e0bfb3827354d120dfc70b569cc6",
+  "sourceLeafCount": 17,
+  "translatedLeafCount": 17,
+  "status": "complete-translation-of-published-source-snapshot",
+  "reviewStatus": "machine-unreviewed",
+  "humanReviewed": false,
+  "generatedAt": "2026-12-15T06:27:37.996359+00:00",
+  "verifiedAt": "2026-12-15T06:48:04.003335+00:00",
+  "verificationScope": "Generating LLM semantic review plus deterministic leaf, references, structure, metadata, links and publisher validation. No independent legal or human review.",
+  "semanticReview": {
+    "reviewedBy": "generating LLM gpt-6.1-sol",
+    "humanReviewed": false,
+    "allRetainedStatutoryTextActuallyTranslated": true,
+    "sourceLeafCount": 17,
+    "lexicalSourceLeavesPerLanguageIncludingProperNames": 7,
+    "actualTranslatedProseLeavesByLanguage": {
+      "ko": 7,
+      "en": 7,
+      "ja": 7,
+      "zh": 7,
+      "es": 7,
+      "fr": 7,
+      "ru": 7,
+      "pt": 7
+    },
+    "preservedProperNamesNotClaimedAsNewlyTranslatedWording": true,
+    "sourceStructuralMarkersNotLexicalTranslation": 1,
+    "preservedNumericListLabelsNotLexicalTranslation": 0,
+    "actualPrivateDraftVerificationAt": "2026-12-15T06:26:26.545061+00:00",
+    "reviewScope": "Complete retained statutory words of24independently captured immutable German sources. Six35(3)sentence2proof-waiver notices retainBOTHapplicationANDgrant protection in statewhereestablishmentlocated:KingdomBelgium/StateIsrael/Chile/RepublicFinland/ItalianRepublic/GrandDuchyLuxembourg,exact officepresident/ChileanIndustryTradeDirectorate/FinnishTradeRepresentationCologne/ItalianEmbassyBadGodesberg,1961I549and574versus1953I645and1968I1/29;no generic nationality waiver elsewhere. Two35(4)prioritynotices listEgyptANDCanada versusHungaryANDMongolia with1986Article2(1)no10 andprior1988/1987 notices. No countrytablesinvented. Mark8(2)no7CubaCERTIFICATIONmarkregistrationexclusion under1994Act/1995correction/1998Article5;UPUFLAG4(2)no3aexclusion with1972noticeand1973Gazette3;FrenchRepublicParisMintproductsoneofficialtesting-and-guaranteemark/1968May20ActGazette429;HungarianPeoplesRepublicPRECIOUSMETALproductspluralmarks/1961I549574/1967Sep4Act;MaltaONEguaranteemarkBoardofStandards/1970Act,notmissingfigures. SeventhSoldiersActamendment preservesnumericempty(1),jetpilotofficersappointedcareerBEFOREentryonlyIRREVOCABLEconsent,WRITTENbyDec31,1981OR37birthdayWHICHEVERLATER;wordordinal37notinventednumericreference;Actnextdaypromulgation. Threepresidentialapprovaldecrees confinedownstatutorywords:Goethe2008Nov17changes2003Nov19statute/annualAug28;separatePourlemerite2010May30versus2014Jun1resolutions/1958Article6(1)/InteriorMinistryFederalGazettepublication;no underlyingprivatecharters/designs. TwoownJewishCentralCouncilpublic-lawcorporationtreatyapprovalActs signedBerlinJan27,2003andMar3,2008 preserveexactparties,priorTreatyGazette1597,Article2(2)AND7statepaymentadjustmentrequiresBUNDESTAGconsentFORMoffederalAct;noabsentcontractreconstruction. Vocationaltrainingauthority73(1)/2005andFederalAdminOfficecreation1(3)/GazetteIII200-2 designatedWITHAGREEMENTInteriorMinistryforBUNDESRATsecretariat,notBundestag;orderstartsdayafterNOTICEpublication,distinctActsnextdayPROMULGATION. Berlinpartialrepeat2021electioncase2BvC4/23judgmentANDlocalorderDec19,2023under44(3)sentence3/1993version,20thBundestagpartialBerlinFeb11,2024notwholecountry/currentelection. Aviationdelegationexact31f(3a)sentence2TITLEversussentence1operativeand32(4c)sentence1TITLEversus32(4)nos2,3,4,4a,5,7,7aoperative;2024Art3latestActGaze2024I327,competentFederalAirNavigationSupervisionAgency.2025monthlyminimumtrainingremunerationONLYtrainingBEGINJan1TOdec31,2025;17(2)sentence5authorityversussentence1actualamountsremainomittedtable,EducationANDResearchsignature. YouthrepresentationtermWOULDENDstrictlyAFTERApr30,1988continuesONLYUNTILATLATESTNov30,1988;64(2)sentences1TO4condition/64(1)sentence1NOTapply/64(1)sentence2AND(3)unaffected;Berlin13(1)ThirdTransitionActandnextdaypromulgation. Datesexecuted/build/retrieved/currentforceunresolvedseparate;wordordinals/Romannumbering/numericlabelsnotnewprose. All8non-sourceactualLLMtranslations,escapedtext,humanReviewedfalse,originalomissions/source/license/canonical/versionpreserved."
+  },
+  "sourceOmissionCount": 3,
+  "sourceQuantityChecks": [],
+  "terminologyEvidence": [],
+  "sourceStructuralMarkers": {
+    "8": "(XXXX)"
+  },
+  "sourceIdentifierAndWhitespaceLeaves": {
+    "0": "source-identifier",
+    "1": "source-identifier",
+    "2": "source-identifier",
+    "3": "source-identifier",
+    "6": "structural-whitespace",
+    "7": "source-identifier",
+    "13": "structural-whitespace",
+    "14": "source-identifier",
+    "18": "structural-whitespace"
+  },
+  "translatableSourceLeafCount": 8,
+  "sourceSnapshotPartial": true,
+  "translationCompleteForPublishedSourceSnapshot": true,
+  "omissionNoticeTranslations": {
+    "titlePrefix": "Omission de l’original",
+    "types": {
+      "fussnoten": "Notes éditoriales",
+      "kommentar": "Notes éditoriales",
+      "preformatted table": "Tableau ASCII ou formulaire encadré à plusieurs cellules",
+      "noindex": "Bloc original exclu de l’indexation",
+      "IMG": "Image"
+    },
+    "body": "La partie originale indiquée ici est omise dans son intégralité, y compris son texte. Le texte original adjacent hors de cette partie est conservé. Cet avis ne fait pas partie du texte législatif.",
+    "officialSourceLabel": "Original officiel"
+  },
+  "canonicalUrl": "https://nanalab.kr/world-law-i18n-01/fr/de-gii-markeng-8bek-99-20260506175223-6840a3269e41.html",
+  "html": "fr/de-gii-markeng-8bek-99-20260506175223-6840a3269e41.html",
+  "htmlSha256": "e78af27e1e9d67f828f4d4bdcb75c04791f14ed5155301c169ff0ee76ca58539"
+}

@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-12-15T06:43:18.475187+00:00",
+  "stage": "actual-registered-forty-eight-source-full-semantic-replay-not-public-complete",
+  "repositoryPolicyRegistered": true,
+  "priorCompleteRelease": "25f147451698c254844f70d8625cf49460bafa4c",
+  "sourceCases": 48,
+  "actualDraftMappings": 384,
+  "semanticConditions": 1848,
+  "combinedNegativeCases": 6424,
+  "numericPreservingMeaningInversions": 624,
+  "actualTranslatedLexicalLeafOccurrences": 2319,
+  "preservedNonlexicalOccurrences": 336,
+  "translatedStructuralLabelOccurrences": 64,
+  "totalNonlexicalOccurrences": 400,
+  "preservedNumericListLabelOccurrences": 8,
+  "newGeneralLiteralDateCurrencyNamespaceExceptions": 0,
+  "newSourceBoundProperNameOccurrences": 1,
+  "preservedGermanConstitutiveTitlesWithActualTranslatedGlosses": 40,
+  "allActualSourcesAndMappingsMatchPrivateHashBindingsBeforeAndAfter": true,
+  "builderAndSourceRoleCountDefinitionUnchanged": true,
+  "priorTwoSetAndFourSetDispatcherASTAndResultsUnchanged": true,
+  "activeWrites": 0,
+  "newPublicCompletedTranslations": 0,
+  "groups": [
+    {
+      "privateGroup": 144,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 960,
+      "negativeCases": 3208,
+      "numericPreservingMeaningInversions": 304,
+      "publicProofPath": "sources/german-twenty-four-proof-authority-verification.json",
+      "publicProofSha256": "e0d0352fd8c7f9e31096a285acc72432d53000385a19798e0014457aa8e4e45f",
+      "positiveTotals": {
+        "sourceBoundTranslatedStructuralLabelChecks": 8,
+        "reviewedFullOperativeClauseChecks": 576,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 224,
+        "sourceBoundPercentageAndGeneralMinerRoleChecks": 80,
+        "historicalRateContinuityPresenceOrAbsenceChecks": 40,
+        "sourceBoundConstitutiveOfficialTitleAndCompleteTranslatedGlossChecks": 40,
+        "sourceBoundProperNameExceptions": 1,
+        "sourceBoundOriginalGermanMeaningAnchors": 1368,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 184,
+        "reviewedTranslatedLexicalLeafIntegrity": 1167
+      }
+    },
+    {
+      "privateGroup": 145,
+      "sourceCases": 24,
+      "translations": 192,
+      "semanticConditions": 888,
+      "negativeCases": 3216,
+      "numericPreservingMeaningInversions": 320,
+      "publicProofPath": "sources/german-twenty-four-approval-transition-verification.json",
+      "publicProofSha256": "7a1b3ffe9e119dc7673fe5816b9aebf2231e609f5917cfbc52e1a0092c33ffec",
+      "positiveTotals": {
+        "sourceBoundTranslatedStructuralLabelChecks": 56,
+        "reviewedFullOperativeClauseChecks": 560,
+        "independentAuthorityExceptionEligibilityTemporalAndPercentageConditions": 328,
+        "sourceBoundPercentageAndGeneralMinerRoleChecks": 0,
+        "historicalRateContinuityPresenceOrAbsenceChecks": 0,
+        "sourceBoundConstitutiveOfficialTitleAndCompleteTranslatedGlossChecks": 0,
+        "sourceBoundProperNameExceptions": 0,
+        "sourceBoundOriginalGermanMeaningAnchors": 1584,
+        "sourceExecutionBuildRetrievalNoticeChecks": 576,
+        "preservedNonlexicalLabels": 152,
+        "reviewedTranslatedLexicalLeafIntegrity": 1152
+      }
+    }
+  ]
+}
